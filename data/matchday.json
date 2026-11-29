@@ -831,15 +831,19 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Robin Braun",
+    "source": "DFB Datencenter Schiedsrichter-Ansetzungen (Dr. Robin Braun, SC Freiburg vs RB Leipzig, So 29.11. 15:30 CET); stats from footmercato.net + fussballtransfers.com",
+    "games": 4,
+    "cardsPerGame": 3.75,
     "season": "2026/27"
    },
    "sources": [
     "bundesliga.com (probable lineups, matchday 11 2026/27)",
-    "foxsports.com (match page, injury notes)"
+    "foxsports.com (match page, injury notes)",
+    "DFB Datencenter global_referee_schedule (referee assignment: Dr. Robin Braun)",
+    "footmercato.net/arbitre/robin-braun (Bundesliga 2026/27: 4 matches, 13 yellow, 2 red)",
+    "fussballtransfers.com/schiedsrichter/robin-braun (2026/27 row 4 | 2 | 13 | 0, consistent: 4 games, 13 yellow, 2 yellow-red)",
+    "statz.ai/referee/robin-braun (2026/27 BL games: Leverkusen-Union 4Y, Schalke-Elversberg 3Y, Augsburg-Union 3Y, Bayern-Koeln 3Y = 13Y)"
    ]
   },
   "SP1|2026-11-29|La Coruna|Barcelona": {
@@ -1006,44 +1010,63 @@
   },
   "E0|2026-11-29|Arsenal|Man City": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Raya",
+     "Timber",
+     "Konsa",
+     "Gabriel",
+     "Calafiori",
+     "Guimaraes",
+     "Rice",
+     "Madueke",
+     "Odegaard",
+     "Eze",
+     "Havertz"
+    ],
     "absent": [
      {
-      "name": "Zubimendi",
+      "name": "Bukayo Saka",
       "status": "out",
-      "reason": "hamstring injury"
+      "reason": "injury (quad); not expected back until just before Christmas"
      },
      {
-      "name": "Saka",
-      "status": "doubt",
-      "reason": "quadriceps (sources disagree: listed out by starting11, back in training per RotoWire)"
+      "name": "Martin Zubimendi",
+      "status": "out",
+      "reason": "injury (hamstring); not expected back until just before Christmas"
      },
      {
-      "name": "Raya",
+      "name": "David Raya",
       "status": "doubt",
-      "reason": "shoulder injury, missed Friday training"
+      "reason": "injury (shoulder) vs Newcastle; not ruled out, less severe than feared"
      },
      {
-      "name": "Saliba",
+      "name": "William Saliba",
       "status": "doubt",
-      "reason": "back injury, nearing return"
+      "reason": "fitness being managed cautiously; no first-team appearance this season"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Donnarumma",
+     "Nunes",
+     "Dias",
+     "Guehi",
+     "Gvardiol",
+     "Fernandez",
+     "Anderson",
+     "Ndiaye",
+     "Cherki",
+     "Doku",
+     "Haaland"
+    ],
     "absent": [
      {
-      "name": "Semenyo",
+      "name": "Antoine Semenyo",
       "status": "out",
-      "reason": "knee injury, return targeted next week"
-     },
-     {
-      "name": "Nunes",
-      "status": "out",
-      "reason": "listed out, reason not stated"
+      "reason": "injury (knee), sustained vs Ipswich; close to returning"
      }
     ]
    },
@@ -1058,7 +1081,12 @@
     "RotoWire",
     "starting11.com",
     "sportscafe.in",
-    "playerstats.football"
+    "playerstats.football",
+    "Sports Mole preview 27/29 Nov 2026 (Arsenal XI: Raya; Timber, Konsa, Gabriel, Calafiori; Guimaraes, Rice; Madueke, Odegaard, Eze; Havertz; City XI with O'Reilly at LB instead of Gvardiol; team news: Raya shoulder doubt, Zubimendi hamstring, Saka quad, Semenyo knee, City otherwise fully fit, Dowman back from suspension)",
+    "Sports Mole Arsenal predicted lineup 27 Nov 2026 (same Arsenal XI, Gyokeres benched)",
+    "Evening Standard via Yahoo 26 Nov 2026 (Arsenal XI with Kepa in goal, Rice/Guimaraes; Saka, Zubimendi out, Raya doubt, Saliba managed)",
+    "Evening Standard via Yahoo 27 Nov 2026 (City 4-2-3-1: Donnarumma; Nunes, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland; Semenyo out)",
+    "Last Word on Sports 29 Nov 2026 (both XIs matching Raya/Gvardiol versions; referee John Brooks; Saliba minutes managed)"
    ]
   },
   "D1|2026-11-29|Hoffenheim|Augsburg": {
@@ -1112,44 +1140,68 @@
   },
   "I1|2026-11-29|Roma|Monza": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     "Svilar",
+     "Ghilardi",
+     "Ndicka",
+     "Hermoso",
+     "Lulli",
+     "Cristante",
+     "Kone",
+     "Wesley",
+     "Dybala",
+     "Mora",
+     "Malen"
+    ],
     "absent": [
      {
       "name": "Rensch",
       "status": "out",
-      "reason": "injury"
+      "reason": "unavailable (reason not stated)"
      },
      {
       "name": "Pellegrini",
       "status": "out",
-      "reason": "injury"
+      "reason": "unavailable (reason not stated)"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     "Tornqvist",
+     "Kouadio",
+     "Goglichidze",
+     "Carboni",
+     "Birindelli",
+     "Akinsanmiro",
+     "Colombo",
+     "Mangas",
+     "Pessina",
+     "Robinson",
+     "Varela"
+    ],
     "absent": [
      {
-      "name": "Mayey",
+      "name": "Ngonge",
       "status": "out",
-      "reason": "injury"
+      "reason": "injury (physical problem)"
+     },
+     {
+      "name": "Maye",
+      "status": "out",
+      "reason": "injury (physical problem)"
+     },
+     {
+      "name": "Folorunsho",
+      "status": "out",
+      "reason": "injury (physical problem)"
      },
      {
       "name": "Ciurria",
       "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Folorunsho",
-      "status": "doubt",
-      "reason": "injury (listed injured until 29/11)"
-     },
-     {
-      "name": "Ngonge",
-      "status": "out",
-      "reason": "injury"
+      "reason": "not selected (coach's technical choice)"
      }
     ]
    },
@@ -1164,64 +1216,111 @@
     "Fantacalcio-Online (probable XIs, absentees)",
     "Fantacalcio.it (referee)",
     "playerstats.football (referee stats)",
-    "Virgilio Sport (referee stats cross-check)"
+    "Virgilio Sport (referee stats cross-check)",
+    "Sky Sport Italia 28/11 (both XIs 3-4-2-1; Tornqvist favoured over Thiam)",
+    "Tuttosport (both XIs, matches Sky)",
+    "QS Quotidiano Sportivo (both XIs, matches Sky; Soule rested)",
+    "Fantamaster (XIs with ballottaggi: Mancini/Ghilardi, Lulli/Molina, Mora/Soule; Thiam/Tornqvist)",
+    "Sportal.it (same XIs but Mota for Robinson)",
+    "LaPresse (Monza 3-5-2 with Lucchesi - minority view)",
+    "Fantamagazine 27/11 (indisponibili: Rensch, Pellegrini; Ciurria, Folorunsho, Maye, Ngonge; no suspensions)",
+    "Pagineromaniste 28/11 (Monza squad list: Ngonge, Maye, Folorunsho physical problems; Ciurria technical choice)"
    ]
   },
   "SP1|2026-11-29|Celta|Villarreal": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-3",
+    "xi": [
+     "Radu",
+     "Javi Rodriguez",
+     "Caceres",
+     "Alonso",
+     "Carreira",
+     "Febas",
+     "Moriba",
+     "Galan",
+     "Hugo Alvarez",
+     "Jutgla",
+     "Swedberg"
+    ],
     "absent": [
      {
       "name": "Faye",
       "status": "out",
-      "reason": "illness (pharyngotonsillitis)"
+      "reason": "injury (club; Mundiario says illness)"
      },
      {
-      "name": "Hugo González",
+      "name": "Miguel Roman",
       "status": "out",
-      "reason": "injury (right rectus femoris strain)"
+      "reason": "injury"
      },
      {
-      "name": "Román",
+      "name": "Hugo Gonzalez",
       "status": "out",
-      "reason": "injury (loose body, right knee)"
+      "reason": "injury"
      },
      {
-      "name": "Lago",
+      "name": "Yoel Lago",
       "status": "out",
-      "reason": "suspension (yellow card accumulation)"
+      "reason": "suspension (yellow-card accumulation)"
+     },
+     {
+      "name": "Borja Iglesias",
+      "status": "doubt",
+      "reason": "back from injury, in squad but coach says not ready to start"
+     },
+     {
+      "name": "Starfelt",
+      "status": "doubt",
+      "reason": "back from injury, in squad but coach says not ready to start"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Gulacsi",
+     "Freeman",
+     "Logan Costa",
+     "Veiga",
+     "Romero",
+     "Comesana",
+     "Gueye",
+     "Buchanan",
+     "Moleiro",
+     "Oluwaseyi",
+     "Mikautadze"
+    ],
     "absent": [
      {
       "name": "Foyth",
-      "status": "doubt",
-      "reason": "injury (muscle discomfort), unlikely to play"
-     },
-     {
-      "name": "Akhomach",
-      "status": "doubt",
-      "reason": "injury (muscle), unlikely to play"
+      "status": "out",
+      "reason": "injury"
      },
      {
       "name": "Diatta",
       "status": "out",
-      "reason": "injury (left hamstring)"
+      "reason": "injury"
      },
      {
       "name": "Saliba",
       "status": "out",
-      "reason": "injury (left ankle ligament)"
+      "reason": "injury (left ankle surgery)"
+     },
+     {
+      "name": "Akhomach",
+      "status": "out",
+      "reason": "injury"
      },
      {
       "name": "Pau Navarro",
       "status": "out",
-      "reason": "suspension (second yellow card)"
+      "reason": "suspension (red card v Barcelona)"
+     },
+     {
+      "name": "Gerard Moreno",
+      "status": "doubt",
+      "reason": "injury; back in group training, start premature"
      }
     ]
    },
@@ -1236,7 +1335,12 @@
     "LaLiga.com match page",
     "sportschau.de",
     "Comuniate",
-    "FutbolFantasy (referee stats)"
+    "FutbolFantasy (referee stats)",
+    "RC Celta official 28/11 (24-man squad; Faye, Miguel Roman, Hugo Gonzalez out injured)",
+    "Infobae/EFE 28/11 (both probable XIs; Celta 3-4-3, Villarreal 4-2-3-1; absentees)",
+    "Comuniate 26/11 (both XIs with percentages; Pepe 50% vs Oluwaseyi; Yoel suspended - named 'Yoel Dominguez'; Villarreal injuries)",
+    "Sports Mole 27/11 (XIs: Celta with Burcio and Duran instead of Febas/Jutgla; Villarreal same XI as 4-4-1-1; Yoel Lago suspended)",
+    "Mundiario 28/11 (Borja Iglesias/Starfelt return but not to start; Faye ill; Navarro suspended; Gerard Moreno back in training)"
    ]
   },
   "D1|2026-11-29|Dortmund|Leverkusen": {
@@ -1860,5 +1964,5 @@
    ]
   }
  },
- "updated": "2026-11-29T11:59:04Z"
+ "updated": "2026-11-29T12:09:09Z"
 }
