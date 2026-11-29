@@ -35,5 +35,20 @@ module.exports = function (FHE, all, t) {
     assert.ok(Math.abs(a.pGoalBeforeHT - (1 - Math.exp(-1.2))) < 1e-12); assert.ok(b.pGoalBeforeHT < a.pGoalBeforeHT); assert.strictEqual(c.pGoalBeforeHT, 0);
   });
   t('v3: aliases rebuild ids', () => { const r = FHE.applyAliases([{ div: 'E0', date: '2025-01-01', home: 'Man Utd', away: 'B', id: 'x' }], { 'Man Utd': 'Man United' }); assert.strictEqual(r[0].id, 'E0|2025-01-01|Man United|B'); });
+  if (FHE.marketEstimate) {
+    t('v5: market estimate blends odds, stays leakage-free', () => {
+      const f = { home: 'Northfield', away: 'Wexley', kickoff: '2026-11-29T15:00', div: 'E0', o25: 1.8, u25: 2.0, options: Object.assign({}, FHE.V3_DEFAULTS, { priorStrength: 30 }) };
+      const m = FHE.marketEstimate(all, f); assert.ok(m.ok && !m.marketless, m.reason); assert.ok(m.p > 0.4 && m.p < 0.95); assert.ok(m.audit.passed);
+      const m2 = FHE.marketEstimate(all.concat([{ id: 'q', div: 'E0', date: '2026-12-02', home: 'Northfield', away: 'Wexley', hthg: 9, htag: 9, fthg: 9, ftag: 9, o25: 1.1, u25: 8 }]), f);
+      assert.strictEqual(m2.p, m.p);
+      const lower = FHE.marketEstimate(all, Object.assign({}, f, { o25: 2.6, u25: 1.5 })); assert.ok(lower.p < m.p, 'lower goal expectation -> lower p');
+    });
+    t('v5: signal rules', () => {
+      const e = { ok: true, p: 0.75, tier: 'adequate' };
+      assert.strictEqual(FHE.signal(e, 1.45).level, 'signal'); assert.strictEqual(FHE.signal(e, 1.37).level, 'watch'); assert.strictEqual(FHE.signal(e, 1.25).level, 'no');
+      assert.strictEqual(FHE.signal(Object.assign({}, e, { tier: 'low' }), 1.6).level, 'blocked'); assert.strictEqual(FHE.signal(e, null).level, 'none');
+    });
+    t('v5: muFromOver inverts poissonOver', () => { const mu = FHE.muFromOver(0.55); assert.ok(Math.abs(FHE.poissonOver(mu, 2.5) - 0.55) < 1e-6); });
+  }
   console.log('  backtest:', JSON.stringify({ n: bt.n, brier: bt.brier.toFixed(4), base: bt.baseBrier.toFixed(4), skill: bt.brierSkill.toFixed(4), ll: bt.logLoss.toFixed(4), meanP: bt.meanP.toFixed(3), hit: bt.hitRate.toFixed(3), z: ev3.zeroFactor.toFixed(3) }));
 };

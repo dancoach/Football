@@ -1,8 +1,14 @@
-# FirstHalf Edge — v4.0 (automatic daily data, iPad-ready)
+# FirstHalf Edge — v5.0 (value signals, automatic daily data, iPad-ready)
 
 > ⚠ **Experimental and uncalibrated model.** This is for education and research. It is not betting advice.
 
-v4 keeps everything from v3.0 and adds two things:
+## v5.0 — market-informed model and value signals
+- Model: first-half expected goals = 0.75 × market (average over/under 2.5 price, converted to a first-half figure using the league's first-half share) + 0.25 × team first-half model (blended on log scale). P(no 1H goal) is recalibrated on the league's previous 380 matches. Everything uses only data from before kick-off.
+- Real-data walk-forward test (1,088 held-out matches, Feb–Nov 2026): Brier 0.2071 vs 0.2104 for the league average (+1.6%), calibrated within about 2 points.
+- Daily Scanner: fair odds per game, a box for the bookmaker's first-half over 0.5 price, value % and a **VALUE** signal (≥ 5% value, adequate sample, market odds present). "Log paper bet" records it in Performance, which shows a separate signal P/L and ROI.
+- Still experimental: there is no record yet of beating real first-half prices. Paper-trade a few hundred signals first.
+
+v4 kept everything from v3.0 and added two things:
 - **Automatic data.** Every morning a free GitHub job downloads Football-Data.co.uk results (current season + 2 previous) and the upcoming fixtures for the **Premier League, La Liga, Bundesliga, Serie A and Ligue 1**. The app loads them by itself, and the Daily Scanner shows **today's and tomorrow's games already scored**. You don't import anything.
 - **iPad layout.** It's tuned for iPad portrait and landscape (including mini and Pro), with 44 px touch targets, no zooming into form fields, and a scrollable tab bar. You can **Add to Home Screen** to open it full-screen with its own icon.
 

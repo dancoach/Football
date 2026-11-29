@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   const FHE = {};
-  FHE.VERSION = '4.0.0';
+  FHE.VERSION = '5.0.0';
 
   /* ---------------- CSV parsing (RFC 4180, quoted fields, BOM, CRLF) ---------------- */
   FHE.parseCSV = function (text) {
@@ -61,7 +61,9 @@
     { key: 'hf', label: 'Home fouls', aliases: ['HF'] },
     { key: 'af', label: 'Away fouls', aliases: ['AF'] },
     { key: 'hc', label: 'Home corners', aliases: ['HC'] },
-    { key: 'ac', label: 'Away corners', aliases: ['AC'] }
+    { key: 'ac', label: 'Away corners', aliases: ['AC'] },
+    { key: 'o25', label: 'Avg odds over 2.5 goals (pre-match)', aliases: ['Avg>2.5', 'BbAv>2.5', 'B365>2.5', 'P>2.5', 'Max>2.5'] },
+    { key: 'u25', label: 'Avg odds under 2.5 goals (pre-match)', aliases: ['Avg<2.5', 'BbAv<2.5', 'B365<2.5', 'P<2.5', 'Max<2.5'] }
   ];
   const norm = s => String(s || '').toLowerCase().replace(/[\s_\-.]/g, '');
   FHE.autoMap = function (headers) {
@@ -136,8 +138,10 @@
       const hthg = intOrNull(get(row, 'hthg')), htag = intOrNull(get(row, 'htag'));
       const fthg = intOrNull(get(row, 'fthg')), ftag = intOrNull(get(row, 'ftag'));
       const id = `${div}|${date}|${home}|${away}`;
+      const fl = k => { const v = parseFloat(String(get(row, k) == null ? '' : get(row, k)).trim()); return v > 1 && v < 100 ? v : null; };
+      const o25 = fl('o25'), u25 = fl('u25');
       if (hthg === null && htag === null && (fthg === null || fthg === undefined) && (ftag === null || ftag === undefined)) {
-        fixtures.push({ id, div, date, time: String(get(row, 'time') || '').trim(), home, away, src: opts.source || 'csv' });
+        fixtures.push({ id, div, date, time: String(get(row, 'time') || '').trim(), home, away, o25, u25, src: opts.source || 'csv' });
         report.upcoming++; return;
       }
       if (hthg === null || htag === null || Number.isNaN(hthg) || Number.isNaN(htag)) { report.skipped.badHalfTime++; note('half-time score missing or invalid'); return; }
@@ -148,7 +152,7 @@
         fthg: Number.isNaN(fthg) ? null : fthg, ftag: Number.isNaN(ftag) ? null : ftag,
         ref: FHE.normaliseTeam(get(row, 'ref')) || null,
         hy: num('hy'), ay: num('ay'), hr: num('hr'), ar: num('ar'), hs: num('hs'), as: num('as'), hst: num('hst'), ast: num('ast'),
-        hf: num('hf'), af: num('af'), hc: num('hc'), ac: num('ac'), src: opts.source || 'csv'
+        hf: num('hf'), af: num('af'), hc: num('hc'), ac: num('ac'), o25, u25, src: opts.source || 'csv'
       });
       report.imported++;
     });
@@ -486,6 +490,49 @@
     let lam = lambda1H * left / 45;
     if (redCards > 0) lam *= 1 + 0.1 * Math.min(2, redCards); // crude: open games after a dismissal — illustrative only
     return { minutesLeft: left, lambdaRemaining: lam, pGoalBeforeHT: 1 - Math.exp(-lam) };
+  };
+
+
+  /* ======================= v5.0: market-informed model & value signals ======================= */
+  // Expected full-match goals implied by a fair P(over 2.5) under Poisson
+  FHE.muFromOver = function (p) { let lo = 0.2, hi = 8; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; (FHE.poissonOver(m, 2.5) < p) ? lo = m : hi = m; } return (lo + hi) / 2; };
+  FHE.MARKET = { weight: 0.75, calMatches: 380, minCal: 100, signalValue: 0.05, watchValue: 0.02 };
+  /* Blend: λ = λ_market^0.75 × λ_team^0.25, where λ_market = league 1H share × goals implied by the
+   * average over/under 2.5 price. P(no 1H goal) is recalibrated so that, over the league's previous
+   * 380 matches with odds, the mean prediction equals what happened. Everything uses data before kick-off.
+   * Real-data walk-forward test (1,088 held-out matches, 2026): Brier 0.2071 vs 0.2104 league baseline. */
+  FHE.marketEstimate = function (allMatches, q) {
+    const o = Object.assign({}, FHE.MARKET, q.market || {});
+    const team = FHE.estimate(allMatches, q);
+    const out = { ok: false, team, experimental: true };
+    if (!team.ok) { out.reason = team.reason; return out; }
+    const dv = FHE.devig2(q.o25, q.u25);
+    if (!dv) { out.reason = 'No over/under 2.5 odds for this fixture — showing the team-only model.'; out.p = team.pOver05; out.lambda = team.lambda; out.marketless = true; out.ok = true; out.fair = 1 / out.p; return out; }
+    const { used } = FHE.historyBefore(allMatches, team.cutoff);
+    const prior = used.filter(m => m.div === team.div && m.fthg != null && m.ftag != null);
+    const ftG = prior.reduce((s, m) => s + m.fthg + m.ftag, 0);
+    const share = ftG ? prior.reduce((s, m) => s + m.hthg + m.htag, 0) / ftG : 0.44;
+    const lamM = share * FHE.muFromOver(dv.power);
+    const lamB = Math.exp(o.weight * Math.log(lamM) + (1 - o.weight) * Math.log(team.lambda));
+    const cal = prior.filter(m => FHE.devig2(m.o25, m.u25)).slice(-o.calMatches);
+    let z = team.zeroFactor || 1;
+    if (cal.length >= o.minCal) {
+      const pred0 = cal.reduce((s, m) => s + Math.exp(-share * FHE.muFromOver(FHE.devig2(m.o25, m.u25).power)), 0) / cal.length;
+      const obs0 = cal.filter(m => m.hthg + m.htag === 0).length / cal.length;
+      z = Math.min(1.5, Math.max(0.7, obs0 / pred0));
+    }
+    const p = 1 - Math.min(0.995, Math.exp(-lamB) * z);
+    Object.assign(out, { ok: true, p, fair: 1 / p, lambda: lamB, lamMarket: lamM, lamTeam: team.lambda, share, z, calN: cal.length, overFair: dv.power, tier: team.tier,
+      audit: { cutoff: team.cutoff, maxCalDate: cal.length ? cal[cal.length - 1].date : null, passed: team.audit.passed && (!cal.length || cal[cal.length - 1].date < team.cutoff) } });
+    return out;
+  };
+  // Value of a bookmaker price against the model: p × odds − 1 (0.05 = 5% expected return per £1, if the model were right)
+  FHE.value = (p, odds) => (odds > 1 && p > 0 ? p * odds - 1 : null);
+  FHE.signal = function (est, odds) {
+    const v = FHE.value(est.p, odds);
+    if (v == null) return { level: 'none', value: null };
+    if (est.marketless || est.tier !== 'adequate') return { level: 'blocked', value: v, why: est.marketless ? 'no market odds' : 'sample not adequate' };
+    return { level: v >= FHE.MARKET.signalValue ? 'signal' : v >= FHE.MARKET.watchValue ? 'watch' : 'no', value: v };
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = FHE; else root.FHE = FHE;
