@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:05:19Z",
+ "updated": "2026-11-29T12:05:31Z",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -1593,6 +1593,766 @@
      "red": 0,
      "fouls": null,
      "name_en": "Casper Tengstedt"
+    }
+   ]
+  },
+  "Rennes": {
+   "source": "https://us.soccerway.com/team/rennes/d2nnj1IE/squad/",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Lemaitre Nicolas",
+     "pos": "G",
+     "minutes": 180,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Samba Brice",
+     "pos": "G",
+     "minutes": 720,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Ait Boudlal Abdelhamid",
+     "pos": "D",
+     "minutes": 540,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Cresswell Charlie",
+     "pos": "D",
+     "minutes": 900,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Frankowski Przemyslaw",
+     "pos": "D",
+     "minutes": 594,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Merlin Quentin",
+     "pos": "D",
+     "minutes": 250,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nagida Mahamadou",
+     "pos": "D",
+     "minutes": 600,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Oliveira Goncalo",
+     "pos": "D",
+     "minutes": 82,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Reynolds Bryan",
+     "pos": "D",
+     "minutes": 356,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Rouault Anthony",
+     "pos": "D",
+     "minutes": 540,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Camara Mahdi",
+     "pos": "M",
+     "minutes": 616,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Cisse Djaoui",
+     "pos": "M",
+     "minutes": 134,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Rongier Valentin",
+     "pos": "M",
+     "minutes": 817,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Szymanski Sebastian",
+     "pos": "M",
+     "minutes": 493,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Thomasson Adrien",
+     "pos": "M",
+     "minutes": 631,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Blas Ludovic",
+     "pos": "F",
+     "minutes": 302,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Dia Boulaye",
+     "pos": "F",
+     "minutes": 304,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Do Marcolino Henrick",
+     "pos": "F",
+     "minutes": 12,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Lepaul Esteban",
+     "pos": "F",
+     "minutes": 543,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Mayenda Eliezer",
+     "pos": "F",
+     "minutes": 223,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nordin Arnaud",
+     "pos": "F",
+     "minutes": 93,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Soumare Issa",
+     "pos": "F",
+     "minutes": 409,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Tamari Mousa",
+     "pos": "F",
+     "minutes": 561,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    }
+   ]
+  },
+  "Hoffenheim": {
+   "source": "https://www.soccerway.com/team/hoffenheim/hQAtP9Sl/squad/",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Baumann Oliver",
+     "pos": "G",
+     "minutes": 900,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Abraha Natnael",
+     "pos": "D",
+     "minutes": 90,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Bernardo",
+     "pos": "D",
+     "minutes": 202,
+     "yellow": 2,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Coufal Vladimir",
+     "pos": "D",
+     "minutes": 789,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Gendrey Valentin",
+     "pos": "D",
+     "minutes": 24,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Hajdari Albian",
+     "pos": "D",
+     "minutes": 312,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Hranac Robin",
+     "pos": "D",
+     "minutes": 160,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kabak Ozan",
+     "pos": "D",
+     "minutes": 811,
+     "yellow": 2,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Lassig Valentin",
+     "pos": "D",
+     "minutes": 1,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Machida Koki",
+     "pos": "D",
+     "minutes": 635,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Rots Mats",
+     "pos": "D",
+     "minutes": 572,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Avdullahu Leon",
+     "pos": "M",
+     "minutes": 887,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Burger Wouter",
+     "pos": "M",
+     "minutes": 781,
+     "yellow": 4,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Conte Bambase",
+     "pos": "M",
+     "minutes": 465,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "De Cat Nathan",
+     "pos": "M",
+     "minutes": 30,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Lenz Cajetan",
+     "pos": "M",
+     "minutes": 3,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Prass Alexander",
+     "pos": "M",
+     "minutes": 366,
+     "yellow": 3,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Asllani Fisnik",
+     "pos": "F",
+     "minutes": 470,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Daghim Adam",
+     "pos": "F",
+     "minutes": 657,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Fields Jykese",
+     "pos": "F",
+     "minutes": 3,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Hlozek Adam",
+     "pos": "F",
+     "minutes": 549,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kramaric Andrej",
+     "pos": "F",
+     "minutes": 320,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Lemperle Tim",
+     "pos": "F",
+     "minutes": 516,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Moerstedt Max",
+     "pos": "F",
+     "minutes": 122,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Wimmer Patrick",
+     "pos": "F",
+     "minutes": 207,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Zor Yasin",
+     "pos": "F",
+     "minutes": 3,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    }
+   ]
+  },
+  "Augsburg": {
+   "source": "https://us.soccerway.com/team/augsburg/fTVNku3I/squad/",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Dahmen Finn",
+     "pos": "G",
+     "minutes": 900,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Bah Juma",
+     "pos": "D",
+     "minutes": 280,
+     "yellow": 0,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Banks Noahkai",
+     "pos": "D",
+     "minutes": 360,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Behrens Hennes",
+     "pos": "D",
+     "minutes": 900,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Brackelmann Calvin",
+     "pos": "D",
+     "minutes": 538,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Gouweleeuw Jeffrey",
+     "pos": "D",
+     "minutes": 325,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Matsima Chrislain",
+     "pos": "D",
+     "minutes": 810,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Seol Young-Woo",
+     "pos": "D",
+     "minutes": 143,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Wolf Marius",
+     "pos": "D",
+     "minutes": 509,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Claude-Maurice Alexis",
+     "pos": "M",
+     "minutes": 214,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Fellhauer Robin",
+     "pos": "M",
+     "minutes": 756,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kade Anton",
+     "pos": "M",
+     "minutes": 504,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Keitel Yannik",
+     "pos": "M",
+     "minutes": 317,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Komur Mert",
+     "pos": "M",
+     "minutes": 175,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Massengo Han-Noah",
+     "pos": "M",
+     "minutes": 743,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Rieder Fabian",
+     "pos": "M",
+     "minutes": 893,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Schnitzer Tim",
+     "pos": "M",
+     "minutes": 107,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Gregoritsch Michael",
+     "pos": "F",
+     "minutes": 585,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Ibrahimovic Arijon",
+     "pos": "F",
+     "minutes": 502,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Ogundu Uchenna",
+     "pos": "F",
+     "minutes": 37,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Ribeiro Rodrigo",
+     "pos": "F",
+     "minutes": 275,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    }
+   ]
+  },
+  "Arsenal": {
+   "source": "https://uk.soccerway.com/team/arsenal/hA1Zm19f/squad",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Arrizabalaga Kepa",
+     "pos": "G",
+     "minutes": 20,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Raya David",
+     "pos": "G",
+     "minutes": 970,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Calafiori Riccardo",
+     "pos": "D",
+     "minutes": 860,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Gabriel",
+     "pos": "D",
+     "minutes": 990,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Hincapie Piero",
+     "pos": "D",
+     "minutes": 68,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Konsa Ezri",
+     "pos": "D",
+     "minutes": 821,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Lewis-Skelly Myles",
+     "pos": "D",
+     "minutes": 452,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Mosquera Cristhian",
+     "pos": "D",
+     "minutes": 169,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Timber Jurrien",
+     "pos": "D",
+     "minutes": 426,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "White Ben",
+     "pos": "D",
+     "minutes": 534,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Dowman Max",
+     "pos": "M",
+     "minutes": 19,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Eze Eberechi",
+     "pos": "M",
+     "minutes": 301,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Guimarães Bruno",
+     "pos": "M",
+     "minutes": 460,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Merino Mikel",
+     "pos": "M",
+     "minutes": 204,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Odegaard Martin",
+     "pos": "M",
+     "minutes": 918,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Rice Declan",
+     "pos": "M",
+     "minutes": 917,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Zubimendi Martin",
+     "pos": "M",
+     "minutes": 100,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Gyokeres Viktor",
+     "pos": "F",
+     "minutes": 182,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Havertz Kai",
+     "pos": "F",
+     "minutes": 825,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Madueke Noni",
+     "pos": "F",
+     "minutes": 518,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Saka Bukayo",
+     "pos": "F",
+     "minutes": 598,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Tzolis Christos",
+     "pos": "F",
+     "minutes": 538,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
     }
    ]
   }
