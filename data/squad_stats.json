@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:03:15+00:00",
+ "updated": "2026-11-29T12:05:19Z",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -804,6 +804,795 @@
      "red": null,
      "fouls": 11,
      "fouls_drawn": 4
+    }
+   ]
+  },
+  "Sunderland": {
+   "source": "https://www.myfootballfacts.com/team/sunderland-afc",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Enzo Le Fée",
+     "pos": null,
+     "minutes": 958,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Noah Sadiki",
+     "pos": null,
+     "minutes": 937,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Robin Roefs",
+     "pos": null,
+     "minutes": 990,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Granit Xhaka",
+     "pos": null,
+     "minutes": 814,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nilson Angulo",
+     "pos": null,
+     "minutes": 542,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Reinildo Mandava",
+     "pos": null,
+     "minutes": 883,
+     "yellow": 2,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Trai Hume",
+     "pos": null,
+     "minutes": 732,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nordi Mukiele",
+     "pos": null,
+     "minutes": 772,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Thomas Meunier",
+     "pos": null,
+     "minutes": 628,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Wilson Isidor",
+     "pos": null,
+     "minutes": 340,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Brian Brobbey",
+     "pos": null,
+     "minutes": 623,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Chris Rigg",
+     "pos": null,
+     "minutes": 231,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Luke O'Nien",
+     "pos": null,
+     "minutes": 458,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Chemsdine Talbi",
+     "pos": null,
+     "minutes": 253,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Dan Ballard",
+     "pos": null,
+     "minutes": 450,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kevin Danso",
+     "pos": null,
+     "minutes": 377,
+     "yellow": 0,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Malick Fofana",
+     "pos": null,
+     "minutes": 131,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Habib Diarra",
+     "pos": null,
+     "minutes": 70,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Omar Alderete",
+     "pos": null,
+     "minutes": 210,
+     "yellow": 2,
+     "red": 1,
+     "fouls": null
+    },
+    {
+     "name": "Jules Ahoka",
+     "pos": null,
+     "minutes": 201,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Dayann Methalie",
+     "pos": null,
+     "minutes": 107,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Timur Tutierov",
+     "pos": null,
+     "minutes": 84,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Jocelin Ta Bi",
+     "pos": null,
+     "minutes": 17,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Juan Riquelme Angulo",
+     "pos": null,
+     "minutes": 9,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    }
+   ]
+  },
+  "La Coruna": {
+   "source": "https://www.laliga.com/clubes/rc-deportivo/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "A. Alti",
+     "pos": "D",
+     "minutes": 571,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 9
+    },
+    {
+     "name": "Noubi",
+     "pos": "D",
+     "minutes": 540,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 9
+    },
+    {
+     "name": "M. Casadó",
+     "pos": "M",
+     "minutes": 228,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Aubameyang",
+     "pos": "F",
+     "minutes": 716,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "D. Villares",
+     "pos": "M",
+     "minutes": 364,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Eddahchouri",
+     "pos": "F",
+     "minutes": 69,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Yeremay",
+     "pos": "F",
+     "minutes": 622,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Mella",
+     "pos": "F",
+     "minutes": 375,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Quagliata",
+     "pos": "D",
+     "minutes": 1054,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 16
+    },
+    {
+     "name": "Leo Román",
+     "pos": "G",
+     "minutes": 1170,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Riki",
+     "pos": "M",
+     "minutes": 418,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "M. Loureiro",
+     "pos": "D",
+     "minutes": 560,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Amatucci",
+     "pos": "M",
+     "minutes": 866,
+     "yellow": 4,
+     "red": 1,
+     "fouls": 18
+    },
+    {
+     "name": "Angeliño",
+     "pos": "D",
+     "minutes": 69,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 3
+    },
+    {
+     "name": "Asp - Jensen",
+     "pos": "M",
+     "minutes": 282,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Luismi Cruz",
+     "pos": "F",
+     "minutes": 730,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 18
+    },
+    {
+     "name": "J. M. Giménez",
+     "pos": "D",
+     "minutes": 824,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Mario S.",
+     "pos": "M",
+     "minutes": 999,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Ede",
+     "pos": "D",
+     "minutes": 461,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "X. Navarro",
+     "pos": "D",
+     "minutes": 698,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Adama",
+     "pos": "F",
+     "minutes": 313,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Nsongo Bil",
+     "pos": "F",
+     "minutes": 869,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 14
+    },
+    {
+     "name": "Kevin",
+     "pos": "F",
+     "minutes": 15,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    }
+   ]
+  },
+  "Barcelona": {
+   "source": "https://www.laliga.com/clubes/fc-barcelona/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Joan Garcia",
+     "pos": "G",
+     "minutes": 1035,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Joao Cancelo",
+     "pos": "D",
+     "minutes": 508,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Balde",
+     "pos": "D",
+     "minutes": 100,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Brian",
+     "pos": "M",
+     "minutes": 135,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Cubarsí",
+     "pos": "D",
+     "minutes": 782,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Gavi",
+     "pos": "M",
+     "minutes": 162,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Fermin",
+     "pos": "M",
+     "minutes": 844,
+     "yellow": 3,
+     "red": 1,
+     "fouls": 20
+    },
+    {
+     "name": "Pedri",
+     "pos": "M",
+     "minutes": 936,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Gabriel Jesus",
+     "pos": "F",
+     "minutes": 227,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Lamine Yamal",
+     "pos": "F",
+     "minutes": 1085,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 14
+    },
+    {
+     "name": "Raphinha",
+     "pos": "F",
+     "minutes": 903,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Xavi Espart",
+     "pos": "D",
+     "minutes": 650,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 13
+    },
+    {
+     "name": "Szczesny",
+     "pos": "G",
+     "minutes": 45,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Adeyemi",
+     "pos": "F",
+     "minutes": 490,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Christensen",
+     "pos": "D",
+     "minutes": 432,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Rodrigo",
+     "pos": "M",
+     "minutes": 697,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Anthony Gordon",
+     "pos": "F",
+     "minutes": 705,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Gerard Martín",
+     "pos": "D",
+     "minutes": 849,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 9
+    },
+    {
+     "name": "Olmo",
+     "pos": "M",
+     "minutes": 370,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "F. De Jong",
+     "pos": "M",
+     "minutes": 233,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Bernal",
+     "pos": "M",
+     "minutes": 519,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Kounde",
+     "pos": "D",
+     "minutes": 357,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Eric",
+     "pos": "D",
+     "minutes": 704,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Livakovic",
+     "pos": "G",
+     "minutes": 90,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Hamza Abdelkarim",
+     "pos": "F",
+     "minutes": 12,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    }
+   ]
+  },
+  "Toulouse": {
+   "source": "https://bg.soccerway.com/team/toulouse/MLmY2yB1/squad",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Нифлор Матис",
+     "pos": "G",
+     "minutes": 109,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Mathys Niflore"
+    },
+    {
+     "name": "Рест Гийом",
+     "pos": "G",
+     "minutes": 881,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Guillaume Restes"
+    },
+    {
+     "name": "Диало Исмаил",
+     "pos": "D",
+     "minutes": 404,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Ismail Diallo"
+    },
+    {
+     "name": "Кумбаса Сени",
+     "pos": "D",
+     "minutes": 333,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Seny Koumbassa"
+    },
+    {
+     "name": "МакКензи Марк",
+     "pos": "D",
+     "minutes": 945,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Mark McKenzie"
+    },
+    {
+     "name": "Месали Рафик",
+     "pos": "D",
+     "minutes": 472,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Rafik Messali"
+    },
+    {
+     "name": "Николайсен Расмус",
+     "pos": "D",
+     "minutes": 714,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Rasmus Nicolaisen"
+    },
+    {
+     "name": "Тапе Крист",
+     "pos": "D",
+     "minutes": 985,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Christ Tapé"
+    },
+    {
+     "name": "Amaaouch Aymen",
+     "pos": "M",
+     "minutes": 1,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Aymen Amaaouch"
+    },
+    {
+     "name": "Воса Алексис",
+     "pos": "M",
+     "minutes": 299,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Alexis Vossah"
+    },
+    {
+     "name": "Дьонум Арон",
+     "pos": "M",
+     "minutes": 193,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Aron Dønnum"
+    },
+    {
+     "name": "Йоргенсен Thomas",
+     "pos": "M",
+     "minutes": 970,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Thomas Jørgensen"
+    },
+    {
+     "name": "Касерес Кристиан",
+     "pos": "M",
+     "minutes": 990,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Cristian Cásseres Jr."
+    },
+    {
+     "name": "Сигур Нико",
+     "pos": "M",
+     "minutes": 603,
+     "yellow": 4,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Niko Sigur"
+    },
+    {
+     "name": "Шмид Никлас",
+     "pos": "M",
+     "minutes": 248,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Niklas Schmidt"
+    },
+    {
+     "name": "Азизи Илиас",
+     "pos": "F",
+     "minutes": 360,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Ilyas Azizi"
+    },
+    {
+     "name": "Виньоло Хулиан",
+     "pos": "F",
+     "minutes": 186,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Julián Vignolo"
+    },
+    {
+     "name": "Идалго Сантяго",
+     "pos": "F",
+     "minutes": 378,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Santiago Hidalgo"
+    },
+    {
+     "name": "Опонг Сион",
+     "pos": "F",
+     "minutes": 261,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Sion Oppong"
+    },
+    {
+     "name": "Ръсел-Роу Джейсън",
+     "pos": "F",
+     "minutes": 708,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Jacen Russell-Rowe"
+    },
+    {
+     "name": "Тенгстед Каспер",
+     "pos": "F",
+     "minutes": 676,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null,
+     "name_en": "Casper Tengstedt"
     }
    ]
   }
