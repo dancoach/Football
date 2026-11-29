@@ -566,10 +566,10 @@ if (location.protocol.startsWith('http')) setInterval(() => autoLoad(false), 30 
 /* ======================= v6.0: API-Football player cards ======================= */
 let API = { ok: false };
 async function getJSON(p) { try { const r = await fetch('data/api/' + p + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } }
-let WEBLU = {};
+let WEBLU = {}, MATCHDAY = {};
 async function loadApiData() {
   if (location.protocol === 'file:') return;
-  WEBLU = (await getJSON('../lineups_web.json')) || {}; if (Object.keys(WEBLU).length) renderToday();
+  WEBLU = (await getJSON('../lineups_web.json')) || {}; MATCHDAY = (await getJSON('../matchday.json')) || {}; renderToday();
   const [fx, lu, inj, prev, tprev, sfx, meta, probe] = await Promise.all(['fixtures.json', 'lineups.json', 'injuries.json', 'previous_lineups.json', 'team_previous_fixture.json', 'season_fixtures.json', 'meta.json', 'probe.json'].map(getJSON));
   if (!fx) { API = { ok: false, probe, meta }; renderPlayerCards(); return; }
   const teamIds = [...new Set(fx.fixtures.flatMap(f => [f.home.id, f.away.id]))];
@@ -641,10 +641,19 @@ function pcLog(btn) {
 
 /* Confirmed lineups read from BBC/Sky by the scheduled lineup reader (data/lineups_web.json) */
 function lineupHTML(f) {
-  const L = WEBLU[f.id]; if (!L) return '';
-  const side = (s, name) => { if (!s || !s.xi || !s.xi.length) return `<div><b>${esc(name)}</b>: not yet published</div>`;
-    const ch = s.changes ? ` <span class="muted">· ${s.changes.out && s.changes.out.length ? 'out: ' + s.changes.out.map(esc).join(', ') : ''}${s.changes.in && s.changes.in.length ? ' · in: ' + s.changes.in.map(esc).join(', ') : ''}${s.changes.from ? ' (vs ' + esc(s.changes.from) + ')' : ''}</span>` : '';
-    return `<div><b>${esc(name)}</b> ${s.formation ? '(' + esc(s.formation) + ')' : ''}: ${s.xi.map(esc).join(', ')}${ch}</div>`; };
-  const tag = L.status === 'confirmed' ? '<span class="tag green">Confirmed XI</span>' : L.status === 'single-source' ? '<span class="tag amber">XI — one source only</span>' : '<span class="tag">Lineups pending</span>';
-  return `<details class="small" style="margin-top:4px"><summary>${tag} ${L.fetched ? esc(new Date(L.fetched).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })) : ''}</summary>${side(L.home, f.home)}${side(L.away, f.away)}${L.sources ? `<div class="muted">Sources: ${L.sources.map(esc).join(', ')}</div>` : ''}</details>`;
+  const L = WEBLU[f.id], M = (MATCHDAY.fixtures || {})[f.id];
+  if (!L && !M) return '<div class="small muted" style="margin-top:4px">Team sheet: waiting for the morning matchday update</div>';
+  const conf = L && (L.status === 'confirmed' || L.status === 'single-source');
+  const xiLine = (s, name, label) => s && s.xi && s.xi.length ? `<div><b>${esc(name)}</b>${s.formation ? ' (' + esc(s.formation) + ')' : ''} <span class="muted">${label}</span>: ${s.xi.map(esc).join(', ')}</div>` : `<div><b>${esc(name)}</b>: ${label === 'confirmed' ? 'not yet published' : 'no predicted XI found'}</div>`;
+  const ch = (s) => s && s.changes && ((s.changes.out || []).length || (s.changes.in || []).length) ? `<div class="muted">↳ vs expected/last: ${(s.changes.out || []).length ? 'out ' + s.changes.out.map(esc).join(', ') : ''}${(s.changes.in || []).length ? ' · in ' + s.changes.in.map(esc).join(', ') : ''}</div>` : '';
+  const abs = (arr) => arr && arr.length ? `<div class="muted">Out/doubtful: ${arr.map(x => `${esc(x.name)}${x.status ? ' (' + esc(x.status) + (x.reason ? ', ' + esc(x.reason) : '') + ')' : ''}`).join(' · ')}</div>` : '';
+  let body = '';
+  if (conf) body = xiLine(L.home, f.home, 'confirmed') + ch(L.home) + xiLine(L.away, f.away, 'confirmed') + ch(L.away);
+  else if (M) body = xiLine(M.home, f.home, 'expected') + abs(M.home && M.home.absent) + xiLine(M.away, f.away, 'expected') + abs(M.away && M.away.absent);
+  const ref = M && M.referee;
+  const refLine = ref && ref.name ? `<div><b>Referee:</b> ${esc(ref.name)}${ref.cardsPerGame ? ` · ${(+ref.cardsPerGame).toFixed(2)} cards/game${ref.games ? ' in ' + esc(ref.games) + ' games' : ''}${ref.season ? ' (' + esc(ref.season) + ')' : ''}` : ''}${ref.source ? ` <span class="muted">— ${esc(ref.source)}</span>` : ''}</div>` : '<div class="muted">Referee: not announced yet</div>';
+  const tag = conf ? (L.status === 'confirmed' ? '<span class="tag green">Confirmed XI</span>' : '<span class="tag amber">XI — one source</span>') : '<span class="tag">Expected XI</span>';
+  const refTag = ref && ref.name ? ` <span class="tag">Ref: ${esc(ref.name)}${ref.cardsPerGame ? ' · ' + (+ref.cardsPerGame).toFixed(1) + ' cards' : ''}</span>` : '';
+  const src = [...(conf && L.sources ? L.sources : []), ...(!conf && M && M.sources ? M.sources : [])];
+  return `<details class="small" style="margin-top:4px"><summary>${tag}${refTag}</summary>${refLine}${body}${src.length ? `<div class="muted">Sources: ${src.map(esc).join(', ')}</div>` : ''}</details>`;
 }
