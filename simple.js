@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pct = x => Math.round(x * 100) + '%';
-  const S = { tab: 'goals', day: null, sort: 'time', open: null, matches: [], fixtures: [], md: {}, lu: {}, squads: {}, updated: null };
+  const S = { fouls: {}, tab: 'goals', day: null, sort: 'time', open: null, matches: [], fixtures: [], md: {}, lu: {}, squads: {}, updated: null };
   const OPTS = Object.assign({}, FHE.V3_DEFAULTS, { priorStrength: 30, sims: 0 });
   const today = () => FHE.todayISO(), tomorrow = () => new Date(Date.now() + 864e5).toISOString().slice(0, 10);
   const nowHM = () => new Date().toTimeString().slice(0, 5);
@@ -23,8 +23,8 @@
       S.updated = man.updated;
     } catch (e) { $('main').innerHTML = '<div class="empty">Could not load data. Pull down to refresh, or try again shortly.</div>'; return; }
     const opt = async p => { try { return await get(p); } catch (e) { return null; } };
-    const [md, lu, sq] = await Promise.all([opt('data/matchday.json'), opt('data/lineups_web.json'), opt('data/squad_stats.json')]);
-    S.md = (md && md.fixtures) || {}; S.lu = lu || {}; S.squads = (sq && sq.teams) || {};
+    const [md, lu, sq, fo] = await Promise.all([opt('data/matchday.json'), opt('data/lineups_web.json'), opt('data/squad_stats.json'), opt('data/squad_fouls.json')]);
+    S.md = (md && md.fixtures) || {}; S.lu = lu || {}; S.squads = (sq && sq.teams) || {}; S.fouls = (fo && fo.teams) || {};
     $('upd').textContent = 'Data ' + new Date(S.updated).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
     if (!S.day) S.day = S.fixtures.some(f => f.date === today() && !started(f)) ? today() : tomorrow();
     render();
@@ -51,8 +51,8 @@
   function teamSheet(f) {
     const L = S.lu[f.id], M = S.md[f.id];
     const confirmed = L && (L.status === 'confirmed' || L.status === 'single-source') && L.home && L.home.xi && L.home.xi.length && L.away && L.away.xi && L.away.xi.length;
-    if (confirmed) return { kind: 'confirmed', home: L.home.xi, away: L.away.xi, src: L.sources || [] };
-    if (M && M.home && M.home.xi && M.home.xi.length && M.away && M.away.xi && M.away.xi.length) return { kind: 'expected', home: M.home.xi, away: M.away.xi, src: M.sources || [] };
+    if (confirmed) return { kind: 'confirmed', home: L.home.xi, away: L.away.xi, hf: L.home.formation, af: L.away.formation, src: L.sources || [] };
+    if (M && M.home && M.home.xi && M.home.xi.length && M.away && M.away.xi && M.away.xi.length) return { kind: 'expected', home: M.home.xi, away: M.away.xi, hf: M.home.formation, af: M.away.formation, src: M.sources || [] };
     return { kind: 'none' };
   }
   const teamCards = f => FHE.cardsMarket(S.matches, { home: f.home, away: f.away, div: f.div, kickoff: `${f.date}T${f.time || '15:00'}` });
@@ -70,19 +70,25 @@
 
   function cardsDetail(f) {
     const c = teamCards(f), ts = teamSheet(f), M = S.md[f.id] || {}, ref = M.referee;
-    const side = (team, xi, lam) => {
-      if (!xi || !xi.length) return `<div class="team"><h3>${esc(team)}</h3><div class="empty" style="padding:18px">Team sheet not available yet</div></div>`;
-      const sq = (S.squads[team] || {}).players || [];
-      const rows = FHE.playerCardPct(xi, sq, lam);
-      return `<div class="team"><h3>${esc(team)}</h3><div class="meta">${lam.toFixed(2)} cards expected${sq.length ? '' : ' · <span class="tag a">season stats pending</span>'}</div>${rows.map(r => `<div class="pl"><div><div class="n">${esc(r.name)}</div><div class="s">${r.stats ? `${r.cards} card${r.cards === 1 ? '' : 's'} in ${r.minutes} mins this season` : (sq.length ? 'no season stats found' : 'position average')}</div><div class="meter"><span style="width:${Math.min(100, r.p * 250).toFixed(0)}%"></span></div></div><div class="p">${pct(r.p)}</div></div>`).join('')}</div>`;
+    const sq = t => (S.squads[t] || {}).players || [], fo = t => (S.fouls[t] || {}).players || [];
+    const mc = c.ok && ts.home && ts.away ? FHE.matchupCards({ homeXI: ts.home, homeFormation: ts.hf, homeStats: sq(f.home), homeFouls: fo(f.home), awayXI: ts.away, awayFormation: ts.af, awayStats: sq(f.away), awayFouls: fo(f.away), homeLambda: c.lambdaHome, awayLambda: c.lambdaAway }) : null;
+    const side = (team, rows, lam) => {
+      if (!rows) return `<div class="team"><h3>${esc(team)}</h3><div class="empty" style="padding:18px">Team sheet not available yet</div></div>`;
+      const have = sq(team).length || fo(team).length;
+      return `<div class="team"><h3>${esc(team)}</h3><div class="meta">${lam.toFixed(2)} cards expected${have ? '' : ' · <span class="tag a">player stats pending</span>'}</div>${rows.map(r => {
+        const bits = [];
+        if (r.hasCards) bits.push(`${r.cards} card${r.cards === 1 ? '' : 's'} in ${r.minutes} mins`);
+        if (r.fc90 != null) bits.push(`commits ${r.fc90.toFixed(1)} fouls/90${r.fcRel >= 1.2 ? ' ⚠' : ''}`);
+        if (r.opp) bits.push(`vs ${esc(r.opp.name)}${r.opp.fd90 != null ? ` (draws ${r.opp.fd90.toFixed(1)}/90${r.fdRel >= 1.2 ? ' ⚠' : ''})` : ''}`);
+        return `<div class="pl"><div><div class="n">${esc(r.name)}</div><div class="s">${bits.join(' · ') || 'position average'}</div><div class="meter"><span style="width:${Math.min(100, r.p * 250).toFixed(0)}%"></span></div></div><div class="p">${pct(r.p)}</div></div>`; }).join('')}</div>`;
     };
     return `<button class="back" onclick="FH.open(null)">← All games</button><div class="detail">
       <h2>${esc(f.home)} v ${esc(f.away)}</h2><div class="meta">${esc(f.time || '')} · ${esc(league(f.div))} ${sheetTag(ts.kind)}</div>
       <div class="meta">Referee: ${ref && ref.name ? `<b>${esc(ref.name)}</b>${ref.cardsPerGame ? ` · ${(+ref.cardsPerGame).toFixed(1)} cards/game this season` : ''}` : 'not announced yet'}${c.ok ? ` · Match total ${c.lambda.toFixed(1)} cards expected` : ''}</div>
       ${ts.kind === 'none' ? '<div class="warn">No team sheet yet. The expected XI appears after the morning update, and the confirmed XI about 30–60 minutes before kick-off.</div>' : ''}
-      ${c.ok ? `<div class="cols">${side(f.home, ts.home, c.lambdaHome)}${side(f.away, ts.away, c.lambdaAway)}</div>` : `<div class="warn">${esc(c.reason || 'Not enough card history for these teams.')}</div>`}
+      ${c.ok ? `<div class="cols">${side(f.home, mc && mc.home, c.lambdaHome)}${side(f.away, mc && mc.away, c.lambdaAway)}</div>` : `<div class="warn">${esc(c.reason || 'Not enough card history for these teams.')}</div>`}
       ${ts.src && ts.src.length ? `<p class="note">Team sheet sources: ${ts.src.map(esc).join(', ')}</p>` : ''}
-      <p class="note">Chance of at least one card (yellow or red) while on the pitch, for starters expected to play about 80 minutes. Each player’s cards per 90 minutes this season, pulled toward their position’s average when they have played little, sharing the team’s expected cards from the tested team model. Player-level accuracy is not yet proven — a test on last season is running.</p></div>`;
+      <p class="note">Chance of at least one card (yellow or red) for each starter. Combines the player’s cards per 90 this season, how often they commit fouls, and how often the opponent lined up against them draws fouls (⚠ = well above average), sharing the team’s expected cards from the tested team model. Matchups come from the formation order on the team sheet. Player-level accuracy is not yet proven — a test on last season is running.</p></div>`;
   }
 
   function render() {

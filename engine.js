@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   const FHE = {};
-  FHE.VERSION = '7.0.0';
+  FHE.VERSION = '7.1.0';
 
   /* ---------------- CSV parsing (RFC 4180, quoted fields, BOM, CRLF) ---------------- */
   FHE.parseCSV = function (text) {
@@ -678,6 +678,65 @@
     const W = rows.reduce((t, r) => t + r.w, 0) || 1;
     rows.forEach(r => { r.lambda = teamLambda * 0.85 * r.w / W; r.p = 1 - Math.exp(-r.lambda); });
     return rows.sort((a, b) => b.p - a.p);
+  };
+
+
+  /* ======================= v7.1: player cards with fouls and matchups ======================= */
+  FHE.FOUL_PRIOR = { G: { fc: 0.1, fd: 0.2 }, D: { fc: 1.0, fd: 0.8 }, M: { fc: 1.2, fd: 1.2 }, F: { fc: 1.1, fd: 1.4 }, U: { fc: 1.1, fd: 1.1 } };
+  // Split an XI into formation lines. Team sheets list GK first, then each line from right to left.
+  FHE.formationLines = function (xi, formation) {
+    let nums = String(formation || '').split('-').map(Number).filter(n => n > 0);
+    if (!nums.length || nums.reduce((a, b) => a + b, 0) !== xi.length - 1) nums = xi.length === 11 ? [4, 3, 3] : [];
+    if (!nums.length) return null;
+    const lines = [[xi[0]]]; let i = 1; nums.forEach(n => { lines.push(xi.slice(i, i + n)); i += n; });
+    const out = [];
+    lines.forEach((ln, L) => ln.forEach((name, j) => out.push({ name, line: L, x: ln.length === 1 ? 0.5 : j / (ln.length - 1),
+      role: L === 0 ? 'G' : L === 1 ? 'D' : L === lines.length - 1 ? 'F' : (L === lines.length - 2 && ln.length >= 3 && (j === 0 || j === ln.length - 1)) ? 'W' : 'M', lines: lines.length })));
+    return out;
+  };
+  const per90 = (v, mins, prior, K) => ((v || 0) + K * prior) / ((mins || 0) / 90 + K);
+  /* Weight per starter = card rate^0.7 × (fouls committed vs position)^0.3 × (fouls drawn by the opponent
+   * lined up against them vs position)^0.5, scaled to 85% of the tested team-cards total.
+   * Exponents are a starting point; the last-season test will tune or reject them. */
+  FHE.matchupCards = function (q) {
+    const K = 5;
+    const build = (xi, formation, stats, fouls) => {
+      const lines = FHE.formationLines(xi, formation) || xi.map((name, i) => ({ name, line: i === 0 ? 0 : 1, x: 0.5, role: i === 0 ? 'G' : 'U' }));
+      return lines.map(p => {
+        const s = FHE.matchPlayer(p.name, stats || []), f = FHE.matchPlayer(p.name, fouls || []);
+        let pos = s && s.pos ? String(s.pos).toUpperCase()[0] : (p.role === 'W' ? 'M' : p.role); if (!FHE.CARD_PRIOR[pos]) pos = 'U';
+        const mins = (s && s.minutes) || (f && f.minutes) || 0;
+        const cards = s ? (s.yellow || 0) + (s.red || 0) : f ? (f.yellow || 0) + (f.red || 0) : 0;
+        const fcRaw = f && f.fouls_committed != null ? f.fouls_committed : s && s.fouls != null ? s.fouls : null;
+        const fdRaw = f && f.fouls_drawn != null ? f.fouls_drawn : null;
+        const P = FHE.FOUL_PRIOR[pos] || FHE.FOUL_PRIOR.U;
+        return Object.assign(p, { pos, stats: s || f, minutes: mins, cards, hasCards: !!(s || f),
+          rate: per90(cards, mins, FHE.CARD_PRIOR[pos] || 0.17, K),
+          fc90: fcRaw == null ? null : per90(fcRaw, mins, P.fc, K), fd90: fdRaw == null ? null : per90(fdRaw, mins, P.fd, K) });
+      });
+    };
+    const H = build(q.homeXI, q.homeFormation, q.homeStats, q.homeFouls), A = build(q.awayXI, q.awayFormation, q.awayStats, q.awayFouls);
+    const faced = (p, opp) => {
+      if (p.role === 'G' || p.role === 'U') return null;
+      const maxL = Math.max(...opp.map(o => o.line));
+      const pool = p.role === 'D' ? opp.filter(o => o.line >= maxL - 1 && o.line > 0) : (p.role === 'F' || p.role === 'W') ? opp.filter(o => o.line === 1) : opp.filter(o => o.line > 1 && o.line < maxL);
+      const target = 1 - p.x; let best = null, bd = 9; (pool.length ? pool : opp.filter(o => o.line > 0)).forEach(o => { const d = Math.abs(o.x - target); if (d < bd) { bd = d; best = o; } });
+      return best;
+    };
+    const side = (xi, opp, lam) => {
+      xi.forEach(p => {
+        const P = FHE.FOUL_PRIOR[p.pos] || FHE.FOUL_PRIOR.U, o = faced(p, opp);
+        const fcRel = p.fc90 == null ? 1 : Math.min(2, Math.max(0.5, p.fc90 / P.fc));
+        const oP = o ? FHE.FOUL_PRIOR[o.pos] || FHE.FOUL_PRIOR.U : null;
+        const fdRel = o && o.fd90 != null ? Math.min(2, Math.max(0.5, o.fd90 / oP.fd)) : 1;
+        p.opp = o ? { name: o.name, fd90: o.fd90 } : null; p.fcRel = fcRel; p.fdRel = fdRel;
+        p.w = Math.pow(p.rate, 0.7) * Math.pow(fcRel, 0.3) * Math.pow(fdRel, 0.5) * (p.role === 'G' ? 1 : 80 / 90);
+      });
+      const W = xi.reduce((t, p) => t + p.w, 0) || 1;
+      xi.forEach(p => { p.lambda = lam * 0.85 * p.w / W; p.p = 1 - Math.exp(-p.lambda); });
+      return xi.slice().sort((a, b) => b.p - a.p);
+    };
+    return { home: side(H, A, q.homeLambda), away: side(A, H, q.awayLambda), experimental: true };
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = FHE; else root.FHE = FHE;
