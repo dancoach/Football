@@ -578,7 +578,7 @@
 
 
   /* ======================= v6.0: player cards ======================= */
-  const normName = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  const normName = s => String(s || '').replace(/[øØ]/g, 'o').replace(/ß/g, 'ss').replace(/[ıİ]/g, 'i').replace(/[æÆ]/g, 'ae').replace(/[łŁ]/g, 'l').replace(/[đĐ]/g, 'd').replace(/['’`]/g, '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
     .replace(/\b(fc|afc|cf|sc|ac|as|ssc|ss|us|ud|cd|rc|rcd|ogc|osc|vfb|vfl|tsg|sv|fsv|1\.|club|calcio|de|la|le)\b/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   const TEAM_ALIAS = { 'wolves': 'wolverhampton wanderers', 'spurs': 'tottenham hotspur', 'paris sg': 'paris saint germain', 'psg': 'paris saint germain',
     'm gladbach': 'borussia monchengladbach', 'monchengladbach': 'borussia monchengladbach', 'ein frankfurt': 'eintracht frankfurt', 'nott m forest': 'nottingham forest',
@@ -657,7 +657,7 @@
 
 
   /* ======================= v7.0: simple player card % from season stats ======================= */
-  const plain = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const plain = s => String(s || '').replace(/[øØ]/g, 'o').replace(/ß/g, 'ss').replace(/[ıİ]/g, 'i').replace(/[æÆ]/g, 'ae').replace(/[łŁ]/g, 'l').replace(/[đĐ]/g, 'd').replace(/['’`]/g, '').replace(/^al[- ]/i, '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
   FHE.matchPlayer = function (xiName, stats) {
     const n = plain(xiName); if (!n) return null; const toks = n.split(' '), last = toks[toks.length - 1];
     let best = null, bs = 0;
