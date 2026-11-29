@@ -524,7 +524,7 @@ function renderToday() {
       ? (e.ouUsed && e.ouUsed.o ? `<details class="small"><summary>O/U 2.5: ${e.ouUsed.o} / ${e.ouUsed.u || '?'} ${e.ouUsed.mine ? '(your latest)' : '(Fri/Tue avg)'} · update after lineups</summary><div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><input type="number" inputmode="decimal" step=".01" placeholder="Over 2.5" id="ouo_${cssId(f.id)}" value="${(db.ou[f.id] || {}).o || ''}" style="max-width:100px"><input type="number" inputmode="decimal" step=".01" placeholder="Under 2.5" id="ouu_${cssId(f.id)}" value="${(db.ou[f.id] || {}).u || ''}" style="max-width:100px"><button class="btn sm primary" data-id="${esc(f.id)}" onclick="saveOU(this.dataset.id)">Update</button>${e.ouUsed.mine ? `<button class="btn sm" data-id="${esc(f.id)}" onclick="clearOU(this.dataset.id)">Reset</button>` : ''}</div></details>` : '<span class="small">No over/under odds yet</span>')
       : (e.ok ? `<span class="small">Expected cards ${e.cards.lambda.toFixed(2)} (home ${e.cards.lambdaHome.toFixed(1)}, away ${e.cards.lambdaAway.toFixed(1)})</span>` : '');
     return `<tr><td>${f.date === today ? 'Today' : 'Tomorrow'} ${esc(f.time)}${started ? ' <span class="tag">Started</span>' : ''}</td>
-    <td><b>${esc(f.home)} vs ${esc(f.away)}</b><div class="muted small">${esc(FHE.DIV_NAMES[f.div] || f.div)}</div><div class="muted">${sub}</div></td>
+    <td><b>${esc(f.home)} vs ${esc(f.away)}</b><div class="muted small">${esc(FHE.DIV_NAMES[f.div] || f.div)}</div><div class="muted">${sub}</div>${lineupHTML(f)}</td>
     <td class="num"><b>${e.ok ? pct(e.p) : '—'}</b><div class="small">${tierTag(e.ok ? e.tier : 'insufficient')}</div></td>
     <td class="num">${e.ok ? e.fair.toFixed(2) : '—'}</td>
     <td><input type="number" inputmode="decimal" step=".01" min="1.01" placeholder="e.g. ${isGoals ? '1.40' : '1.90'}" value="${db.prices[pk] || ''}" data-id="${esc(f.id)}" oninput="priceInput(this)" style="max-width:120px"></td>
@@ -566,8 +566,10 @@ if (location.protocol.startsWith('http')) setInterval(() => autoLoad(false), 30 
 /* ======================= v6.0: API-Football player cards ======================= */
 let API = { ok: false };
 async function getJSON(p) { try { const r = await fetch('data/api/' + p + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } }
+let WEBLU = {};
 async function loadApiData() {
   if (location.protocol === 'file:') return;
+  WEBLU = (await getJSON('../lineups_web.json')) || {}; if (Object.keys(WEBLU).length) renderToday();
   const [fx, lu, inj, prev, tprev, sfx, meta, probe] = await Promise.all(['fixtures.json', 'lineups.json', 'injuries.json', 'previous_lineups.json', 'team_previous_fixture.json', 'season_fixtures.json', 'meta.json', 'probe.json'].map(getJSON));
   if (!fx) { API = { ok: false, probe, meta }; renderPlayerCards(); return; }
   const teamIds = [...new Set(fx.fixtures.flatMap(f => [f.home.id, f.away.id]))];
@@ -635,4 +637,14 @@ function pcLog(btn) {
   const f = API.fixtures.find(x => String(x.id) === btn.dataset.fx), odds = db.prices[btn.dataset.pk] || null, p = +btn.dataset.p, v = FHE.value(p, odds);
   db.predictions.push({ id: Date.now(), priceKey: btn.dataset.pk, marketKey: 'playercard', match: `${f.home.name} vs ${f.away.name}`, home: f.home.name, away: f.away.name, div: f.div, market: `Player card: ${btn.dataset.name}`, p, tier: 'experimental', mode: 'v6-playercards', odds, closingOdds: null, kickoff: f.kickoff.slice(0, 16), result: null, stake: 10, created: new Date().toISOString(), postKickoff: Date.parse(f.kickoff) <= Date.now(), modelVersion: FHE.VERSION, signal: v == null ? 'none' : v >= 0.05 ? 'signal' : v >= 0.02 ? 'watch' : 'no', value: v, paper: true });
   persist(); renderPlayerCards(); toast('Player card paper bet logged — settle it in Performance after the match.');
+}
+
+/* Confirmed lineups read from BBC/Sky by the scheduled lineup reader (data/lineups_web.json) */
+function lineupHTML(f) {
+  const L = WEBLU[f.id]; if (!L) return '';
+  const side = (s, name) => { if (!s || !s.xi || !s.xi.length) return `<div><b>${esc(name)}</b>: not yet published</div>`;
+    const ch = s.changes ? ` <span class="muted">· ${s.changes.out && s.changes.out.length ? 'out: ' + s.changes.out.map(esc).join(', ') : ''}${s.changes.in && s.changes.in.length ? ' · in: ' + s.changes.in.map(esc).join(', ') : ''}${s.changes.from ? ' (vs ' + esc(s.changes.from) + ')' : ''}</span>` : '';
+    return `<div><b>${esc(name)}</b> ${s.formation ? '(' + esc(s.formation) + ')' : ''}: ${s.xi.map(esc).join(', ')}${ch}</div>`; };
+  const tag = L.status === 'confirmed' ? '<span class="tag green">Confirmed XI</span>' : L.status === 'single-source' ? '<span class="tag amber">XI — one source only</span>' : '<span class="tag">Lineups pending</span>';
+  return `<details class="small" style="margin-top:4px"><summary>${tag} ${L.fetched ? esc(new Date(L.fetched).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })) : ''}</summary>${side(L.home, f.home)}${side(L.away, f.away)}${L.sources ? `<div class="muted">Sources: ${L.sources.map(esc).join(', ')}</div>` : ''}</details>`;
 }
