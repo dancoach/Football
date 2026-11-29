@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:05:39Z",
+ "updated": "2026-11-29T12:05:43Z",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -3937,6 +3937,418 @@
      "yellow": 2,
      "red": 0,
      "fouls": 8
+    }
+   ]
+  },
+  "Espanol": {
+   "source": "https://www.laliga.com/clubes/rcd-espanyol/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Àngel Fortuño",
+     "pos": "G",
+     "minutes": 540,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Quilindschy",
+     "pos": "D",
+     "minutes": 494,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Urko",
+     "pos": "M",
+     "minutes": 480,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 9
+    },
+    {
+     "name": "Riedel",
+     "pos": "D",
+     "minutes": 633,
+     "yellow": 5,
+     "red": 0,
+     "fouls": 14
+    },
+    {
+     "name": "Cabrera",
+     "pos": "D",
+     "minutes": 900,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Puado",
+     "pos": "F",
+     "minutes": 40,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Edu Expósito",
+     "pos": "M",
+     "minutes": 971,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Roberto",
+     "pos": "F",
+     "minutes": 1137,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 26
+    },
+    {
+     "name": "Pol Lozano",
+     "pos": "M",
+     "minutes": 513,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Pere Milla",
+     "pos": "M",
+     "minutes": 212,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Dmitrovic",
+     "pos": "G",
+     "minutes": 630,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Nuñez",
+     "pos": "D",
+     "minutes": 455,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Bryan",
+     "pos": "F",
+     "minutes": 457,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Vanja",
+     "pos": "D",
+     "minutes": 361,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Jofre",
+     "pos": "F",
+     "minutes": 18,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Marcos",
+     "pos": "F",
+     "minutes": 244,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "G. Moscardo",
+     "pos": "M",
+     "minutes": 229,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "R. Hinojo",
+     "pos": "D",
+     "minutes": 760,
+     "yellow": 5,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Cala",
+     "pos": "M",
+     "minutes": 570,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "El Hilali",
+     "pos": "D",
+     "minutes": 1065,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 23
+    },
+    {
+     "name": "Dolan",
+     "pos": "F",
+     "minutes": 640,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Bauza",
+     "pos": "M",
+     "minutes": 233,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Javi H.",
+     "pos": "M",
+     "minutes": 907,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 22
+    },
+    {
+     "name": "Jose Angel",
+     "pos": "D",
+     "minutes": 119,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Jan Peries",
+     "pos": "F",
+     "minutes": 13,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "A. Santiago",
+     "pos": "F",
+     "minutes": 249,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 6
+    }
+   ]
+  },
+  "Getafe": {
+   "source": "https://www.laliga.com/es-GB/clubes/getafe-cf/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Djene",
+     "pos": "D",
+     "minutes": 804,
+     "yellow": 3,
+     "red": 1,
+     "fouls": 8
+    },
+    {
+     "name": "Davinchi",
+     "pos": "D",
+     "minutes": 181,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Sazonov",
+     "pos": "D",
+     "minutes": 156,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "A. Abqar",
+     "pos": "D",
+     "minutes": 202,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Mario Martín",
+     "pos": "M",
+     "minutes": 554,
+     "yellow": 2,
+     "red": 2,
+     "fouls": 17
+    },
+    {
+     "name": "Gudelj",
+     "pos": "M",
+     "minutes": 734,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 20
+    },
+    {
+     "name": "B. Mayoral",
+     "pos": "F",
+     "minutes": 27,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Satriano",
+     "pos": "F",
+     "minutes": 839,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 17
+    },
+    {
+     "name": "R. Terrats",
+     "pos": "M",
+     "minutes": 807,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 12
+    },
+    {
+     "name": "David Soria",
+     "pos": "G",
+     "minutes": 990,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Carvajal",
+     "pos": "D",
+     "minutes": 260,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Boselli",
+     "pos": "D",
+     "minutes": 245,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Francho",
+     "pos": "M",
+     "minutes": 576,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Kiko F.",
+     "pos": "D",
+     "minutes": 323,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 5
+    },
+    {
+     "name": "Enes Ünal",
+     "pos": "F",
+     "minutes": 728,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 12
+    },
+    {
+     "name": "Ivan",
+     "pos": "F",
+     "minutes": 416,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Andres Garcia",
+     "pos": "D",
+     "minutes": 717,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Johan Mojica",
+     "pos": "D",
+     "minutes": 721,
+     "yellow": 5,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Mangala",
+     "pos": "M",
+     "minutes": 599,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 12
+    },
+    {
+     "name": "Z.romero",
+     "pos": "D",
+     "minutes": 554,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 5
+    },
+    {
+     "name": "J. Ives Valou",
+     "pos": "D",
+     "minutes": 242,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Risco",
+     "pos": "M",
+     "minutes": 59,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "O. Lopez",
+     "pos": "M",
+     "minutes": 10,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Joselu",
+     "pos": "F",
+     "minutes": 6,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
     }
    ]
   }
