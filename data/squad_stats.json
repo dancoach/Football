@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:51:06Z",
+ "updated": "2026-11-29T12:03:15+00:00",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -410,6 +410,400 @@
      "yellow": 1,
      "red": 0,
      "fouls": 2
+    }
+   ]
+  },
+  "Everton": {
+   "sources": [
+    "statmuse.com (2026-27 Premier League player tables: yellow cards, fouls committed, fouls drawn)"
+   ],
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Ainsley Maitland-Niles",
+     "pos": "D",
+     "minutes": 308,
+     "yellow": 0,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Christian Nørgaard",
+     "pos": "M",
+     "minutes": 12,
+     "yellow": 1,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Iliman Ndiaye",
+     "pos": "M",
+     "minutes": 180,
+     "yellow": 0,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Jack Grealish",
+     "pos": "M",
+     "minutes": 343,
+     "yellow": 0,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 11
+    },
+    {
+     "name": "James Garner",
+     "pos": "M",
+     "minutes": 863,
+     "yellow": 3,
+     "red": null,
+     "fouls": 13,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "James Tarkowski",
+     "pos": "D",
+     "minutes": 939,
+     "yellow": 2,
+     "red": null,
+     "fouls": 7,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Jarrad Branthwaite",
+     "pos": "D",
+     "minutes": 889,
+     "yellow": 1,
+     "red": null,
+     "fouls": 7,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Jordan Pickford",
+     "pos": "G",
+     "minutes": 990,
+     "yellow": 0,
+     "red": null,
+     "fouls": 0,
+     "fouls_drawn": 5
+    },
+    {
+     "name": "Michael Keane",
+     "pos": "D",
+     "minutes": 123,
+     "yellow": 0,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Tim Iroegbunam",
+     "pos": "M",
+     "minutes": 4,
+     "yellow": 0,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Vitalii Mykolenko",
+     "pos": "D",
+     "minutes": 883,
+     "yellow": 3,
+     "red": null,
+     "fouls": 5,
+     "fouls_drawn": 12
+    },
+    {
+     "name": "Beto",
+     "pos": "F",
+     "minutes": 33,
+     "yellow": 0,
+     "red": null,
+     "fouls": 0,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Brennan Johnson",
+     "pos": "M",
+     "minutes": 433,
+     "yellow": 2,
+     "red": null,
+     "fouls": 9,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Kiernan Dewsbury-Hall",
+     "pos": "M",
+     "minutes": 961,
+     "yellow": 1,
+     "red": null,
+     "fouls": 3,
+     "fouls_drawn": 16
+    },
+    {
+     "name": "Carlos Alcaraz",
+     "pos": "M",
+     "minutes": 16,
+     "yellow": 1,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Tyler Dibling",
+     "pos": "M",
+     "minutes": 121,
+     "yellow": 0,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Jake O'Brien",
+     "pos": "D",
+     "minutes": 318,
+     "yellow": 0,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Tyrique George",
+     "pos": "M",
+     "minutes": 684,
+     "yellow": 1,
+     "red": null,
+     "fouls": 3,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Harrison Armstrong",
+     "pos": "M",
+     "minutes": 949,
+     "yellow": 3,
+     "red": null,
+     "fouls": 10,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Thierno Barry",
+     "pos": "F",
+     "minutes": 919,
+     "yellow": 0,
+     "red": null,
+     "fouls": 13,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Merlin Röhl",
+     "pos": "M",
+     "minutes": 660,
+     "yellow": 1,
+     "red": null,
+     "fouls": 5,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Hayden Hackney",
+     "pos": "M",
+     "minutes": 211,
+     "yellow": 0,
+     "red": null,
+     "fouls": 4,
+     "fouls_drawn": 4
+    }
+   ]
+  },
+  "Liverpool": {
+   "sources": [
+    "statmuse.com (2026-27 Premier League player tables: yellow cards, fouls committed, fouls drawn)"
+   ],
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Alexis Mac Allister",
+     "pos": "M",
+     "minutes": 829,
+     "yellow": 4,
+     "red": null,
+     "fouls": 13,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Alisson",
+     "pos": "G",
+     "minutes": 990,
+     "yellow": 1,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Joe Gomez",
+     "pos": "D",
+     "minutes": 22,
+     "yellow": 0,
+     "red": null,
+     "fouls": 1,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Kostas Tsimikas",
+     "pos": "D",
+     "minutes": 78,
+     "yellow": 0,
+     "red": null,
+     "fouls": 5,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Virgil van Dijk",
+     "pos": "D",
+     "minutes": 990,
+     "yellow": 3,
+     "red": null,
+     "fouls": 8,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Milos Kerkez",
+     "pos": "D",
+     "minutes": 912,
+     "yellow": 3,
+     "red": null,
+     "fouls": 18,
+     "fouls_drawn": 18
+    },
+    {
+     "name": "Ryan Gravenberch",
+     "pos": "M",
+     "minutes": 344,
+     "yellow": 2,
+     "red": null,
+     "fouls": 9,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Dominik Szoboszlai",
+     "pos": "M",
+     "minutes": 661,
+     "yellow": 1,
+     "red": null,
+     "fouls": 11,
+     "fouls_drawn": 4
+    },
+    {
+     "name": "Cody Gakpo",
+     "pos": "F",
+     "minutes": 602,
+     "yellow": 0,
+     "red": null,
+     "fouls": 11,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Alexander Isak",
+     "pos": "F",
+     "minutes": 830,
+     "yellow": 1,
+     "red": null,
+     "fouls": 4,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Trey Nyoni",
+     "pos": "M",
+     "minutes": 250,
+     "yellow": 0,
+     "red": null,
+     "fouls": 6,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Lewis Koumas",
+     "pos": "M",
+     "minutes": 141,
+     "yellow": 0,
+     "red": null,
+     "fouls": 5,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Ronald Araújo",
+     "pos": "D",
+     "minutes": 748,
+     "yellow": 3,
+     "red": null,
+     "fouls": 10,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Federico Chiesa",
+     "pos": "F",
+     "minutes": 3,
+     "yellow": 0,
+     "red": null,
+     "fouls": 0,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Víctor Muñoz",
+     "pos": "F",
+     "minutes": 478,
+     "yellow": 2,
+     "red": null,
+     "fouls": 9,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Rio Ngumoha",
+     "pos": "F",
+     "minutes": 286,
+     "yellow": 0,
+     "red": null,
+     "fouls": 5,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Florian Wirtz",
+     "pos": "M",
+     "minutes": 880,
+     "yellow": 1,
+     "red": null,
+     "fouls": 20,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Jeremie Frimpong",
+     "pos": "D",
+     "minutes": 214,
+     "yellow": 1,
+     "red": null,
+     "fouls": 2,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Jérémy Jacquet",
+     "pos": "D",
+     "minutes": 952,
+     "yellow": 2,
+     "red": null,
+     "fouls": 12,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Bradley Barcola",
+     "pos": "F",
+     "minutes": 651,
+     "yellow": 4,
+     "red": null,
+     "fouls": 11,
+     "fouls_drawn": 4
     }
    ]
   }
