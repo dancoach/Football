@@ -1,0 +1,102 @@
+/* FirstHalf Edge — simple two-tab app (Goals, Cards). Model code lives in engine.js. */
+'use strict';
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const pct = x => Math.round(x * 100) + '%';
+  const S = { tab: 'goals', day: null, sort: 'time', open: null, matches: [], fixtures: [], md: {}, lu: {}, squads: {}, updated: null };
+  const OPTS = Object.assign({}, FHE.V3_DEFAULTS, { priorStrength: 30, sims: 0 });
+  const today = () => FHE.todayISO(), tomorrow = () => new Date(Date.now() + 864e5).toISOString().slice(0, 10);
+  const nowHM = () => new Date().toTimeString().slice(0, 5);
+  const started = f => f.date < today() || (f.date === today() && f.time && f.time <= nowHM());
+
+  async function get(path, type) { const r = await fetch(path + (path.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(path + ' ' + r.status); return type === 'text' ? r.text() : r.json(); }
+  async function load() {
+    if (location.protocol === 'file:') { $('main').innerHTML = '<div class="empty">Open the app from its web address: dancoach.github.io/Football</div>'; return; }
+    try {
+      const man = await get('data/manifest.json');
+      const all = [], fx = [];
+      await Promise.all(man.files.filter(f => f.path).map(async f => { try { const p = FHE.parseCSV(await get('data/' + f.path, 'text')); const r = FHE.importRows(p, FHE.autoMap(p.headers)); all.push(...r.matches); fx.push(...r.fixtures); } catch (e) { } }));
+      S.matches = FHE.mergeById([], all).merged;
+      const played = new Set(S.matches.map(m => m.id));
+      S.fixtures = FHE.mergeById([], fx).merged.filter(f => !played.has(f.id) && ['E0', 'SP1', 'D1', 'I1', 'F1'].includes(f.div));
+      S.updated = man.updated;
+    } catch (e) { $('main').innerHTML = '<div class="empty">Could not load data. Pull down to refresh, or try again shortly.</div>'; return; }
+    const opt = async p => { try { return await get(p); } catch (e) { return null; } };
+    const [md, lu, sq] = await Promise.all([opt('data/matchday.json'), opt('data/lineups_web.json'), opt('data/squad_stats.json')]);
+    S.md = (md && md.fixtures) || {}; S.lu = lu || {}; S.squads = (sq && sq.teams) || {};
+    $('upd').textContent = 'Data ' + new Date(S.updated).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+    if (!S.day) S.day = S.fixtures.some(f => f.date === today() && !started(f)) ? today() : tomorrow();
+    render();
+  }
+
+  function dayGames() { return S.fixtures.filter(f => f.date === S.day).sort((a, b) => (a.time || '') < (b.time || '') ? -1 : 1); }
+  function dayBar(extra) {
+    const t = S.fixtures.filter(f => f.date === today()).length, m = S.fixtures.filter(f => f.date === tomorrow()).length;
+    return `<div class="bar"><div class="chips"><button class="${S.day === today() ? 'on' : ''}" onclick="FH.day('${today()}')">Today (${t})</button><button class="${S.day === tomorrow() ? 'on' : ''}" onclick="FH.day('${tomorrow()}')">Tomorrow (${m})</button></div>${extra || ''}</div>`;
+  }
+  const league = d => FHE.DIV_NAMES[d] || d;
+
+  function goals() {
+    let rows = dayGames().map(f => ({ f, e: FHE.marketEstimate(S.matches, { home: f.home, away: f.away, kickoff: `${f.date}T${f.time || '15:00'}`, div: f.div, o25: f.o25, u25: f.u25, options: OPTS }) }));
+    if (S.sort === 'p') rows.sort((a, b) => (b.e.ok ? b.e.p : -1) - (a.e.ok ? a.e.p : -1));
+    const sortBtn = `<button class="sort" onclick="FH.sort()">Sort: ${S.sort === 'p' ? 'highest %' : 'kick-off'}</button>`;
+    return dayBar(sortBtn) + (rows.length ? `<div class="list">${rows.map(({ f, e }) => `<div class="game ${started(f) ? 'started' : ''}">
+      <div class="ko">${esc(f.time || '')}<small>${started(f) ? 'Started' : ''}</small></div>
+      <div><div class="teams">${esc(f.home)} v ${esc(f.away)}</div><div class="meta">${esc(league(f.div))}${e.ok && e.tier !== 'adequate' ? ' <span class="tag a">small sample</span>' : ''}</div>${e.ok ? `<div class="meter"><span style="width:${(e.p * 100).toFixed(0)}%"></span></div>` : ''}</div>
+      <div class="pct">${e.ok ? `<b>${pct(e.p)}</b><small>fair ${e.fair.toFixed(2)}</small>` : '<small>no estimate</small>'}</div></div>`).join('')}</div>` : '<div class="empty">No top-5 league games on this day.</div>')
+      + '<p class="note">Chance of at least one goal in the first half. Built from the bookmakers’ average over/under 2.5 odds plus each team’s first-half record, using only matches played before kick-off. Fair odds = 1 ÷ chance. Experimental: tested on 1,088 past matches (1.6% better than the league average) but not yet proven against first-half prices.</p>';
+  }
+
+  function teamSheet(f) {
+    const L = S.lu[f.id], M = S.md[f.id];
+    const confirmed = L && (L.status === 'confirmed' || L.status === 'single-source') && L.home && L.home.xi && L.home.xi.length && L.away && L.away.xi && L.away.xi.length;
+    if (confirmed) return { kind: 'confirmed', home: L.home.xi, away: L.away.xi, src: L.sources || [] };
+    if (M && M.home && M.home.xi && M.home.xi.length && M.away && M.away.xi && M.away.xi.length) return { kind: 'expected', home: M.home.xi, away: M.away.xi, src: M.sources || [] };
+    return { kind: 'none' };
+  }
+  const teamCards = f => FHE.cardsMarket(S.matches, { home: f.home, away: f.away, div: f.div, kickoff: `${f.date}T${f.time || '15:00'}` });
+  const sheetTag = k => k === 'confirmed' ? '<span class="tag g">Confirmed XI</span>' : k === 'expected' ? '<span class="tag">Expected XI</span>' : '<span class="tag a">Team sheet pending</span>';
+
+  function cardsList() {
+    const rows = dayGames();
+    return dayBar() + (rows.length ? `<div class="list">${rows.map(f => { const c = teamCards(f), ts = teamSheet(f), ref = (S.md[f.id] || {}).referee;
+      return `<button class="game ${started(f) ? 'started' : ''}" data-id="${esc(f.id)}" onclick="FH.open(this.dataset.id)">
+      <div class="ko">${esc(f.time || '')}<small>${started(f) ? 'Started' : ''}</small></div>
+      <div><div class="teams">${esc(f.home)} v ${esc(f.away)}</div><div class="meta">${esc(league(f.div))} ${sheetTag(ts.kind)}${ref && ref.name ? ` · Ref ${esc(ref.name)}` : ''}</div></div>
+      <div class="pct">${c.ok ? `<b>${c.lambda.toFixed(1)}</b><small>cards expected</small>` : '<small>—</small>'}</div></button>`; }).join('')}</div>` : '<div class="empty">No top-5 league games on this day.</div>')
+      + '<p class="note">Tap a game to see every player’s chance of a card.</p>';
+  }
+
+  function cardsDetail(f) {
+    const c = teamCards(f), ts = teamSheet(f), M = S.md[f.id] || {}, ref = M.referee;
+    const side = (team, xi, lam) => {
+      if (!xi || !xi.length) return `<div class="team"><h3>${esc(team)}</h3><div class="empty" style="padding:18px">Team sheet not available yet</div></div>`;
+      const sq = (S.squads[team] || {}).players || [];
+      const rows = FHE.playerCardPct(xi, sq, lam);
+      return `<div class="team"><h3>${esc(team)}</h3><div class="meta">${lam.toFixed(2)} cards expected${sq.length ? '' : ' · <span class="tag a">season stats pending</span>'}</div>${rows.map(r => `<div class="pl"><div><div class="n">${esc(r.name)}</div><div class="s">${r.stats ? `${r.cards} card${r.cards === 1 ? '' : 's'} in ${r.minutes} mins this season` : (sq.length ? 'no season stats found' : 'position average')}</div><div class="meter"><span style="width:${Math.min(100, r.p * 250).toFixed(0)}%"></span></div></div><div class="p">${pct(r.p)}</div></div>`).join('')}</div>`;
+    };
+    return `<button class="back" onclick="FH.open(null)">← All games</button><div class="detail">
+      <h2>${esc(f.home)} v ${esc(f.away)}</h2><div class="meta">${esc(f.time || '')} · ${esc(league(f.div))} ${sheetTag(ts.kind)}</div>
+      <div class="meta">Referee: ${ref && ref.name ? `<b>${esc(ref.name)}</b>${ref.cardsPerGame ? ` · ${(+ref.cardsPerGame).toFixed(1)} cards/game this season` : ''}` : 'not announced yet'}${c.ok ? ` · Match total ${c.lambda.toFixed(1)} cards expected` : ''}</div>
+      ${ts.kind === 'none' ? '<div class="warn">No team sheet yet. The expected XI appears after the morning update, and the confirmed XI about 30–60 minutes before kick-off.</div>' : ''}
+      ${c.ok ? `<div class="cols">${side(f.home, ts.home, c.lambdaHome)}${side(f.away, ts.away, c.lambdaAway)}</div>` : `<div class="warn">${esc(c.reason || 'Not enough card history for these teams.')}</div>`}
+      ${ts.src && ts.src.length ? `<p class="note">Team sheet sources: ${ts.src.map(esc).join(', ')}</p>` : ''}
+      <p class="note">Chance of at least one card (yellow or red) while on the pitch, for starters expected to play about 80 minutes. Each player’s cards per 90 minutes this season, pulled toward their position’s average when they have played little, sharing the team’s expected cards from the tested team model. Player-level accuracy is not yet proven — a test on last season is running.</p></div>`;
+  }
+
+  function render() {
+    $('tGoals').classList.toggle('on', S.tab === 'goals'); $('tCards').classList.toggle('on', S.tab === 'cards');
+    if (S.tab === 'goals') $('main').innerHTML = goals();
+    else { const f = S.open && S.fixtures.find(x => x.id === S.open); $('main').innerHTML = f ? cardsDetail(f) : cardsList(); }
+  }
+  window.FH = {
+    day: d => { S.day = d; S.open = null; render(); },
+    sort: () => { S.sort = S.sort === 'p' ? 'time' : 'p'; render(); },
+    open: id => { S.open = id; render(); window.scrollTo(0, 0); }
+  };
+  window.setTab = t => { S.tab = t; S.open = null; render(); window.scrollTo(0, 0); };
+  load();
+  setInterval(load, 10 * 60 * 1000);                       // pick up lineups and data refreshes
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+}

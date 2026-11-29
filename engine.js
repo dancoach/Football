@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   const FHE = {};
-  FHE.VERSION = '6.0.0';
+  FHE.VERSION = '7.0.0';
 
   /* ---------------- CSV parsing (RFC 4180, quoted fields, BOM, CRLF) ---------------- */
   FHE.parseCSV = function (text) {
@@ -650,6 +650,34 @@
     let rf = 1; const r = q.referee;
     if (r && q.useReferee !== false && q.leagueCardMean > 0) rf = Math.min(1.25, Math.max(0.8, (r.cards + 15 * q.leagueCardMean) / ((r.n + 15) * q.leagueCardMean)));
     return { refFactor: rf, home: side(H, A, q.homeTeamLambda * rf), away: side(A, H, q.awayTeamLambda * rf), experimental: true };
+  };
+
+
+  /* ======================= v7.0: simple player card % from season stats ======================= */
+  const plain = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+  FHE.matchPlayer = function (xiName, stats) {
+    const n = plain(xiName); if (!n) return null; const toks = n.split(' '), last = toks[toks.length - 1];
+    let best = null, bs = 0;
+    stats.forEach(s => { const m = plain(s.name), mt = m.split(' '); let sc = 0;
+      if (m === n) sc = 3; else if (mt[mt.length - 1] === last && (toks.length === 1 || mt[0][0] === toks[0][0])) sc = 2.5; else if (mt.includes(last)) sc = 2; else if (m.includes(n) || n.includes(m)) sc = 1.5;
+      if (sc > bs || (sc === bs && best && (s.minutes || 0) > (best.minutes || 0))) { bs = sc; best = s; } });
+    return bs >= 1.5 ? best : null;
+  };
+  FHE.CARD_PRIOR = { G: 0.04, D: 0.19, M: 0.21, F: 0.13, U: 0.17 };
+  /* Each starter: cards per 90 this season, pulled toward the position average with 5 matches' weight,
+   * × expected minutes; scaled so the XI shares 85% of the team's expected cards from the tested team model. */
+  FHE.playerCardPct = function (xi, stats, teamLambda) {
+    const K = 5;
+    const rows = xi.map((name, i) => {
+      const s = FHE.matchPlayer(name, stats || []);
+      let pos = s && s.pos ? String(s.pos).toUpperCase()[0] : (i === 0 ? 'G' : 'U'); if (!FHE.CARD_PRIOR[pos]) pos = 'U';
+      const prior = FHE.CARD_PRIOR[pos], mins = s ? (s.minutes || 0) : 0, cards = s ? (s.yellow || 0) + (s.red || 0) : 0;
+      const rate = (cards + K * prior) / (mins / 90 + K);
+      return { name, pos, stats: s, minutes: mins, cards, rate, w: rate * (pos === 'G' ? 1 : 80 / 90) };
+    });
+    const W = rows.reduce((t, r) => t + r.w, 0) || 1;
+    rows.forEach(r => { r.lambda = teamLambda * 0.85 * r.w / W; r.p = 1 - Math.exp(-r.lambda); });
+    return rows.sort((a, b) => b.p - a.p);
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = FHE; else root.FHE = FHE;
