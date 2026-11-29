@@ -1,1 +1,64 @@
-{}
+{
+ "E0|2026-11-29|Everton|Liverpool": {
+  "status": "confirmed",
+  "fetched": "2026-11-29T11:04:18+00:00",
+  "sources": [
+   "liverpoolfc.com (official)",
+   "liverpool.com",
+   "britbrief.co.uk",
+   "ysscores.com"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Pickford",
+    "O'Brien",
+    "Keane",
+    "Branthwaite",
+    "Mykolenko",
+    "Garner",
+    "Hackney",
+    "Dibling",
+    "Dewsbury-Hall",
+    "Grealish",
+    "Barry"
+   ],
+   "changes": {
+    "in": [
+     "Keane (for suspended Tarkowski)",
+     "Hackney"
+    ],
+    "out": [
+     "Tarkowski (suspended)",
+     "Armstrong"
+    ],
+    "from": "team beaten by Brentford — four changes reported"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Alisson",
+    "Frimpong",
+    "Jacquet",
+    "Van Dijk",
+    "Kerkez",
+    "Szoboszlai",
+    "Mac Allister",
+    "Barcola",
+    "Wirtz",
+    "Ngumoha",
+    "Isak"
+   ],
+   "changes": {
+    "in": [
+     "Ngumoha",
+     "Mac Allister",
+     "Van Dijk"
+    ],
+    "out": [],
+    "from": "midweek XI — three changes reported"
+   }
+  }
+ }
+}
