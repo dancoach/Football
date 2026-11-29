@@ -99,7 +99,7 @@ a.btn{text-decoration:none;display:inline-block}
 </div>
 <div id="historyInputs">
 <details><summary>Model settings (advanced)</summary>
-<div class="three"><div><label>Prior strength k (matches)</label><input id="optK" type="number" min="0" max="50" step="1" value="6"></div><div><label>Minimum venue matches</label><input id="optMin" type="number" min="1" max="30" step="1" value="3"></div><div><label>“Adequate” venue matches</label><input id="optGood" type="number" min="2" max="60" step="1" value="8"></div></div>
+<div class="three"><div><label>Prior strength k (matches)</label><input id="optK" type="number" min="0" max="100" step="1" value="30"></div><div><label>Minimum venue matches</label><input id="optMin" type="number" min="1" max="30" step="1" value="3"></div><div><label>“Adequate” venue matches</label><input id="optGood" type="number" min="2" max="60" step="1" value="8"></div></div>
 <div class="three"><div><label>Time-decay half-life (days, 0 = off)</label><input id="optHL" type="number" min="0" max="3650" step="30" value="365"></div><div><label class="chk"><input type="checkbox" id="optZero" checked> Empirical 0-0 adjustment</label></div><div></div></div>
 <p class="muted small">k controls how strongly each team is pulled toward the league average. Half-life makes a match from one half-life ago count half as much (Dixon & Coles-style weighting). The 0-0 adjustment scales the goalless-half probability by the league’s observed vs Poisson-implied 0-0 rate before kick-off.</p>
 </details>
