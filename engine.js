@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   const FHE = {};
-  FHE.VERSION = '7.1.0';
+  FHE.VERSION = '8.0.0';
 
   /* ---------------- CSV parsing (RFC 4180, quoted fields, BOM, CRLF) ---------------- */
   FHE.parseCSV = function (text) {
@@ -62,6 +62,9 @@
     { key: 'af', label: 'Away fouls', aliases: ['AF'] },
     { key: 'hc', label: 'Home corners', aliases: ['HC'] },
     { key: 'ac', label: 'Away corners', aliases: ['AC'] },
+    { key: 'oH', label: 'Avg odds home win (pre-match)', aliases: ['AvgH', 'BbAvH', 'B365H', 'PSH', 'MaxH'] },
+    { key: 'oD', label: 'Avg odds draw (pre-match)', aliases: ['AvgD', 'BbAvD', 'B365D', 'PSD', 'MaxD'] },
+    { key: 'oA', label: 'Avg odds away win (pre-match)', aliases: ['AvgA', 'BbAvA', 'B365A', 'PSA', 'MaxA'] },
     { key: 'o25', label: 'Avg odds over 2.5 goals (pre-match)', aliases: ['Avg>2.5', 'BbAv>2.5', 'B365>2.5', 'P>2.5', 'Max>2.5'] },
     { key: 'u25', label: 'Avg odds under 2.5 goals (pre-match)', aliases: ['Avg<2.5', 'BbAv<2.5', 'B365<2.5', 'P<2.5', 'Max<2.5'] }
   ];
@@ -139,9 +142,9 @@
       const fthg = intOrNull(get(row, 'fthg')), ftag = intOrNull(get(row, 'ftag'));
       const id = `${div}|${date}|${home}|${away}`;
       const fl = k => { const v = parseFloat(String(get(row, k) == null ? '' : get(row, k)).trim()); return v > 1 && v < 100 ? v : null; };
-      const o25 = fl('o25'), u25 = fl('u25');
+      const o25 = fl('o25'), u25 = fl('u25'), oH = fl('oH'), oD = fl('oD'), oA = fl('oA');
       if (hthg === null && htag === null && (fthg === null || fthg === undefined) && (ftag === null || ftag === undefined)) {
-        fixtures.push({ id, div, date, time: String(get(row, 'time') || '').trim(), home, away, o25, u25, src: opts.source || 'csv' });
+        fixtures.push({ id, div, date, time: String(get(row, 'time') || '').trim(), home, away, o25, u25, oH, oD, oA, src: opts.source || 'csv' });
         report.upcoming++; return;
       }
       if (hthg === null || htag === null || Number.isNaN(hthg) || Number.isNaN(htag)) { report.skipped.badHalfTime++; note('half-time score missing or invalid'); return; }
@@ -152,7 +155,7 @@
         fthg: Number.isNaN(fthg) ? null : fthg, ftag: Number.isNaN(ftag) ? null : ftag,
         ref: FHE.normaliseTeam(get(row, 'ref')) || null,
         hy: num('hy'), ay: num('ay'), hr: num('hr'), ar: num('ar'), hs: num('hs'), as: num('as'), hst: num('hst'), ast: num('ast'),
-        hf: num('hf'), af: num('af'), hc: num('hc'), ac: num('ac'), o25, u25, src: opts.source || 'csv'
+        hf: num('hf'), af: num('af'), hc: num('hc'), ac: num('ac'), o25, u25, oH, oD, oA, src: opts.source || 'csv'
       });
       report.imported++;
     });
@@ -737,6 +740,114 @@
       return xi.slice().sort((a, b) => b.p - a.p);
     };
     return { home: side(H, A, q.homeLambda), away: side(A, H, q.awayLambda), experimental: true };
+  };
+
+
+  /* ======================= v8.0: full-parameter models (fitted weights) ======================= */
+  // Index for fast "matches before date" lookups
+  FHE.buildIndex = function (matches) {
+    const byTeam = {}, byDiv = {};
+    matches.forEach(m => { (byTeam[m.home] = byTeam[m.home] || []).push(m); (byTeam[m.away] = byTeam[m.away] || []).push(m); (byDiv[m.div] = byDiv[m.div] || []).push(m); });
+    const srt = a => a.sort((x, y) => x.date < y.date ? -1 : x.date > y.date ? 1 : 0);
+    Object.values(byTeam).forEach(srt); Object.values(byDiv).forEach(srt);
+    return { byTeam, byDiv, matches };
+  };
+  const before = (arr, date) => { if (!arr) return []; let lo = 0, hi = arr.length; while (lo < hi) { const mid = (lo + hi) >> 1; if (arr[mid].date < date) lo = mid + 1; else hi = mid; } return arr.slice(0, lo); };
+  const seasonStart = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7); return `${m >= 7 ? y : y - 1}-07-01`; };
+  const mean = a => a.length ? a.reduce((s, v) => s + v, 0) / a.length : 0;
+  const lg = (v, ref) => Math.log((v + 0.05) / (ref + 0.05));
+  const tv = (m, team, hk, ak) => m.home === team ? m[hk] : m[ak];
+  const oppv = (m, team, hk, ak) => m.home === team ? m[ak] : m[hk];
+  const p1x2 = f => { const a = 1 / f.oH, b = 1 / f.oD, c = 1 / f.oA, s = a + b + c; return f.oH > 1 && f.oD > 1 && f.oA > 1 ? { h: a / s, d: b / s, a: c / s } : null; };
+  const ppg = (L, team) => L.length ? mean(L.map(m => { const gf = tv(m, team, 'fthg', 'ftag'), ga = oppv(m, team, 'fthg', 'ftag'); return gf > ga ? 3 : gf === ga ? 1 : 0; })) : 1.35;
+  const restDays = (L, date) => L.length ? Math.min(14, (Date.parse(date) - Date.parse(L[L.length - 1].date)) / 864e5) : 14;
+  FHE.GOAL_FEATURES = ['lmkt', 'lteam', 'sot', 'shots', 'corners', 'form_g', 'form_1h', 'home1h', 'away1h', 'rest', 'short', 'imbalance', 'ppg_gap', 'ppg_sum', 'early', 'h2h', 'h2h_has', 'SP1', 'D1', 'I1', 'F1'];
+  FHE.CARD_FEATURES = ['lteam', 'hfouls', 'afouls', 'hfouled', 'afouled', 'tight', 'fav_away', 'lmu', 'ref', 'ref_has', 'form_cards', 'short', 'releg', 'ppg_gap', 'early', 'h2h', 'h2h_has', 'SP1', 'D1', 'I1', 'F1'];
+  const GOAL_LABELS = { lmkt: 'Bookmaker goal odds', lteam: 'Teams’ first-half record', sot: 'Shots on target (last 10)', shots: 'Shots (last 10)', corners: 'Corners (last 10)', form_g: 'Goals form (last 5)', form_1h: 'First-half form (last 5)', home1h: 'Home side 1H goal rate at home', away1h: 'Away side 1H goal rate away', rest: 'Days of rest', short: 'Short rest (≤4 days)', imbalance: 'How one-sided (match odds)', ppg_gap: 'League points gap', ppg_sum: 'Combined form (points/game)', early: 'Early season', h2h: 'Head-to-head 1H goals', h2h_has: 'Head-to-head history', SP1: 'League (La Liga)', D1: 'League (Bundesliga)', I1: 'League (Serie A)', F1: 'League (Ligue 1)' };
+  const CARD_LABELS = { lteam: 'Teams’ card records', hfouls: 'Home side fouls committed', afouls: 'Away side fouls committed', hfouled: 'Home side fouls suffered', afouled: 'Away side fouls suffered', tight: 'Close game (match odds)', fav_away: 'Away side favourite', lmu: 'Expected goals (odds)', ref: 'Referee card rate', ref_has: 'Referee history', form_cards: 'Card form (last 5)', short: 'Short rest (≤4 days)', releg: 'Relegation battle', ppg_gap: 'League points gap', early: 'Early season', h2h: 'Head-to-head cards', h2h_has: 'Head-to-head history', SP1: 'League (La Liga)', D1: 'League (Bundesliga)', I1: 'League (Serie A)', F1: 'League (Ligue 1)' };
+  FHE.FEATURE_LABELS = { goals: GOAL_LABELS, cards: CARD_LABELS };
+
+  // Shared context for one fixture, from matches strictly before its date
+  function ctx(idx, f) {
+    const L = before(idx.byDiv[f.div], f.date).slice(-380);
+    if (L.length < 100) return null;
+    const hL = before(idx.byTeam[f.home], f.date), aL = before(idx.byTeam[f.away], f.date);
+    if (hL.length < 5 || aL.length < 5) return null;
+    return { L, hL, aL, h10: hL.slice(-10), a10: aL.slice(-10), h5: hL.slice(-5), a5: aL.slice(-5), ss: seasonStart(f.date) };
+  }
+  FHE.goalFeatures = function (idx, f, teamEst) {
+    const c = ctx(idx, f); if (!c) return null;
+    const dv = FHE.devig2(f.o25, f.u25); if (!dv || !teamEst || !teamEst.ok) return null;
+    const { L, h10, a10, h5, a5 } = c;
+    const ft = L.filter(m => m.fthg != null), share = ft.reduce((s, m) => s + m.hthg + m.htag, 0) / Math.max(1, ft.reduce((s, m) => s + m.fthg + m.ftag, 0));
+    const lgSot = mean(L.map(m => ((m.hst || 0) + (m.ast || 0)) / 2)), lgSh = mean(L.map(m => ((m.hs || 0) + (m.as || 0)) / 2)), lgC = mean(L.map(m => ((m.hc || 0) + (m.ac || 0)) / 2));
+    const lgG = mean(ft.map(m => (m.fthg + m.ftag) / 2)), lg1h = mean(L.map(m => (m.hthg + m.htag) / 2)), lgO = mean(L.map(m => m.hthg + m.htag > 0 ? 1 : 0));
+    const att = (A, B, team1, team2, hk, ak) => (mean(A.map(m => tv(m, team1, hk, ak) || 0)) + mean(B.map(m => oppv(m, team2, hk, ak) || 0))) / 2;
+    const both = (hk, ak) => (att(h10, a10, f.home, f.away, hk, ak) + att(a10, h10, f.away, f.home, hk, ak)) / 2;
+    const hHome = h10.filter(m => m.home === f.home), aAway = a10.filter(m => m.away === f.away);
+    const p = p1x2(f), hS = c.hL.filter(m => m.date >= c.ss), aS = c.aL.filter(m => m.date >= c.ss);
+    const hp = ppg(hS, f.home), ap = ppg(aS, f.away);
+    const h2 = c.hL.filter(m => (m.home === f.away || m.away === f.away)).slice(-4);
+    const rh = restDays(c.hL, f.date), ra = restDays(c.aL, f.date);
+    return { lmkt: Math.log(share * FHE.muFromOver(dv.power)), lteam: Math.log(teamEst.lambda),
+      sot: lg(both('hst', 'ast'), lgSot), shots: lg(both('hs', 'as'), lgSh), corners: lg(both('hc', 'ac'), lgC),
+      form_g: lg(mean([...h5, ...a5].map(m => (m.fthg + m.ftag) / 2)), lgG), form_1h: lg(mean([...h5, ...a5].map(m => (m.hthg + m.htag) / 2)), lg1h),
+      home1h: (hHome.length ? mean(hHome.map(m => m.hthg + m.htag > 0 ? 1 : 0)) : lgO) - lgO, away1h: (aAway.length ? mean(aAway.map(m => m.hthg + m.htag > 0 ? 1 : 0)) : lgO) - lgO,
+      rest: Math.min(rh, ra) / 7, short: Math.min(rh, ra) <= 4 ? 1 : 0, imbalance: p ? Math.abs(p.h - p.a) : 0.25,
+      ppg_gap: Math.abs(hp - ap), ppg_sum: hp + ap - 2.7, early: (hS.length < 5 || aS.length < 5) ? 1 : 0,
+      h2h: h2.length ? mean(h2.map(m => m.hthg + m.htag)) - 2 * lg1h : 0, h2h_has: h2.length ? 1 : 0,
+      SP1: f.div === 'SP1' ? 1 : 0, D1: f.div === 'D1' ? 1 : 0, I1: f.div === 'I1' ? 1 : 0, F1: f.div === 'F1' ? 1 : 0 };
+  };
+  FHE.cardFeatures = function (idx, f, teamCards, refStats) {
+    const c = ctx(idx, f); if (!c || !teamCards || !teamCards.ok) return null;
+    const { L, h10, a10, h5, a5 } = c;
+    const T = m => m.hy + m.ay + (m.hr || 0) + (m.ar || 0);
+    const Lc = L.filter(m => m.hy != null), lgCards = mean(Lc.map(T)), lgF = mean(L.filter(m => m.hf != null).map(m => (m.hf + m.af) / 2)) || 11;
+    const fouls = (A, team) => mean(A.filter(m => m.hf != null).map(m => tv(m, team, 'hf', 'af'))), fouled = (A, team) => mean(A.filter(m => m.hf != null).map(m => oppv(m, team, 'hf', 'af')));
+    const p = p1x2(f), dv = FHE.devig2(f.o25, f.u25);
+    const hS = c.hL.filter(m => m.date >= c.ss), aS = c.aL.filter(m => m.date >= c.ss), hp = ppg(hS, f.home), ap = ppg(aS, f.away);
+    const h2 = c.hL.filter(m => (m.home === f.away || m.away === f.away) && m.hy != null).slice(-4);
+    let ref = 0, refHas = 0;
+    if (refStats && refStats.games >= 3 && refStats.cardsPerGame > 0) { ref = Math.log(((refStats.cardsPerGame * refStats.games) + 10 * lgCards) / ((refStats.games + 10) * lgCards)); refHas = 1; }
+    else if (f.ref) { const R = Lc.filter(m => m.ref === f.ref); if (R.length >= 3) { ref = Math.log((R.reduce((s, m) => s + T(m), 0) + 10 * lgCards) / ((R.length + 10) * lgCards)); refHas = 1; } }
+    return { lteam: Math.log(teamCards.lambda), hfouls: lg(fouls(h10, f.home), lgF), afouls: lg(fouls(a10, f.away), lgF), hfouled: lg(fouled(h10, f.home), lgF), afouled: lg(fouled(a10, f.away), lgF),
+      tight: p ? 1 - Math.abs(p.h - p.a) : 0.75, fav_away: p && p.a > p.h ? 1 : 0, lmu: dv ? Math.log(FHE.muFromOver(dv.power) / 2.7) : 0,
+      ref, ref_has: refHas, form_cards: lg(mean([...h5, ...a5].filter(m => m.hy != null).map(T)) / 1, lgCards), short: Math.min(restDays(c.hL, f.date), restDays(c.aL, f.date)) <= 4 ? 1 : 0,
+      releg: (hp < 1.1 && ap < 1.1 && hS.length >= 5 && aS.length >= 5) ? 1 : 0, ppg_gap: Math.abs(hp - ap), early: (hS.length < 5 || aS.length < 5) ? 1 : 0,
+      h2h: h2.length ? Math.log((mean(h2.map(T)) + 0.5) / (lgCards + 0.5)) : 0, h2h_has: h2.length ? 1 : 0,
+      SP1: f.div === 'SP1' ? 1 : 0, D1: f.div === 'D1' ? 1 : 0, I1: f.div === 'I1' ? 1 : 0, F1: f.div === 'F1' ? 1 : 0 };
+  };
+
+  // Ridge-regularised GLM via Newton steps (logistic or Poisson), on standardised features
+  FHE.fitGLM = function (rows, names, family, l2) {
+    const n = rows.length, k = names.length;
+    const mu = names.map(nm => mean(rows.map(r => r.x[nm]))), sd = names.map((nm, j) => Math.sqrt(mean(rows.map(r => (r.x[nm] - mu[j]) ** 2))) || 1);
+    const Z = rows.map(r => [1, ...names.map((nm, j) => (r.x[nm] - mu[j]) / sd[j])]);
+    let b = new Array(k + 1).fill(0);
+    if (family === 'poisson') b[0] = Math.log(mean(rows.map(r => r.y)) || 1); else { const pm = mean(rows.map(r => r.y)); b[0] = Math.log(pm / (1 - pm)); }
+    for (let it = 0; it < 30; it++) {
+      const g = new Array(k + 1).fill(0), Hm = Array.from({ length: k + 1 }, () => new Array(k + 1).fill(0));
+      for (let i = 0; i < n; i++) {
+        const z = Z[i], eta = z.reduce((s, v, j) => s + v * b[j], 0);
+        const m = family === 'poisson' ? Math.exp(eta) : 1 / (1 + Math.exp(-eta)), w = family === 'poisson' ? m : m * (1 - m), r = rows[i].y - m;
+        for (let a = 0; a <= k; a++) { g[a] += r * z[a]; const wa = w * z[a]; for (let c2 = a; c2 <= k; c2++) Hm[a][c2] += wa * z[c2]; }
+      }
+      for (let a = 0; a <= k; a++) for (let c2 = 0; c2 < a; c2++) Hm[a][c2] = Hm[c2][a];
+      for (let a = 1; a <= k; a++) { g[a] -= l2 * b[a]; Hm[a][a] += l2; }
+      // solve Hm * d = g (Gaussian elimination)
+      const M = Hm.map((row, i) => [...row, g[i]]);
+      for (let col = 0; col <= k; col++) { let piv = col; for (let r = col + 1; r <= k; r++) if (Math.abs(M[r][col]) > Math.abs(M[piv][col])) piv = r; [M[col], M[piv]] = [M[piv], M[col]];
+        const pv = M[col][col] || 1e-12; for (let r = 0; r <= k; r++) { if (r === col) continue; const fct = M[r][col] / pv; for (let c2 = col; c2 <= k + 1; c2++) M[r][c2] -= fct * M[col][c2]; } }
+      const d = M.map((row, i) => row[k + 1] / (row[i] || 1e-12));
+      let mx = 0; for (let a = 0; a <= k; a++) { b[a] += d[a]; mx = Math.max(mx, Math.abs(d[a])); }
+      if (mx < 1e-7) break;
+    }
+    return { family, features: names, mean: mu, sd, beta: b, l2 };
+  };
+  FHE.glmPredict = function (model, x) {
+    let eta = model.beta[0]; const parts = [];
+    model.features.forEach((nm, j) => { const c = model.beta[j + 1] * ((x[nm] - model.mean[j]) / model.sd[j]); eta += c; parts.push({ name: nm, effect: c }); });
+    return { eta, value: model.family === 'poisson' ? Math.exp(eta) : 1 / (1 + Math.exp(-eta)), parts };
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = FHE; else root.FHE = FHE;

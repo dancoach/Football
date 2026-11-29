@@ -29,6 +29,11 @@ jobs:
           python-version: "3.12"
       - name: Download latest Football-Data files
         run: python scripts/update_data.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Refit full-parameter models on the latest results
+        run: node scripts/fit_models.js
       - name: API-Football daily (fixtures, injuries, referees, player stats)
         env:
           APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
