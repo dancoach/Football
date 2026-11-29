@@ -236,13 +236,63 @@ def lineups():
     save("lineups.json", got)
 
 
+def history():
+    """Collect a past season (free plan: 2022-2024) for the player-cards backtest.
+    Saves slim per-fixture records: referee, lineups (grid/pos) and per-player minutes, cards, fouls."""
+    season = int(os.environ.get("FHE_HIST_SEASON", "2024"))
+    idx = load(f"hist/{season}/index.json", {})
+    for div, lid in LEAGUES.items():
+        if div not in idx:
+            try:
+                r = api("fixtures", league=lid, season=season)
+                idx[div] = [{"id": x["fixture"]["id"], "date": x["fixture"]["date"][:10], "home": x["teams"]["home"]["name"], "away": x["teams"]["away"]["name"]}
+                            for x in r["response"] if x["fixture"]["status"]["short"] in ("FT", "AET", "PEN")]
+                save(f"hist/{season}/index.json", idx)
+            except Exception as e:
+                state["errors"].append(f"history index {div}: {e}")
+    for div in LEAGUES:
+        have = load(f"hist/{season}/{div}.json", {})
+        todo = [f["id"] for f in idx.get(div, []) if str(f["id"]) not in have]
+        for i in range(0, len(todo), 20):
+            if not budget_ok(1):
+                break
+            chunk = todo[i:i + 20]
+            try:
+                resp = api("fixtures", ids="-".join(str(c) for c in chunk))["response"]
+            except Exception as e:
+                state["errors"].append(f"history {div}: {e}")
+                break
+            for x in resp:
+                lus = {l["team"]["id"]: {p["player"]["id"]: {"pos": p["player"].get("pos"), "grid": p["player"].get("grid")} for p in l.get("startXI", [])} for l in x.get("lineups", [])}
+                teams = []
+                for t in x.get("players", []):
+                    tid = t["team"]["id"]; pl = []
+                    for p in t.get("players", []):
+                        st = (p.get("statistics") or [{}])[0]
+                        g, c, fo = st.get("games", {}), st.get("cards", {}), st.get("fouls", {})
+                        mins = g.get("minutes") or 0
+                        if not mins:
+                            continue
+                        start = lus.get(tid, {}).get(p["player"]["id"])
+                        pl.append([p["player"]["id"], p["player"]["name"], g.get("position"), mins, 1 if start else 0, start["grid"] if start else None,
+                                   c.get("yellow") or 0, c.get("red") or 0, fo.get("committed") or 0, fo.get("drawn") or 0])
+                    teams.append({"teamId": tid, "name": t["team"]["name"], "home": tid == x["teams"]["home"]["id"], "players": pl})
+                have[str(x["fixture"]["id"])] = {"date": x["fixture"]["date"][:10], "referee": x["fixture"].get("referee"),
+                                                 "home": x["teams"]["home"]["name"], "away": x["teams"]["away"]["name"], "teams": teams}
+            save(f"hist/{season}/{div}.json", have)
+    done = {d: len(load(f"hist/{season}/{d}.json", {})) for d in LEAGUES}
+    total = {d: len(idx.get(d, [])) for d in LEAGUES}
+    save(f"hist/{season}/progress.json", {"done": done, "total": total})
+    print("history progress:", done, "of", total)
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "daily"
     if not KEY:
         print("APIFOOTBALL_KEY not set — skipping API-Football step")
         return
     try:
-        {"probe": probe, "daily": daily, "lineups": lineups}[mode]()
+        {"probe": probe, "daily": daily, "lineups": lineups, "history": history}[mode]()
     except Exception as e:
         state["errors"].append(f"{mode}: {e}")
     meta = load("meta.json", {})

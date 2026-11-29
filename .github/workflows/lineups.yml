@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "probe = test the API key, lineups = fetch lineups now, daily = full API refresh"
+        description: "probe = test the API key, lineups = fetch lineups now, daily = full API refresh, history = past season for testing"
         required: true
         default: probe
         type: choice
-        options: [probe, lineups, daily]
+        options: [probe, lineups, daily, history]
 
 permissions:
   contents: write
