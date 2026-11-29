@@ -25,7 +25,9 @@
     const opt = async p => { try { return await get(p); } catch (e) { return null; } };
     const [md, lu, sq, fo, model] = await Promise.all([opt('data/matchday.json'), opt('data/lineups_web.json'), opt('data/squad_stats.json'), opt('data/squad_fouls.json'), opt('data/model.json')]);
     S.model = model; S.idx = FHE.buildIndex(S.matches); S.cache = {};
-    S.md = (md && md.fixtures) || {}; S.lu = lu || {}; S.squads = (sq && sq.teams) || {}; S.fouls = (fo && fo.teams) || {};
+    const ex = await opt('data/squad_stats_extra.json');
+    S.md = (md && md.fixtures) || {}; S.lu = lu || {}; S.squads = Object.assign({}, (sq && sq.teams) || {}); S.fouls = (fo && fo.teams) || {};
+    if (ex && ex.teams) Object.entries(ex.teams).forEach(([t, v]) => { const cur = S.squads[t]; const hasFd = p => (p.players || []).some(x => x.fouls_drawn != null); if (!cur || !hasFd(cur) || (v.updated || '') > (cur.updated || '')) S.squads[t] = v; });
     $('upd').textContent = 'Data ' + new Date(S.updated).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
     if (!S.day) S.day = S.fixtures.some(f => f.date === today() && !started(f)) ? today() : tomorrow();
     render();
