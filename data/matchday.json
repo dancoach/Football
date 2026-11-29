@@ -890,6 +890,221 @@
     "playerstats.football",
     "datencenter.dfb.de"
    ]
+  },
+  "I1|2026-11-29|Roma|Monza": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Rensch",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Pellegrini",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Mayey",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Ciurria",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Folorunsho",
+      "status": "doubt",
+      "reason": "injury (listed injured until 29/11)"
+     },
+     {
+      "name": "Ngonge",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Giuseppe Collu",
+    "source": "Fantacalcio.it (match page); stats playerstats.football",
+    "games": 3,
+    "cardsPerGame": 4.67,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Fantacalcio-Online (probable XIs, absentees)",
+    "Fantacalcio.it (referee)",
+    "playerstats.football (referee stats)",
+    "Virgilio Sport (referee stats cross-check)"
+   ]
+  },
+  "SP1|2026-11-29|Celta|Villarreal": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Faye",
+      "status": "out",
+      "reason": "illness (pharyngotonsillitis)"
+     },
+     {
+      "name": "Hugo González",
+      "status": "out",
+      "reason": "injury (right rectus femoris strain)"
+     },
+     {
+      "name": "Román",
+      "status": "out",
+      "reason": "injury (loose body, right knee)"
+     },
+     {
+      "name": "Lago",
+      "status": "out",
+      "reason": "suspension (yellow card accumulation)"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Foyth",
+      "status": "doubt",
+      "reason": "injury (muscle discomfort), unlikely to play"
+     },
+     {
+      "name": "Akhomach",
+      "status": "doubt",
+      "reason": "injury (muscle), unlikely to play"
+     },
+     {
+      "name": "Diatta",
+      "status": "out",
+      "reason": "injury (left hamstring)"
+     },
+     {
+      "name": "Saliba",
+      "status": "out",
+      "reason": "injury (left ankle ligament)"
+     },
+     {
+      "name": "Pau Navarro",
+      "status": "out",
+      "reason": "suspension (second yellow card)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jon Ander González Esteban",
+    "source": "sportschau.de / LaLiga.com match page / Comuniate",
+    "games": 6,
+    "cardsPerGame": 5.5,
+    "season": "2026/27"
+   },
+   "sources": [
+    "LaLiga.com match page",
+    "sportschau.de",
+    "Comuniate",
+    "FutbolFantasy (referee stats)"
+   ]
+  },
+  "D1|2026-11-29|Dortmund|Leverkusen": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Kobel",
+     "Gadou",
+     "Anton",
+     "Schlotterbeck",
+     "Ryerson",
+     "Nmecha",
+     "Veerman",
+     "Svensson",
+     "Karetsas",
+     "Beier",
+     "Guirassy"
+    ],
+    "absent": [
+     {
+      "name": "Justin Lerma",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Samuele Inacio",
+      "status": "out",
+      "reason": "meniscus injury"
+     },
+     {
+      "name": "Giannis Konstantelias",
+      "status": "out",
+      "reason": "ACL tear"
+     },
+     {
+      "name": "Emre Can",
+      "status": "doubt",
+      "reason": "returning from ACL injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Flekken",
+     "Quansah",
+     "Tapsoba",
+     "Medina",
+     "Gutierrez",
+     "Garcia",
+     "Fernandez",
+     "Tella",
+     "Maza",
+     "Moreira",
+     "Schick"
+    ],
+    "absent": [
+     {
+      "name": "Kennet Eichhorn",
+      "status": "out",
+      "reason": "building fitness after illness (metabolic disorder)"
+     },
+     {
+      "name": "Martin Terrier",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Lucas Vazquez",
+      "status": "doubt",
+      "reason": "fitness concerns"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Daniel Schlager",
+    "source": "t-online.de",
+    "games": 5,
+    "cardsPerGame": 2.4,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Sports Mole (preview, 28 Nov 2026)",
+    "bundesliga.com (predicted lineup)",
+    "t-online.de (match ticker, referee)",
+    "footmercato.net (referee stats)"
+   ]
   }
  },
  "updated": "2026-11-29T11:27:23Z"
