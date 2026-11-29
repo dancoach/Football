@@ -1424,6 +1424,221 @@
     "FutbolFantasy (referee stats 2026/27)",
     "Starting11 (injury reasons)"
    ]
+  },
+  "I1|2026-11-30|Lecce|Atalanta": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Falcone",
+     "Gallo",
+     "Siebert",
+     "Tiago Gabriel",
+     "Veiga",
+     "Coulibaly",
+     "Malehy",
+     "Ngomo",
+     "Fataha",
+     "Geubbels",
+     "N'Drik"
+    ],
+    "absent": [
+     {
+      "name": "Penev",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Ilici",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Kaba",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Laerke",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Pierotti",
+      "status": "out",
+      "reason": "injury (until 08/12)"
+     },
+     {
+      "name": "Geubbels",
+      "status": "doubt",
+      "reason": "selection doubt (sources disagree on start)"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Carnesecchi",
+      "status": "out",
+      "reason": "injury (until 01/01)"
+     },
+     {
+      "name": "Pompei",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Hien",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Kossounou",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "De Ketelaere",
+      "status": "doubt",
+      "reason": "selection doubt (sources disagree on start)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Mattia Drigo",
+    "source": "Fantacalcio.it (match page); stats Foot Mercato",
+    "games": 1,
+    "cardsPerGame": 0.0,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Fantacalcio.it",
+    "Fantacalcio-online.com (probabili formazioni 13a giornata 2026/27)",
+    "Foot Mercato"
+   ]
+  },
+  "I1|2026-11-30|Cagliari|Milan": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": []
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Ramos",
+      "status": "doubt",
+      "reason": "shin pain, left Europa League match"
+     },
+     {
+      "name": "Modric",
+      "status": "doubt",
+      "reason": "muscular problem in leg"
+     },
+     {
+      "name": "Camarda",
+      "status": "doubt",
+      "reason": "ankle problem"
+     },
+     {
+      "name": "Pavlovic",
+      "status": "doubt",
+      "reason": "fitness, hoped to recover"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Marco Di Bello",
+    "source": "Fantacalcio.it (designazioni 13a giornata, 26 Nov 2026)",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Fantacalcio.it - designazioni arbitrali 13a giornata (26/11/2026)",
+    "Fantacalcio.it - match page Cagliari-Milan 2026-27",
+    "Fantacalcio.it - Ultime dai campi 13a giornata",
+    "Fantacalcio.it - Cagliari-Milan orario e dove vederla (28/11/2026)"
+   ]
+  },
+  "SP1|2026-11-30|Espanol|Getafe": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Calatrava",
+      "status": "out",
+      "reason": "ACL rupture, left knee"
+     },
+     {
+      "name": "Kike García",
+      "status": "out",
+      "reason": "right hamstring (biceps femoris tendon) injury"
+     },
+     {
+      "name": "Riedel",
+      "status": "out",
+      "reason": "suspension (yellow card accumulation)"
+     },
+     {
+      "name": "González de Zárate",
+      "status": "doubt",
+      "reason": "physical discomfort"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Djené",
+      "status": "out",
+      "reason": "suspension (straight red card)"
+     },
+     {
+      "name": "Uche",
+      "status": "out",
+      "reason": "ACL and meniscus rupture, out for season"
+     },
+     {
+      "name": "Juanmi Jiménez",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Carvajal",
+      "status": "doubt",
+      "reason": "muscle injury, left leg"
+     },
+     {
+      "name": "Boselli",
+      "status": "doubt",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Abqar",
+      "status": "doubt",
+      "reason": "left knee discomfort"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": null,
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "LaLiga.com match page (fixture confirmation only)",
+    "Comuniate (absentees, citing AS / Getafe CF)",
+    "RFEF designaciones listing (no J14 appointment found)"
+   ]
   }
  },
  "updated": "2026-11-29T11:35:24Z"
