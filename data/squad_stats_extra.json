@@ -5111,7 +5111,475 @@
 "fouls_drawn": 1
 }
 ]
+},
+"Monza": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:15:12+00:00",
+"players": [
+{
+"name": "Patrick Cutrone",
+"pos": null,
+"minutes": 235,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 3
+},
+{
+"name": "Omari Forson",
+"pos": null,
+"minutes": 101,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Jay Robinson",
+"pos": null,
+"minutes": 635,
+"yellow": 0,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 14
+},
+{
+"name": "Michael Folorunsho",
+"pos": null,
+"minutes": 390,
+"yellow": 2,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 10
+},
+{
+"name": "Filippo Delli Carri",
+"pos": null,
+"minutes": 33,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 0
+},
+{
+"name": "Andrea Colpani",
+"pos": null,
+"minutes": 321,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 4
+},
+{
+"name": "Semuel Pizzignacco",
+"pos": null,
+"minutes": 90,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Matteo Pessina",
+"pos": null,
+"minutes": 84,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Demba Thiam",
+"pos": null,
+"minutes": 360,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Andrea Carboni",
+"pos": null,
+"minutes": 825,
+"yellow": 2,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 3
+},
+{
+"name": "Ebenezer Akinsanmiro",
+"pos": null,
+"minutes": 700,
+"yellow": 0,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 14
+},
+{
+"name": "Valentin Antov",
+"pos": null,
+"minutes": 17,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Samuele Birindelli",
+"pos": null,
+"minutes": 976,
+"yellow": 2,
+"red": null,
+"fouls": 8,
+"fouls_drawn": 8
+},
+{
+"name": "Dany Mota",
+"pos": null,
+"minutes": 402,
+"yellow": 0,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 8
+},
+{
+"name": "Leonardo Colombo",
+"pos": null,
+"minutes": 364,
+"yellow": 3,
+"red": null,
+"fouls": 8,
+"fouls_drawn": 2
+},
+{
+"name": "Cyril Ngonge",
+"pos": null,
+"minutes": 127,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Saba Goglichidze",
+"pos": null,
+"minutes": 549,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 9
+},
+{
+"name": "Eddy Kouadio",
+"pos": null,
+"minutes": 835,
+"yellow": 3,
+"red": null,
+"fouls": 14,
+"fouls_drawn": 1
+},
+{
+"name": "Lorenzo Lucchesi",
+"pos": null,
+"minutes": 772,
+"yellow": 3,
+"red": null,
+"fouls": 16,
+"fouls_drawn": 3
+},
+{
+"name": "Nicolas Galazzi",
+"pos": null,
+"minutes": 21,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Ricardo Mangas",
+"pos": null,
+"minutes": 979,
+"yellow": 1,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 12
+},
+{
+"name": "Idrissa Touré",
+"pos": null,
+"minutes": 102,
+"yellow": 1,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 0
+},
+{
+"name": "Gustavo Varela",
+"pos": null,
+"minutes": 936,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 8
+},
+{
+"name": "Noel Törnqvist",
+"pos": null,
+"minutes": 630,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Jan Ziółkowski",
+"pos": null,
+"minutes": 17,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+}
+]
+},
+"Celta": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:15:26+00:00",
+"players": [
+{
+"name": "Iago Aspas",
+"pos": null,
+"minutes": 385,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 4
+},
+{
+"name": "Marcos Alonso",
+"pos": null,
+"minutes": 784,
+"yellow": 2,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 8
+},
+{
+"name": "Ionuț Radu",
+"pos": null,
+"minutes": 1170,
+"yellow": 1,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 3
+},
+{
+"name": "Carl Starfelt",
+"pos": null,
+"minutes": 219,
+"yellow": 1,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 2
+},
+{
+"name": "Williot Swedberg",
+"pos": null,
+"minutes": 517,
+"yellow": 1,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 14
+},
+{
+"name": "Javi Rodríguez",
+"pos": null,
+"minutes": 637,
+"yellow": 1,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 6
+},
+{
+"name": "Borja Iglesias",
+"pos": null,
+"minutes": 81,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Hugo González",
+"pos": null,
+"minutes": 347,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 4
+},
+{
+"name": "Ilaix Moriba",
+"pos": null,
+"minutes": 987,
+"yellow": 1,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 13
+},
+{
+"name": "Javier Galán",
+"pos": null,
+"minutes": 571,
+"yellow": 1,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 11
+},
+{
+"name": "Pablo Durán",
+"pos": null,
+"minutes": 585,
+"yellow": 0,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 7
+},
+{
+"name": "Sergio Carreira",
+"pos": null,
+"minutes": 801,
+"yellow": 2,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 12
+},
+{
+"name": "Aleix Febas",
+"pos": null,
+"minutes": 487,
+"yellow": 1,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 13
+},
+{
+"name": "Ferran Jutglà",
+"pos": null,
+"minutes": 685,
+"yellow": 0,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 13
+},
+{
+"name": "Hugo Álvarez",
+"pos": null,
+"minutes": 659,
+"yellow": 0,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 8
+},
+{
+"name": "Javier Rueda Garcia",
+"pos": null,
+"minutes": 726,
+"yellow": 3,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 9
+},
+{
+"name": "Yoel Lago",
+"pos": null,
+"minutes": 1035,
+"yellow": 5,
+"red": null,
+"fouls": 18,
+"fouls_drawn": 14
+},
+{
+"name": "Miguel Román",
+"pos": null,
+"minutes": 578,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 4
+},
+{
+"name": "Jones El-Abdellaoui",
+"pos": null,
+"minutes": 152,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 1
+},
+{
+"name": "Couhaib Driouech",
+"pos": null,
+"minutes": 270,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 2
+},
+{
+"name": "Abdoulaye Faye",
+"pos": null,
+"minutes": 45,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Núñez",
+"pos": null,
+"minutes": 353,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 2
+},
+{
+"name": "Andrés Antañón",
+"pos": null,
+"minutes": 146,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 0
+},
+{
+"name": "Hugo García",
+"pos": null,
+"minutes": 204,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 4
+},
+{
+"name": "Sebastián Cáceres",
+"pos": null,
+"minutes": 406,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 4
+}
+]
 }
 },
-"updated": "2026-11-29T12:14:37+00:00"
+"updated": "2026-11-29T12:15:26+00:00"
 }
