@@ -711,7 +711,7 @@
         const mins = (s && s.minutes) || (f && f.minutes) || 0;
         const cards = s ? (s.yellow || 0) + (s.red || 0) : f ? (f.yellow || 0) + (f.red || 0) : 0;
         const fcRaw = f && f.fouls_committed != null ? f.fouls_committed : s && s.fouls != null ? s.fouls : null;
-        const fdRaw = f && f.fouls_drawn != null ? f.fouls_drawn : null;
+        const fdRaw = f && f.fouls_drawn != null ? f.fouls_drawn : s && s.fouls_drawn != null ? s.fouls_drawn : null;
         const P = FHE.FOUL_PRIOR[pos] || FHE.FOUL_PRIOR.U;
         return Object.assign(p, { pos, stats: s || f, minutes: mins, cards, hasCards: !!(s || f),
           rate: per90(cards, mins, FHE.CARD_PRIOR[pos] || 0.17, K),
