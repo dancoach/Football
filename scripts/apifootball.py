@@ -112,6 +112,10 @@ def probe():
 
 
 def daily():
+    pr = load("probe.json", {})
+    if pr.get("currentSeasonAccess") is False and os.environ.get("FHE_FORCE") != "1":
+        state["errors"].append("skipped: this API plan has no access to the current season (see probe.json)")
+        return
     today = dt.date.today()
     season = season_for(today)
     tomorrow = today + dt.timedelta(days=1)
@@ -210,6 +214,9 @@ def daily():
 
 
 def lineups():
+    if load("probe.json", {}).get("currentSeasonAccess") is False:
+        print("current season not available on this plan — skipping (0 API calls)")
+        return
     data = load("fixtures.json", {"fixtures": []})
     now = dt.datetime.now(dt.timezone.utc)
     got = load("lineups.json", {})
