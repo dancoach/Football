@@ -17,25 +17,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh-and-deploy:
+  refresh:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          ref: main
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
         with:
           python-version: "3.12"
-
       - name: Download latest Football-Data files
-        if: github.event_name != 'push'
         run: python scripts/update_data.py
-
       - name: Commit updated data
-        if: github.event_name != 'push'
         run: |
           git config user.name "firsthalf-edge-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -44,12 +38,30 @@ jobs:
             echo "No data changes"
           else
             git commit -m "Data refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
 
+  build:
+    needs: refresh
+    if: always() && (needs.refresh.result == 'success' || needs.refresh.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # latest commit, including today's data
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: .
+
+  deploy:
+    needs: build
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
