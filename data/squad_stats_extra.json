@@ -5579,7 +5579,457 @@
 "fouls_drawn": 4
 }
 ]
+},
+"Dortmund": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:16:16+00:00",
+"players": [
+{
+"name": "Carney Chukwuemeka",
+"pos": null,
+"minutes": 148,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 1
+},
+{
+"name": "Fábio Silva",
+"pos": null,
+"minutes": 405,
+"yellow": 1,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 1
+},
+{
+"name": "Felix Nmecha",
+"pos": null,
+"minutes": 747,
+"yellow": 2,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 13
+},
+{
+"name": "Ethan Nwaneri",
+"pos": null,
+"minutes": 336,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 1
+},
+{
+"name": "Marcel Sabitzer",
+"pos": null,
+"minutes": 261,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 2
+},
+{
+"name": "Serhou Guirassy",
+"pos": null,
+"minutes": 699,
+"yellow": 1,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 12
+},
+{
+"name": "Rami Bensebaïni",
+"pos": null,
+"minutes": 227,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 2
+},
+{
+"name": "Julian Ryerson",
+"pos": null,
+"minutes": 617,
+"yellow": 2,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 14
+},
+{
+"name": "Filippo Mane",
+"pos": null,
+"minutes": 48,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 1
+},
+{
+"name": "Gregor Kobel",
+"pos": null,
+"minutes": 900,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Nico Schlotterbeck",
+"pos": null,
+"minutes": 706,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 9
+},
+{
+"name": "Maximilian Beier",
+"pos": null,
+"minutes": 654,
+"yellow": 1,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 7
+},
+{
+"name": "Waldemar Anton",
+"pos": null,
+"minutes": 855,
+"yellow": 2,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 6
+},
+{
+"name": "Kouakou Gadou",
+"pos": null,
+"minutes": 710,
+"yellow": 2,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 0
+},
+{
+"name": "Daniel Svensson",
+"pos": null,
+"minutes": 877,
+"yellow": 1,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 14
+},
+{
+"name": "Joey Veerman",
+"pos": null,
+"minutes": 507,
+"yellow": 2,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 3
+},
+{
+"name": "Jobe Bellingham",
+"pos": null,
+"minutes": 702,
+"yellow": 3,
+"red": null,
+"fouls": 13,
+"fouls_drawn": 6
+},
+{
+"name": "Mathis Albert",
+"pos": null,
+"minutes": 40,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Samuele Inácio",
+"pos": null,
+"minutes": 7,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Luca Reggiani",
+"pos": null,
+"minutes": 28,
+"yellow": 1,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Kauã Prates",
+"pos": null,
+"minutes": 7,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Kos Karetsas",
+"pos": null,
+"minutes": 352,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 13
+},
+{
+"name": "Ioannis Konstantelias",
+"pos": null,
+"minutes": 53,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 1
+}
+]
+},
+"Roma": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:16:32+00:00",
+"players": [
+{
+"name": "Donyell Malen",
+"pos": null,
+"minutes": 735,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 10
+},
+{
+"name": "Marten de Roon",
+"pos": null,
+"minutes": 474,
+"yellow": 2,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 3
+},
+{
+"name": "Pierluigi Gollini",
+"pos": null,
+"minutes": 450,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Mario Hermoso",
+"pos": null,
+"minutes": 810,
+"yellow": 2,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 9
+},
+{
+"name": "Nahuel Molina",
+"pos": null,
+"minutes": 638,
+"yellow": 0,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 0
+},
+{
+"name": "Leonardo Balerdi",
+"pos": null,
+"minutes": 472,
+"yellow": 1,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 3
+},
+{
+"name": "Evan N'Dicka",
+"pos": null,
+"minutes": 762,
+"yellow": 1,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 8
+},
+{
+"name": "Manu Koné",
+"pos": null,
+"minutes": 563,
+"yellow": 2,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 7
+},
+{
+"name": "Konstantinos Koulierakis",
+"pos": null,
+"minutes": 214,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 1
+},
+{
+"name": "Bryan Cristante",
+"pos": null,
+"minutes": 873,
+"yellow": 2,
+"red": null,
+"fouls": 17,
+"fouls_drawn": 5
+},
+{
+"name": "Paulo Dybala",
+"pos": null,
+"minutes": 553,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 10
+},
+{
+"name": "Lorenzo Pellegrini",
+"pos": null,
+"minutes": 73,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Gianluca Mancini",
+"pos": null,
+"minutes": 746,
+"yellow": 0,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 4
+},
+{
+"name": "Devis Vásquez",
+"pos": null,
+"minutes": 90,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Mile Svilar",
+"pos": null,
+"minutes": 540,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Niccolò Pisilli",
+"pos": null,
+"minutes": 457,
+"yellow": 2,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 1
+},
+{
+"name": "Matìas Soulé",
+"pos": null,
+"minutes": 791,
+"yellow": 2,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 8
+},
+{
+"name": "Santiago Castro",
+"pos": null,
+"minutes": 333,
+"yellow": 0,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 5
+},
+{
+"name": "Devyne Rensch",
+"pos": null,
+"minutes": 214,
+"yellow": 1,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 2
+},
+{
+"name": "Daniele Ghilardi",
+"pos": null,
+"minutes": 259,
+"yellow": 1,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 4
+},
+{
+"name": "Neil El Aynaoui",
+"pos": null,
+"minutes": 12,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Wesley",
+"pos": null,
+"minutes": 770,
+"yellow": 0,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 10
+},
+{
+"name": "Emanuele Lulli",
+"pos": null,
+"minutes": 529,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 6
+},
+{
+"name": "Rodrigo Mora",
+"pos": null,
+"minutes": 481,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Alessandro Di Nunzio",
+"pos": null,
+"minutes": 3,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+}
+]
 }
 },
-"updated": "2026-11-29T12:15:26+00:00"
+"updated": "2026-11-29T12:16:32+00:00"
 }
