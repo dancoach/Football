@@ -718,7 +718,179 @@
     "FC Barcelona official site (fixture, squad news)",
     "FutbolFantasy (referee stats 2026/27)"
    ]
+  },
+  "F1|2026-11-29|Toulouse|Rennes": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Restes",
+     "Diallo",
+     "Koumbassa",
+     "Nicolaisen",
+     "Tape",
+     "Jorgensen",
+     "Casseres",
+     "Sigur",
+     "Russell-Rowe",
+     "Vignolo",
+     "Tengstedt"
+    ],
+    "absent": [
+     {
+      "name": "McKenzie",
+      "status": "doubt",
+      "reason": "hamstring strain"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-1-3-2",
+    "xi": [
+     "Samba",
+     "Reynolds",
+     "Cresswell",
+     "Oliveira",
+     "Rouault",
+     "Cisse",
+     "Al-Taamari",
+     "Blas",
+     "Camara",
+     "Dia",
+     "Lepaul"
+    ],
+    "absent": [
+     {
+      "name": "Thomasson",
+      "status": "out",
+      "reason": "suspension (red card)"
+     },
+     {
+      "name": "Rongier",
+      "status": "doubt",
+      "reason": "minor knock"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Guillaume Paradis",
+    "source": "theScore (match page); stats Foot Mercato",
+    "games": 8,
+    "cardsPerGame": 3.63,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Sports Mole",
+    "theScore",
+    "Foot Mercato",
+    "Fox Sports"
+   ]
+  },
+  "E0|2026-11-29|Arsenal|Man City": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Zubimendi",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Saka",
+      "status": "doubt",
+      "reason": "quadriceps (sources disagree: listed out by starting11, back in training per RotoWire)"
+     },
+     {
+      "name": "Raya",
+      "status": "doubt",
+      "reason": "shoulder injury, missed Friday training"
+     },
+     {
+      "name": "Saliba",
+      "status": "doubt",
+      "reason": "back injury, nearing return"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Semenyo",
+      "status": "out",
+      "reason": "knee injury, return targeted next week"
+     },
+     {
+      "name": "Nunes",
+      "status": "out",
+      "reason": "listed out, reason not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "John Brooks",
+    "source": "playerstats.football (appointment per starting11.com / sportscafe.in fixture pages)",
+    "games": 7,
+    "cardsPerGame": 5.57,
+    "season": "2026/27"
+   },
+   "sources": [
+    "RotoWire",
+    "starting11.com",
+    "sportscafe.in",
+    "playerstats.football"
+   ]
+  },
+  "D1|2026-11-29|Hoffenheim|Augsburg": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Baumann",
+     "Rots",
+     "Bernardo",
+     "Machida",
+     "Coufal",
+     "Lenz",
+     "Avdullahu",
+     "Prass",
+     "Asllani",
+     "Conté",
+     "Lemperle"
+    ],
+    "absent": []
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Dahmen",
+     "Brackelmann",
+     "Bah",
+     "Keitel",
+     "Behrens",
+     "Rieder",
+     "Wolf",
+     "Fellhauer",
+     "Claude-Maurice",
+     "Kade",
+     "Gregoritsch"
+    ],
+    "absent": []
+   },
+   "referee": {
+    "name": "Matthias Jöllenbeck",
+    "source": "t-online.de (Liveticker); stats: playerstats.football",
+    "games": 3,
+    "cardsPerGame": 5.67,
+    "season": "2026/27"
+   },
+   "sources": [
+    "bundesliga.com (predicted line-ups, matchday 11 2026/27)",
+    "t-online.de",
+    "playerstats.football",
+    "datencenter.dfb.de"
+   ]
   }
  },
- "updated": "2026-11-29T11:25:01Z"
+ "updated": "2026-11-29T11:27:23Z"
 }
