@@ -1,64 +1,124 @@
 {
- "E0|2026-11-29|Everton|Liverpool": {
-  "status": "confirmed",
-  "fetched": "2026-11-29T11:04:18+00:00",
-  "sources": [
-   "liverpoolfc.com (official)",
-   "liverpool.com",
-   "britbrief.co.uk",
-   "ysscores.com"
-  ],
-  "home": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Pickford",
-    "O'Brien",
-    "Keane",
-    "Branthwaite",
-    "Mykolenko",
-    "Garner",
-    "Hackney",
-    "Dibling",
-    "Dewsbury-Hall",
-    "Grealish",
-    "Barry"
-   ],
-   "changes": {
-    "in": [
-     "Keane (for suspended Tarkowski)",
-     "Hackney"
+  "E0|2026-11-29|Everton|Liverpool": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T11:04:18+00:00",
+    "sources": [
+      "liverpoolfc.com (official)",
+      "liverpool.com",
+      "britbrief.co.uk",
+      "ysscores.com"
     ],
-    "out": [
-     "Tarkowski (suspended)",
-     "Armstrong"
-    ],
-    "from": "team beaten by Brentford — four changes reported"
-   }
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Pickford",
+        "O'Brien",
+        "Keane",
+        "Branthwaite",
+        "Mykolenko",
+        "Garner",
+        "Hackney",
+        "Dibling",
+        "Dewsbury-Hall",
+        "Grealish",
+        "Barry"
+      ],
+      "changes": {
+        "in": [
+          "Keane (for suspended Tarkowski)",
+          "Hackney"
+        ],
+        "out": [
+          "Tarkowski (suspended)",
+          "Armstrong"
+        ],
+        "from": "team beaten by Brentford — four changes reported"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Alisson",
+        "Frimpong",
+        "Jacquet",
+        "Van Dijk",
+        "Kerkez",
+        "Szoboszlai",
+        "Mac Allister",
+        "Barcola",
+        "Wirtz",
+        "Ngumoha",
+        "Isak"
+      ],
+      "changes": {
+        "in": [
+          "Ngumoha",
+          "Mac Allister",
+          "Van Dijk"
+        ],
+        "out": [],
+        "from": "midweek XI — three changes reported"
+      }
+    }
   },
-  "away": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Alisson",
-    "Frimpong",
-    "Jacquet",
-    "Van Dijk",
-    "Kerkez",
-    "Szoboszlai",
-    "Mac Allister",
-    "Barcola",
-    "Wirtz",
-    "Ngumoha",
-    "Isak"
-   ],
-   "changes": {
-    "in": [
-     "Ngumoha",
-     "Mac Allister",
-     "Van Dijk"
+  "I1|2026-11-29|Roma|Monza": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T16:42:08+00:00",
+    "sources": [
+      "forzaroma.info (formazioni ufficiali, 29/11 16:52 CET)",
+      "corrieregiallorosso.com (formazioni ufficiali, 29/11)"
     ],
-    "out": [],
-    "from": "midweek XI — three changes reported"
-   }
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Svilar",
+        "Balerdi",
+        "Ndicka",
+        "Hermoso",
+        "Lulli",
+        "Cristante",
+        "Kone",
+        "Wesley",
+        "Soule",
+        "Mora",
+        "Malen"
+      ],
+      "changes": {
+        "out": [
+          "Ghilardi",
+          "Dybala"
+        ],
+        "in": [
+          "Balerdi",
+          "Soule"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Tornqvist",
+        "Kouadio",
+        "Goglichidze",
+        "Carboni",
+        "Birindelli",
+        "Pessina",
+        "Colombo",
+        "Mangas",
+        "Mota",
+        "Robinson",
+        "Varela"
+      ],
+      "changes": {
+        "out": [
+          "Akinsanmiro"
+        ],
+        "in": [
+          "Mota"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
- }
 }

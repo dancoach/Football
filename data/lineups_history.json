@@ -1,34 +1,66 @@
 {
- "Everton": {
-  "date": "2026-11-29",
-  "xi": [
-   "Pickford",
-   "O'Brien",
-   "Keane",
-   "Branthwaite",
-   "Mykolenko",
-   "Garner",
-   "Hackney",
-   "Dibling",
-   "Dewsbury-Hall",
-   "Grealish",
-   "Barry"
-  ]
- },
- "Liverpool": {
-  "date": "2026-11-29",
-  "xi": [
-   "Alisson",
-   "Frimpong",
-   "Jacquet",
-   "Van Dijk",
-   "Kerkez",
-   "Szoboszlai",
-   "Mac Allister",
-   "Barcola",
-   "Wirtz",
-   "Ngumoha",
-   "Isak"
-  ]
- }
+  "Everton": {
+    "date": "2026-11-29",
+    "xi": [
+      "Pickford",
+      "O'Brien",
+      "Keane",
+      "Branthwaite",
+      "Mykolenko",
+      "Garner",
+      "Hackney",
+      "Dibling",
+      "Dewsbury-Hall",
+      "Grealish",
+      "Barry"
+    ]
+  },
+  "Liverpool": {
+    "date": "2026-11-29",
+    "xi": [
+      "Alisson",
+      "Frimpong",
+      "Jacquet",
+      "Van Dijk",
+      "Kerkez",
+      "Szoboszlai",
+      "Mac Allister",
+      "Barcola",
+      "Wirtz",
+      "Ngumoha",
+      "Isak"
+    ]
+  },
+  "Roma": {
+    "date": "2026-11-29",
+    "xi": [
+      "Svilar",
+      "Balerdi",
+      "Ndicka",
+      "Hermoso",
+      "Lulli",
+      "Cristante",
+      "Kone",
+      "Wesley",
+      "Soule",
+      "Mora",
+      "Malen"
+    ]
+  },
+  "Monza": {
+    "date": "2026-11-29",
+    "xi": [
+      "Tornqvist",
+      "Kouadio",
+      "Goglichidze",
+      "Carboni",
+      "Birindelli",
+      "Pessina",
+      "Colombo",
+      "Mangas",
+      "Mota",
+      "Robinson",
+      "Varela"
+    ]
+  }
 }
