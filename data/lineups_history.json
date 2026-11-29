@@ -94,5 +94,41 @@
       "Mikautadze",
       "Oluwaseyi"
     ]
-  }
+  },
+  "Dortmund": [
+    {
+      "date": "2026-11-29",
+      "xi": [
+        "Kobel",
+        "Gadou",
+        "Anton",
+        "Schlotterbeck",
+        "Svensson",
+        "Bellingham",
+        "Veerman",
+        "Nmecha",
+        "Karetsas",
+        "Beier",
+        "Guirassy"
+      ]
+    }
+  ],
+  "Leverkusen": [
+    {
+      "date": "2026-11-29",
+      "xi": [
+        "Flekken",
+        "Quansah",
+        "Tapsoba",
+        "Medina",
+        "Gutierrez",
+        "Fernandez",
+        "Garcia",
+        "Tella",
+        "Maza",
+        "Moreira",
+        "Schick"
+      ]
+    }
+  ]
 }

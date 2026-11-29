@@ -182,5 +182,60 @@
         "from": "expected XI"
       }
     }
+  },
+  "D1|2026-11-29|Dortmund|Leverkusen": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T18:06:58+00:00",
+    "sources": [
+      "bulinews.com (confirmed lineups, 29/11)",
+      "sport1.de (Die Aufstellungen, 29/11 18:33 CET)",
+      "bvbwld.de (BVB-Startelf, 29/11 18:27 CET, home only)"
+    ],
+    "home": {
+      "formation": "4-5-1",
+      "xi": [
+        "Kobel",
+        "Gadou",
+        "Anton",
+        "Schlotterbeck",
+        "Svensson",
+        "Bellingham",
+        "Veerman",
+        "Nmecha",
+        "Karetsas",
+        "Beier",
+        "Guirassy"
+      ],
+      "changes": {
+        "out": [
+          "Ryerson"
+        ],
+        "in": [
+          "Bellingham"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Flekken",
+        "Quansah",
+        "Tapsoba",
+        "Medina",
+        "Gutierrez",
+        "Fernandez",
+        "Garcia",
+        "Tella",
+        "Maza",
+        "Moreira",
+        "Schick"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }
