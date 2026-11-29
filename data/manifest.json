@@ -1,0 +1,131 @@
+{
+  "app": "FirstHalf Edge",
+  "version": "4.0",
+  "updated": "2026-11-29T09:57:39+00:00",
+  "source": "https://www.football-data.co.uk",
+  "leagues": {
+    "E0": "Premier League",
+    "SP1": "La Liga",
+    "D1": "Bundesliga",
+    "I1": "Serie A",
+    "F1": "Ligue 1"
+  },
+  "seasons": [
+    "2627",
+    "2526",
+    "2425"
+  ],
+  "files": [
+    {
+      "path": "results/E0_2627.csv",
+      "div": "E0",
+      "season": "2627",
+      "kind": "results",
+      "rows": 110
+    },
+    {
+      "path": "results/SP1_2627.csv",
+      "div": "SP1",
+      "season": "2627",
+      "kind": "results",
+      "rows": 129
+    },
+    {
+      "path": "results/D1_2627.csv",
+      "div": "D1",
+      "season": "2627",
+      "kind": "results",
+      "rows": 90
+    },
+    {
+      "path": "results/I1_2627.csv",
+      "div": "I1",
+      "season": "2627",
+      "kind": "results",
+      "rows": 120
+    },
+    {
+      "path": "results/F1_2627.csv",
+      "div": "F1",
+      "season": "2627",
+      "kind": "results",
+      "rows": 99
+    },
+    {
+      "path": "results/E0_2526.csv",
+      "div": "E0",
+      "season": "2526",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/SP1_2526.csv",
+      "div": "SP1",
+      "season": "2526",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/D1_2526.csv",
+      "div": "D1",
+      "season": "2526",
+      "kind": "results",
+      "rows": 306
+    },
+    {
+      "path": "results/I1_2526.csv",
+      "div": "I1",
+      "season": "2526",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/F1_2526.csv",
+      "div": "F1",
+      "season": "2526",
+      "kind": "results",
+      "rows": 306
+    },
+    {
+      "path": "results/E0_2425.csv",
+      "div": "E0",
+      "season": "2425",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/SP1_2425.csv",
+      "div": "SP1",
+      "season": "2425",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/D1_2425.csv",
+      "div": "D1",
+      "season": "2425",
+      "kind": "results",
+      "rows": 306
+    },
+    {
+      "path": "results/I1_2425.csv",
+      "div": "I1",
+      "season": "2425",
+      "kind": "results",
+      "rows": 380
+    },
+    {
+      "path": "results/F1_2425.csv",
+      "div": "F1",
+      "season": "2425",
+      "kind": "results",
+      "rows": 306
+    },
+    {
+      "path": "fixtures.csv",
+      "kind": "fixtures",
+      "rows": 48
+    }
+  ],
+  "errors": []
+}
