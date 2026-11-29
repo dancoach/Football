@@ -6911,7 +6911,475 @@
 "fouls_drawn": 10
 }
 ]
+},
+"Lyon": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:18:37+00:00",
+"players": [
+{
+"name": "Mads Bidstrup",
+"pos": null,
+"minutes": 725,
+"yellow": 0,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 6
+},
+{
+"name": "Tyler Morton",
+"pos": null,
+"minutes": 531,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 4
+},
+{
+"name": "Moussa Niakhaté",
+"pos": null,
+"minutes": 810,
+"yellow": 1,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 5
+},
+{
+"name": "Dominik Greif",
+"pos": null,
+"minutes": 810,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Abner",
+"pos": null,
+"minutes": 728,
+"yellow": 1,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 4
+},
+{
+"name": "Corentin Tolisso",
+"pos": null,
+"minutes": 844,
+"yellow": 2,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 19
+},
+{
+"name": "Julien Duranville",
+"pos": null,
+"minutes": 286,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 5
+},
+{
+"name": "Loïs Openda",
+"pos": null,
+"minutes": 391,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 13
+},
+{
+"name": "Tanner Tessmann",
+"pos": null,
+"minutes": 505,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 3
+},
+{
+"name": "Rémy Descamps",
+"pos": null,
+"minutes": 180,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Nicolás Tagliafico",
+"pos": null,
+"minutes": 165,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 4
+},
+{
+"name": "Clinton Mata",
+"pos": null,
+"minutes": 180,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 4
+},
+{
+"name": "Malick Fofana",
+"pos": null,
+"minutes": 58,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 2
+},
+{
+"name": "Ernest Nuamah",
+"pos": null,
+"minutes": 642,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 15
+},
+{
+"name": "Keito Nakamura",
+"pos": null,
+"minutes": 316,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 0
+},
+{
+"name": "Kaïl Boudache",
+"pos": null,
+"minutes": 403,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 12
+},
+{
+"name": "Felix Bacher",
+"pos": null,
+"minutes": 821,
+"yellow": 1,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 5
+},
+{
+"name": "Mathys De Carvalho",
+"pos": null,
+"minutes": 68,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Alejandro Rodriguez",
+"pos": null,
+"minutes": 12,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Pavel Šulc",
+"pos": null,
+"minutes": 415,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 3
+},
+{
+"name": "Zachary Athekame",
+"pos": null,
+"minutes": 973,
+"yellow": 1,
+"red": null,
+"fouls": 13,
+"fouls_drawn": 15
+},
+{
+"name": "Ruben Kluivert",
+"pos": null,
+"minutes": 227,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 1
+},
+{
+"name": "Khalis Merah",
+"pos": null,
+"minutes": 332,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 6
+},
+{
+"name": "Rémi Himbert",
+"pos": null,
+"minutes": 63,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 1
+},
+{
+"name": "Noah Nartey",
+"pos": null,
+"minutes": 294,
+"yellow": 2,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 1
+}
+]
+},
+"Monaco": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:18:53+00:00",
+"players": [
+{
+"name": "Eric Dier",
+"pos": null,
+"minutes": 810,
+"yellow": 1,
+"red": null,
+"fouls": 8,
+"fouls_drawn": 2
+},
+{
+"name": "Folarin Balogun",
+"pos": null,
+"minutes": 188,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 2
+},
+{
+"name": "Mohammed Salisu",
+"pos": null,
+"minutes": 66,
+"yellow": 1,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 1
+},
+{
+"name": "Takumi Minamino",
+"pos": null,
+"minutes": 182,
+"yellow": 0,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 3
+},
+{
+"name": "Ansu Fati",
+"pos": null,
+"minutes": 95,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Thilo Kehrer",
+"pos": null,
+"minutes": 1,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Denis Zakaria",
+"pos": null,
+"minutes": 807,
+"yellow": 2,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 6
+},
+{
+"name": "Mika Biereth",
+"pos": null,
+"minutes": 60,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Stanis Idumbo",
+"pos": null,
+"minutes": 354,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 6
+},
+{
+"name": "Lukáš Hrádecký",
+"pos": null,
+"minutes": 990,
+"yellow": 1,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Paris Brunner",
+"pos": null,
+"minutes": 649,
+"yellow": 0,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 8
+},
+{
+"name": "Aleksandr Golovin",
+"pos": null,
+"minutes": 849,
+"yellow": 3,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 9
+},
+{
+"name": "Matthis Abline",
+"pos": null,
+"minutes": 587,
+"yellow": 0,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 10
+},
+{
+"name": "Vanderson",
+"pos": null,
+"minutes": 934,
+"yellow": 3,
+"red": null,
+"fouls": 16,
+"fouls_drawn": 8
+},
+{
+"name": "Mamadou Coulibaly",
+"pos": null,
+"minutes": 319,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 7
+},
+{
+"name": "Edan Diop",
+"pos": null,
+"minutes": 269,
+"yellow": 0,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 0
+},
+{
+"name": "Christian Mawissa",
+"pos": null,
+"minutes": 77,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 0
+},
+{
+"name": "Lamine Camara",
+"pos": null,
+"minutes": 990,
+"yellow": 3,
+"red": null,
+"fouls": 13,
+"fouls_drawn": 38
+},
+{
+"name": "Sadibou Sané",
+"pos": null,
+"minutes": 974,
+"yellow": 0,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 6
+},
+{
+"name": "Jordan Teze",
+"pos": null,
+"minutes": 275,
+"yellow": 1,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Flávio Nazinho",
+"pos": null,
+"minutes": 927,
+"yellow": 3,
+"red": null,
+"fouls": 17,
+"fouls_drawn": 11
+},
+{
+"name": "Pape Cabral",
+"pos": null,
+"minutes": 15,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Ilane Touré",
+"pos": null,
+"minutes": 11,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Mathys Detourbet",
+"pos": null,
+"minutes": 313,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 7
+},
+{
+"name": "Safouane Benzahra",
+"pos": null,
+"minutes": 44,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+}
+]
 }
 },
-"updated": "2026-11-29T12:18:20+00:00"
+"updated": "2026-11-29T12:18:53+00:00"
 }
