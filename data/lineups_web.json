@@ -237,5 +237,127 @@
         "from": "expected XI"
       }
     }
+  },
+  "F1|2026-11-29|Lyon|Monaco": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T19:14:32Z",
+    "sources": [
+      "Foot Mercato (compositions officielles, 20:01 CET)",
+      "Foot01 (compos, embeds club posts, 19:48 CET)",
+      "Olympique-et-Lyonnais (Lyon XI, 20:53 CET)"
+    ],
+    "home": {
+      "formation": "3-4-3",
+      "xi": [
+        "Greif",
+        "Bacher",
+        "Niakhate",
+        "Kluivert",
+        "Athekame",
+        "Tessmann",
+        "Tolisso",
+        "Abner",
+        "Nuamah",
+        "Merah",
+        "Nakamura"
+      ],
+      "changes": {
+        "out": [
+          "Tagliafico",
+          "Nartey",
+          "Openda"
+        ],
+        "in": [
+          "Kluivert",
+          "Abner",
+          "Merah"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Hradecky",
+        "Sane",
+        "Dier",
+        "Teze",
+        "Vanderson",
+        "Camara",
+        "Zakaria",
+        "Mawissa",
+        "Minamino",
+        "Abline",
+        "Balogun"
+      ],
+      "changes": {
+        "out": [
+          "Nazinho"
+        ],
+        "in": [
+          "Camara"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "I1|2026-11-29|Como|Juventus": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T19:14:32Z",
+    "sources": [
+      "JuveNews.eu (formazioni ufficiali, 19:40 CET)",
+      "JuventusNews24 (formazioni ufficiali, 19:43 CET)",
+      "SOS Fanta (formazioni ufficiali, 19:40 CET)"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Butez",
+        "Couto",
+        "Ramon",
+        "Chalobah",
+        "Valle",
+        "Milla",
+        "Perrone",
+        "Da Cunha",
+        "Paz",
+        "Baturina",
+        "Douvikas"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-5-2",
+      "xi": [
+        "Vicario",
+        "Kalulu",
+        "Bremer",
+        "Lucumi",
+        "Celik",
+        "McKennie",
+        "Sarr",
+        "Koopmeiners",
+        "Cambiaso",
+        "Kolo Muani",
+        "Woltemade"
+      ],
+      "changes": {
+        "out": [
+          "Cabal",
+          "Conceicao",
+          "Douglas Luiz"
+        ],
+        "in": [
+          "Kalulu",
+          "Sarr",
+          "Cambiaso"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

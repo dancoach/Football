@@ -1468,8 +1468,13 @@
      },
      {
       "name": "Bidstrup",
-      "status": "doubt",
-      "reason": "unspecified; reportedly left out of matchday squad"
+      "status": "out",
+      "reason": "left out of matchday squad (foot injury reported)"
+     },
+     {
+      "name": "Duranville",
+      "status": "out",
+      "reason": "left out of squad (physical issue reported)"
      }
     ]
    },
@@ -2078,5 +2083,5 @@
    ]
   }
  },
- "updated": "2026-11-29T12:09:11Z"
+ "updated": "2026-11-29T19:14:32Z"
 }
