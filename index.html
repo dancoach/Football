@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FirstHalf Edge">
+<link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="icon" type="image/png" href="assets/icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<title>FirstHalf Edge v4.0 — Football Analytics</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d2e;--panel2:#19283d;--line:#293a52;--text:#eef4fb;--muted:#9aadc3;--cyan:#54c7ec;--green:#46d6a0;--amber:#f2bd58;--red:#f07878}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+.app{max-width:1280px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#4bd0ee,#2585bb);display:grid;place-items:center;color:#082032;font-weight:900;font-size:20px}
+h1{font-size:19px;letter-spacing:.08em;margin:0}.sub{color:var(--muted);font-size:11px;letter-spacing:.12em}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.status{border:1px solid #3b624f;color:var(--green);border-radius:30px;padding:6px 11px;font-size:12px}
+.status.exp{border-color:#7a6230;color:var(--amber);font-weight:700;letter-spacing:.04em}
+.nav{display:flex;gap:7px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}
+.nav button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;padding:9px 13px}
+.nav button.active{background:#17344a;border-color:#287b9a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:15px 0}
+.panel,.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat .label{color:var(--muted);font-size:12px}.stat .value{font-size:25px;font-weight:750;margin-top:5px}
+h2{font-size:19px;margin:0 0 4px}h3{font-size:14px;margin:0 0 10px}.muted{color:var(--muted)}.small{font-size:12px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:1.3fr .7fr;gap:14px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+label{display:block;color:var(--muted);font-size:12px;margin:9px 0 5px}
+input,select,textarea{width:100%;background:#0d1726;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}
+input[type=radio],input[type=checkbox]{width:auto}
+.btn.primary{background:#17617d;border-color:#2385a7;color:white}.btn.good{color:var(--green);border-color:#326c58}.btn.warn{color:var(--amber)}.btn.danger{color:var(--red);border-color:#6a3640}.btn.sm{padding:5px 9px;font-size:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);font-size:12px;vertical-align:top}th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tag{display:inline-block;border-radius:20px;padding:3px 8px;background:#203249;color:#b9d8ed;font-size:11px;white-space:nowrap}.tag.green{background:#153c32;color:#69e2b2}.tag.amber{background:#44351c;color:#f3c66d}.tag.red{background:#44252b;color:#ff9a9a}
+.bar{height:7px;border-radius:10px;background:#26364a;overflow:hidden}.bar span{display:block;height:100%;background:var(--cyan)}
+.hidden{display:none!important}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
+.notice{border-left:3px solid var(--amber);background:#29251c;padding:11px 13px;border-radius:7px;color:#e8d6ae;font-size:12px;margin:12px 0}
+.notice.info{border-color:var(--cyan);background:#13283a;color:#cfe6f5}.notice.bad{border-color:var(--red);background:#2e1b20;color:#f6c9c9}.notice.ok{border-color:var(--green);background:#122c25;color:#c4f0de}
+.fixture{padding:12px 0;border-bottom:1px solid var(--line)}.fixture:last-child{border:0}
+.kpi{font-size:23px;font-weight:750}.positive{color:var(--green)}.negative{color:var(--red)}
+.big{font-size:30px;font-weight:800;letter-spacing:-.01em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.seg button{border:0;background:var(--panel);color:var(--muted);padding:8px 12px}.seg button.active{background:#17344a;color:#fff}
+.maprow{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid #1d2b3f}.maprow span{font-size:12px;color:var(--muted)}.req{color:var(--amber)}
+details{margin-top:12px}summary{cursor:pointer;color:var(--cyan);font-size:12px}
+ul.tight{margin:6px 0;padding-left:18px}
+.progress{height:8px;border-radius:8px;background:#26364a;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;width:0;background:var(--cyan);transition:width .2s}
+.chart{position:relative;max-width:460px}.chart svg{width:100%;height:auto;display:block}.tip{position:absolute;pointer-events:none;background:#0d1726;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;white-space:nowrap;transform:translate(-50%,-120%)}
+.chk{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:12px;margin-top:9px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translate(-50%,30px);max-width:min(92vw,560px);background:#17344a;border:1px solid #287b9a;color:#fff;padding:11px 15px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:9}#toast.show{opacity:1;transform:translate(-50%,0)}
+footer{color:var(--muted);font-size:11px;margin-top:25px;padding-top:15px;border-top:1px solid var(--line)}
+.app{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right));padding-top:max(22px,env(safe-area-inset-top));padding-bottom:max(22px,env(safe-area-inset-bottom))}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:10px;margin-top:-10px}
+a.btn{text-decoration:none;display:inline-block}
+/* iPad & tablets (portrait 744–1024, landscape up to 1366) */
+@media(min-width:700px) and (max-width:1100px){.app{max-width:100%}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.stat .value{font-size:22px}.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(min-width:700px) and (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#goals>.two{grid-template-columns:minmax(0,1fr)}}
+/* Touch screens: 44px targets, 16px inputs (stops iPad/iPhone zooming into fields) */
+@media(pointer:coarse){.btn,.nav button,.seg button{min-height:44px}.btn.sm{min-height:38px}input,select{min-height:44px;font-size:16px}.nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.nav button{flex:none}}
+/* Phones */
+@media(max-width:699px){.grid{grid-template-columns:repeat(2,1fr)}.two,.three{grid-template-columns:1fr}.app{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}.top{align-items:flex-start}.status{white-space:nowrap}.maprow{grid-template-columns:1fr}}
+</style></head>
+<body><div class="app">
+<header class="top"><div class="brand"><div class="logo">FH</div><div><h1>FIRSTHALF EDGE</h1><div class="sub">FOOTBALL ANALYTICS WORKSPACE · v4.0</div></div></div>
+<div class="badges"><span class="status exp" title="The model has not been calibrated or validated against out-of-sample results.">⚠ EXPERIMENTAL · UNCALIBRATED MODEL</span><span class="status" id="autoBadge">● Manual data</span></div></header>
+<nav class="nav" id="nav">
+<button class="active" data-page="scanner">Daily Scanner</button><button data-page="goals">Goals Lab</button><button data-page="cards">Cards Lab</button><button data-page="live">Live Centre</button><button data-page="performance">Performance</button><button data-page="teamstats">Team Stats</button><button data-page="backtest">Backtest</button><button data-page="data">Data & Imports</button>
+</nav>
+<main>
+<!-- ============ DAILY SCANNER / DASHBOARD ============ -->
+<section id="scanner" class="page">
+<div class="row"><div><h2>Daily Scanner</h2><div class="muted small">Review fixtures and record pre-match research.</div></div><button class="btn primary" onclick="showPage('goals')">＋ New analysis</button></div>
+<div class="grid">
+<div class="stat"><div class="label">Tracked fixtures</div><div class="value" id="fixtureCount">0</div></div>
+<div class="stat"><div class="label">Recorded predictions</div><div class="value" id="predictionCount">0</div></div>
+<div class="stat"><div class="label">Data status</div><div class="value" style="font-size:17px" id="dataStatus">Import needed</div></div>
+<div class="stat"><div class="label">Live connections</div><div class="value" style="font-size:17px">Not connected</div></div>
+</div>
+<div class="notice">Results and fixtures refresh once a day from Football-Data.co.uk when the app runs from its GitHub Pages address. There are no live scores, bookmaker prices, lineups or referee appointments; team news is in the separate daily brief. All estimates come from an <b>experimental, uncalibrated</b> model and use only matches dated before each fixture's kick-off.</div>
+<div class="panel" style="margin-bottom:14px"><div class="row"><div><h3 style="margin:0">Today &amp; tomorrow — top 5 leagues</h3><div class="muted small" id="todayMeta">Scored automatically when the daily data is available.</div></div><span><select id="todaySort" style="width:auto" onchange="renderToday()"><option value="time">Sort by kick-off</option><option value="p">Sort by estimate</option></select> <a class="btn sm" href="https://claude.ai/artifact/88PsVDssHBNDYpVfJht5Re" target="_blank" rel="noopener">Team-news brief ↗</a></span></div><div id="todayList" class="empty" style="margin-top:10px">No daily data yet. Once the app is published on GitHub, today's fixtures appear here automatically. You can still import CSVs by hand in Data &amp; Imports.</div></div>
+<div class="panel"><div class="row"><h3>Fixture watchlist</h3><select id="leagueFilter" style="max-width:220px" onchange="renderFixtures()"></select></div><div id="fixtureList" class="empty">No fixtures added yet. Add fixtures in Goals Lab or import a CSV.</div></div>
+<div class="panel" style="margin-top:14px"><div class="row"><h3>Upcoming fixtures from imports</h3><span><span class="muted small">Rows in your CSVs with no score yet</span> <button class="btn sm primary" onclick="scoreAllUpcoming()">Score all upcoming</button></span></div><div id="scoreAllOut"></div><div id="importedFixtureList" class="empty">No upcoming fixtures imported. Import a fixtures CSV (rows without scores) in Data & Imports.</div></div>
+</section>
+
+<!-- ============ GOALS LAB ============ -->
+<section id="goals" class="page hidden">
+<h2>Goals Lab</h2><div class="muted small">Over 0.5 first-half goals · historical home/away first-half stats · player form · predicted and confirmed XI</div>
+<div class="two" style="margin-top:14px">
+<div class="panel"><h3>Match setup</h3>
+<div class="seg" id="modeSeg"><button data-mode="history" class="active">From imported history</button><button data-mode="manual">Manual rates (v0.1)</button></div>
+<datalist id="teamList"></datalist>
+<label>Home team</label><input id="home" list="teamList" placeholder="e.g. Arsenal" autocomplete="off">
+<label>Away team</label><input id="away" list="teamList" placeholder="e.g. Aston Villa" autocomplete="off">
+<div class="three"><div><label>League</label><select id="gLeague"></select></div><div><label>Kick-off <span class="req">*</span></label><input id="kickoff" type="datetime-local"></div><div><label>Market odds, 1H over 0.5 (optional)</label><input id="odds" type="number" min="1.01" step=".01" placeholder="1.40"></div></div>
+<div id="oddsExtra" class="three"><div><label>Under 0.5 1H odds (optional, removes margin)</label><input id="oddsUnder" type="number" min="1.01" step=".01" placeholder="3.40"></div><div><label>Closing odds (optional, for CLV)</label><input id="oddsClose" type="number" min="1.01" step=".01" placeholder="1.36"></div><div></div></div>
+<div id="manualInputs" class="hidden">
+<div class="three"><div><label>Home 1H goals for / match</label><input id="hFor" type="number" min="0" step=".01" value=".65"></div><div><label>Away 1H goals for / match</label><input id="aFor" type="number" min="0" step=".01" value=".55"></div><div><label>League 1H goals / match</label><input id="leagueAvg" type="number" min=".1" step=".01" value="1.05"></div></div>
+<div class="notice">Manual mode is the original v0.1 baseline: it uses only the two rates you type and has no sample-size or leakage protection.</div>
+</div>
+<div id="historyInputs">
+<details><summary>Model settings (advanced)</summary>
+<div class="three"><div><label>Prior strength k (matches)</label><input id="optK" type="number" min="0" max="50" step="1" value="6"></div><div><label>Minimum venue matches</label><input id="optMin" type="number" min="1" max="30" step="1" value="3"></div><div><label>“Adequate” venue matches</label><input id="optGood" type="number" min="2" max="60" step="1" value="8"></div></div>
+<div class="three"><div><label>Time-decay half-life (days, 0 = off)</label><input id="optHL" type="number" min="0" max="3650" step="30" value="365"></div><div><label class="chk"><input type="checkbox" id="optZero" checked> Empirical 0-0 adjustment</label></div><div></div></div>
+<p class="muted small">k controls how strongly each team is pulled toward the league average. Half-life makes a match from one half-life ago count half as much (Dixon & Coles-style weighting). The 0-0 adjustment scales the goalless-half probability by the league’s observed vs Poisson-implied 0-0 rate before kick-off.</p>
+</details>
+</div>
+<div class="actions"><button class="btn primary" onclick="calculateGoal()">Calculate provisional estimate</button><button class="btn" onclick="saveFixture()">Save fixture</button></div>
+<div id="goalResult" class="hidden" style="margin-top:12px"></div></div>
+<div class="panel"><h3>Player form & lineups</h3><div class="notice">Enter player-level data from a trusted source. The app does not invent predicted XIs. Player data is recorded for research and is <b>not</b> yet used in the model.</div>
+<label>Player name</label><input id="playerName" placeholder="Player name">
+<div class="three"><div><label>Goals last 5</label><input id="pGoals5" type="number" min="0" value="0"></div><div><label>Shots on target last 5</label><input id="pSot5" type="number" min="0" value="0"></div><div><label>Minutes last 5</label><input id="pMin5" type="number" min="0" value="0"></div></div>
+<div class="three"><div><label>Goals last 10</label><input id="pGoals10" type="number" min="0" value="0"></div><div><label>Shots on target last 10</label><input id="pSot10" type="number" min="0" value="0"></div><div><label>Minutes last 10</label><input id="pMin10" type="number" min="0" value="0"></div></div>
+<label>Lineup status</label><select id="xiStatus"><option>Predicted — unverified</option><option>Confirmed — manually verified</option><option>Unavailable / injured</option></select>
+<button class="btn" style="margin-top:12px" onclick="addPlayer()">＋ Add player to analysis</button><div id="playerList" class="small muted" style="margin-top:12px">No player records added.</div></div></div>
+<details class="panel" style="margin-top:14px"><summary>How the v3.0 historical estimate works</summary>
+<ul class="tight muted small">
+<li><b>Leakage guard:</b> only matches dated strictly before the kick-off date are read. Same-day matches are excluded because many CSVs lack reliable kick-off times. An audit re-checks the latest date used.</li>
+<li><b>League baseline:</b> mean first-half goals for home and away sides in the chosen league before kick-off.</li>
+<li><b>Home/away adjustment:</b> the home team is rated on its home matches and the away team on its away matches, so venue effects are built in.</li>
+<li><b>Shrinkage:</b> each venue rate is blended with a prior (league venue mean × the team's all-venue strength) worth k matches. Small samples are pulled toward the average.</li>
+<li><b>Sample safeguards:</b> no estimate under the minimum venue matches or 30 league matches; “low sample” warning under the adequate threshold.</li>
+<li><b>Output:</b> λ<sub>home</sub> = attack@home × away-conceded@away ÷ league home mean (and vice versa); P(1H over 0.5) = 1 − e<sup>−λ</sup>. The 80% range comes from simulating rate uncertainty.</li>
+<li><b>v3 time-decay:</b> each match is weighted 0.5^(age ÷ half-life); tiers use the effective (weighted) venue sample.</li>
+<li><b>v3 0-0 adjustment:</b> P(no 1H goal) × (observed league 0-0 rate ÷ Poisson-implied rate), shrunk toward 1 and bounded 0.75–1.35.</li>
+<li><b>v3 Backtest tab:</b> walk-forward test that predicts every past match from earlier matches only — the honest way to see whether the numbers deserve any trust.</li>
+<li><b>Not calibrated:</b> the probabilities have not been tested against out-of-sample results. Treat them as research numbers only.</li>
+</ul></details>
+</section>
+
+<!-- ============ CARDS LAB ============ -->
+<section id="cards" class="page hidden">
+<h2>Cards Lab</h2><div class="muted small">Player booking rates, team discipline and referee tendencies.</div>
+<div class="two" style="margin-top:14px">
+<div class="panel"><h3>Player card profile</h3><label>Player</label><input id="cardPlayer" placeholder="Player name"><div class="three"><div><label>Yellow cards last 5</label><input id="yc5" type="number" min="0" value="0"></div><div><label>Yellow cards last 10</label><input id="yc10" type="number" min="0" value="0"></div><div><label>Minutes last 10</label><input id="cmins" type="number" min="0" value="900"></div></div><label>Fouls committed last 10</label><input id="fouls" type="number" min="0" value="0"><button class="btn primary" style="margin-top:12px" onclick="addCardPlayer()">Add player profile</button><div id="cardPlayerList" class="small muted" style="margin-top:12px">No card profiles added.</div></div>
+<div class="panel"><h3>Referee profile</h3><label>Referee name</label><input id="refName" placeholder="Referee name"><div class="three"><div><label>Matches</label><input id="refMatches" type="number" min="0" value="0"></div><div><label>Yellow cards</label><input id="refYellows" type="number" min="0" value="0"></div><div><label>Red cards</label><input id="refReds" type="number" min="0" value="0"></div></div><button class="btn primary" style="margin-top:12px" onclick="addRef()">Save referee stats</button><div id="refList" class="small muted" style="margin-top:12px">No referee records added.</div></div></div>
+<div class="two" style="margin-top:14px">
+<div class="panel"><h3>Match cards estimate from imported data <span class="tag amber">EXPERIMENTAL · UNCALIBRATED</span></h3>
+<div class="three"><div><label>Home team</label><input id="cHome" list="teamList"></div><div><label>Away team</label><input id="cAway" list="teamList"></div><div><label>Referee (optional)</label><input id="cRef" list="refDataList"></div></div><datalist id="refDataList"></datalist>
+<div class="three"><div><label>Kick-off *</label><input id="cKick" type="datetime-local"></div><div><label>League</label><select id="cLeague"></select></div><div><label>&nbsp;</label><button class="btn primary" onclick="calcCards()">Estimate total yellows</button></div></div>
+<div id="cardsOut" style="margin-top:12px"></div></div>
+<div class="panel"><h3>Referees in imported data</h3><div id="refTable" class="small muted">Import Football-Data files with a Referee column (English leagues) to see referee profiles.</div></div></div>
+<div class="notice">A referee's average cards per match is descriptive, not a standalone prediction. Competition, teams, match context and sample size must be considered.</div>
+</section>
+
+<!-- ============ LIVE CENTRE ============ -->
+<section id="live" class="page hidden">
+<h2>Live Centre</h2><div class="muted small">Manual live match tracking in this offline version.</div>
+<div class="panel" style="margin-top:14px"><div class="notice">No live scores or live odds connection is active. Enter match state manually; the app will not represent it as an official live feed.</div>
+<div class="three"><div><label>Match</label><input id="liveMatch" placeholder="Home vs Away"></div><div><label>Minute</label><input id="liveMinute" type="number" min="1" max="130" placeholder="32"></div><div><label>Score</label><input id="liveScore" placeholder="0-0"></div></div>
+<div class="three"><div><label>Shots on target (home)</label><input id="liveHomeSot" type="number" min="0" value="0"></div><div><label>Shots on target (away)</label><input id="liveAwaySot" type="number" min="0" value="0"></div><div><label>Red cards</label><input id="liveReds" type="number" min="0" value="0"></div></div>
+<button class="btn primary" style="margin-top:12px" onclick="saveLive()">Save live snapshot</button><div id="liveList" style="margin-top:12px"></div></div>
+<div class="panel" style="margin-top:14px"><h3>In-play first-half calculator <span class="tag amber">EXPERIMENTAL · UNCALIBRATED</span></h3>
+<div class="three"><div><label>Pre-match 1H λ (expected 1H goals)</label><input id="ipLambda" type="number" min="0" step=".01" value="1.10"></div><div><label>Minute</label><input id="ipMinute" type="number" min="0" max="60" value="30"></div><div><label>Expected stoppage time (mins)</label><input id="ipStop" type="number" min="0" max="15" value="2"></div></div>
+<div class="three"><div><label>Red cards so far</label><input id="ipReds" type="number" min="0" max="4" value="0"></div><div><label>&nbsp;</label><button class="btn" onclick="useLastLambda()">Use last Goals Lab λ</button></div><div><label>&nbsp;</label><button class="btn primary" id="ipCalc" onclick="calcInplay()">Calculate</button></div></div>
+<div id="ipOut" style="margin-top:12px"></div>
+<p class="muted small">Assumes goals arrive at a constant rate through the half (in reality the rate rises slightly toward half-time). The red-card uplift is a crude illustrative adjustment.</p></div>
+</section>
+
+<!-- ============ PERFORMANCE ============ -->
+<section id="performance" class="page hidden">
+<div class="row"><div><h2>Performance Tracker</h2><div class="muted small">Record outcomes to evaluate calibration and simulated returns. Predictions made after kick-off are excluded.</div></div><button class="btn" onclick="autoSettle()">Auto-settle from imported results</button></div>
+<div class="grid"><div class="stat"><div class="label">Settled predictions (pre-match)</div><div class="value" id="settled">0</div></div><div class="stat"><div class="label">Hit rate</div><div class="value" id="hitRate">—</div></div><div class="stat"><div class="label">Paper P/L (£10 stakes, priced only)</div><div class="value" id="pl">£0.00</div></div><div class="stat"><div class="label">Brier / log loss</div><div class="value" id="brier" style="font-size:19px">—</div></div></div>
+<div class="notice info" id="perfNote">Small samples are dominated by luck. Treat hit rate and P/L as meaningless until at least a few hundred settled pre-match predictions exist.</div>
+<div class="two"><div class="panel"><h3>Calibration of your pre-match predictions</h3><div id="perfCalib" class="empty">Settle pre-match predictions to see calibration.</div></div>
+<div class="panel"><h3>Closing line value (CLV)</h3><div id="clvOut" class="small muted">Enter taken odds and closing odds on predictions. Consistently beating the closing price is a better early signal than short-run profit.</div></div></div>
+<div class="panel" style="margin-top:14px"><h3>Prediction log</h3><div id="predictionLog" class="empty">No predictions recorded yet.</div></div>
+</section>
+
+<!-- ============ TEAM STATS (v3) ============ -->
+<section id="teamstats" class="page hidden">
+<h2>Team Stats</h2><div class="muted small">First-half home/away table from imported matches dated before the chosen date.</div>
+<div class="panel" style="margin-top:14px"><div class="three"><div><label>League</label><select id="tsLeague" onchange="renderTeamStats()"></select></div><div><label>As of (matches before this date)</label><input id="tsDate" type="date" onchange="renderTeamStats()"></div><div><label>Season window</label><select id="tsWindow" onchange="renderTeamStats()"><option value="0">All history</option><option value="365">Last 365 days</option><option value="180">Last 180 days</option></select></div></div>
+<div id="tsTable" class="empty" style="margin-top:12px">Import data to see team first-half stats.</div>
+<p class="muted small">Tags: <span class="tag red">n&lt;3</span> too few to read anything into · <span class="tag amber">n&lt;8</span> low sample · raw percentages, not shrunk.</p></div>
+</section>
+
+<!-- ============ BACKTEST (v3) ============ -->
+<section id="backtest" class="page hidden">
+<h2>Backtest</h2><div class="muted small">Walk-forward test: each past match is predicted using only matches dated before it, then compared with what happened.</div>
+<div class="panel" style="margin-top:14px">
+<div class="three"><div><label>League</label><select id="btLeague"></select></div><div><label>Matches to test (most recent)</label><input id="btN" type="number" min="50" max="20000" step="50" value="760"></div><div><label>&nbsp;</label><button class="btn primary" id="btRun" onclick="runBacktest()">Run backtest</button></div></div>
+<p class="muted small">Uses the model settings from Goals Lab (k, thresholds, half-life, 0-0 adjustment). Baseline = the league’s own 1H over 0.5 rate before each match. Only league matches are used in the backtest for speed.</p>
+<div class="progress hidden" id="btProg"><span></span></div>
+<div id="btOut" style="margin-top:12px"></div>
+</div>
+</section>
+
+<!-- ============ DATA & IMPORTS ============ -->
+<section id="data" class="page hidden">
+<h2>Data & Imports</h2><div class="muted small">Bring your own free historical data into the workspace. Files are processed locally in your browser.</div>
+<div class="panel" style="margin-top:14px"><div class="row"><h3 style="margin:0">Automatic daily data</h3><button class="btn sm primary" onclick="autoLoad(true)">Check for new data</button></div><div id="autoInfo" class="small muted" style="margin-top:8px">Not connected. When this app runs from its GitHub Pages address, results and fixtures for the Premier League, La Liga, Bundesliga, Serie A and Ligue 1 are refreshed every morning and loaded here automatically.</div></div>
+<div class="two" style="margin-top:14px">
+<div class="panel"><h3>1 · Choose CSV</h3><p class="muted small">Football-Data.co.uk files (e.g. <code>E0.csv</code>) are mapped automatically. Other CSVs need date, home team, away team and half-time goals columns. Rows without scores are stored as upcoming fixtures.</p><button class="btn" style="margin-bottom:10px" onclick="loadSample()">Load synthetic sample data</button>
+<input type="file" id="csvFile" accept=".csv,text/csv,text/plain"><div id="importStatus" class="small muted" style="margin-top:12px">No file selected.</div>
+<div id="mapPanel" class="hidden" style="margin-top:12px">
+<h3>2 · Check column mapping</h3>
+<div class="three"><div><label>Date format</label><select id="dateOrder"><option value="dmy">Day/Month/Year (UK, Football-Data)</option><option value="mdy">Month/Day/Year (US)</option><option value="auto">Auto-detect</option></select></div><div><label>League code override</label><input id="divOverride" placeholder="e.g. E0 (if no Div column)"></div><div><label>&nbsp;</label><button class="btn" onclick="previewImport()">Re-validate</button></div></div>
+<div id="mapFields" style="margin-top:10px"></div>
+<h3 style="margin-top:14px">3 · Validate & import</h3>
+<div id="validation"></div>
+<div class="actions"><button class="btn primary" id="importBtn" onclick="commitImport()">Import</button><button class="btn" onclick="cancelImport()">Cancel</button></div>
+</div></div>
+<div class="panel"><h3>Suggested free sources</h3><ul class="muted small"><li>Football-Data.co.uk — historical results with half-time scores, cards, referees and selected odds</li><li>League and club official sites — announcements and lineups</li><li>Open football datasets — subject to licensing and coverage</li></ul><p class="small muted">Check source terms, update frequency and coverage before relying on data. Football-Data files do not include first-half goal odds.</p>
+<p class="small muted">Sample files in <code>sample-data/</code> are <b>synthetic</b> (fictional teams) for testing only.</p></div></div>
+<div class="panel" style="margin-top:14px"><div class="row"><h3>Historical dataset</h3><span class="muted small" id="datasetMeta"></span></div><div id="datasetTable" class="empty">No historical matches imported.</div></div>
+<div class="panel" style="margin-top:14px"><h3>Team name aliases</h3><p class="muted small">Different sources spell teams differently (e.g. “Man Utd” vs “Man United”). Map a variant to the name used in your data; it applies to existing and future imports.</p>
+<div class="three"><div><label>Variant name</label><input id="aliasFrom" list="teamList" placeholder="Man Utd"></div><div><label>Use this name</label><input id="aliasTo" list="teamList" placeholder="Man United"></div><div><label>&nbsp;</label><button class="btn primary" onclick="addAlias()">Add alias</button></div></div><div id="aliasList" class="small muted" style="margin-top:10px"></div></div>
+<div class="panel" style="margin-top:14px"><h3>Backup your workspace</h3><p class="muted small">Download or restore a JSON backup of fixtures, player profiles, referee records, predictions and imported matches.</p><button class="btn primary" onclick="exportData()">Export JSON backup</button> <button class="btn" onclick="copyBackup()">Copy backup</button> <label class="btn" style="display:inline-block;margin:0;color:var(--muted)">Restore backup<input type="file" id="restoreFile" accept=".json,application/json" class="hidden"></label> <button class="btn danger" onclick="clearData()">Clear local workspace</button></div>
+</section>
+</main>
+<footer>FirstHalf Edge v4.0 · Data entered here stays in this browser using local storage. Estimates are from an experimental, uncalibrated model — educational, not betting advice. No live provider or bookmaker integration is connected.</footer>
+</div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body></html>
