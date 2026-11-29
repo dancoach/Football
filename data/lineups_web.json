@@ -359,5 +359,63 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-11-29|Sociedad|Sevilla": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T19:42:21Z",
+    "sources": [
+      "El Desmarque (alineaciones confirmadas, 29/11 19:47 CET)",
+      "VAVEL live blog (alineación confirmada, 29/11 20:06 CET; formations)"
+    ],
+    "home": {
+      "formation": "4-4-2",
+      "xi": [
+        "Remiro",
+        "Aramburu",
+        "Jon Martín",
+        "Sarr",
+        "Gomez",
+        "Gorrotxategi",
+        "Soler",
+        "Kubo",
+        "Sucic",
+        "Guedes",
+        "Oskarsson"
+      ],
+      "changes": {
+        "out": [
+          "Fort",
+          "Zubeldia",
+          "Oyarzabal"
+        ],
+        "in": [
+          "Aramburu",
+          "Jon Martín",
+          "Kubo"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Vlachodimos",
+        "Iglesias",
+        "Castrin",
+        "Salas",
+        "Suazo",
+        "Agoume",
+        "Guridi",
+        "Fofana",
+        "Vargas",
+        "Correia",
+        "Stassin"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }
