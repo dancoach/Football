@@ -229,7 +229,231 @@
     "kickoff.co.uk",
     "sportschau.de"
    ]
+  },
+  "E0|2026-11-29|Brighton|Newcastle": {
+   "home": {
+    "formation": null,
+    "xi": [
+     "Verbruggen",
+     "Vuskovic",
+     "Boscagli",
+     "Dunk",
+     "De Cuyper",
+     "Kadioglu",
+     "Ayari",
+     "Gross",
+     "Chema",
+     "Gomez",
+     "Rutter"
+    ],
+    "absent": [
+     {
+      "name": "Mitoma",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "O'Riley",
+      "status": "doubt",
+      "reason": "ankle"
+     },
+     {
+      "name": "Tzimas",
+      "status": "doubt",
+      "reason": "knee"
+     },
+     {
+      "name": "Yalcouye",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Yohanna",
+      "status": "out",
+      "reason": "injury setback"
+     },
+     {
+      "name": "Ferguson",
+      "status": "out",
+      "reason": "ankle"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [
+     "Hornicek",
+     "Livramento",
+     "Hall",
+     "Thiaw",
+     "Burn",
+     "Willock",
+     "Miley",
+     "Elanga",
+     "Barnes",
+     "Ramsey",
+     "Osula"
+    ],
+    "absent": [
+     {
+      "name": "Joelinton",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Livramento",
+      "status": "doubt",
+      "reason": "fitness, final decision pending"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": null,
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "RotoWire (projected lineups and injury notes, Brighton v Newcastle 2026-11-29 odds page)",
+    "newcastleunited.com (fixture page, lists Sat 28 Nov 2026 15:00)"
+   ]
+  },
+  "E0|2026-11-29|Crystal Palace|Hull": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Henderson",
+     "Khalaili",
+     "Richards",
+     "Disasi",
+     "Mitchell",
+     "Timber",
+     "Wharton",
+     "McNeil",
+     "Kamada",
+     "Guessand",
+     "Strand Larsen"
+    ],
+    "absent": [
+     {
+      "name": "Jean-Philippe Mateta",
+      "status": "out",
+      "reason": "suspension"
+     },
+     {
+      "name": "Yeremy Pino",
+      "status": "out",
+      "reason": "suspension (five yellow cards)"
+     },
+     {
+      "name": "Ismaila Sarr",
+      "status": "out",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Takehiro Tomiyasu",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Chadi Riad",
+      "status": "out",
+      "reason": "knee injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Tzolakis",
+     "Coyle",
+     "Ajayi",
+     "Mendy",
+     "Stroud",
+     "Slater",
+     "Gourna-Douath",
+     "Belloumi",
+     "Crooks",
+     "Thomas",
+     "McBurnie"
+    ],
+    "absent": [
+     {
+      "name": "Hidemasa Morita",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Ilyas Ansah",
+      "status": "out",
+      "reason": "back injury"
+     },
+     {
+      "name": "Joe Gelhardt",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Matt Targett",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Eliot Matazo",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Tim Iroegbunam",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Charlie Hughes",
+      "status": "doubt",
+      "reason": "unspecified, to be assessed"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jarred Gillett",
+    "source": "Sportschau (appointment); Foot Mercato (stats)",
+    "games": 6,
+    "cardsPerGame": 3.83,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Sports Mole",
+    "Sportschau",
+    "Foot Mercato",
+    "cpfc.co.uk"
+   ]
+  },
+  "E0|2026-11-29|Fulham|Bournemouth": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": []
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": []
+   },
+   "referee": {
+    "name": "Stuart Attwell",
+    "source": "theScore / SportsCafe match pages (official PL appointment not verified); stats: fussballtransfers.com",
+    "games": 7,
+    "cardsPerGame": 4.43,
+    "season": "2026/27"
+   },
+   "sources": [
+    "theScore",
+    "SportsCafe",
+    "fussballtransfers.com"
+   ]
   }
  },
- "updated": "2026-11-29T11:18:20Z"
+ "updated": "2026-11-29T11:25:01Z"
 }
