@@ -1,1 +1,235 @@
-{"fixtures":{}}
+{
+ "fixtures": {
+  "F1|2026-11-29|Auxerre|Marseille": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": []
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": []
+   },
+   "referee": {
+    "name": "François Letexier",
+    "source": "futboltotal.futbol (not yet confirmed by LFP); stats: footmercato.net",
+    "games": 8,
+    "cardsPerGame": 2.8,
+    "season": "2026/27"
+   },
+   "sources": [
+    "futboltotal.futbol",
+    "footmercato.net (referee stats 2026/27)",
+    "ligue1.com (MD11 2026/27 referee list - fixture not on it)",
+    "sportschau.de (confirms matchday 12 2026/27 fixture)"
+   ]
+  },
+  "I1|2026-11-29|Sassuolo|Napoli": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "Muric",
+     "Walukiewicz",
+     "Idzes",
+     "Odenthal",
+     "Van der Brempt",
+     "Matic",
+     "Thorstvedt",
+     "Doig",
+     "Berardi",
+     "Esposito",
+     "Laurienté"
+    ],
+    "absent": [
+     {
+      "name": "Koné",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Leysen",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Boloca",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Pieragnolo",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Volpato",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Adzic",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Milinkovic-Savic",
+     "Spinazzola",
+     "Rrahmani",
+     "Rafa Marin",
+     "Olivera",
+     "Gilmour",
+     "Anguissa",
+     "Politano",
+     "McTominay",
+     "Lang",
+     "Hojlund"
+    ],
+    "absent": [
+     {
+      "name": "De Bruyne",
+      "status": "out",
+      "reason": "muscle fatigue, not in squad"
+     },
+     {
+      "name": "Meret",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Badiashile",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Buongiorno",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Lobotka",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Alisson Santos",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Vergara",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Marco Guida",
+    "source": "Fantacalcio.it (designations, 26 Nov 2026); Tuttosport",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Tuttosport (probable lineups, 27 Nov 2026)",
+    "TifosidelNapoli.it (29 Nov 2026)",
+    "Fantacalcio.it (13th-round referee designations)",
+    "StatsHub (career totals only; no 2026/27 split)",
+    "football-lineups.com (no 2026/27 data)"
+   ]
+  },
+  "SP1|2026-11-29|Valencia|Osasuna": {
+   "home": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Foulquier",
+      "status": "out",
+      "reason": "injury (knee)"
+     },
+     {
+      "name": "Vázquez",
+      "status": "out",
+      "reason": "muscle injury (adductor)"
+     },
+     {
+      "name": "López",
+      "status": "out",
+      "reason": "injury (cruciate ligament)"
+     },
+     {
+      "name": "Canós",
+      "status": "out",
+      "reason": "injury (knee)"
+     },
+     {
+      "name": "Rodríguez",
+      "status": "doubt",
+      "reason": "muscle overload (right leg)"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [],
+    "absent": [
+     {
+      "name": "Catena",
+      "status": "out",
+      "reason": "suspension (sent off, two yellows)"
+     },
+     {
+      "name": "Fernández",
+      "status": "out",
+      "reason": "injury (calf)"
+     },
+     {
+      "name": "Bretones",
+      "status": "out",
+      "reason": "injury (soleus/calf)"
+     },
+     {
+      "name": "Yeboah",
+      "status": "out",
+      "reason": "injury (knee sprain)"
+     },
+     {
+      "name": "Del Castillo",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Oroz",
+      "status": "doubt",
+      "reason": "injury (hamstring)"
+     },
+     {
+      "name": "Rico",
+      "status": "doubt",
+      "reason": "muscle injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": null,
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "comuniate.com (bajas/sanciones)",
+    "starting11.com (availability)",
+    "rfef.es (no Primera J14 designation found)",
+    "kickoff.co.uk",
+    "sportschau.de"
+   ]
+  }
+ },
+ "updated": "2026-11-29T11:18:20Z"
+}
