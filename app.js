@@ -1,4 +1,4 @@
-/* FirstHalf Edge v5.1 — UI layer. Model logic lives in engine.js (window.FHE). */
+/* FirstHalf Edge v6.0 — UI layer. Model logic lives in engine.js (window.FHE). */
 'use strict';
 const KEY = 'firsthalf_edge_v4', MKEY = 'firsthalf_edge_v4_matches', V3_KEY = 'firsthalf_edge_v3', V3_MKEY = 'firsthalf_edge_v3_matches', V2_KEY = 'firsthalf_edge_v2', V2_MKEY = 'firsthalf_edge_v2_matches', OLD_KEY = 'firsthalf_edge_v1';
 const STATIC_LEAGUES = ['Premier League', 'La Liga', 'Bundesliga', 'Serie A', 'Ligue 1'];
@@ -212,7 +212,7 @@ function settle(id, r) { const x = db.predictions.find(p => p.id === id); if (x)
 function removePrediction(id) { if (confirm('Delete this prediction?')) { db.predictions = db.predictions.filter(p => p.id !== id); persist(); } }
 function autoSettle(quiet) {
   let n = 0;
-  db.predictions.filter(x => x.result === null && x.home && x.kickoff).forEach(x => {
+  db.predictions.filter(x => x.result === null && x.home && x.kickoff && x.marketKey !== 'playercard').forEach(x => {
     const d = FHE.cutoffFromKickoff(x.kickoff);
     const m = matches.find(mm => mm.date === d && mm.home === x.home && mm.away === x.away);
     if (m) { if ((x.marketKey || 'goals').startsWith('cards')) { if (m.hy == null) return; x.result = (m.hy + m.ay + (m.hr || 0) + (m.ar || 0)) > x.line ? 1 : 0; } else x.result = m.hthg + m.htag > 0 ? 1 : 0; x.settledFrom = 'import'; n++; }
@@ -481,7 +481,7 @@ async function autoLoad(manual) {
       if (manual) toast(`Data refreshed: ${all.length} matches, ${fixtures.length} fixtures.`);
     } catch (e) { toast('Automatic data could not be loaded: ' + e.message); }
   }
-  renderAutoInfo(man); renderToday();
+  renderAutoInfo(man); renderToday(); loadApiData();
 }
 function renderAutoInfo(man) {
   if (!man) { $('autoBadge').textContent = matches.length ? '● Manual data' : '● No data yet'; return; }
@@ -562,3 +562,77 @@ function logPaper(id) {
 renderToday();
 autoLoad(false);
 if (location.protocol.startsWith('http')) setInterval(() => autoLoad(false), 30 * 60 * 1000); // pick up the morning refresh if left open
+
+/* ======================= v6.0: API-Football player cards ======================= */
+let API = { ok: false };
+async function getJSON(p) { try { const r = await fetch('data/api/' + p + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } }
+async function loadApiData() {
+  if (location.protocol === 'file:') return;
+  const [fx, lu, inj, prev, tprev, sfx, meta, probe] = await Promise.all(['fixtures.json', 'lineups.json', 'injuries.json', 'previous_lineups.json', 'team_previous_fixture.json', 'season_fixtures.json', 'meta.json', 'probe.json'].map(getJSON));
+  if (!fx) { API = { ok: false, probe, meta }; renderPlayerCards(); return; }
+  const teamIds = [...new Set(fx.fixtures.flatMap(f => [f.home.id, f.away.id]))];
+  const lists = await Promise.all(teamIds.map(id => getJSON(`players/${id}.json`)));
+  const players = {}; const byTeam = {};
+  lists.forEach((l, i) => { if (!l) return; byTeam[teamIds[i]] = l.players; l.players.forEach(p => players[p.id] = p); });
+  const seasonList = sfx ? Object.values(sfx).flat() : [];
+  API = { ok: true, fixtures: fx.fixtures, lineups: lu || {}, injuries: inj || {}, prev: prev || {}, tprev: tprev || {}, players, byTeam, priors: FHE.positionPriors(Object.values(byTeam)),
+    refs: FHE.refereeCards(seasonList, matches, FHE.todayISO()), meta, probe, updated: fx.updated };
+  const sel = $('pcFixture'), cur = sel.value, now = Date.now() - 2 * 36e5;
+  const list = API.fixtures.filter(f => Date.parse(f.kickoff) > now).sort((a, b) => a.kickoff < b.kickoff ? -1 : 1);
+  sel.innerHTML = list.map(f => `<option value="${f.id}">${esc(new Date(f.kickoff).toLocaleString(undefined, { weekday: 'short', hour: '2-digit', minute: '2-digit' }))} · ${esc(f.home.name)} v ${esc(f.away.name)}</option>`).join('') || '<option value="">No fixtures today or tomorrow</option>';
+  if ([...sel.options].some(o => o.value === cur)) sel.value = cur;
+  renderPlayerCards();
+}
+function teamNameToFD(apiName, div) { let best = null, bs = 0; FHE.teamsIn(matches, div).forEach(t => { const s = FHE.nameScore(apiName, t); if (s > bs) { bs = s; best = t; } }); return bs >= 0.9 ? best : null; }
+function xiFor(f, side) {
+  const tid = f[side].id, conf = (API.lineups[String(f.id)] || {}).lineups || [];
+  const actual = conf.find(l => l.teamId === tid);
+  const prevFx = API.tprev[String(tid)], prevL = prevFx && API.prev[String(prevFx)] ? (API.prev[String(prevFx)].lineups || []).find(l => l.teamId === tid) : null;
+  const injured = new Set((API.injuries[String(f.id)] || []).filter(i => i.teamId === tid).map(i => i.playerId));
+  const expected = prevL ? prevL.startXI.filter(p => !injured.has(p.id)) : [];
+  return { actual: actual ? actual.startXI : null, formation: actual ? actual.formation : prevL && prevL.formation, expected, expectedFrom: prevL ? 'last match XI' : null, injuredN: injured.size };
+}
+function renderPlayerCards() {
+  if (!$('pcOut')) return;
+  if (!API.ok) {
+    const pr = API.probe;
+    $('pcStatus').innerHTML = pr ? (pr.currentSeasonAccess ? `API key connected (${esc(pr.plan || 'plan')}). Player data arrives with the next morning refresh or the next lineup check.` : `<span class="tag red">API key connected but the current season is not available on this plan</span> ${esc(pr.seasonError || '')}`) : 'Player data appears here once your API-Football key is added to GitHub (repo Settings → Secrets and variables → Actions → APIFOOTBALL_KEY).';
+    $('pcOut').innerHTML = ''; return;
+  }
+  const f = API.fixtures.find(x => String(x.id) === $('pcFixture').value);
+  const m = API.meta && API.meta.daily;
+  $('pcStatus').innerHTML = `API-Football data updated ${esc(new Date(API.updated).toLocaleString())}${m && m.remaining != null ? ` · ${m.remaining} requests left today` : ''}${m && m.errors && m.errors.length ? ` · <span class="tag amber">${m.errors.length} warning(s)</span>` : ''}`;
+  if (!f) { $('pcOut').innerHTML = '<div class="empty">No fixture selected.</div>'; return; }
+  const hx = xiFor(f, 'home'), ax = xiFor(f, 'away');
+  const confirmed = !!(hx.actual && ax.actual);
+  const homeXI = hx.actual || hx.expected, awayXI = ax.actual || ax.expected;
+  if (!homeXI.length || !awayXI.length) { $('pcOut').innerHTML = '<div class="empty">No lineup yet for this fixture (expected XI needs each team’s previous match; confirmed XI arrives 20–40 minutes before kick-off).</div>'; return; }
+  const fdH = teamNameToFD(f.home.name, f.div), fdA = teamNameToFD(f.away.name, f.div);
+  const tc = fdH && fdA ? FHE.cardsMarket(matches, { home: fdH, away: fdA, div: f.div, kickoff: f.kickoff.slice(0, 10) }) : { ok: false };
+  const lg = matches.filter(x => x.div === f.div && x.hy != null && x.date < f.kickoff.slice(0, 10));
+  const leagueMean = lg.length ? lg.reduce((s, x) => s + x.hy + x.ay + (x.hr || 0) + (x.ar || 0), 0) / lg.length : 4;
+  const refName = f.referee ? String(f.referee).split(',')[0].trim() : ((API.lineups[String(f.id)] || {}).referee || '').split(',')[0].trim();
+  const ref = refName ? (API.refs[refName] || Object.values(API.refs).find(r => FHE.nameScore(r.ref, refName) >= 0.9)) : null;
+  const res = FHE.playerCards({ homeXI, awayXI, players: API.players, priors: API.priors, homeTeamLambda: tc.ok ? tc.lambdaHome : leagueMean * 0.45, awayTeamLambda: tc.ok ? tc.lambdaAway : leagueMean * 0.55, referee: ref, leagueCardMean: leagueMean, useReferee: $('pcRef').checked });
+  const changes = (x) => { if (!x.actual || !x.expected.length) return ''; const e = new Set(x.expected.map(p => p.id)), a = new Set(x.actual.map(p => p.id));
+    const inn = x.actual.filter(p => !e.has(p.id)).map(p => p.name), out = x.expected.filter(p => !a.has(p.id)).map(p => p.name);
+    return inn.length || out.length ? `<div class="small">Changes vs expected: ${inn.length ? '<b>in</b> ' + inn.map(esc).join(', ') : ''}${out.length ? ' · <b>out</b> ' + out.map(esc).join(', ') : ''}</div>` : '<div class="small">Confirmed XI matches the expected XI.</div>'; };
+  const inj = (API.injuries[String(f.id)] || []);
+  const table = (rows, team) => `<h3 style="margin-top:14px">${esc(team)}</h3><div class="tablewrap"><table><thead><tr><th>Player</th><th class="num">Season mins</th><th class="num">Cards</th><th class="num">Card rate /90</th><th class="num">Fouls /90</th><th>Lined up against (fouls drawn /90)</th><th class="num">P(card)</th><th class="num">Fair</th><th>Your price</th><th>Signal</th><th></th></tr></thead><tbody>${rows.map(p => {
+    const pk = `pc|${f.id}|${p.id}`, logged = db.predictions.some(x => x.priceKey === pk);
+    return `<tr><td><b>${esc(p.name)}</b> <span class="muted small">${esc(p.pos || '')}</span>${p.s ? '' : ' <span class="tag">no stats</span>'}</td><td class="num">${p.s ? p.s.minutes : '—'}</td><td class="num">${p.s ? `${p.s.yellow}${p.s.red ? ' +' + p.s.red + 'R' : ''}` : '—'}</td><td class="num">${p.y90.toFixed(2)}</td><td class="num">${p.fc90.toFixed(2)}</td><td>${p.opp ? `${esc(p.opp.name)} (${p.opp.fd90.toFixed(2)})${p.matchup > 1.05 ? ' <span class="tag amber">draws fouls</span>' : ''}` : '—'}</td><td class="num"><b>${pct(p.p)}</b></td><td class="num">${p.fair.toFixed(2)}</td>
+    <td><input type="number" inputmode="decimal" step=".01" min="1.01" placeholder="e.g. 4.50" value="${db.prices[pk] || ''}" data-pk="${esc(pk)}" data-p="${p.p}" oninput="pcPrice(this)" style="max-width:100px"></td><td id="pcs_${cssId(pk)}">${pcSig(p.p, db.prices[pk])}</td>
+    <td><button class="btn sm ${logged ? '' : 'primary'}" data-pk="${esc(pk)}" data-p="${p.p}" data-name="${esc(p.name)}" data-fx="${f.id}" onclick="pcLog(this)" ${logged ? 'disabled' : ''}>${logged ? 'Logged' : 'Log'}</button></td></tr>`; }).join('')}</tbody></table></div>`;
+  $('pcOut').innerHTML = `<div class="notice ${confirmed ? 'ok' : ''}">${confirmed ? `<b>Confirmed lineups</b> (fetched ${esc(new Date((API.lineups[String(f.id)] || {}).fetched).toLocaleTimeString())})` : `<b>Expected lineups</b> — each team’s last starting XI minus ${hx.injuredN + ax.injuredN} injured/suspended player(s). Confirmed XIs replace these 20–40 minutes before kick-off.`}${changes(hx)}${changes(ax)}</div>
+  <div class="small">Referee: <b>${esc(refName || 'not announced')}</b>${ref ? ` · ${ref.n} matches this season · ${(ref.cards / ref.n).toFixed(2)} cards/match vs league ${leagueMean.toFixed(2)} · factor ×${res.refFactor.toFixed(2)}${$('pcRef').checked ? '' : ' (switched off)'}` : refName ? ' · no card history matched' : ''} · Team expected cards: ${tc.ok ? `${tc.lambdaHome.toFixed(2)} / ${tc.lambdaAway.toFixed(2)} (tested team model)` : 'league average (team names not matched)'}</div>
+  ${inj.length ? `<div class="small muted" style="margin-top:6px">Out: ${inj.map(i => `${esc(i.name)} (${esc(i.reason || i.type || '')})`).join(' · ')}</div>` : ''}
+  ${table(res.home, f.home.name)}${table(res.away, f.away.name)}
+  <p class="muted small">P(card) = chance of at least one card while on the pitch (starters assumed to play about 80 minutes). Card rate is pulled toward the position average with 5 matches’ weight. “Lined up against” is estimated from formation positions and may be wrong when teams change shape. In testing, the referee did not improve total-card forecasts, so treat the referee factor with caution. Player-card signals are not validated yet — log them and review after a few hundred.</p>`;
+}
+function pcSig(p, odds) { const v = FHE.value(p, odds); if (v == null) return '<span class="muted small">Enter price</span>'; const t = `${v >= 0 ? '+' : ''}${(v * 100).toFixed(1)}%`; return v >= 0.05 ? `<span class="tag green">VALUE ${t}</span>` : v >= 0.02 ? `<span class="tag amber">Watch ${t}</span>` : `<span class="tag">No value ${t}</span>`; }
+function pcPrice(el) { const v = parseFloat(el.value); if (v > 1) db.prices[el.dataset.pk] = v; else delete db.prices[el.dataset.pk]; try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) { } const c = document.getElementById('pcs_' + cssId(el.dataset.pk)); if (c) c.innerHTML = pcSig(+el.dataset.p, db.prices[el.dataset.pk]); }
+function pcLog(btn) {
+  const f = API.fixtures.find(x => String(x.id) === btn.dataset.fx), odds = db.prices[btn.dataset.pk] || null, p = +btn.dataset.p, v = FHE.value(p, odds);
+  db.predictions.push({ id: Date.now(), priceKey: btn.dataset.pk, marketKey: 'playercard', match: `${f.home.name} vs ${f.away.name}`, home: f.home.name, away: f.away.name, div: f.div, market: `Player card: ${btn.dataset.name}`, p, tier: 'experimental', mode: 'v6-playercards', odds, closingOdds: null, kickoff: f.kickoff.slice(0, 16), result: null, stake: 10, created: new Date().toISOString(), postKickoff: Date.parse(f.kickoff) <= Date.now(), modelVersion: FHE.VERSION, signal: v == null ? 'none' : v >= 0.05 ? 'signal' : v >= 0.02 ? 'watch' : 'no', value: v, paper: true });
+  persist(); renderPlayerCards(); toast('Player card paper bet logged — settle it in Performance after the match.');
+}

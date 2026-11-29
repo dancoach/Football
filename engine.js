@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   const FHE = {};
-  FHE.VERSION = '5.1.0';
+  FHE.VERSION = '6.0.0';
 
   /* ---------------- CSV parsing (RFC 4180, quoted fields, BOM, CRLF) ---------------- */
   FHE.parseCSV = function (text) {
@@ -571,6 +571,85 @@
     Object.assign(out, { ok: true, lambda: lam, lambdaHome: lh, lambdaAway: la, phi, over, leagueMean: mean, nHome: hm.length, nAway: am.length,
       tier: Math.min(hm.length, am.length) >= o.goodVenue ? 'adequate' : 'low', audit: { cutoff, maxDateUsed: maxUsed, passed: maxUsed < cutoff } });
     return out;
+  };
+
+
+  /* ======================= v6.0: player cards ======================= */
+  const normName = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/\b(fc|afc|cf|sc|ac|as|ssc|ss|us|ud|cd|rc|rcd|ogc|osc|vfb|vfl|tsg|sv|fsv|1\.|club|calcio|de|la|le)\b/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const TEAM_ALIAS = { 'wolves': 'wolverhampton wanderers', 'spurs': 'tottenham hotspur', 'paris sg': 'paris saint germain', 'psg': 'paris saint germain',
+    'm gladbach': 'borussia monchengladbach', 'monchengladbach': 'borussia monchengladbach', 'ein frankfurt': 'eintracht frankfurt', 'nott m forest': 'nottingham forest',
+    'ath bilbao': 'athletic bilbao', 'athletic': 'athletic bilbao', 'ath madrid': 'atletico madrid', 'atl madrid': 'atletico madrid', 'sociedad': 'real sociedad', 'betis': 'real betis',
+    'espanol': 'espanyol', 'celta': 'celta vigo', 'vallecano': 'rayo vallecano', 'inter': 'internazionale', 'inter milan': 'internazionale', 'milan': 'milan', 'sheffield utd': 'sheffield united',
+    'fc koln': 'koln', 'cologne': 'koln', 'leverkusen': 'bayer leverkusen', 'man city': 'manchester city', 'man united': 'manchester united', 'qpr': 'queens park rangers' };
+  const canon = s => { const n = normName(s); return normName(TEAM_ALIAS[n] || n); };
+  FHE.nameScore = function (a, b) {
+    a = canon(a); b = canon(b); if (!a || !b) return 0; if (a === b) return 1;
+    if (a.includes(b) || b.includes(a)) return 0.9;
+    const ta = a.split(' '), tb = b.split(' ');
+    const tokMatch = (t, u) => t === u || (Math.min(t.length, u.length) >= 3 && (t.startsWith(u) || u.startsWith(t))) || (t.length > 3 && u.length > 3 && t.slice(0, 4) === u.slice(0, 4));
+    const inter = tb.filter(t => ta.some(u => tokMatch(t, u))).length;
+    return inter / Math.max(ta.length, tb.length);
+  };
+  // Link an API-Football fixture to a Football-Data row/fixture on the same date and league
+  FHE.linkFixture = function (apiFx, candidates) {
+    const d = String(apiFx.kickoff).slice(0, 10);
+    let best = null, bs = 0;
+    candidates.filter(c => c.div === apiFx.div && c.date === d).forEach(c => { const s = FHE.nameScore(apiFx.home.name, c.home) + FHE.nameScore(apiFx.away.name, c.away); if (s > bs) { bs = s; best = c; } });
+    return bs >= 0.9 ? best : null;
+  };
+  // Referee card table from API season fixtures (referee names) joined to Football-Data card counts
+  FHE.refereeCards = function (seasonFixtures, matches, cutoff) {
+    const out = {}, byKey = {};
+    matches.forEach(m => { if (m.hy != null) (byKey[m.div + '|' + m.date] = byKey[m.div + '|' + m.date] || []).push(m); });
+    seasonFixtures.forEach(f => {
+      const d = String(f.kickoff).slice(0, 10); if (!f.referee || (cutoff && d >= cutoff)) return;
+      const m = FHE.linkFixture(f, byKey[f.div + '|' + d] || []); if (!m) return;
+      const ref = String(f.referee).split(',')[0].trim();
+      const r = out[ref] || (out[ref] = { ref, div: f.div, n: 0, cards: 0 }); r.n++; r.cards += m.hy + m.ay + (m.hr || 0) + (m.ar || 0);
+    });
+    return out;
+  };
+  FHE.POS_PRIOR = { G: { y: 0.04, fc: 0.15, fd: 0.2 }, D: { y: 0.19, fc: 1.1, fd: 0.9 }, M: { y: 0.21, fc: 1.2, fd: 1.3 }, F: { y: 0.13, fc: 1.0, fd: 1.5 } };
+  const posKey = p => { const s = String(p || '').toUpperCase(); return s.startsWith('G') ? 'G' : s.startsWith('D') ? 'D' : s.startsWith('F') || s.startsWith('A') ? 'F' : 'M'; };
+  // League position averages per 90 from the cached player stats (fallback to POS_PRIOR)
+  FHE.positionPriors = function (playerLists) {
+    const acc = {}; playerLists.flat().forEach(p => { if (!(p.minutes >= 270)) return; const k = posKey(p.position); const a = acc[k] || (acc[k] = { m: 0, y: 0, fc: 0, fd: 0 }); a.m += p.minutes; a.y += p.yellow + (p.red || 0); a.fc += p.foulsCommitted || 0; a.fd += p.foulsDrawn || 0; });
+    const out = {}; Object.keys(FHE.POS_PRIOR).forEach(k => { const a = acc[k]; out[k] = a && a.m > 5000 ? { y: a.y / a.m * 90, fc: a.fc / a.m * 90, fd: a.fd / a.m * 90 } : FHE.POS_PRIOR[k]; });
+    return out;
+  };
+  /* Player card probabilities for one match.
+   * Each starter's weight = shrunk cards per 90 × matchup factor (fouls drawn by the opponent lined up
+   * against them) × expected minutes. Weights are scaled so the team total equals 85% of the team's
+   * expected cards from the tested team cards model (the rest typically goes to substitutes), times an
+   * optional shrunk referee factor. Not yet validated at player level — paper-track before trusting. */
+  FHE.playerCards = function (q) {
+    const pri = q.priors || FHE.POS_PRIOR, K = 5;
+    const stat = id => q.players[id] || null;
+    const rate = (p, k, prior) => { if (!p) return prior; const n90 = (p.minutes || 0) / 90; return ((k === 'y' ? p.yellow + (p.red || 0) : k === 'fc' ? p.foulsCommitted || 0 : p.foulsDrawn || 0) + K * prior) / (n90 + K); };
+    const xy = (pl, n) => { const g = String(pl.grid || '').split(':').map(Number); return { row: g[0] || 0, x: g[1] && n ? (g[1] - 0.5) / n : 0.5 }; };
+    const prep = xi => { const rows = {}; xi.forEach(p => { const r = String(p.grid || '').split(':')[0]; rows[r] = (rows[r] || 0) + 1; });
+      return xi.map(p => { const g = String(p.grid || '').split(':'); const n = rows[g[0]] || 1; const k = posKey(p.pos); const s = stat(p.id);
+        return Object.assign({}, p, xy(p, n), { k, s, y90: rate(s, 'y', pri[k].y), fc90: rate(s, 'fc', pri[k].fc), fd90: rate(s, 'fd', pri[k].fd) }); }); };
+    const H = prep(q.homeXI || []), A = prep(q.awayXI || []);
+    const maxRow = xi => Math.max(1, ...xi.map(p => p.row));
+    const opponentOf = (p, opp) => {
+      if (p.k === 'G' || !opp.length) return null;
+      const oMax = maxRow(opp);
+      const pool = p.k === 'D' ? opp.filter(o => o.row >= oMax - 1 && o.k !== 'G') : p.k === 'M' ? opp.filter(o => o.k === 'M' || o.row === oMax - 1) : opp.filter(o => o.k === 'D');
+      const tx = 1 - p.x; let best = null, bd = 9; (pool.length ? pool : opp.filter(o => o.k !== 'G')).forEach(o => { const d = Math.abs(o.x - tx); if (d < bd) { bd = d; best = o; } });
+      return best;
+    };
+    const side = (xi, opp, teamLam) => {
+      const rows = xi.map(p => { const o = opponentOf(p, opp); const m = o ? Math.min(1.35, Math.max(0.75, Math.sqrt(o.fd90 / pri[o.k].fd))) : 1;
+        const mins = p.k === 'G' ? 1 : 80 / 90; return Object.assign(p, { opp: o ? { name: o.name, pos: o.pos, fd90: o.fd90 } : null, matchup: m, w: p.y90 * m * mins }); });
+      const W = rows.reduce((s, p) => s + p.w, 0) || 1;
+      rows.forEach(p => { p.lambda = teamLam * 0.85 * p.w / W; p.p = 1 - Math.exp(-p.lambda); p.fair = 1 / p.p; });
+      return rows.sort((a, b) => b.p - a.p);
+    };
+    let rf = 1; const r = q.referee;
+    if (r && q.useReferee !== false && q.leagueCardMean > 0) rf = Math.min(1.25, Math.max(0.8, (r.cards + 15 * q.leagueCardMean) / ((r.n + 15) * q.leagueCardMean)));
+    return { refFactor: rf, home: side(H, A, q.homeTeamLambda * rf), away: side(A, H, q.awayTeamLambda * rf), experimental: true };
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = FHE; else root.FHE = FHE;
