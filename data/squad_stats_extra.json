@@ -2663,7 +2663,475 @@
 "fouls_drawn": 13
 }
 ]
+},
+"Sunderland": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:09:32+00:00",
+"players": [
+{
+"name": "Granit Xhaka",
+"pos": null,
+"minutes": 813,
+"yellow": 2,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 17
+},
+{
+"name": "Kevin Danso",
+"pos": null,
+"minutes": 376,
+"yellow": 0,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 3
+},
+{
+"name": "Romaine Mundle",
+"pos": null,
+"minutes": 1,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Omar Alderete",
+"pos": null,
+"minutes": 210,
+"yellow": 3,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 0
+},
+{
+"name": "Reinildo",
+"pos": null,
+"minutes": 881,
+"yellow": 3,
+"red": null,
+"fouls": 12,
+"fouls_drawn": 11
+},
+{
+"name": "Brian Brobbey",
+"pos": null,
+"minutes": 619,
+"yellow": 2,
+"red": null,
+"fouls": 13,
+"fouls_drawn": 14
+},
+{
+"name": "Nordi Mukiele",
+"pos": null,
+"minutes": 771,
+"yellow": 1,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 4
+},
+{
+"name": "Thomas Meunier",
+"pos": null,
+"minutes": 625,
+"yellow": 1,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 0
+},
+{
+"name": "Enzo Le Fée",
+"pos": null,
+"minutes": 953,
+"yellow": 0,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 22
+},
+{
+"name": "Wilson Isidor",
+"pos": null,
+"minutes": 346,
+"yellow": 0,
+"red": null,
+"fouls": 13,
+"fouls_drawn": 10
+},
+{
+"name": "Habib Diarra",
+"pos": null,
+"minutes": 73,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 1
+},
+{
+"name": "Malick Fofana",
+"pos": null,
+"minutes": 136,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 1
+},
+{
+"name": "Dayann Methalie",
+"pos": null,
+"minutes": 108,
+"yellow": 1,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Chemsdine Talbi",
+"pos": null,
+"minutes": 255,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 2
+},
+{
+"name": "Noah Sadiki",
+"pos": null,
+"minutes": 934,
+"yellow": 1,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 14
+},
+{
+"name": "Daniel Ballard",
+"pos": null,
+"minutes": 450,
+"yellow": 2,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 8
+},
+{
+"name": "Trai Hume",
+"pos": null,
+"minutes": 732,
+"yellow": 1,
+"red": null,
+"fouls": 16,
+"fouls_drawn": 6
+},
+{
+"name": "Luke O'Nien",
+"pos": null,
+"minutes": 458,
+"yellow": 2,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 3
+},
+{
+"name": "Chris Rigg",
+"pos": null,
+"minutes": 232,
+"yellow": 1,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 7
+},
+{
+"name": "Timur Tuterov",
+"pos": null,
+"minutes": 84,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 1
+},
+{
+"name": "Robin Roefs",
+"pos": null,
+"minutes": 990,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 6
+},
+{
+"name": "Jocelin Ta Bi",
+"pos": null,
+"minutes": 18,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Nilson Angulo",
+"pos": null,
+"minutes": 536,
+"yellow": 3,
+"red": null,
+"fouls": 11,
+"fouls_drawn": 10
+},
+{
+"name": "Jules Ahoka",
+"pos": null,
+"minutes": 203,
+"yellow": 1,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 5
+},
+{
+"name": "Juan Riquelme Angulo",
+"pos": null,
+"minutes": 10,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+}
+]
+},
+"RB Leipzig": {
+"sources": [
+"statmuse.com 2026-27 league player table"
+],
+"season": "2026/27",
+"updated": "2026-11-29T12:11:31+00:00",
+"players": [
+{
+"name": "Ørjan Nyland",
+"pos": null,
+"minutes": 90,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Christopher Nkunku",
+"pos": null,
+"minutes": 476,
+"yellow": 0,
+"red": null,
+"fouls": 6,
+"fouls_drawn": 10
+},
+{
+"name": "Maxime Estève",
+"pos": null,
+"minutes": 301,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 2
+},
+{
+"name": "Arthur Vermeeren",
+"pos": null,
+"minutes": 8,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Marc Guiu",
+"pos": null,
+"minutes": 16,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 0
+},
+{
+"name": "Brajan Gruda",
+"pos": null,
+"minutes": 519,
+"yellow": 1,
+"red": null,
+"fouls": 10,
+"fouls_drawn": 11
+},
+{
+"name": "Willi Orban",
+"pos": null,
+"minutes": 882,
+"yellow": 0,
+"red": null,
+"fouls": 7,
+"fouls_drawn": 7
+},
+{
+"name": "Rocco Reitz",
+"pos": null,
+"minutes": 312,
+"yellow": 1,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 9
+},
+{
+"name": "Castello Lukeba",
+"pos": null,
+"minutes": 599,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 1
+},
+{
+"name": "Max Finkgräfe",
+"pos": null,
+"minutes": 130,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 4
+},
+{
+"name": "Antonio Nusa",
+"pos": null,
+"minutes": 739,
+"yellow": 2,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 14
+},
+{
+"name": "Assan Ouedraogo",
+"pos": null,
+"minutes": 34,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Benjamin Henrichs",
+"pos": null,
+"minutes": 354,
+"yellow": 1,
+"red": null,
+"fouls": 5,
+"fouls_drawn": 6
+},
+{
+"name": "Lukas Klostermann",
+"pos": null,
+"minutes": 58,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 0
+},
+{
+"name": "Ridle Baku",
+"pos": null,
+"minutes": 488,
+"yellow": 0,
+"red": null,
+"fouls": 3,
+"fouls_drawn": 12
+},
+{
+"name": "Christoph Baumgartner",
+"pos": null,
+"minutes": 135,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 2
+},
+{
+"name": "David Raum",
+"pos": null,
+"minutes": 810,
+"yellow": 1,
+"red": null,
+"fouls": 9,
+"fouls_drawn": 1
+},
+{
+"name": "Nicolas Seiwald",
+"pos": null,
+"minutes": 336,
+"yellow": 0,
+"red": null,
+"fouls": 4,
+"fouls_drawn": 0
+},
+{
+"name": "Maarten Vandevoordt",
+"pos": null,
+"minutes": 810,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 3
+},
+{
+"name": "Neil El Aynaoui",
+"pos": null,
+"minutes": 740,
+"yellow": 2,
+"red": null,
+"fouls": 8,
+"fouls_drawn": 12
+},
+{
+"name": "Abdoul Koné",
+"pos": null,
+"minutes": 22,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+},
+{
+"name": "Tidiam Gomis",
+"pos": null,
+"minutes": 514,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 10
+},
+{
+"name": "Johan Bakayoko",
+"pos": null,
+"minutes": 86,
+"yellow": 0,
+"red": null,
+"fouls": 1,
+"fouls_drawn": 0
+},
+{
+"name": "Andrija Maksimović",
+"pos": null,
+"minutes": 202,
+"yellow": 0,
+"red": null,
+"fouls": 2,
+"fouls_drawn": 1
+},
+{
+"name": "Conrad Harder",
+"pos": null,
+"minutes": 8,
+"yellow": 0,
+"red": null,
+"fouls": 0,
+"fouls_drawn": 1
+}
+]
 }
 },
-"updated": "2026-11-29T12:09:09+00:00"
+"updated": "2026-11-29T12:11:31+00:00"
 }
