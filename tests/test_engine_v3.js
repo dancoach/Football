@@ -50,5 +50,11 @@ module.exports = function (FHE, all, t) {
     });
     t('v5: muFromOver inverts poissonOver', () => { const mu = FHE.muFromOver(0.55); assert.ok(Math.abs(FHE.poissonOver(mu, 2.5) - 0.55) < 1e-6); });
   }
+  if (FHE.cardsMarket) t('v5.1: cards model sane, monotone in line, leakage-free', () => {
+    const q = { home: 'Northfield', away: 'Wexley', div: 'E0', kickoff: '2026-11-29' };
+    const c = FHE.cardsMarket(all, q); assert.ok(c.ok, c.reason); assert.ok(c.over[2.5] > c.over[3.5] && c.over[3.5] > c.over[4.5]); assert.ok(c.audit.passed);
+    const c2 = FHE.cardsMarket(all.concat([{ id: 'c', div: 'E0', date: '2026-12-05', home: 'Northfield', away: 'Wexley', hthg: 0, htag: 0, hy: 9, ay: 9, hr: 2, ar: 2 }]), q); assert.strictEqual(c2.lambda, c.lambda);
+    assert.ok(Math.abs(FHE.nbOver(3, 1, 2.5) - FHE.poissonOver(3, 2.5)) < 1e-12); assert.ok(FHE.nbOver(4, 1.3, 5.5) > FHE.poissonOver(4, 5.5));
+  });
   console.log('  backtest:', JSON.stringify({ n: bt.n, brier: bt.brier.toFixed(4), base: bt.baseBrier.toFixed(4), skill: bt.brierSkill.toFixed(4), ll: bt.logLoss.toFixed(4), meanP: bt.meanP.toFixed(3), hit: bt.hitRate.toFixed(3), z: ev3.zeroFactor.toFixed(3) }));
 };

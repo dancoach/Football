@@ -1,4 +1,4 @@
-/* FirstHalf Edge v5.0 — UI layer. Model logic lives in engine.js (window.FHE). */
+/* FirstHalf Edge v5.1 — UI layer. Model logic lives in engine.js (window.FHE). */
 'use strict';
 const KEY = 'firsthalf_edge_v4', MKEY = 'firsthalf_edge_v4_matches', V3_KEY = 'firsthalf_edge_v3', V3_MKEY = 'firsthalf_edge_v3_matches', V2_KEY = 'firsthalf_edge_v2', V2_MKEY = 'firsthalf_edge_v2_matches', OLD_KEY = 'firsthalf_edge_v1';
 const STATIC_LEAGUES = ['Premier League', 'La Liga', 'Bundesliga', 'Serie A', 'Ligue 1'];
@@ -9,7 +9,7 @@ function toast(msg) { let t = document.getElementById('toast'); if (!t) { t = do
 window.alert = msg => toast(String(msg));
 const _confirmAt = {};
 window.confirm = msg => { const now = Date.now(); if (_confirmAt[msg] && now - _confirmAt[msg] < 6000) { delete _confirmAt[msg]; return true; } _confirmAt[msg] = now; toast(msg + ' — press again within 6 seconds to confirm.'); return false; };
-const emptyDb = () => ({ fixtures: [], players: [], cardPlayers: [], refs: [], predictions: [], live: [], importedFixtures: [], imports: [], aliases: {}, prices: {} });
+const emptyDb = () => ({ fixtures: [], players: [], cardPlayers: [], refs: [], predictions: [], live: [], importedFixtures: [], imports: [], aliases: {}, prices: {}, ou: {} });
 
 function loadJSON(k, fallback) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; } }
 let db = loadJSON(KEY, null), matches = loadJSON(MKEY, null);
@@ -210,14 +210,14 @@ function calibTable(bins) {
 }
 function settle(id, r) { const x = db.predictions.find(p => p.id === id); if (x) { x.result = r; persist(); } }
 function removePrediction(id) { if (confirm('Delete this prediction?')) { db.predictions = db.predictions.filter(p => p.id !== id); persist(); } }
-function autoSettle() {
+function autoSettle(quiet) {
   let n = 0;
   db.predictions.filter(x => x.result === null && x.home && x.kickoff).forEach(x => {
     const d = FHE.cutoffFromKickoff(x.kickoff);
     const m = matches.find(mm => mm.date === d && mm.home === x.home && mm.away === x.away);
-    if (m) { x.result = m.hthg + m.htag > 0 ? 1 : 0; x.settledFrom = 'import'; n++; }
+    if (m) { if ((x.marketKey || 'goals').startsWith('cards')) { if (m.hy == null) return; x.result = (m.hy + m.ay + (m.hr || 0) + (m.ar || 0)) > x.line ? 1 : 0; } else x.result = m.hthg + m.htag > 0 ? 1 : 0; x.settledFrom = 'import'; n++; }
   });
-  persist(); alert(n ? `Settled ${n} prediction(s) from imported half-time scores.` : 'No pending predictions matched an imported result (same date, home and away team).');
+  persist(); if (!quiet || n) alert(n ? `Settled ${n} prediction(s) from imported results.` : 'No pending predictions matched an imported result (same date, home and away team).');
 }
 
 /* ---------------- Data & imports ---------------- */
@@ -287,7 +287,7 @@ function clearData() { if (confirm('Delete all locally saved FirstHalf Edge data
 function refresh() {
   $('fixtureCount').textContent = db.fixtures.length; $('predictionCount').textContent = db.predictions.length;
   $('dataStatus').textContent = matches.length ? `${matches.length} matches · ${divs().length} league${divs().length === 1 ? '' : 's'}` : 'Import needed';
-  renderLeagueFilters(); renderFixtures(); renderPerformance(); renderLive(); renderDataset(); renderV3Selects(); renderRefTable(); renderAliases();
+  renderLeagueFilters(); renderFixtures(); renderPerformance(); renderLive(); renderDataset(); renderV3Selects(); renderRefTable(); renderAliases(); if (typeof renderToday === 'function' && document.getElementById('todayList')) renderToday();
   $('playerList').innerHTML = db.players.length ? db.players.map(p => `<div class="fixture"><b>${esc(p.name)}</b> · ${esc(p.status)}<br><span class="muted">5 matches: ${p.g5} goals, ${p.sot5} SOT · 10 matches: ${p.g10} goals, ${p.sot10} SOT</span></div>`).join('') : 'No player records added.';
   $('cardPlayerList').innerHTML = db.cardPlayers.map(p => `<div class="fixture"><b>${esc(p.name)}</b> · ${p.y5} YC last 5 · ${p.y10} YC last 10 · ${p.fouls} fouls last 10</div>`).join('') || 'No card profiles added.';
   $('refList').innerHTML = db.refs.map(r => `<div class="fixture"><b>${esc(r.name)}</b> · ${(r.yellows / r.matches).toFixed(2)} yellows/match · ${(r.reds / r.matches).toFixed(2)} reds/match · ${r.matches} matches${r.matches < 10 ? ' <span class="tag amber">small sample</span>' : ''}</div>`).join('') || 'No referee records added.';
@@ -477,7 +477,7 @@ async function autoLoad(manual) {
       const manualFx = db.importedFixtures.filter(f => !String(f.src || '').startsWith('auto:'));
       db.importedFixtures = FHE.mergeById(manualFx, FHE.applyAliases(fixtures, db.aliases)).merged.filter(f => !played.has(f.id));
       db.autoUpdated = man.updated;
-      setMode('history'); persist();
+      setMode('history'); persist(); autoSettle(true);
       if (manual) toast(`Data refreshed: ${all.length} matches, ${fixtures.length} fixtures.`);
     } catch (e) { toast('Automatic data could not be loaded: ' + e.message); }
   }
@@ -493,28 +493,50 @@ function renderAutoInfo(man) {
   $('autoInfo').innerHTML = `Last refreshed ${esc(when.toLocaleString())}${ageH > 36 ? ' <span class="tag amber">over 36 hours old</span>' : ''} · ${res.length} season files (${esc((man.seasons || []).join(', '))}) · ${fx && fx.rows != null ? fx.rows + ' upcoming fixtures' : 'no fixtures file'}${man.errors && man.errors.length ? `<br><span class="tag amber">${man.errors.length} download warning(s)</span> ${man.errors.slice(0, 4).map(esc).join(' · ')}` : ''}`;
 }
 let todayCache = {};
+function todayEstimate(f, market, opts) {
+  if (market === 'goals') {
+    const ou = db.ou[f.id] || {};
+    const o25 = ou.o || f.o25, u25 = ou.u || f.u25;
+    const e = FHE.marketEstimate(matches, { home: f.home, away: f.away, kickoff: `${f.date}T${f.time || '15:00'}`, div: f.div, o25, u25, options: opts });
+    e.ouUsed = { o: o25, u: u25, mine: !!ou.o };
+    return e;
+  }
+  const line = parseFloat(market.slice(5)), c = FHE.cardsMarket(matches, { home: f.home, away: f.away, div: f.div, kickoff: `${f.date}T${f.time || '15:00'}` });
+  if (!c.ok) return { ok: false, reason: c.reason, tier: c.tier };
+  const p = c.over[line]; return { ok: true, p, fair: 1 / p, tier: c.tier, cards: c, line };
+}
 function renderToday() {
   const today = FHE.todayISO(), tomorrow = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
   const fx = db.importedFixtures.filter(f => f.date >= today && f.date <= tomorrow);
   if (!fx.length) { if (db.importedFixtures.length || matches.length) { $('todayList').className = 'empty'; $('todayList').textContent = 'No imported fixtures for today or tomorrow.'; } return; }
+  const market = $('todayMarket').value, isGoals = market === 'goals', line = isGoals ? null : market.slice(5);
   const opts = modelOptions(), nowHM = new Date().toTimeString().slice(0, 5);
   todayCache = {};
-  let rows = fx.map(f => { const e = FHE.marketEstimate(matches, { home: f.home, away: f.away, kickoff: `${f.date}T${f.time || '15:00'}`, div: f.div, o25: f.o25, u25: f.u25, options: opts }); todayCache[f.id] = { f, e }; return { f, e }; });
+  let rows = fx.map(f => { const e = todayEstimate(f, market, opts); todayCache[f.id] = { f, e, market }; return { f, e }; });
   rows.sort($('todaySort').value === 'p' ? ((a, b) => (b.e.ok ? b.e.p : -1) - (a.e.ok ? a.e.p : -1)) : ((a, b) => (a.f.date + a.f.time < b.f.date + b.f.time ? -1 : 1)));
-  $('todayMeta').textContent = `${rows.length} fixtures · market-informed model (v5) · type the bookmaker’s first-half over 0.5 price to check for value`;
+  $('todayMeta').textContent = isGoals ? `${rows.length} fixtures · market-informed first-half model · type the bookmaker’s 1H over 0.5 price to check for value`
+    : `${rows.length} fixtures · total match cards (yellow + red) model · type the bookmaker’s over ${line} cards price`;
   $('todayList').className = 'tablewrap';
-  $('todayList').innerHTML = `<table><thead><tr><th>Kick-off</th><th>Fixture</th><th class="num">Model P(1H goal)</th><th class="num">Fair odds</th><th>Your 1H over 0.5 price</th><th>Signal</th><th></th></tr></thead><tbody>${rows.map(({ f, e }) => {
-    const started = f.date === today && f.time && f.time <= nowHM;
-    const logged = db.predictions.some(p => p.fixtureId === f.id);
+  $('todayList').innerHTML = `<table><thead><tr><th>Kick-off</th><th>Fixture</th><th class="num">${isGoals ? 'Model P(1H goal)' : `Model P(over ${line} cards)`}</th><th class="num">Fair odds</th><th>Your ${isGoals ? '1H over 0.5' : `over ${line} cards`} price</th><th>Signal</th><th></th></tr></thead><tbody>${rows.map(({ f, e }) => {
+    const started = f.date === today && f.time && f.time <= nowHM, pk = priceKey(f.id, market);
+    const logged = db.predictions.some(p => p.fixtureId === f.id && (p.marketKey || 'goals') === market);
+    const sub = isGoals
+      ? (e.ouUsed && e.ouUsed.o ? `<details class="small"><summary>O/U 2.5: ${e.ouUsed.o} / ${e.ouUsed.u || '?'} ${e.ouUsed.mine ? '(your latest)' : '(Fri/Tue avg)'} · update after lineups</summary><div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><input type="number" inputmode="decimal" step=".01" placeholder="Over 2.5" id="ouo_${cssId(f.id)}" value="${(db.ou[f.id] || {}).o || ''}" style="max-width:100px"><input type="number" inputmode="decimal" step=".01" placeholder="Under 2.5" id="ouu_${cssId(f.id)}" value="${(db.ou[f.id] || {}).u || ''}" style="max-width:100px"><button class="btn sm primary" data-id="${esc(f.id)}" onclick="saveOU(this.dataset.id)">Update</button>${e.ouUsed.mine ? `<button class="btn sm" data-id="${esc(f.id)}" onclick="clearOU(this.dataset.id)">Reset</button>` : ''}</div></details>` : '<span class="small">No over/under odds yet</span>')
+      : (e.ok ? `<span class="small">Expected cards ${e.cards.lambda.toFixed(2)} (home ${e.cards.lambdaHome.toFixed(1)}, away ${e.cards.lambdaAway.toFixed(1)})</span>` : '');
     return `<tr><td>${f.date === today ? 'Today' : 'Tomorrow'} ${esc(f.time)}${started ? ' <span class="tag">Started</span>' : ''}</td>
-    <td><b>${esc(f.home)} vs ${esc(f.away)}</b><div class="muted small">${esc(FHE.DIV_NAMES[f.div] || f.div)}${e.ok && !e.marketless ? ` · O2.5 avg ${f.o25}` : ''}</div></td>
+    <td><b>${esc(f.home)} vs ${esc(f.away)}</b><div class="muted small">${esc(FHE.DIV_NAMES[f.div] || f.div)}</div><div class="muted">${sub}</div></td>
     <td class="num"><b>${e.ok ? pct(e.p) : '—'}</b><div class="small">${tierTag(e.ok ? e.tier : 'insufficient')}</div></td>
     <td class="num">${e.ok ? e.fair.toFixed(2) : '—'}</td>
-    <td><input type="number" inputmode="decimal" step=".01" min="1.01" placeholder="e.g. 1.40" value="${db.prices[f.id] || ''}" data-id="${esc(f.id)}" oninput="priceInput(this)" style="max-width:120px"></td>
-    <td id="sig_${cssId(f.id)}">${sigHTML(e, db.prices[f.id])}</td>
+    <td><input type="number" inputmode="decimal" step=".01" min="1.01" placeholder="e.g. ${isGoals ? '1.40' : '1.90'}" value="${db.prices[pk] || ''}" data-id="${esc(f.id)}" oninput="priceInput(this)" style="max-width:120px"></td>
+    <td id="sig_${cssId(f.id)}">${sigHTML(e, db.prices[pk])}</td>
     <td><button class="btn sm ${logged ? '' : 'primary'}" data-id="${esc(f.id)}" onclick="logPaper(this.dataset.id)" ${logged || started ? 'disabled' : ''}>${logged ? 'Logged' : 'Log paper bet'}</button> <button class="btn sm" data-id="${esc(f.id)}" onclick="analyseImported(this.dataset.id)">Open</button></td></tr>`; }).join('')}</tbody></table>
-  <p class="muted small">Fair odds = 1 ÷ model probability. Value = model probability × your price − 1. <b>Signal</b> needs value ≥ 5%, an adequate sample and market odds. Every signal should be paper-logged until a few hundred results show a real edge.</p>`;
+  <p class="muted small">Fair odds = 1 ÷ model probability. Value = model probability × your price − 1. <b>Signal</b> needs value ≥ 5% and an adequate sample. ${isGoals ? 'After lineups are announced, open “update after lineups” and type the current over/under 2.5 prices — the estimate then reflects the bookmakers’ view of the actual teams.' : 'Cards model counts yellows + reds (a second yellow appears as a yellow and a red). Bookmaker card rules differ — check how yours counts reds. Lineups and referee are not used: the referee made forecasts worse in testing.'} Paper-log every signal until a few hundred results show a real edge.</p>`;
 }
+function priceKey(id, market) { return market === 'goals' ? id : `${id}|${market}`; }
+function saveOU(id) { const o = parseFloat($('ouo_' + cssId(id)).value), u = parseFloat($('ouu_' + cssId(id)).value);
+  if (!(o > 1 && u > 1)) { toast('Enter both the over 2.5 and under 2.5 prices.'); return; }
+  db.ou[id] = { o, u, at: new Date().toISOString() }; persist(); toast('Estimate updated with your latest over/under prices.'); }
+function clearOU(id) { delete db.ou[id]; persist(); }
 function cssId(id) { return String(id).replace(/[^a-zA-Z0-9]/g, '_'); }
 function sigHTML(e, odds) {
   if (!e || !e.ok) return '<span class="tag red">No estimate</span>';
@@ -526,15 +548,15 @@ function sigHTML(e, odds) {
   return `<span class="tag">No value ${v}</span>`;
 }
 function priceInput(el) {
-  const id = el.dataset.id, v = parseFloat(el.value);
-  if (v > 1) db.prices[id] = v; else delete db.prices[id];
+  const id = el.dataset.id, v = parseFloat(el.value), c0 = todayCache[id], pk = priceKey(id, c0 ? c0.market : 'goals');
+  if (v > 1) db.prices[pk] = v; else delete db.prices[pk];
   try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) { }
-  const c = todayCache[id]; const cell = document.getElementById('sig_' + cssId(id)); if (c && cell) cell.innerHTML = sigHTML(c.e, db.prices[id]);
+  const c = todayCache[id]; const cell = document.getElementById('sig_' + cssId(id)); if (c && cell) cell.innerHTML = sigHTML(c.e, db.prices[pk]);
 }
 function logPaper(id) {
   const c = todayCache[id]; if (!c || !c.e.ok) { toast('No estimate for this fixture.'); return; }
-  const odds = db.prices[id] || null, s = FHE.signal(c.e, odds);
-  db.predictions.push({ id: Date.now(), fixtureId: id, match: `${c.f.home} vs ${c.f.away}`, home: c.f.home, away: c.f.away, div: c.f.div, market: 'Over 0.5 first-half goals', p: c.e.p, tier: c.e.tier, mode: 'v5-market', odds, closingOdds: null, kickoff: `${c.f.date}T${c.f.time || '15:00'}`, result: null, stake: 10, created: new Date().toISOString(), postKickoff: new Date(`${c.f.date}T${c.f.time || '15:00'}`) <= new Date(), modelVersion: FHE.VERSION, signal: s.level, value: s.value, paper: true });
+  const odds = db.prices[priceKey(id, c.market)] || null, s = FHE.signal(c.e, odds), isG = c.market === 'goals';
+  db.predictions.push({ id: Date.now(), fixtureId: id, marketKey: c.market, line: isG ? 0.5 : c.e.line, match: `${c.f.home} vs ${c.f.away}`, home: c.f.home, away: c.f.away, div: c.f.div, market: isG ? 'Over 0.5 first-half goals' : `Over ${c.e.line} match cards`, p: c.e.p, tier: c.e.tier, mode: isG ? 'v5-market' : 'v5.1-cards', odds, closingOdds: null, kickoff: `${c.f.date}T${c.f.time || '15:00'}`, result: null, stake: 10, created: new Date().toISOString(), postKickoff: new Date(`${c.f.date}T${c.f.time || '15:00'}`) <= new Date(), modelVersion: FHE.VERSION, signal: s.level, value: s.value, paper: true });
   persist(); toast(odds ? `Paper bet logged at ${odds} (${s.level === 'signal' ? 'signal' : s.level}).` : 'Prediction logged without a price — add the price to track profit.');
 }
 renderToday();

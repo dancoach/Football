@@ -2,6 +2,12 @@
 
 > ⚠ **Experimental and uncalibrated model.** This is for education and research. It is not betting advice.
 
+## v5.1 — match cards signals and after-lineup odds
+- Daily Scanner market selector: 1st-half goals over 0.5, or total match cards over 2.5 / 3.5 / 4.5 / 5.5.
+- Cards model: team venue card rates × cards drawn by the opponent, shrunk toward league means; negative-binomial spread. Referee left out because it made forecasts worse in testing. Walk-forward on 2,300 real matches: +2.9% (over 3.5) and +2.1% (over 4.5) Brier skill vs league average.
+- "Update after lineups": type the current over/under 2.5 prices so the goals estimate reflects confirmed teams.
+- Pending paper bets settle automatically when the morning data refresh brings in results.
+
 ## v5.0 — market-informed model and value signals
 - Model: first-half expected goals = 0.75 × market (average over/under 2.5 price, converted to a first-half figure using the league's first-half share) + 0.25 × team first-half model (blended on log scale). P(no 1H goal) is recalibrated on the league's previous 380 matches. Everything uses only data from before kick-off.
 - Real-data walk-forward test (1,088 held-out matches, Feb–Nov 2026): Brier 0.2071 vs 0.2104 for the league average (+1.6%), calibrated within about 2 points.
