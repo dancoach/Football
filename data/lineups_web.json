@@ -120,5 +120,67 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-11-29|Celta|Villarreal": {
+    "status": "confirmed",
+    "fetched": "2026-11-29T17:06:39+00:00",
+    "sources": [
+      "VAVEL live blog (alineación confirmada, 29/11 17:36 CET)",
+      "Comuniate (alineaciones confirmadas, 29/11 17:19 CET)"
+    ],
+    "home": {
+      "formation": "3-4-3",
+      "xi": [
+        "Radu",
+        "Alvaro Nunez",
+        "Caceres",
+        "Alonso",
+        "Javi Rueda",
+        "Moriba",
+        "Antanon",
+        "Galan",
+        "Hugo Alvarez",
+        "Jutgla",
+        "Swedberg"
+      ],
+      "changes": {
+        "out": [
+          "Javi Rodriguez",
+          "Carreira",
+          "Febas"
+        ],
+        "in": [
+          "Alvaro Nunez",
+          "Javi Rueda",
+          "Antanon"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Gulacsi",
+        "Freeman",
+        "Logan Costa",
+        "Veiga",
+        "Romero",
+        "Buchanan",
+        "Macia",
+        "Gueye",
+        "Comesana",
+        "Mikautadze",
+        "Oluwaseyi"
+      ],
+      "changes": {
+        "out": [
+          "Moleiro"
+        ],
+        "in": [
+          "Macia"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
