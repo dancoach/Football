@@ -453,6 +453,271 @@
     "SportsCafe",
     "fussballtransfers.com"
    ]
+  },
+  "E0|2026-11-29|Sunderland|Tottenham": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Roefs",
+     "Meunier",
+     "Mukiele",
+     "O'Nien",
+     "Reinildo",
+     "Ahoka",
+     "Sadiki",
+     "Hume",
+     "Le Fée",
+     "Talbi",
+     "Isidor"
+    ],
+    "absent": [
+     {
+      "name": "Alderete",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Ballard",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Xhaka",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Brobbey",
+      "status": "out",
+      "reason": "discomfort"
+     },
+     {
+      "name": "Diarra",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Mundle",
+      "status": "out",
+      "reason": "knee"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Kinsky",
+     "Porro",
+     "van Hecke",
+     "van de Ven",
+     "Udogie",
+     "Tonali",
+     "Fernandes",
+     "Kudus",
+     "Maddison",
+     "Williams-Barnett",
+     "Solanke"
+    ],
+    "absent": [
+     {
+      "name": "Adarabioyo",
+      "status": "doubt",
+      "reason": "knock/calf (ESPN lists out; EPL Index says back in training, uncertain)"
+     },
+     {
+      "name": "Bergvall",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Simons",
+      "status": "out",
+      "reason": "ACL"
+     },
+     {
+      "name": "Tel",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Mudryk",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Savio",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Odobert",
+      "status": "out",
+      "reason": "ACL"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Peter Bankes",
+    "source": "ESPN / theScore (appointment); Soccerbase (stats)",
+    "games": 7,
+    "cardsPerGame": 5.14,
+    "season": "2026/27"
+   },
+   "sources": [
+    "ESPN (preview, 27 Nov 2026)",
+    "EPL Index via Yahoo Sports (29 Nov 2026)",
+    "theScore",
+    "Soccerbase"
+   ]
+  },
+  "D1|2026-11-29|Freiburg|RB Leipzig": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Backhaus",
+     "Makengo",
+     "Lienhart",
+     "Ginter",
+     "Treu",
+     "Engelhardt",
+     "Eggestein",
+     "Scherhant",
+     "Suzuki",
+     "Beste",
+     "Matanovic"
+    ],
+    "absent": []
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Vandevoordt",
+     "Raum",
+     "Esteve",
+     "Orban",
+     "Baku",
+     "Banzuzi",
+     "El Aynaoui",
+     "Nusa",
+     "Nkunku",
+     "Gruda",
+     "Romulo"
+    ],
+    "absent": [
+     {
+      "name": "Lukeba",
+      "status": "out",
+      "reason": "knee injury (bruised knee)"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": null,
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "bundesliga.com (probable lineups, matchday 11 2026/27)",
+    "foxsports.com (match page, injury notes)"
+   ]
+  },
+  "SP1|2026-11-29|La Coruna|Barcelona": {
+   "home": {
+    "formation": "4-5-1",
+    "xi": [
+     "Roman",
+     "Navarro",
+     "Noubi",
+     "Loureiro",
+     "Quagliata",
+     "Luismi",
+     "Soriano",
+     "Casado",
+     "Rodriguez",
+     "Hernandez",
+     "Aubameyang"
+    ],
+    "absent": [
+     {
+      "name": "Bright Ede",
+      "status": "doubt",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Zakaria Eddahchouri",
+      "status": "doubt",
+      "reason": "wrist"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Garcia",
+     "Garcia",
+     "Cubarsi",
+     "Martin",
+     "Cancelo",
+     "Bernal",
+     "Pedri",
+     "Yamal",
+     "Olmo",
+     "Gordon",
+     "Raphinha"
+    ],
+    "absent": [
+     {
+      "name": "Roony Bardghji",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Xavi Espart",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Fermin Lopez",
+      "status": "out",
+      "reason": "suspension"
+     },
+     {
+      "name": "Rodri",
+      "status": "doubt",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Andreas Christensen",
+      "status": "doubt",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Lamine Yamal",
+      "status": "doubt",
+      "reason": "ankle"
+     },
+     {
+      "name": "Alejandro Balde",
+      "status": "doubt",
+      "reason": "ankle"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Isidro Díaz de Mera Escuderos",
+    "source": "LaLiga.com match page",
+    "games": 7,
+    "cardsPerGame": 5.86,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Sports Mole (preview + team news, predicted XIs)",
+    "LaLiga.com match centre (officials)",
+    "FC Barcelona official site (fixture, squad news)",
+    "FutbolFantasy (referee stats 2026/27)"
+   ]
   }
  },
  "updated": "2026-11-29T11:25:01Z"
