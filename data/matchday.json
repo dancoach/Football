@@ -1105,7 +1105,326 @@
     "t-online.de (match ticker, referee)",
     "footmercato.net (referee stats)"
    ]
+  },
+  "F1|2026-11-29|Lyon|Monaco": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Greif",
+     "Athekame",
+     "Bacher",
+     "Niakhate",
+     "Tagliafico",
+     "Nartey",
+     "Tessmann",
+     "Tolisso",
+     "Nuamah",
+     "Openda",
+     "Nakamura"
+    ],
+    "absent": [
+     {
+      "name": "Morton",
+      "status": "out",
+      "reason": "adductor/groin surgery (pubalgia), out until February"
+     },
+     {
+      "name": "Sulc",
+      "status": "out",
+      "reason": "meniscus injury"
+     },
+     {
+      "name": "Ouedraogo",
+      "status": "out",
+      "reason": "cruciate ligament tear (knee)"
+     },
+     {
+      "name": "Mata",
+      "status": "doubt",
+      "reason": "unspecified"
+     },
+     {
+      "name": "Bidstrup",
+      "status": "doubt",
+      "reason": "unspecified; reportedly left out of matchday squad"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-1-2",
+    "xi": [
+     "Hradecky",
+     "Dier",
+     "Sane",
+     "Mawissa",
+     "Vanderson",
+     "Teze",
+     "Zakaria",
+     "Nazinho",
+     "Minamino",
+     "Balogun",
+     "Abline"
+    ],
+    "absent": [
+     {
+      "name": "Golovin",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Fati",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Idumbo",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Coulibaly",
+      "status": "out",
+      "reason": "suspension"
+     },
+     {
+      "name": "Camara",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Brunner",
+      "status": "doubt",
+      "reason": "hamstring problem"
+     },
+     {
+      "name": "Salisu",
+      "status": "doubt",
+      "reason": "left knee discomfort"
+     },
+     {
+      "name": "Kohn",
+      "status": "doubt",
+      "reason": "unspecified"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jérôme Brisard",
+    "source": "Flashscore.fr / Lyonfoot (appointment); fussballtransfers.com + Foot Mercato (stats)",
+    "games": 8,
+    "cardsPerGame": 2.75,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Flashscore.fr",
+    "RotoWire",
+    "Playmakerstats (via Yahoo Sports)",
+    "Lyonfoot.com",
+    "fussballtransfers.com",
+    "Foot Mercato"
+   ]
+  },
+  "I1|2026-11-29|Como|Juventus": {
+   "home": {
+    "formation": null,
+    "xi": [
+     "Butez",
+     "Chalobah",
+     "Coutoy",
+     "Ramon",
+     "Valle",
+     "Baturina",
+     "Da Cunha",
+     "Perrone",
+     "Milla",
+     "Paz",
+     "Douvikas"
+    ],
+    "absent": [
+     {
+      "name": "Kambwala",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Caqueret",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Keane",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Rodriguez",
+      "status": "out",
+      "reason": "injury (until 21/12)"
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "xi": [
+     "Vicario",
+     "Bremer",
+     "Celik",
+     "Lucumi",
+     "Cabal",
+     "Conceicao",
+     "Douglas Luiz",
+     "Koopmeiners",
+     "McKennie",
+     "Kolo Muani",
+     "Woltemade"
+    ],
+    "absent": [
+     {
+      "name": "Grabara",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Locatelli",
+      "status": "out",
+      "reason": "injury (until 08/02)"
+     },
+     {
+      "name": "Thuram",
+      "status": "out",
+      "reason": "injury (until 01/01)"
+     },
+     {
+      "name": "Gonzalez",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Milik",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Yildiz",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Cabal",
+      "status": "doubt",
+      "reason": "fitness (65% chance to play)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Mariani",
+    "source": "Fantacalcio.it",
+    "games": 3,
+    "cardsPerGame": 4.33,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Fantacalcio-Online (probable XIs, absentees)",
+    "Fantacalcio.it (match page, referee)",
+    "BeSoccer (referee stats)"
+   ]
+  },
+  "SP1|2026-11-29|Sociedad|Sevilla": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Remiro",
+     "Fort",
+     "Zubeldia",
+     "Sarr",
+     "Gomez",
+     "Sucic",
+     "Gorrotxategi",
+     "Soler",
+     "Guedes",
+     "Oyarzabal",
+     "Oskarsson"
+    ],
+    "absent": [
+     {
+      "name": "Herrera",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Odriozola",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Barrenetxea",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Aramburu",
+      "status": "out",
+      "reason": "hip injury"
+     },
+     {
+      "name": "Astiazaran",
+      "status": "out",
+      "reason": "knock"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Vlachodimos",
+     "Iglesias",
+     "Castrin",
+     "Salas",
+     "Suazo",
+     "Agoume",
+     "Guridi",
+     "Vargas",
+     "Fofana",
+     "Correia",
+     "Stassin"
+    ],
+    "absent": [
+     {
+      "name": "Marcao",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Carmona",
+      "status": "out",
+      "reason": "broken leg"
+     },
+     {
+      "name": "Alfon Gonzalez",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Sierra",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Muñiz Muñoz",
+    "source": "LaLiga.com match page",
+    "games": 5,
+    "cardsPerGame": 4.0,
+    "season": "2026/27"
+   },
+   "sources": [
+    "Sports Mole (preview, 27 Nov 2026)",
+    "LaLiga.com match page",
+    "FutbolFantasy (referee stats 2026/27)",
+    "Starting11 (injury reasons)"
+   ]
   }
  },
- "updated": "2026-11-29T11:27:23Z"
+ "updated": "2026-11-29T11:35:24Z"
 }
