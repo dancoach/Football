@@ -2,27 +2,113 @@
  "fixtures": {
   "F1|2026-11-29|Auxerre|Marseille": {
    "home": {
-    "formation": null,
-    "xi": [],
-    "absent": []
+    "formation": "3-4-3",
+    "xi": [
+     "Nardi",
+     "Diomandé",
+     "Siwe",
+     "Tuanzebe",
+     "Senaya",
+     "Ahamada",
+     "Danois",
+     "Oppegard",
+     "Faivre",
+     "Archer",
+     "Labeau-Lascary"
+    ],
+    "absent": [
+     {
+      "name": "Okoh",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Dioussé",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Fofana",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Namaso",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Zaddy",
+      "status": "out",
+      "reason": "unavailable (no reason given)"
+     },
+     {
+      "name": "Sy",
+      "status": "doubt",
+      "reason": "injury in training"
+     },
+     {
+      "name": "Senaya",
+      "status": "doubt",
+      "reason": "doubtful per Foot Marseille (no reason given)"
+     },
+     {
+      "name": "Danois",
+      "status": "doubt",
+      "reason": "doubtful per Foot Marseille (no reason given)"
+     }
+    ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
-    "absent": []
+    "formation": "4-2-3-1",
+    "xi": [
+     "De Lange",
+     "Weah",
+     "Egan-Riley",
+     "Aguerd",
+     "Garcia",
+     "Nnadi",
+     "Højbjerg",
+     "Harit",
+     "Abdelli",
+     "Paixão",
+     "Gouiri"
+    ],
+    "absent": [
+     {
+      "name": "Cornelius",
+      "status": "out",
+      "reason": "injury (rehabilitation)"
+     },
+     {
+      "name": "Emerson",
+      "status": "out",
+      "reason": "injury (rehabilitation)"
+     },
+     {
+      "name": "Kondogbia",
+      "status": "doubt",
+      "reason": "injury (missed Europa League v Levski Sofia)"
+     }
+    ]
    },
    "referee": {
-    "name": "François Letexier",
-    "source": "futboltotal.futbol (not yet confirmed by LFP); stats: footmercato.net",
-    "games": 8,
-    "cardsPerGame": 2.8,
+    "name": "Jérémie Pignard",
+    "source": "FFF designation change (replaces François Letexier) reported by footballclubdemarseille.fr, befoot.net, butfootballclub.fr; season stats from footmercato.net referee page",
+    "games": 6,
+    "cardsPerGame": 3.33,
     "season": "2026/27"
    },
    "sources": [
     "futboltotal.futbol",
     "footmercato.net (referee stats 2026/27)",
     "ligue1.com (MD11 2026/27 referee list - fixture not on it)",
-    "sportschau.de (confirms matchday 12 2026/27 fixture)"
+    "sportschau.de (confirms matchday 12 2026/27 fixture)",
+    "befoot.net 29 Nov 2026 (both XIs, absentees, referee change Letexier -> Pignard per FFF)",
+    "butfootballclub.fr 27 Nov 2026 (both XIs, absentees); 29 Nov 2026 (Pignard confirmed, Weah in OM squad)",
+    "footmarseille.com 28 Nov 2026 (both XIs - Auxerre given in back three w/ Makosso & Ekwah variant, absentees incl. Zaddy, Senaya/Danois doubts)",
+    "footballclubdemarseille.fr (FFF announced Fri 27 Nov Pignard replaces Letexier)",
+    "footmercato.net/arbitre/jeremie-pignard (2026/27 L1: 6 games, 20 yellows, 0 reds)"
    ]
   },
   "I1|2026-11-29|Sassuolo|Napoli": {
@@ -144,8 +230,20 @@
   },
   "SP1|2026-11-29|Valencia|Osasuna": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-4-2",
+    "xi": [
+     "Dimitrievski",
+     "Maffeo",
+     "Tárrega",
+     "Copete",
+     "Gayà",
+     "Raba",
+     "Pepelu",
+     "Rodríguez",
+     "Rioja",
+     "Guerra",
+     "Sadiq"
+    ],
     "absent": [
      {
       "name": "Foulquier",
@@ -175,148 +273,200 @@
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Herrera",
+     "Rosier",
+     "Boyomo",
+     "Herrando",
+     "Rico",
+     "Moncayola",
+     "Gómez",
+     "Barja",
+     "Oroz",
+     "García",
+     "Budimir"
+    ],
     "absent": [
      {
       "name": "Catena",
       "status": "out",
-      "reason": "suspension (sent off, two yellows)"
+      "reason": "suspension"
      },
      {
       "name": "Fernández",
       "status": "out",
-      "reason": "injury (calf)"
+      "reason": "injury"
      },
      {
       "name": "Bretones",
       "status": "out",
-      "reason": "injury (soleus/calf)"
+      "reason": "injury"
      },
      {
       "name": "Yeboah",
       "status": "out",
-      "reason": "injury (knee sprain)"
+      "reason": "injury"
      },
      {
       "name": "Del Castillo",
       "status": "out",
-      "reason": "muscle injury"
+      "reason": "injury"
      },
      {
       "name": "Oroz",
       "status": "doubt",
-      "reason": "injury (hamstring)"
+      "reason": "injury"
+     },
+     {
+      "name": "Rosier",
+      "status": "doubt",
+      "reason": "injury"
      },
      {
       "name": "Rico",
       "status": "doubt",
-      "reason": "muscle injury"
+      "reason": "injury"
      }
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "name": "Javier Alberola Rojas",
+    "source": "iusport.com (designation: 'Alberola Rojas, árbitro del Valencia-Osasuna'); ElDesmarque 29 Nov; stats statz.ai",
+    "games": 7,
+    "cardsPerGame": 4.71,
+    "season": "2026/27",
+    "note": "4.71 = 33 yellows / 7 LaLiga games (24 Aug-8 Nov 2026) per statz.ai match table; 2026/27 red cards not broken out, so true yellow+red per game may be slightly higher"
    },
    "sources": [
     "comuniate.com (bajas/sanciones)",
     "starting11.com (availability)",
     "rfef.es (no Primera J14 designation found)",
     "kickoff.co.uk",
-    "sportschau.de"
+    "sportschau.de",
+    "ElDesmarque 29 Nov 2026 (probable XIs: Valencia with Maffeo at RB, Rioja/Danjuma doubt; Osasuna with Oroz returning, Dubasin variant; referee Alberola Rojas)",
+    "ElDesmarque 27 Nov 2026 (probable XIs; Osasuna 4-2-3-1 shape with Barja/Moro, Oroz, Rubén García; absentees; Oroz and Rosier doubts expected available)",
+    "Sports Mole 27 Nov 2026 (predicted XIs: Valencia 4-4-2 with Arnau Martínez at RB; Osasuna 4-2-3-1; team news)",
+    "iusport.com (referee designation)",
+    "statz.ai referee page (2026/27 match list: 7 games, 33 yellows)"
    ]
   },
   "E0|2026-11-29|Brighton|Newcastle": {
    "home": {
-    "formation": null,
+    "formation": "4-2-3-1",
     "xi": [
      "Verbruggen",
-     "Vuskovic",
-     "Boscagli",
-     "Dunk",
-     "De Cuyper",
      "Kadioglu",
-     "Ayari",
+     "Vuskovic",
+     "Dunk",
+     "Boscagli",
      "Gross",
      "Chema",
      "Gomez",
+     "Ayari",
+     "De Cuyper",
      "Rutter"
     ],
     "absent": [
      {
+      "name": "Costinha",
+      "status": "out",
+      "reason": "suspension (sent off, two yellows, at Hull)"
+     },
+     {
       "name": "Mitoma",
       "status": "out",
-      "reason": "hamstring"
-     },
-     {
-      "name": "O'Riley",
-      "status": "doubt",
-      "reason": "ankle"
-     },
-     {
-      "name": "Tzimas",
-      "status": "doubt",
-      "reason": "knee"
-     },
-     {
-      "name": "Yalcouye",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Yohanna",
-      "status": "out",
-      "reason": "injury setback"
+      "reason": "hamstring injury"
      },
      {
       "name": "Ferguson",
       "status": "out",
-      "reason": "ankle"
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Tzimas",
+      "status": "out",
+      "reason": "knee injury (back in training, not ready)"
+     },
+     {
+      "name": "Yalcouye",
+      "status": "out",
+      "reason": "listed out (reason not stated)"
+     },
+     {
+      "name": "Yohanna",
+      "status": "out",
+      "reason": "listed out (reason not stated)"
+     },
+     {
+      "name": "Boscagli",
+      "status": "doubt",
+      "reason": "illness (75%)"
+     },
+     {
+      "name": "Hadjam",
+      "status": "doubt",
+      "reason": "knee injury (75%)"
+     },
+     {
+      "name": "O'Riley",
+      "status": "doubt",
+      "reason": "ankle injury (75%)"
      }
     ]
    },
    "away": {
-    "formation": null,
+    "formation": "4-2-3-1",
     "xi": [
      "Hornicek",
-     "Livramento",
-     "Hall",
+     "Dedic",
      "Thiaw",
      "Burn",
-     "Willock",
+     "Hall",
+     "Ramsey",
      "Miley",
      "Elanga",
+     "Willock",
      "Barnes",
-     "Ramsey",
      "Osula"
     ],
     "absent": [
      {
       "name": "Joelinton",
       "status": "out",
-      "reason": "thigh"
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Jaouen",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Hall",
+      "status": "doubt",
+      "reason": "fitness (75% per FPL)"
      },
      {
       "name": "Livramento",
       "status": "doubt",
-      "reason": "fitness, final decision pending"
+      "reason": "returning from long injury; start in doubt"
      }
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Simon Hooper",
+    "source": "Premier League News Now preview 27 Nov 2026 (appointment); footmercato.net (stats)",
+    "games": 3,
+    "cardsPerGame": 3.0,
     "season": "2026/27"
    },
    "sources": [
     "RotoWire (projected lineups and injury notes, Brighton v Newcastle 2026-11-29 odds page)",
-    "newcastleunited.com (fixture page, lists Sat 28 Nov 2026 15:00)"
+    "newcastleunited.com (fixture page, lists Sat 28 Nov 2026 15:00)",
+    "The False 9 preview 28 Nov 2026, updated 13:12 (both XIs ordered, 4-2-3-1, absentees with FPL %; Newcastle RB Dedic not Livramento)",
+    "Premier League News Now preview 27 Nov 2026 (referee Simon Hooper, assistants Holmes/Long; absentees)",
+    "footmercato.net/arbitre/simon-hooper (PL 2026/27: 3 matches, 8 yellows, 1 red; column mapping inferred)",
+    "statz.ai (Hooper listed for Brighton v Newcastle Sun 29 Nov 14:05; its 17 games/4.24 cpg mixes 2025/26 and 2026/27, not used)"
    ]
   },
   "E0|2026-11-29|Crystal Palace|Hull": {
@@ -432,14 +582,80 @@
   },
   "E0|2026-11-29|Fulham|Bournemouth": {
    "home": {
-    "formation": null,
-    "xi": [],
-    "absent": []
+    "formation": "4-2-3-1",
+    "xi": [
+     "Leno",
+     "Tete",
+     "Affengruber",
+     "Bassey",
+     "Robinson",
+     "Berge",
+     "Charles",
+     "Bobb",
+     "King",
+     "Iwobi",
+     "Muniz"
+    ],
+    "absent": [
+     {
+      "name": "Smith Rowe",
+      "status": "out",
+      "reason": "hip injury"
+     },
+     {
+      "name": "Lecomte",
+      "status": "out",
+      "reason": "Achilles injury"
+     },
+     {
+      "name": "Andersen",
+      "status": "out",
+      "reason": "knee/fitness problem (Sports Mole lists as doubt)"
+     }
+    ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
-    "absent": []
+    "formation": "4-2-3-1",
+    "xi": [
+     "Petrovic",
+     "Smith",
+     "Hill",
+     "Silva",
+     "Truffert",
+     "Adams",
+     "Christie",
+     "Rayan",
+     "Kluivert",
+     "Tavernier",
+     "Evanilson"
+    ],
+    "absent": [
+     {
+      "name": "Juanlu",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Toth",
+      "status": "out",
+      "reason": "hamstring/thigh injury"
+     },
+     {
+      "name": "Araujo",
+      "status": "out",
+      "reason": "thigh injury (Sports Mole lists as doubt)"
+     },
+     {
+      "name": "Kroupi",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Gannon-Doak",
+      "status": "doubt",
+      "reason": "illness"
+     }
+    ]
    },
    "referee": {
     "name": "Stuart Attwell",
@@ -451,7 +667,10 @@
    "sources": [
     "theScore",
     "SportsCafe",
-    "fussballtransfers.com"
+    "fussballtransfers.com",
+    "Sports Mole team news 28 Nov 2026 (both XIs, absentees)",
+    "RotoWire preview 28 Nov 2026 (both XIs with 4-2-3-1, absentees; had Castagne at RB)",
+    "The False 9 preview 28 Nov 2026 (XIs, absentee table; Tete RB, Sessegnon LB)"
    ]
   },
   "E0|2026-11-29|Sunderland|Tottenham": {
@@ -1641,5 +1860,5 @@
    ]
   }
  },
- "updated": "2026-11-29T11:35:24Z"
+ "updated": "2026-11-29T11:59:04Z"
 }
