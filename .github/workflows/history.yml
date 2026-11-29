@@ -1,0 +1,40 @@
+name: Player-cards history (free test data)
+
+on:
+  schedule:
+    - cron: "20 0 * * *"    # just after the API's daily quota resets (00:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-and-pages
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect next batch (stops by itself when the season is complete)
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          FHE_HIST_SEASON: "2024"
+          FHE_HIST_LEAGUES: "E0"
+        run: python scripts/apifootball.py history
+      - name: Commit
+        run: |
+          git config user.name "firsthalf-edge-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No changes"; else
+            git commit -m "History batch $(date -u +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
