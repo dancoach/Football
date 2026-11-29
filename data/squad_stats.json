@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:05:35Z",
+ "updated": "2026-11-29T12:05:39Z",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -3145,6 +3145,798 @@
      "yellow": 0,
      "red": 0,
      "fouls": 4
+    }
+   ]
+  },
+  "Villarreal": {
+   "source": "https://www.laliga.com/clubes/villarreal-cf/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Júnior R.",
+     "pos": "G",
+     "minutes": 360,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Costa",
+     "pos": "D",
+     "minutes": 263,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Freeman",
+     "pos": "D",
+     "minutes": 710,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Pau Navarro",
+     "pos": "D",
+     "minutes": 522,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 6
+    },
+    {
+     "name": "Gerard",
+     "pos": "F",
+     "minutes": 434,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Foyth",
+     "pos": "D",
+     "minutes": 481,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Mikautadze",
+     "pos": "F",
+     "minutes": 750,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "A. Moleiro",
+     "pos": "M",
+     "minutes": 798,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 9
+    },
+    {
+     "name": "I. Akhomach",
+     "pos": "F",
+     "minutes": 388,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Renato Veiga",
+     "pos": "D",
+     "minutes": 1080,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Santi C.v.",
+     "pos": "M",
+     "minutes": 679,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 21
+    },
+    {
+     "name": "Mouriño",
+     "pos": "D",
+     "minutes": 585,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Macia",
+     "pos": "M",
+     "minutes": 393,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Buchanan",
+     "pos": "F",
+     "minutes": 711,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Gueye",
+     "pos": "M",
+     "minutes": 899,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 13
+    },
+    {
+     "name": "Pepe",
+     "pos": "F",
+     "minutes": 523,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "C. Romero",
+     "pos": "D",
+     "minutes": 607,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Oluwaseyi",
+     "pos": "F",
+     "minutes": 297,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Ayoze",
+     "pos": "F",
+     "minutes": 663,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "S. Cardona",
+     "pos": "D",
+     "minutes": 536,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 10
+    },
+    {
+     "name": "Saliba",
+     "pos": "M",
+     "minutes": 360,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Gulácsi",
+     "pos": "G",
+     "minutes": 810,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Nizar",
+     "pos": "F",
+     "minutes": 10,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    }
+   ]
+  },
+  "Juventus": {
+   "source": "https://www.myfootballfacts.com/team/juventus-fc/",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Bremer",
+     "pos": "D",
+     "minutes": 1080,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Douglas Luiz",
+     "pos": "M",
+     "minutes": 962,
+     "yellow": 2,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Guglielmo Vicario",
+     "pos": "G",
+     "minutes": 1080,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Randal Kolo Muani",
+     "pos": "F",
+     "minutes": 1020,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kerim Alajbegović",
+     "pos": "F",
+     "minutes": 517,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Pierre Kalulu",
+     "pos": "D",
+     "minutes": 990,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Teun Koopmeiners",
+     "pos": "M",
+     "minutes": 510,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Edon Zhegrova",
+     "pos": "F",
+     "minutes": 336,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Jhon Lucumí",
+     "pos": "D",
+     "minutes": 822,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nick Woltemade",
+     "pos": "F",
+     "minutes": 447,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Jeremie Boga",
+     "pos": "F",
+     "minutes": 241,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Weston McKennie",
+     "pos": "M",
+     "minutes": 706,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Zeki Celik",
+     "pos": "D",
+     "minutes": 667,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Andrea Cambiaso",
+     "pos": "D",
+     "minutes": 224,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Francisco Conceição",
+     "pos": "F",
+     "minutes": 434,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Pape Matar Sarr",
+     "pos": "M",
+     "minutes": 350,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Federico Gatti",
+     "pos": "D",
+     "minutes": 205,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Lloyd Kelly",
+     "pos": "D",
+     "minutes": 258,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Nico González",
+     "pos": "F",
+     "minutes": 355,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Juan Cabal",
+     "pos": "D",
+     "minutes": 265,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Manuel Locatelli",
+     "pos": "M",
+     "minutes": 270,
+     "yellow": 1,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Jeff Ekhator",
+     "pos": "F",
+     "minutes": 12,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Jonathan David",
+     "pos": null,
+     "minutes": 57,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Justin Oke Oboavwoduo",
+     "pos": "F",
+     "minutes": 3,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    },
+    {
+     "name": "Kenan Yıldız",
+     "pos": "F",
+     "minutes": 69,
+     "yellow": 0,
+     "red": 0,
+     "fouls": null
+    }
+   ]
+  },
+  "Sociedad": {
+   "source": "https://www.laliga.com/clubes/real-sociedad/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "A. Remiro",
+     "pos": "G",
+     "minutes": 1080,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Aramburu",
+     "pos": "D",
+     "minutes": 797,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 31
+    },
+    {
+     "name": "Aihen",
+     "pos": "D",
+     "minutes": 198,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Gorrotxa",
+     "pos": "M",
+     "minutes": 491,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Zubeldia",
+     "pos": "D",
+     "minutes": 623,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Jon Martín",
+     "pos": "D",
+     "minutes": 906,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 13
+    },
+    {
+     "name": "Barrene",
+     "pos": "F",
+     "minutes": 626,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 13
+    },
+    {
+     "name": "Turrientes",
+     "pos": "M",
+     "minutes": 419,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Oskarsson",
+     "pos": "F",
+     "minutes": 673,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 13
+    },
+    {
+     "name": "Oyarzabal",
+     "pos": "F",
+     "minutes": 872,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Guedes",
+     "pos": "F",
+     "minutes": 644,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 8
+    },
+    {
+     "name": "Ochieng",
+     "pos": "F",
+     "minutes": 313,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Marrero",
+     "pos": "G",
+     "minutes": 90,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Take",
+     "pos": "F",
+     "minutes": 393,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Marin",
+     "pos": "M",
+     "minutes": 66,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 1
+    },
+    {
+     "name": "J. Pacheco",
+     "pos": "D",
+     "minutes": 20,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Sergio Gómez",
+     "pos": "F",
+     "minutes": 972,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "C.soler",
+     "pos": "M",
+     "minutes": 871,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "M.sarr",
+     "pos": "D",
+     "minutes": 598,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Herrera",
+     "pos": "M",
+     "minutes": 512,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 12
+    },
+    {
+     "name": "H. Fort",
+     "pos": "D",
+     "minutes": 232,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Zakharyan",
+     "pos": "M",
+     "minutes": 84,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Sucic",
+     "pos": "M",
+     "minutes": 958,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 6
+    },
+    {
+     "name": "Marchal",
+     "pos": "F",
+     "minutes": 112,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Beitia",
+     "pos": "D",
+     "minutes": 270,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 2
+    }
+   ]
+  },
+  "Sevilla": {
+   "source": "https://www.laliga.com/clubes/sevilla-fc/estadisticas",
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "Odysseas",
+     "pos": "G",
+     "minutes": 990,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0
+    },
+    {
+     "name": "Iglesias",
+     "pos": "D",
+     "minutes": 972,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Julio Díaz",
+     "pos": "D",
+     "minutes": 104,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Kike Salas",
+     "pos": "D",
+     "minutes": 808,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 14
+    },
+    {
+     "name": "A. Castrin",
+     "pos": "D",
+     "minutes": 840,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Agoumé",
+     "pos": "M",
+     "minutes": 987,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 22
+    },
+    {
+     "name": "Alfon",
+     "pos": "F",
+     "minutes": 60,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Kochorashvili",
+     "pos": "M",
+     "minutes": 276,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 3
+    },
+    {
+     "name": "Robbie Ure",
+     "pos": "F",
+     "minutes": 566,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 11
+    },
+    {
+     "name": "Peque",
+     "pos": "F",
+     "minutes": 214,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Vargas",
+     "pos": "M",
+     "minutes": 102,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 1
+    },
+    {
+     "name": "Sangante",
+     "pos": "D",
+     "minutes": 282,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 5
+    },
+    {
+     "name": "Manu Bueno",
+     "pos": "M",
+     "minutes": 143,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 7
+    },
+    {
+     "name": "Isaac",
+     "pos": "F",
+     "minutes": 331,
+     "yellow": 3,
+     "red": 1,
+     "fouls": 12
+    },
+    {
+     "name": "Suazo",
+     "pos": "D",
+     "minutes": 987,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 19
+    },
+    {
+     "name": "Guridi",
+     "pos": "M",
+     "minutes": 355,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Stassin",
+     "pos": "F",
+     "minutes": 382,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Felix",
+     "pos": "F",
+     "minutes": 526,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 7
+    },
+    {
+     "name": "Ejuke",
+     "pos": "F",
+     "minutes": 416,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 4
+    },
+    {
+     "name": "Carmona",
+     "pos": "D",
+     "minutes": 85,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Fofana",
+     "pos": "M",
+     "minutes": 618,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2
+    },
+    {
+     "name": "Nico Guillen",
+     "pos": "M",
+     "minutes": 90,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 5
+    },
+    {
+     "name": "Miguel Sierra",
+     "pos": "F",
+     "minutes": 564,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 8
     }
    ]
   }
