@@ -10,7 +10,7 @@ Modes:
 Key comes from env APIFOOTBALL_KEY (a GitHub secret). Without it the script exits quietly.
 Writes only to data/api/. Never prints the key. Standard library only.
 """
-import datetime as dt, glob, json, os, sys, time, urllib.parse, urllib.request
+import datetime as dt, glob, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 KEY = os.environ.get("APIFOOTBALL_KEY", "").strip()
 BASE = os.environ.get("APIFOOTBALL_BASE", "https://v3.football.api-sports.io").rstrip("/")
@@ -46,9 +46,17 @@ def api(path, **params):
         raise RuntimeError("daily quota exhausted")
     url = f"{BASE}/{path}?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"x-apisports-key": KEY})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        body = json.loads(r.read().decode("utf-8"))
-        rem = r.headers.get("x-ratelimit-requests-remaining")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = json.loads(r.read().decode("utf-8"))
+                rem = r.headers.get("x-ratelimit-requests-remaining")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(65)  # per-minute limit: wait for the next minute
+                continue
+            raise
     state["calls"] += 1
     if rem is not None:
         try:
@@ -58,7 +66,7 @@ def api(path, **params):
     errs = body.get("errors")
     if errs and (isinstance(errs, dict) and errs or isinstance(errs, list) and errs):
         raise RuntimeError(f"{path}: {errs}")
-    time.sleep(2.2)  # stay under the free plan's per-minute limit
+    time.sleep(float(os.environ.get("FHE_API_GAP", "6.5")))  # free plan allows about 10 requests a minute
     return body
 
 
