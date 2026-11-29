@@ -1,1 +1,1 @@
-{"history":{"calls":10,"errors":["history E0 players 1208030: HTTP Error 429: Too Many Requests"],"ran":"2026-11-29T10:43:52+00:00","remaining":85},"probe":{"calls":2,"errors":[],"ran":"2026-11-29T10:33:37+00:00","remaining":100}}
+{"history":{"calls":83,"errors":[],"ran":"2026-11-29T10:54:02+00:00","remaining":2},"probe":{"calls":2,"errors":[],"ran":"2026-11-29T10:33:37+00:00","remaining":100}}
