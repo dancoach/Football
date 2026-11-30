@@ -126,5 +126,74 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-11-30|Espanol|Getafe": {
+    "status": "confirmed",
+    "fetched": "2026-11-30T19:36:55+00:00",
+    "sources": [
+      "eldesmarque.com (alineaciones confirmadas, 30/11 19:47, image credited RCDE)",
+      "sportaragon.com (alineaciones confirmadas, 30/11 20:05)",
+      "comuniate.com (alineaciones confirmadas, 30/11 19:57; Espanyol list has Hartman instead of Quilindschy)"
+    ],
+    "home": {
+      "formation": "4-4-2",
+      "xi": [
+        "Fortuno",
+        "El Hilali",
+        "Cabrera",
+        "Quilindschy",
+        "Hinojo",
+        "Lozano",
+        "Bauza",
+        "Santiago",
+        "Bryan Zaragoza",
+        "Puado",
+        "Roberto Fernandez"
+      ],
+      "changes": {
+        "out": [
+          "Hartman",
+          "Dolan",
+          "Exposito",
+          "Hernandez",
+          "Pere Milla"
+        ],
+        "in": [
+          "Quilindschy",
+          "Hinojo",
+          "Bauza",
+          "Bryan Zaragoza",
+          "Puado"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Soria",
+        "Boselli",
+        "Gudelj",
+        "Zaid Romero",
+        "Mojica",
+        "Andres Garcia",
+        "Mangala",
+        "Mario Martin",
+        "Terrats",
+        "Satriano",
+        "Unal"
+      ],
+      "changes": {
+        "out": [
+          "Valou",
+          "Francho"
+        ],
+        "in": [
+          "Boselli",
+          "Mario Martin"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
