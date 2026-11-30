@@ -226,5 +226,37 @@
       "Correia",
       "Stassin"
     ]
+  },
+  "Lecce": {
+    "date": "2026-11-30",
+    "xi": [
+      "Falcone",
+      "Danilo Veiga",
+      "Gaspar",
+      "Siebert",
+      "Gallo",
+      "Coulibaly",
+      "Ngom",
+      "Berisha",
+      "Monteiro",
+      "Geubbels",
+      "Fatah"
+    ]
+  },
+  "Atalanta": {
+    "date": "2026-11-30",
+    "xi": [
+      "Sportiello",
+      "Bellanova",
+      "Scalvini",
+      "Kristensen",
+      "Zappacosta",
+      "Kessié",
+      "Pasalic",
+      "Elmas",
+      "De Ketelaere",
+      "Zalewski",
+      "Krstovic"
+    ]
   }
 }

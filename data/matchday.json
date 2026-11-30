@@ -46,6 +46,11 @@
       "name": "Geubbels",
       "status": "doubt",
       "reason": "selection doubt (sources disagree on start)"
+     },
+     {
+      "name": "Tiago Gabriel",
+      "status": "out",
+      "reason": "not in matchday squad (in the stands) per official lineup reports"
      }
     ]
    },
