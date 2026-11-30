@@ -1,7 +1,7 @@
 {
   "app": "FirstHalf Edge",
   "version": "4.0",
-  "updated": "2026-11-29T09:57:39+00:00",
+  "updated": "2026-11-30T16:54:23+00:00",
   "source": "https://www.football-data.co.uk",
   "leagues": {
     "E0": "Premier League",
@@ -21,35 +21,35 @@
       "div": "E0",
       "season": "2627",
       "kind": "results",
-      "rows": 110
+      "rows": 120
     },
     {
       "path": "results/SP1_2627.csv",
       "div": "SP1",
       "season": "2627",
       "kind": "results",
-      "rows": 129
+      "rows": 138
     },
     {
       "path": "results/D1_2627.csv",
       "div": "D1",
       "season": "2627",
       "kind": "results",
-      "rows": 90
+      "rows": 99
     },
     {
       "path": "results/I1_2627.csv",
       "div": "I1",
       "season": "2627",
       "kind": "results",
-      "rows": 120
+      "rows": 128
     },
     {
       "path": "results/F1_2627.csv",
       "div": "F1",
       "season": "2627",
       "kind": "results",
-      "rows": 99
+      "rows": 108
     },
     {
       "path": "results/E0_2526.csv",
