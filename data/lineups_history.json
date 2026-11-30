@@ -258,5 +258,37 @@
       "Zalewski",
       "Krstovic"
     ]
+  },
+  "Cagliari": {
+    "date": "2026-11-30",
+    "xi": [
+      "Caprile",
+      "Ze Pedro",
+      "Kofler",
+      "Rodriguez",
+      "Obert",
+      "Romano",
+      "Winks",
+      "Adopo",
+      "Maldini",
+      "Fadera",
+      "Mendy"
+    ]
+  },
+  "Milan": {
+    "date": "2026-11-30",
+    "xi": [
+      "Maignan",
+      "Gila",
+      "De Winter",
+      "Diawara",
+      "Hutchinson",
+      "Musah",
+      "Jashari",
+      "Moreira",
+      "Rabiot",
+      "Pulisic",
+      "Goncalo Ramos"
+    ]
   }
 }

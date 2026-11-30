@@ -64,5 +64,67 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-11-30|Cagliari|Milan": {
+    "status": "confirmed",
+    "fetched": "2026-11-30T19:06:29+00:00",
+    "sources": [
+      "pianetamilan.it (formazioni ufficiali, 30/11 19:28)",
+      "sardegnalive.net (formazioni ufficiali, 30/11 18:38)"
+    ],
+    "home": {
+      "formation": "4-3-2-1",
+      "xi": [
+        "Caprile",
+        "Ze Pedro",
+        "Kofler",
+        "Rodriguez",
+        "Obert",
+        "Romano",
+        "Winks",
+        "Adopo",
+        "Maldini",
+        "Fadera",
+        "Mendy"
+      ],
+      "changes": {
+        "out": [
+          "Deiola",
+          "Fazzini",
+          "Nzola"
+        ],
+        "in": [
+          "Winks",
+          "Fadera",
+          "Mendy"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Maignan",
+        "Gila",
+        "De Winter",
+        "Diawara",
+        "Hutchinson",
+        "Musah",
+        "Jashari",
+        "Moreira",
+        "Rabiot",
+        "Pulisic",
+        "Goncalo Ramos"
+      ],
+      "changes": {
+        "out": [
+          "Pavlovic"
+        ],
+        "in": [
+          "Hutchinson"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

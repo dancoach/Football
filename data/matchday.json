@@ -144,6 +144,11 @@
       "name": "Liteta",
       "status": "out",
       "reason": "listed unavailable, reason not stated (Eurosport via TuttoCagliari 26/11)"
+     },
+     {
+      "name": "Mina",
+      "status": "out",
+      "reason": "did not recover, in the stands (Sardegna Live 30/11)"
      }
     ]
    },
@@ -170,8 +175,8 @@
      },
      {
       "name": "Pavlovic",
-      "status": "doubt",
-      "reason": "fitness doubt; if not fit Tomori or Diawara moves inside"
+      "status": "out",
+      "reason": "listed absent in official-lineup report (PianetaMilan 30/11)"
      },
      {
       "name": "Bartesaghi",
