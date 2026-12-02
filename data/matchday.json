@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:18:54Z",
+ "updated": "2026-12-02T19:13:11+00:00",
  "fixtures": {
   "E0|2026-12-02|Chelsea|Crystal Palace": {
    "home": {
@@ -86,9 +86,12 @@
    "referee": {
     "name": "Thomas Kirk",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 1,
+    "cardsPerGame": 6.0,
+    "season": "2026/27",
+    "yellowPerGame": 6.0,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/chelsea/injury-news/team-news/chelsea-vs-crystal-palace-injury-suspension-list-predicted-xis_610185.html",
@@ -191,9 +194,12 @@
    "referee": {
     "name": "Craig Pawson",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 6,
+    "cardsPerGame": 4.33,
+    "season": "2026/27",
+    "yellowPerGame": 4.0,
+    "redPerGame": 0.33,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-nottm-forest-prediction-team-news-lineups_610184.html",
@@ -300,9 +306,12 @@
    "referee": {
     "name": "Lewis Smith",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 1,
+    "cardsPerGame": 6.0,
+    "season": "2026/27",
+    "yellowPerGame": 6.0,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/liverpool/team-news/liverpool-vs-sunderland-injury-suspension-list-predicted-xis_610251.html",
@@ -364,9 +373,12 @@
    "referee": {
     "name": "Christopher Kavanagh",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 8,
+    "cardsPerGame": 5.38,
+    "season": "2026/27",
+    "yellowPerGame": 4.88,
+    "redPerGame": 0.5,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-leeds-injury-suspension-list-predicted-xis_610176.html",

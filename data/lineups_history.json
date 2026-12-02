@@ -16,18 +16,18 @@
     ]
   },
   "Liverpool": {
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "xi": [
       "Alisson",
-      "Frimpong",
+      "Araujo",
       "Jacquet",
       "Van Dijk",
-      "Kerkez",
+      "Tsimikas",
+      "Nyoni",
       "Szoboszlai",
-      "Mac Allister",
-      "Barcola",
-      "Wirtz",
       "Ngumoha",
+      "Wirtz",
+      "Munoz",
       "Isak"
     ]
   },
@@ -337,6 +337,118 @@
       "Guler",
       "Vinicius",
       "Mbappe"
+    ]
+  },
+  "Chelsea": {
+    "date": "2026-12-02",
+    "xi": [
+      "Martinez",
+      "Gusto",
+      "Caicedo",
+      "Colwill",
+      "Chavarria",
+      "Henderson",
+      "Lavia",
+      "Neto",
+      "Palmer",
+      "Rogers",
+      "Emegha"
+    ]
+  },
+  "Crystal Palace": {
+    "date": "2026-12-02",
+    "xi": [
+      "Henderson",
+      "Khalaili",
+      "Richards",
+      "Canvot",
+      "Mitchell",
+      "Wharton",
+      "Lerma",
+      "Kamada",
+      "Pino",
+      "McNeil",
+      "Mateta"
+    ]
+  },
+  "Hull": {
+    "date": "2026-12-02",
+    "xi": [
+      "Tzolakis",
+      "Coyle",
+      "Ajayi",
+      "Herrington",
+      "Mendy",
+      "Thomas",
+      "Belloumi",
+      "Crooks",
+      "Slater",
+      "Stroud",
+      "McBurnie"
+    ]
+  },
+  "Nott'm Forest": {
+    "date": "2026-12-02",
+    "xi": [
+      "Sels",
+      "Cunha",
+      "Diomande",
+      "Murillo",
+      "Munoz",
+      "McAtee",
+      "Schlager",
+      "Williams",
+      "Jesus",
+      "Gibbs-White",
+      "Delap"
+    ]
+  },
+  "Sunderland": {
+    "date": "2026-12-02",
+    "xi": [
+      "Roefs",
+      "Mukiele",
+      "Danso",
+      "O'Nien",
+      "Reinildo",
+      "Ahoka",
+      "Sadiki",
+      "Hume",
+      "Rigg",
+      "Talbi",
+      "Isidor"
+    ]
+  },
+  "Man City": {
+    "date": "2026-12-02",
+    "xi": [
+      "Donnarumma",
+      "Nunes",
+      "Khusanov",
+      "Guehi",
+      "Gvardiol",
+      "Bouaddi",
+      "Anderson",
+      "Ndiaye",
+      "Fernandez",
+      "Doku",
+      "Haaland"
+    ]
+  },
+  "Leeds": {
+    "date": "2026-12-02",
+    "xi": [
+      "Trafford",
+      "Rodon",
+      "Elvedi",
+      "Muharemovic",
+      "Justin",
+      "Longstaff",
+      "Ampadu",
+      "Tanaka",
+      "Bard",
+      "Okafor",
+      "Calvert-Lewin"
     ]
   }
 }

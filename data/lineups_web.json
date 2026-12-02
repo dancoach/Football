@@ -66,5 +66,257 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-02|Chelsea|Crystal Palace": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:13:11+00:00",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-crystal-palace-starting-lineups-confirmed-fofana-decision-made-amid-alonso-sack-talk_610357.html",
+      "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-crystal-palace-021226"
+    ],
+    "note": "Formations inferred from Sports Mole line grouping; order as printed by Sports Mole.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Martinez",
+        "Gusto",
+        "Caicedo",
+        "Colwill",
+        "Chavarria",
+        "Henderson",
+        "Lavia",
+        "Neto",
+        "Palmer",
+        "Rogers",
+        "Emegha"
+      ],
+      "changes": {
+        "out": [
+          "Acheampong",
+          "Fofana"
+        ],
+        "in": [
+          "Gusto",
+          "Lavia"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-2-1",
+      "xi": [
+        "Henderson",
+        "Khalaili",
+        "Richards",
+        "Canvot",
+        "Mitchell",
+        "Wharton",
+        "Lerma",
+        "Kamada",
+        "Pino",
+        "McNeil",
+        "Mateta"
+      ],
+      "changes": {
+        "out": [
+          "Mingueza",
+          "Timber"
+        ],
+        "in": [
+          "Khalaili",
+          "Lerma"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Hull|Nott'm Forest": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:13:11+00:00",
+    "sources": [
+      "https://www.vavel.com/en/football/2026/12/02/1281765-hull-city-vs-nottingham-forest-live-latest-score-goals-and-premier-league-updates.html",
+      "https://dave.sport/news/hull-vs-nottingham-forest-line-ups-december-2026/",
+      "https://www.ysscores.com/en/lineup/5795540/Hull-City-vs-Nottingham-Forest"
+    ],
+    "note": "Formations as stated by VAVEL (ysscores lists Hull 3-4-3); order as printed by VAVEL. Cunha = Jair in the expected XI.",
+    "home": {
+      "formation": "5-4-1",
+      "xi": [
+        "Tzolakis",
+        "Coyle",
+        "Ajayi",
+        "Herrington",
+        "Mendy",
+        "Thomas",
+        "Belloumi",
+        "Crooks",
+        "Slater",
+        "Stroud",
+        "McBurnie"
+      ],
+      "changes": {
+        "out": [
+          "Norton-Cuffy",
+          "Egan",
+          "Giles",
+          "Cho"
+        ],
+        "in": [
+          "Coyle",
+          "Herrington",
+          "Thomas",
+          "Stroud"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Sels",
+        "Cunha",
+        "Diomande",
+        "Murillo",
+        "Munoz",
+        "McAtee",
+        "Schlager",
+        "Williams",
+        "Jesus",
+        "Gibbs-White",
+        "Delap"
+      ],
+      "changes": {
+        "out": [
+          "Milenkovic"
+        ],
+        "in": [
+          "Diomande"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Liverpool|Sunderland": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:13:11+00:00",
+    "sources": [
+      "https://dave.sport/news/liverpool-vs-sunderland-line-ups-december-2026/",
+      "https://www.101greatgoals.com/football/premier-league/liverpool-vs-sunderland-live-team-news-starting-line-ups-where-to-watch-tv-channel-online-stream/",
+      "https://insidefutbol.com/2026/12/02/bradley-barcola-on-bench-liverpool-team-vs-sunderland-confirmed/734114/"
+    ],
+    "note": "Formations not stated by sources; order as printed by dave.sport.",
+    "home": {
+      "formation": null,
+      "xi": [
+        "Alisson",
+        "Araujo",
+        "Jacquet",
+        "Van Dijk",
+        "Tsimikas",
+        "Nyoni",
+        "Szoboszlai",
+        "Ngumoha",
+        "Wirtz",
+        "Munoz",
+        "Isak"
+      ],
+      "changes": {
+        "out": [
+          "Kerkez",
+          "Barcola"
+        ],
+        "in": [
+          "Tsimikas",
+          "Munoz"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": null,
+      "xi": [
+        "Roefs",
+        "Mukiele",
+        "Danso",
+        "O'Nien",
+        "Reinildo",
+        "Ahoka",
+        "Sadiki",
+        "Hume",
+        "Rigg",
+        "Talbi",
+        "Isidor"
+      ],
+      "changes": {
+        "out": [
+          "Mandava"
+        ],
+        "in": [
+          "Reinildo"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Man City|Leeds": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:13:11+00:00",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/man-city/news/man-city-leeds-confirmed-lineups-cherki-semenyo-decisions-made-by-maresca_610358.html",
+      "https://cityxtra.co.uk/match-coverage/confirmed-line-ups-manchester-city-vs-leeds-united-premier-league-1"
+    ],
+    "note": "Formations inferred from Sports Mole line grouping; order as printed by Sports Mole.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Donnarumma",
+        "Nunes",
+        "Khusanov",
+        "Guehi",
+        "Gvardiol",
+        "Bouaddi",
+        "Anderson",
+        "Ndiaye",
+        "Fernandez",
+        "Doku",
+        "Haaland"
+      ],
+      "changes": {
+        "out": [
+          "Dias",
+          "Cherki"
+        ],
+        "in": [
+          "Khusanov",
+          "Fernandez"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-5-2",
+      "xi": [
+        "Trafford",
+        "Rodon",
+        "Elvedi",
+        "Muharemovic",
+        "Justin",
+        "Longstaff",
+        "Ampadu",
+        "Tanaka",
+        "Bard",
+        "Okafor",
+        "Calvert-Lewin"
+      ],
+      "changes": {
+        "out": [
+          "Gudmundsson"
+        ],
+        "in": [
+          "Bard"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
