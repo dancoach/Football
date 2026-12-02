@@ -1,23 +1,28 @@
 {
- "updated": "2026-12-02T07:09:00Z",
+ "updated": "2026-12-02T07:18:54Z",
  "fixtures": {
   "E0|2026-12-02|Chelsea|Crystal Palace": {
    "home": {
     "formation": "4-2-3-1",
     "xi": [
      "Martinez",
-     "Gusto",
-     "Colwill",
-     "Fofana",
-     "Chavarria",
-     "Henderson",
      "Acheampong",
-     "Rogers",
-     "Palmer",
+     "Fofana",
+     "Colwill",
+     "Chavarria",
+     "Caicedo",
+     "Henderson",
      "Neto",
-     "Welbeck"
+     "Palmer",
+     "Rogers",
+     "Emegha"
     ],
     "absent": [
+     {
+      "name": "James",
+      "status": "out",
+      "reason": "knee"
+     },
      {
       "name": "Joao Pedro",
       "status": "out",
@@ -26,12 +31,7 @@
      {
       "name": "Lacroix",
       "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "James",
-      "status": "out",
-      "reason": "knee"
+      "reason": "hamstring"
      },
      {
       "name": "Hato",
@@ -39,14 +39,9 @@
       "reason": "back"
      },
      {
-      "name": "Bynoe-Gittens",
+      "name": "Gittens",
       "status": "out",
       "reason": "ankle"
-     },
-     {
-      "name": "Caicedo",
-      "status": "doubt",
-      "reason": "back"
      }
     ]
    },
@@ -55,31 +50,21 @@
     "xi": [
      "Henderson",
      "Mingueza",
-     "Disasi",
+     "Canvot",
      "Richards",
      "Mitchell",
-     "Timber",
      "Wharton",
+     "Timber",
      "McNeil",
      "Kamada",
-     "Guessand",
-     "Strand Larsen"
+     "Pino",
+     "Mateta"
     ],
     "absent": [
-     {
-      "name": "Mateta",
-      "status": "out",
-      "reason": "suspended"
-     },
      {
       "name": "Sarr",
       "status": "out",
       "reason": "groin"
-     },
-     {
-      "name": "Tomiyasu",
-      "status": "out",
-      "reason": "calf"
      },
      {
       "name": "Riad",
@@ -87,9 +72,14 @@
       "reason": "knee"
      },
      {
-      "name": "Mingueza",
-      "status": "doubt",
-      "reason": "muscle"
+      "name": "Tomiyasu",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Disasi",
+      "status": "out",
+      "reason": "ineligible"
      }
     ]
    },
@@ -101,35 +91,32 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/chelsea-vs-crystal-palace",
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/team-news/chelsea-vs-crystal-palace-injury-suspension-list-predicted-xis_610185.html",
     "https://khelnow.com/football/chelsea-vs-crystal-palace-preview-premier-league-202611",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
   "E0|2026-12-02|Hull|Nott'm Forest": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "5-4-1",
+    "xi": [
+     "Tzolakis",
+     "Norton-Cuffy",
+     "Ajayi",
+     "Egan",
+     "Mendy",
+     "Giles",
+     "Belloumi",
+     "Slater",
+     "Crooks",
+     "Cho",
+     "McBurnie"
+    ],
     "absent": [
-     {
-      "name": "Hughes",
-      "status": "out",
-      "reason": "groin"
-     },
      {
       "name": "Gelhardt",
       "status": "out",
       "reason": "muscle"
-     },
-     {
-      "name": "Morita",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "Matazo",
-      "status": "out",
-      "reason": "knee"
      },
      {
       "name": "Iroegbunam",
@@ -137,40 +124,67 @@
       "reason": "hamstring"
      },
      {
+      "name": "Matazo",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Morita",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
       "name": "Targett",
       "status": "out",
       "reason": "ankle"
      },
      {
-      "name": "Ilyas Ansah",
+      "name": "Vaz",
       "status": "out",
-      "reason": "back (manager says back in squad)"
+      "reason": "sidelined"
+     },
+     {
+      "name": "Ansah",
+      "status": "doubt",
+      "reason": "back"
      },
      {
       "name": "Coyle",
       "status": "doubt",
       "reason": "calf"
+     },
+     {
+      "name": "Hughes",
+      "status": "doubt",
+      "reason": "groin"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "3-4-2-1",
+    "xi": [
+     "Sels",
+     "Jair",
+     "Murillo",
+     "Milenkovic",
+     "Munoz",
+     "McAtee",
+     "Schlager",
+     "Williams",
+     "Jesus",
+     "Gibbs-White",
+     "Delap"
+    ],
     "absent": [
-     {
-      "name": "Savona",
-      "status": "out",
-      "reason": "knee"
-     },
      {
       "name": "Dominguez",
       "status": "out",
       "reason": "muscle"
      },
      {
-      "name": "Hudson-Odoi",
+      "name": "Savona",
       "status": "out",
-      "reason": "injury (manager reportedly says returning)"
+      "reason": "knee"
      }
     ]
    },
@@ -182,7 +196,7 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/hull-city-vs-nottingham-forest",
+    "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-nottm-forest-prediction-team-news-lineups_610184.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
@@ -190,58 +204,43 @@
    "home": {
     "formation": "4-2-3-1",
     "xi": [
-     "Becker",
+     "Alisson",
      "Araujo",
-     "van Dijk",
      "Jacquet",
+     "Van Dijk",
      "Kerkez",
-     "Mac Allister",
+     "Nyoni",
      "Szoboszlai",
-     "Wirtz",
      "Ngumoha",
+     "Wirtz",
      "Barcola",
      "Isak"
     ],
     "absent": [
-     {
-      "name": "Leoni",
-      "status": "out",
-      "reason": "knee"
-     },
      {
       "name": "Bradley",
       "status": "out",
       "reason": "knee"
      },
      {
-      "name": "Gakpo",
+      "name": "Ekitike",
       "status": "out",
       "reason": "calf"
      },
      {
-      "name": "Ekitike",
+      "name": "Leoni",
       "status": "out",
-      "reason": "Achilles"
+      "reason": "knee"
      },
      {
-      "name": "Nallo",
-      "status": "out",
-      "reason": "leg"
-     },
-     {
-      "name": "Frimpong",
-      "status": "out",
-      "reason": "muscle bruise (manager says available)"
+      "name": "Gakpo",
+      "status": "doubt",
+      "reason": "calf"
      },
      {
       "name": "Gravenberch",
-      "status": "out",
-      "reason": "heel"
-     },
-     {
-      "name": "Munoz",
-      "status": "out",
-      "reason": "knee"
+      "status": "doubt",
+      "reason": "ankle"
      }
     ]
    },
@@ -249,52 +248,52 @@
     "formation": "4-2-3-1",
     "xi": [
      "Roefs",
-     "Hume",
      "Mukiele",
+     "Danso",
      "O'Nien",
-     "Reinildo",
-     "Sadiki",
+     "Mandava",
      "Ahoka",
-     "Angulo",
+     "Sadiki",
      "Talbi",
      "Rigg",
+     "Hume",
      "Isidor"
     ],
     "absent": [
-     {
-      "name": "Meunier",
-      "status": "out",
-      "reason": "suspended"
-     },
      {
       "name": "Mundle",
       "status": "out",
       "reason": "knee"
      },
      {
-      "name": "Ballard",
+      "name": "Diarra",
       "status": "out",
-      "reason": "muscle bruise"
+      "reason": "thigh"
      },
      {
-      "name": "Brobbey",
+      "name": "Meunier",
       "status": "out",
-      "reason": "muscle"
+      "reason": "suspended"
+     },
+     {
+      "name": "Ballard",
+      "status": "out",
+      "reason": "thigh"
      },
      {
       "name": "Xhaka",
-      "status": "out",
+      "status": "doubt",
       "reason": "calf"
      },
      {
-      "name": "Le Fee",
-      "status": "out",
-      "reason": "injury"
+      "name": "Brobbey",
+      "status": "doubt",
+      "reason": "thigh"
      },
      {
-      "name": "Diarra",
-      "status": "out",
-      "reason": "muscle"
+      "name": "Le Fee",
+      "status": "doubt",
+      "reason": null
      }
     ]
    },
@@ -306,7 +305,7 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/liverpool-vs-sunderland",
+    "https://www.sportsmole.co.uk/football/liverpool/team-news/liverpool-vs-sunderland-injury-suspension-list-predicted-xis_610251.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
@@ -315,44 +314,39 @@
     "formation": "4-2-3-1",
     "xi": [
      "Donnarumma",
-     "Khusanov",
+     "Nunes",
      "Guehi",
+     "Dias",
      "Gvardiol",
-     "O'Reilly",
-     "Fernandez",
+     "Anderson",
      "Bouaddi",
+     "Ndiaye",
      "Cherki",
      "Doku",
-     "Anderson",
      "Haaland"
     ],
     "absent": [
      {
       "name": "Semenyo",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Cherki",
       "status": "doubt",
-      "reason": "coach's decision"
+      "reason": "knee"
      }
     ]
    },
    "away": {
-    "formation": "4-3-3",
+    "formation": "3-4-2-1",
     "xi": [
      "Trafford",
-     "Justin",
+     "Rodon",
      "Elvedi",
-     "Bijol",
-     "Bard",
-     "Ampadu",
-     "Stach",
+     "Muharemovic",
+     "Justin",
      "Tanaka",
-     "James",
-     "Calvert-Lewin",
-     "Gruev"
+     "Ampadu",
+     "Gudmundsson",
+     "Longstaff",
+     "Okafor",
+     "Calvert-Lewin"
     ],
     "absent": [
      {
@@ -375,7 +369,7 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/manchester-city-vs-leeds",
+    "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-leeds-injury-suspension-list-predicted-xis_610176.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
@@ -384,43 +378,55 @@
     "formation": "4-2-3-1",
     "xi": [
      "Suzuki",
-     "Wan-Bissaka",
-     "Harwood-Bellis",
-     "Pau Francisco",
+     "Cash",
+     "Lindelof",
+     "Torres",
      "Maatsen",
      "Kamara",
-     "Buendía",
-     "Edward",
+     "Goretzka",
+     "Alysson",
      "McGinn",
-     "Mings",
+     "Manzambi",
      "Jackson"
     ],
     "absent": [
      {
       "name": "Onana",
       "status": "out",
-      "reason": "jumper's knee"
+      "reason": "knee"
      },
      {
       "name": "Ruggeri",
       "status": "out",
-      "reason": "muscle bruise"
-     },
-     {
-      "name": "Cash",
-      "status": "out",
-      "reason": "concussion"
+      "reason": "hamstring"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Pickford",
+     "O'Brien",
+     "Keane",
+     "Branthwaite",
+     "Mykolenko",
+     "Garner",
+     "Armstrong",
+     "Rohl",
+     "Dewsbury-Hall",
+     "George",
+     "Barry"
+    ],
     "absent": [
      {
       "name": "Tarkowski",
       "status": "out",
       "reason": "suspended"
+     },
+     {
+      "name": "Norgaard",
+      "status": "out",
+      "reason": "Achilles"
      }
     ]
    },
@@ -432,14 +438,26 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/aston-villa-vs-everton",
+    "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-everton-injury-suspension-list-predicted-xis_610182.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
   "E0|2026-12-02|Bournemouth|Brighton": {
    "home": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Petrovic",
+     "Smith",
+     "Hill",
+     "Silva",
+     "Truffert",
+     "Adams",
+     "Scott",
+     "Rayan",
+     "Kroupi",
+     "Tavernier",
+     "Evanilson"
+    ],
     "absent": [
      {
       "name": "Kluivert",
@@ -447,30 +465,42 @@
       "reason": "suspended"
      },
      {
+      "name": "Juanlu Sanchez",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Toth",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
       "name": "Araujo",
       "status": "out",
       "reason": "thigh"
      },
      {
-      "name": "Tóth",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Sánchez",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Doak",
+      "name": "Gannon-Doak",
       "status": "doubt",
-      "reason": "unspecified"
+      "reason": "illness"
      }
     ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Verbruggen",
+     "Costinha",
+     "Vuskovic",
+     "Dunk",
+     "Kadioglu",
+     "Andres",
+     "Gross",
+     "Gomez",
+     "Hinshelwood",
+     "De Cuyper",
+     "Kostoulas"
+    ],
     "absent": [
      {
       "name": "Boscagli",
@@ -478,9 +508,9 @@
       "reason": "suspended"
      },
      {
-      "name": "Tzimas",
+      "name": "Mitoma",
       "status": "out",
-      "reason": "jumper's knee"
+      "reason": "hamstring"
      },
      {
       "name": "Ferguson",
@@ -488,14 +518,19 @@
       "reason": "ankle"
      },
      {
-      "name": "Mitoma",
+      "name": "Yalcouye",
       "status": "out",
-      "reason": "hamstring"
+      "reason": "knee"
      },
      {
-      "name": "Azeez",
+      "name": "Tzimas",
       "status": "out",
-      "reason": "abdominal strain"
+      "reason": "knee"
+     },
+     {
+      "name": "Yohanna",
+      "status": "out",
+      "reason": "thigh"
      },
      {
       "name": "O'Riley",
@@ -504,23 +539,23 @@
      },
      {
       "name": "Dunk",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Yalcouyé",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Vušković",
       "status": "doubt",
-      "reason": "unspecified"
+      "reason": null
+     },
+     {
+      "name": "Vuskovic",
+      "status": "doubt",
+      "reason": "ankle"
      },
      {
       "name": "Wieffer",
       "status": "doubt",
-      "reason": "unspecified"
+      "reason": "ankle"
+     },
+     {
+      "name": "Hadjam",
+      "status": "doubt",
+      "reason": "knee"
      }
     ]
    },
@@ -532,24 +567,99 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/bournemouth-vs-brighton",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-brighton-injury-suspension-list-predicted-xis_610180.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
   "E0|2026-12-02|Brentford|Arsenal": {
    "home": {
-    "formation": null,
-    "xi": [],
-    "absent": []
+    "formation": "4-2-3-1",
+    "xi": [
+     "Kelleher",
+     "Kayode",
+     "Van den Berg",
+     "Ajer",
+     "Lewis-Potter",
+     "Sangare",
+     "Janelt",
+     "Ouattara",
+     "Damsgaard",
+     "Anthony",
+     "Schade"
+    ],
+    "absent": [
+     {
+      "name": "Wilson",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Hickey",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Collins",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Henry",
+      "status": "out",
+      "reason": "groin"
+     },
+     {
+      "name": "Furo",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Thiago",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Milambo",
+      "status": "out",
+      "reason": "fitness"
+     },
+     {
+      "name": "Yarmoliuk",
+      "status": "doubt",
+      "reason": "knock"
+     }
+    ]
    },
    "away": {
-    "formation": null,
-    "xi": [],
+    "formation": "4-2-3-1",
+    "xi": [
+     "Raya",
+     "White",
+     "Konsa",
+     "Gabriel",
+     "Hincapie",
+     "Lewis-Skelly",
+     "Guimaraes",
+     "Madueke",
+     "Odegaard",
+     "Tzolis",
+     "Havertz"
+    ],
     "absent": [
+     {
+      "name": "Saka",
+      "status": "out",
+      "reason": "quad"
+     },
+     {
+      "name": "Zubimendi",
+      "status": "out",
+      "reason": "hamstring"
+     },
      {
       "name": "Rice",
       "status": "doubt",
-      "reason": "fitness (per headline link only)"
+      "reason": "quad"
      }
     ]
    },
@@ -561,56 +671,47 @@
     "season": "2026/27"
    },
    "sources": [
+    "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/brentford-vs-arsenal-injury-suspension-list-predicted-xis_610219.html",
     "https://dailycannon.com/2026/12/brentford-arsenal-referee/",
     "https://dave.sport/daily-talking-points/arsenal-talking-points-30-november-2026/"
    ]
   },
   "E0|2026-12-02|Newcastle|Man United": {
    "home": {
-    "formation": "4-3-3",
+    "formation": "4-2-3-1",
     "xi": [
-     "Pope",
-     "Dedić",
+     "Hornicek",
+     "Livramento",
      "Thiaw",
      "Burn",
      "Hall",
-     "Willock",
-     "Barnes",
+     "Gonzalez",
      "Ramsey",
+     "Elanga",
      "Wissa",
-     "Osula",
-     "Elanga"
+     "Barnes",
+     "Osula"
     ],
     "absent": [
      {
       "name": "Joelinton",
       "status": "out",
-      "reason": "muscle injury"
+      "reason": "thigh"
      },
      {
       "name": "Jaouen",
       "status": "out",
-      "reason": "muscle injury"
+      "reason": "thigh"
+     },
+     {
+      "name": "Fernandez-Pardo",
+      "status": "out",
+      "reason": "heel"
      },
      {
       "name": "Steur",
       "status": "doubt",
       "reason": "illness"
-     },
-     {
-      "name": "Willock",
-      "status": "doubt",
-      "reason": "injury"
-     },
-     {
-      "name": "Fernandez-Pardo",
-      "status": "doubt",
-      "reason": "injury"
-     },
-     {
-      "name": "Hall",
-      "status": "doubt",
-      "reason": "injury"
      }
     ]
    },
@@ -618,16 +719,16 @@
     "formation": "4-2-3-1",
     "xi": [
      "Lammens",
-     "Yoro",
-     "Martínez",
-     "de Ligt",
      "Dalot",
-     "Tielemans",
+     "Yoro",
+     "De Ligt",
+     "Shaw",
      "Mainoo",
-     "Cunha",
-     "Dorgu",
+     "Tielemans",
+     "Mbeumo",
      "Fernandes",
-     "Mbeumo"
+     "Cunha",
+     "Zirkzee"
     ],
     "absent": [
      {
@@ -636,19 +737,14 @@
       "reason": "suspended"
      },
      {
-      "name": "Šeško",
+      "name": "Baleba",
       "status": "out",
-      "reason": "leg injury"
+      "reason": "hamstring"
      },
      {
-      "name": "Shaw",
+      "name": "Sesko",
       "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Rashford",
-      "status": "out",
-      "reason": "hip"
+      "reason": "calf"
      },
      {
       "name": "Ugarte",
@@ -656,29 +752,14 @@
       "reason": "knee"
      },
      {
-      "name": "Baleba",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Darlow",
-      "status": "out",
-      "reason": "muscle injury"
+      "name": "Rashford",
+      "status": "doubt",
+      "reason": "hip"
      },
      {
       "name": "Mazraoui",
       "status": "doubt",
       "reason": "illness"
-     },
-     {
-      "name": "Fernandes",
-      "status": "doubt",
-      "reason": "illness"
-     },
-     {
-      "name": "Diallo",
-      "status": "doubt",
-      "reason": "injury"
      }
     ]
    },
@@ -690,7 +771,7 @@
     "season": "2026/27"
    },
    "sources": [
-    "https://starting11.com/fixtures/newcastle-vs-manchester-united",
+    "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html",
     "https://www.referee.observer/fixtures/premier-league"
    ]
   },
