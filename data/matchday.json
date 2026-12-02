@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:44:46+00:00",
+ "updated": "2026-12-02T20:08:22+00:00",
  "fixtures": {
   "E0|2026-12-02|Chelsea|Crystal Palace": {
    "home": {
@@ -1005,14 +1005,19 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "name": "José Luis Munuera Montero",
+    "source": "https://www.ysscores.com/en/news/14110914/match-officials-for-fc-barcelona-vs-atl%C3%A9tico",
+    "games": 8,
+    "cardsPerGame": 2.62,
+    "season": "2026/27",
+    "yellowPerGame": 2.5,
+    "redPerGame": 0.12,
+    "statsSource": "https://www.fussballtransfers.com/schiedsrichter/jose-luis-munuera-montero",
+    "statsNote": "Source table columns unlabeled except games; row read as games | col2 | yellow | col4. red = col2 + col4 (inferred, not confirmed). Raw row: 8|0|20|1. Appointment also reported by publinews.gt."
    },
    "sources": [
-    "https://thehardtackle.com/round-up/2026/12/01/barcelona-vs-atletico-madrid-preview-prediction-probable-lineups-tactics-team-news-stats/"
+    "https://thehardtackle.com/round-up/2026/12/01/barcelona-vs-atletico-madrid-preview-prediction-probable-lineups-tactics-team-news-stats/",
+    "https://www.publinews.gt/deportes/2026/12/02/barcelona-vs-atletico-de-madrid-horario-bajas-y-detalles/"
    ]
   },
   "E0|2026-12-03|Tottenham|Fulham": {

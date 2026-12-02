@@ -562,5 +562,37 @@
       "Dorgu",
       "Zirkzee"
     ]
+  },
+  "Barcelona": {
+    "date": "2026-12-02",
+    "xi": [
+      "Joan Garcia",
+      "Kounde",
+      "Eric Garcia",
+      "Cubarsi",
+      "Martin",
+      "Rodri",
+      "Pedri",
+      "Yamal",
+      "Olmo",
+      "Gordon",
+      "Raphinha"
+    ]
+  },
+  "Ath Madrid": {
+    "date": "2026-12-02",
+    "xi": [
+      "Oblak",
+      "Llorente",
+      "Le Normand",
+      "Hancko",
+      "Grimaldo",
+      "Simeone",
+      "Barrios",
+      "Koke",
+      "Baena",
+      "Lee",
+      "Alvarez"
+    ]
   }
 }

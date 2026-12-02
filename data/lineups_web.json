@@ -573,5 +573,66 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-02|Barcelona|Ath Madrid": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T20:08:22+00:00",
+    "sources": [
+      "https://www.101greatgoals.com/football/la-liga/barcelona-v-atletico-madrid-confirmed-teams-full-line-ups/",
+      "https://bolavip.com/en/soccer/barcelona-vs-atletico-madrid-live-2026-27-laliga-matchday-23",
+      "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-against-192100315.html",
+      "https://www.ysscores.com/en/lineup/5868237/FC-Barcelona-vs-Atl%C3%A9tico-de-Madrid"
+    ],
+    "note": "Barcelona XI: 101greatgoals (confirmed, 19:17 UTC), Bolavip, Yahoo (confirmed, 19:21 UTC) and YSScores all agree on 11/11. Back-four right-to-left order per Yahoo (Kounde RB, Eric Garcia, Cubarsi, Martin left); formation 4-2-3-1 per YSScores. Atletico XI: 101greatgoals and Bolavip agree 11/11; formation 4-4-2 taken from 101greatgoals' line grouping (no source states it explicitly); midfield order is 101greatgoals' listing order, right-to-left not verified.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Joan Garcia",
+        "Kounde",
+        "Eric Garcia",
+        "Cubarsi",
+        "Martin",
+        "Rodri",
+        "Pedri",
+        "Yamal",
+        "Olmo",
+        "Gordon",
+        "Raphinha"
+      ],
+      "changes": {
+        "out": [
+          "Cancelo"
+        ],
+        "in": [
+          "Kounde"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Oblak",
+        "Llorente",
+        "Le Normand",
+        "Hancko",
+        "Grimaldo",
+        "Simeone",
+        "Barrios",
+        "Koke",
+        "Baena",
+        "Lee",
+        "Alvarez"
+      ],
+      "changes": {
+        "out": [
+          "Hjulmand"
+        ],
+        "in": [
+          "Koke"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
