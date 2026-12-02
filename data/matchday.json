@@ -875,9 +875,12 @@
    "referee": {
     "name": "Jose Maria Sanchez Martinez",
     "source": "https://www.fotmob.com/matches/real-sociedad-vs-real-madrid/2g087q",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 7,
+    "cardsPerGame": 5.7,
+    "season": "2026/27",
+    "yellowPerGame": 5.6,
+    "redPerGame": 0.1,
+    "statsSource": "https://www.futbolfantasy.com/laliga/arbitros"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/team-news/real-sociedad-vs-real-madrid-injury-suspension-list-predicted-xis_610213.html",

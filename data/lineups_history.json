@@ -196,19 +196,19 @@
     ]
   },
   "Sociedad": {
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "xi": [
       "Remiro",
-      "Aramburu",
+      "Fort",
       "Jon Martín",
       "Sarr",
-      "Gomez",
-      "Gorrotxategi",
+      "Aihen Muñoz",
+      "Turrientes",
       "Soler",
-      "Kubo",
+      "Ochieng",
       "Sucic",
-      "Guedes",
-      "Oskarsson"
+      "Pablo Marín",
+      "Oyarzabal"
     ]
   },
   "Sevilla": {
@@ -321,6 +321,22 @@
       "Terrats",
       "Satriano",
       "Unal"
+    ]
+  },
+  "Real Madrid": {
+    "date": "2026-12-02",
+    "xi": [
+      "Courtois",
+      "Valverde",
+      "Rudiger",
+      "Huijsen",
+      "Cucurella",
+      "Tchouameni",
+      "Camavinga",
+      "Diomande",
+      "Guler",
+      "Vinicius",
+      "Mbappe"
     ]
   }
 }

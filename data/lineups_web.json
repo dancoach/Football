@@ -1,196 +1,67 @@
 {
-  "I1|2026-11-30|Lecce|Atalanta": {
-    "status": "confirmed",
-    "fetched": "2026-11-30T17:06:52+00:00",
+  "SP1|2026-12-02|Sociedad|Real Madrid": {
+    "status": "single-source",
+    "fetched": "2026-12-02T17:41:53+00:00",
     "sources": [
-      "fantacalcio.it (formazioni ufficiali)",
-      "bergamonews.it (formazioni ufficiali)"
+      "https://www.mogazmasr.com/159768 (both XIs)",
+      "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-starting-lineup-165300990.html (Real Madrid XI)",
+      "https://sports.yahoo.com/soccer/articles/confirmed-lineups-real-sociedad-vs-164653937.html (Real Madrid XI; Sociedad listed TBC)"
     ],
+    "note": "Real Madrid XI agreed by two sources; Real Sociedad XI from one source only. Formations not stated by sources.",
     "home": {
-      "formation": "4-3-3",
+      "formation": null,
       "xi": [
-        "Falcone",
-        "Danilo Veiga",
-        "Gaspar",
-        "Siebert",
-        "Gallo",
-        "Coulibaly",
-        "Ngom",
-        "Berisha",
-        "Monteiro",
-        "Geubbels",
-        "Fatah"
+        "Remiro",
+        "Fort",
+        "Jon Martín",
+        "Sarr",
+        "Aihen Muñoz",
+        "Turrientes",
+        "Soler",
+        "Ochieng",
+        "Sucic",
+        "Pablo Marín",
+        "Oyarzabal"
       ],
       "changes": {
         "out": [
-          "Tiago Gabriel",
-          "Malehy",
-          "N'Drik"
+          "Gomez",
+          "Gorrotxategi",
+          "Kubo",
+          "Guedes"
         ],
         "in": [
-          "Gaspar",
-          "Berisha",
-          "Monteiro"
+          "Aihen Muñoz",
+          "Turrientes",
+          "Ochieng",
+          "Pablo Marín"
         ],
         "from": "expected XI"
       }
     },
     "away": {
-      "formation": "4-2-3-1",
+      "formation": null,
       "xi": [
-        "Sportiello",
-        "Bellanova",
-        "Scalvini",
-        "Kristensen",
-        "Zappacosta",
-        "Kessié",
-        "Pasalic",
-        "Elmas",
-        "De Ketelaere",
-        "Zalewski",
-        "Krstovic"
+        "Courtois",
+        "Valverde",
+        "Rudiger",
+        "Huijsen",
+        "Cucurella",
+        "Tchouameni",
+        "Camavinga",
+        "Diomande",
+        "Guler",
+        "Vinicius",
+        "Mbappe"
       ],
       "changes": {
         "out": [
-          "Bernasconi",
-          "Ederson",
-          "Rowe"
+          "Militao",
+          "Bernardo Silva"
         ],
         "in": [
-          "Zappacosta",
-          "Pasalic",
-          "Zalewski"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "I1|2026-11-30|Cagliari|Milan": {
-    "status": "confirmed",
-    "fetched": "2026-11-30T19:06:29+00:00",
-    "sources": [
-      "pianetamilan.it (formazioni ufficiali, 30/11 19:28)",
-      "sardegnalive.net (formazioni ufficiali, 30/11 18:38)"
-    ],
-    "home": {
-      "formation": "4-3-2-1",
-      "xi": [
-        "Caprile",
-        "Ze Pedro",
-        "Kofler",
-        "Rodriguez",
-        "Obert",
-        "Romano",
-        "Winks",
-        "Adopo",
-        "Maldini",
-        "Fadera",
-        "Mendy"
-      ],
-      "changes": {
-        "out": [
-          "Deiola",
-          "Fazzini",
-          "Nzola"
-        ],
-        "in": [
-          "Winks",
-          "Fadera",
-          "Mendy"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Maignan",
-        "Gila",
-        "De Winter",
-        "Diawara",
-        "Hutchinson",
-        "Musah",
-        "Jashari",
-        "Moreira",
-        "Rabiot",
-        "Pulisic",
-        "Goncalo Ramos"
-      ],
-      "changes": {
-        "out": [
-          "Pavlovic"
-        ],
-        "in": [
-          "Hutchinson"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "SP1|2026-11-30|Espanol|Getafe": {
-    "status": "confirmed",
-    "fetched": "2026-11-30T19:36:55+00:00",
-    "sources": [
-      "eldesmarque.com (alineaciones confirmadas, 30/11 19:47, image credited RCDE)",
-      "sportaragon.com (alineaciones confirmadas, 30/11 20:05)",
-      "comuniate.com (alineaciones confirmadas, 30/11 19:57; Espanyol list has Hartman instead of Quilindschy)"
-    ],
-    "home": {
-      "formation": "4-4-2",
-      "xi": [
-        "Fortuno",
-        "El Hilali",
-        "Cabrera",
-        "Quilindschy",
-        "Hinojo",
-        "Lozano",
-        "Bauza",
-        "Santiago",
-        "Bryan Zaragoza",
-        "Puado",
-        "Roberto Fernandez"
-      ],
-      "changes": {
-        "out": [
-          "Hartman",
-          "Dolan",
-          "Exposito",
-          "Hernandez",
-          "Pere Milla"
-        ],
-        "in": [
-          "Quilindschy",
-          "Hinojo",
-          "Bauza",
-          "Bryan Zaragoza",
-          "Puado"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-4-2",
-      "xi": [
-        "Soria",
-        "Boselli",
-        "Gudelj",
-        "Zaid Romero",
-        "Mojica",
-        "Andres Garcia",
-        "Mangala",
-        "Mario Martin",
-        "Terrats",
-        "Satriano",
-        "Unal"
-      ],
-      "changes": {
-        "out": [
-          "Valou",
-          "Francho"
-        ],
-        "in": [
-          "Boselli",
-          "Mario Martin"
+          "Rudiger",
+          "Camavinga"
         ],
         "from": "expected XI"
       }
