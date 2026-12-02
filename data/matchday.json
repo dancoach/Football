@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:13:11+00:00",
+ "updated": "2026-12-02T19:44:46+00:00",
  "fixtures": {
   "E0|2026-12-02|Chelsea|Crystal Palace": {
    "home": {
@@ -445,9 +445,13 @@
    "referee": {
     "name": "Thomas Bramall",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 7,
+    "cardsPerGame": 2.29,
+    "season": "2026/27",
+    "yellowPerGame": 2.14,
+    "redPerGame": 0.14,
+    "statsSource": "https://www.fussballtransfers.com/schiedsrichter/thomas-bramall",
+    "statsNote": "Source table columns unlabeled except games; row read as games | col2 | yellow | col4. red = col2 + col4 (col2 appears to be a second-yellow/red-type column, inferred, not confirmed). Raw row: 7|1|15|0."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-everton-injury-suspension-list-predicted-xis_610182.html",
@@ -574,9 +578,13 @@
    "referee": {
     "name": "Anthony Harrington",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 4,
+    "cardsPerGame": 2.75,
+    "season": "2026/27",
+    "yellowPerGame": 2.5,
+    "redPerGame": 0.25,
+    "statsSource": "https://www.footmercato.net/arbitre/tony-harrington",
+    "statsNote": "Source table columns unlabeled except games; row read as games | col2 | yellow | col4. red = col2 + col4 (col2 appears to be a second-yellow/red-type column, inferred, not confirmed). Raw row: 4|1|10|0."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-brighton-injury-suspension-list-predicted-xis_610180.html",
@@ -678,9 +686,13 @@
    "referee": {
     "name": "Sam Barrott",
     "source": "https://dailycannon.com/2026/12/brentford-arsenal-referee/",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 10,
+    "cardsPerGame": 2.5,
+    "season": "2026/27",
+    "yellowPerGame": 2.4,
+    "redPerGame": 0.1,
+    "statsSource": "https://www.footmercato.net/arbitre/samuel-barrott",
+    "statsNote": "Source table columns unlabeled except games; row read as games | col2 | yellow | col4. red = col2 + col4 (col2 appears to be a second-yellow/red-type column, inferred, not confirmed). Raw row: 10|1|24|0."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/brentford-vs-arsenal-injury-suspension-list-predicted-xis_610219.html",
@@ -778,9 +790,13 @@
    "referee": {
     "name": "Darren England",
     "source": "https://www.referee.observer/fixtures/premier-league",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
+    "games": 8,
+    "cardsPerGame": 3.12,
+    "season": "2026/27",
+    "yellowPerGame": 3.12,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.fussballtransfers.com/schiedsrichter/darren-england",
+    "statsNote": "Source table columns unlabeled except games; row read as games | col2 | yellow | col4. red = col2 + col4 (col2 appears to be a second-yellow/red-type column, inferred, not confirmed). Raw row: 8|0|25|0. footmercato agrees (8/25/0); besoccer shows 7 matches/25 yellow/0 red."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html",

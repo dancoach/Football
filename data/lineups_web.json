@@ -318,5 +318,260 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-02|Aston Villa|Everton": {
+    "status": "single-source",
+    "fetched": "2026-12-02T19:44:46+00:00",
+    "sources": [
+      "https://insidefutbol.com/2026/12/02/jack-grealish-starts-everton-team-vs-aston-villa-confirmed/734103/",
+      "https://www.ysscores.com/en/lineup/5795536/Aston-Villa-vs-Everton-FC"
+    ],
+    "note": "Everton: Inside Futbol (published 19:02 GMT 2 Dec, labelled confirmed) and YSScores agree on all 11 names. Villa: only YSScores lists an XI. That page does not explicitly say it is confirmed, and two other pages showed different predicted Villa XIs, so the Villa XI is unverified. WhoScored and dave.sport would not load, and VAVEL had no lineups as of 19:03. Formations come from YSScores (4-2-3-1 for both). Order is the listing order, with the Everton back four arranged right to left as Inside Futbol describes it. Right-to-left order within midfield and attack was not stated by either source. For Everton, Inside Futbol's order is used (Garner, Hackney; Dewsbury-Hall, Rohl, Grealish). For Villa, YSScores' listing order is used, and right-to-left order is not verified.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Suzuki",
+        "Cash",
+        "Lindelof",
+        "Torres",
+        "Maatsen",
+        "Kamara",
+        "Gomes",
+        "Alysson",
+        "Manzambi",
+        "McGinn",
+        "Jackson"
+      ],
+      "changes": {
+        "out": [
+          "Goretzka"
+        ],
+        "in": [
+          "Gomes"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Pickford",
+        "Maitland-Niles",
+        "O'Brien",
+        "Branthwaite",
+        "Mykolenko",
+        "Garner",
+        "Hackney",
+        "Dewsbury-Hall",
+        "Rohl",
+        "Grealish",
+        "Barry"
+      ],
+      "changes": {
+        "out": [
+          "Keane",
+          "Armstrong",
+          "George"
+        ],
+        "in": [
+          "Maitland-Niles",
+          "Hackney",
+          "Grealish"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Bournemouth|Brighton": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:44:46+00:00",
+    "sources": [
+      "https://www.vavel.com/en/football/2026/12/02/1281764-bournemouth-vs-brighton-live-latest-score-goals-and-premier-league-updates.html",
+      "https://www.ysscores.com/en/lineup/5795535/AFC-Bournemouth-vs-Brighton-Hove-Albion"
+    ],
+    "note": "VAVEL live blog has both XIs as 'Confirmed Starting XI' (19:19 GMT update), 4-2-3-1 each but not in positional order. YSScores lineup page has the same 22 names (11/11 match for both teams) and formations, listed in its display order, which is used here. Bournemouth order fits GK, RB-CB-CB-LB, two DMs, AM line, ST. Brighton order from YSScores puts Costinha at RB, Vuskovic and Struijk at CB, Kadioglu at LB, Hinshelwood and Chema as DMs, and Gomez, De Cuyper and Gross in the AM line, with Kostoulas at ST. The right-to-left order of Brighton's AM line is uncertain because the likely shape is Gomez R, Gross C, De Cuyper L. Sky live blog was unavailable, and starting11 only had a predicted XI.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Petrovic",
+        "Smith",
+        "Hill",
+        "Silva",
+        "Truffert",
+        "Adams",
+        "Scott",
+        "Rayan",
+        "Adli",
+        "Kroupi",
+        "Evanilson"
+      ],
+      "changes": {
+        "out": [
+          "Tavernier"
+        ],
+        "in": [
+          "Adli"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Verbruggen",
+        "Costinha",
+        "Vuskovic",
+        "Struijk",
+        "Kadioglu",
+        "Hinshelwood",
+        "Chema",
+        "Gomez",
+        "De Cuyper",
+        "Gross",
+        "Kostoulas"
+      ],
+      "changes": {
+        "out": [
+          "Dunk",
+          "Andres"
+        ],
+        "in": [
+          "Struijk",
+          "Chema"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Brentford|Arsenal": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:44:46+00:00",
+    "sources": [
+      "https://www.101greatgoals.com/football/premier-league/brentford-vs-arsenal-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
+      "https://dave.sport/news/brentford-vs-arsenal-line-ups-december-2026/",
+      "https://www.nowarsenal.com/fixtures/arsenal-line-up-vs-brentford-confirmed-as-william-saliba-returns/"
+    ],
+    "note": "All 11 names agree for both teams across 101greatgoals and dave.sport (both say confirmed); Arsenal XI also matches nowarsenal (from Arsenal's X post). No source states a formation: 4-2-3-1 inferred from dave.sport's line grouping (GK; 4; 2; 3; 1). Order within lines follows the sources' listing, read right to left; Arsenal CBs are listed Saliba/Gabriel by two sources and Gabriel/Saliba by dave.sport, so Saliba is put at RCB (his usual side). The right-to-left order of Brentford's two deep midfielders (Sangare/Janelt) and Arsenal's (Guimaraes/Merino) is not certain. dave.sport misspells Sangare, Ouattara and Anthony.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Kelleher",
+        "Kayode",
+        "Ajer",
+        "Van den Berg",
+        "Lewis-Potter",
+        "Sangare",
+        "Janelt",
+        "Ouattara",
+        "Damsgaard",
+        "Anthony",
+        "Schade"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Raya",
+        "White",
+        "Saliba",
+        "Gabriel",
+        "Hincapie",
+        "Guimaraes",
+        "Merino",
+        "Madueke",
+        "Odegaard",
+        "Eze",
+        "Gyokeres"
+      ],
+      "changes": {
+        "out": [
+          "Konsa",
+          "Lewis-Skelly",
+          "Tzolis",
+          "Havertz"
+        ],
+        "in": [
+          "Saliba",
+          "Merino",
+          "Eze",
+          "Gyokeres"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-02|Newcastle|Man United": {
+    "status": "confirmed",
+    "fetched": "2026-12-02T19:44:46+00:00",
+    "sources": [
+      "https://www.newcastleunited.com/en/news/man-united-h-team-news-26-27",
+      "https://thefalse9.com/2026/12/newcastle-vs-man-utd-confirmed-lineups-zirkzee-mbeumo-cunha-2-december.html",
+      "https://insidefutbol.com/2026/12/02/anthony-elanga-plays-newcastle-united-team-vs-manchester-united-confirmed/734125/",
+      "https://manutdnews.com/confirmed-man-utd-line-up-vs-newcastle-two-changes-from-brentford-loss"
+    ],
+    "note": "Newcastle XI: identical 11 names in 3 sources (official club site, TheFalse9, InsideFutbol); no source states a formation. The order and the 4-2-3-1 follow TheFalse9's team-sheet order (Hornicek; Dedic, Thiaw, Burn, Hall; Miley, Ramsey; Elanga, Willock, Barnes; Osula). InsideFutbol orders them Burn/Thiaw and Miley, Willock, Ramsey, Elanga, Barnes, Osula, which could be a 4-3-3, so treat Newcastle's shape and midfield/CB sides as inferred. Man Utd XI: identical 11 in TheFalse9 and ManUtdNews; 4-2-3-1 with positions stated by ManUtdNews (Yoro RB, De Ligt RCB, Martinez LCB, Shaw LB; Tielemans/Mainoo; Amad RW, Fernandes CAM, Dorgu LW; Zirkzee ST). Mbeumo, Cunha and Dalot are on the bench.",
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Hornicek",
+        "Dedic",
+        "Thiaw",
+        "Burn",
+        "Hall",
+        "Miley",
+        "Ramsey",
+        "Elanga",
+        "Willock",
+        "Barnes",
+        "Osula"
+      ],
+      "changes": {
+        "out": [
+          "Livramento",
+          "Gonzalez",
+          "Wissa"
+        ],
+        "in": [
+          "Dedic",
+          "Miley",
+          "Willock"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Lammens",
+        "Yoro",
+        "De Ligt",
+        "Martinez",
+        "Shaw",
+        "Tielemans",
+        "Mainoo",
+        "Amad",
+        "Fernandes",
+        "Dorgu",
+        "Zirkzee"
+      ],
+      "changes": {
+        "out": [
+          "Dalot",
+          "Mbeumo",
+          "Cunha"
+        ],
+        "in": [
+          "Martinez",
+          "Amad",
+          "Dorgu"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

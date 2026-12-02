@@ -13251,6 +13251,225 @@
      "apps": 11
     }
    ]
+  },
+  "Man United": {
+   "sources": [
+    "https://www.gambling.com/betbuilderai/leagues/team/manchester-united",
+    "https://www.fotmob.com/teams/10260/stats/Manchester%20United,players/teams",
+    "https://playerstats.football/premier-league/manchester-united/yellow-cards"
+   ],
+   "season": "2026/27",
+   "players": [
+    {
+     "name": "S. Lammens",
+     "pos": "G",
+     "minutes": 1080,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "H. Maguire",
+     "pos": "D",
+     "minutes": 1291,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null,
+     "cards_unsplit": 6
+    },
+    {
+     "name": "M. de Ligt",
+     "pos": "D",
+     "minutes": 177,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "L. Martínez",
+     "pos": "D",
+     "minutes": 1003,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "L. Yoro",
+     "pos": "D",
+     "minutes": 546,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "A. Heaven",
+     "pos": "D",
+     "minutes": 225,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "D. Dalot",
+     "pos": "D",
+     "minutes": 1191,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "N. Mazraoui",
+     "pos": "D",
+     "minutes": 502,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "L. Shaw",
+     "pos": "D",
+     "minutes": 470,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "Andrey Santos",
+     "pos": "M",
+     "minutes": 339,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "Y. Tielemans",
+     "pos": "M",
+     "minutes": 1136,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": 30
+    },
+    {
+     "name": "C. Baleba",
+     "pos": "M",
+     "minutes": 235,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "K. Mainoo",
+     "pos": "M",
+     "minutes": 746,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "B. Fernandes",
+     "pos": "M",
+     "minutes": 1404,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "M. Mount",
+     "pos": "M",
+     "minutes": 364,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "M. Rashford",
+     "pos": "F",
+     "minutes": 422,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "minutes": 1013,
+     "yellow": null,
+     "red": null,
+     "fouls": 19,
+     "fouls_drawn": null
+    },
+    {
+     "name": "P. Dorgu",
+     "pos": "D",
+     "minutes": 334,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "A. Diallo",
+     "pos": "F",
+     "minutes": 415,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "S. Lacey",
+     "pos": "F",
+     "minutes": 66,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "J. Zirkzee",
+     "pos": "F",
+     "minutes": 340,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "B. Mbeumo",
+     "pos": "F",
+     "minutes": 1387,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    },
+    {
+     "name": "B. Šeško",
+     "pos": "F",
+     "minutes": 76,
+     "yellow": null,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": null
+    }
+   ],
+   "notes": "Per-player cards/fouls tables did not load; only squad leaders shown (Maguire 6 cards, type unsplit; Cunha 19 fouls committed; Tielemans 30 fouls drawn). Positions mapped from listed primary positions (Mount LW/CDM->M, Dorgu LW/LWB->D). Ten 0-minute squad players omitted. statmuse ask URLs and soccerbase were blocked (permission not granted); fbref failed."
   }
  }
 }

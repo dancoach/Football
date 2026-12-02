@@ -1,16 +1,16 @@
 {
   "Everton": {
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "xi": [
       "Pickford",
+      "Maitland-Niles",
       "O'Brien",
-      "Keane",
       "Branthwaite",
       "Mykolenko",
       "Garner",
       "Hackney",
-      "Dibling",
       "Dewsbury-Hall",
+      "Rohl",
       "Grealish",
       "Barry"
     ]
@@ -449,6 +449,118 @@
       "Bard",
       "Okafor",
       "Calvert-Lewin"
+    ]
+  },
+  "Aston Villa": {
+    "date": "2026-12-02",
+    "xi": [
+      "Suzuki",
+      "Cash",
+      "Lindelof",
+      "Torres",
+      "Maatsen",
+      "Kamara",
+      "Gomes",
+      "Alysson",
+      "Manzambi",
+      "McGinn",
+      "Jackson"
+    ]
+  },
+  "Bournemouth": {
+    "date": "2026-12-02",
+    "xi": [
+      "Petrovic",
+      "Smith",
+      "Hill",
+      "Silva",
+      "Truffert",
+      "Adams",
+      "Scott",
+      "Rayan",
+      "Adli",
+      "Kroupi",
+      "Evanilson"
+    ]
+  },
+  "Brighton": {
+    "date": "2026-12-02",
+    "xi": [
+      "Verbruggen",
+      "Costinha",
+      "Vuskovic",
+      "Struijk",
+      "Kadioglu",
+      "Hinshelwood",
+      "Chema",
+      "Gomez",
+      "De Cuyper",
+      "Gross",
+      "Kostoulas"
+    ]
+  },
+  "Brentford": {
+    "date": "2026-12-02",
+    "xi": [
+      "Kelleher",
+      "Kayode",
+      "Ajer",
+      "Van den Berg",
+      "Lewis-Potter",
+      "Sangare",
+      "Janelt",
+      "Ouattara",
+      "Damsgaard",
+      "Anthony",
+      "Schade"
+    ]
+  },
+  "Arsenal": {
+    "date": "2026-12-02",
+    "xi": [
+      "Raya",
+      "White",
+      "Saliba",
+      "Gabriel",
+      "Hincapie",
+      "Guimaraes",
+      "Merino",
+      "Madueke",
+      "Odegaard",
+      "Eze",
+      "Gyokeres"
+    ]
+  },
+  "Newcastle": {
+    "date": "2026-12-02",
+    "xi": [
+      "Hornicek",
+      "Dedic",
+      "Thiaw",
+      "Burn",
+      "Hall",
+      "Miley",
+      "Ramsey",
+      "Elanga",
+      "Willock",
+      "Barnes",
+      "Osula"
+    ]
+  },
+  "Man United": {
+    "date": "2026-12-02",
+    "xi": [
+      "Lammens",
+      "Yoro",
+      "De Ligt",
+      "Martinez",
+      "Shaw",
+      "Tielemans",
+      "Mainoo",
+      "Amad",
+      "Fernandes",
+      "Dorgu",
+      "Zirkzee"
     ]
   }
 }
