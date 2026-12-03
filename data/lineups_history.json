@@ -594,5 +594,37 @@
       "Lee",
       "Alvarez"
     ]
+  },
+  "Tottenham": {
+    "date": "2026-12-03",
+    "xi": [
+      "Kinsky",
+      "Van Hecke",
+      "Gallagher",
+      "Udogie",
+      "Gray",
+      "Tonali",
+      "Fernandes",
+      "Marmoush",
+      "Pedro Porro",
+      "Van de Ven",
+      "Williams-Barnett"
+    ]
+  },
+  "Fulham": {
+    "date": "2026-12-03",
+    "xi": [
+      "Leno",
+      "Tete",
+      "Affengruber",
+      "Bassey",
+      "Robinson",
+      "Sessegnon",
+      "Berge",
+      "Charles",
+      "King",
+      "Iwobi",
+      "Muniz"
+    ]
   }
 }
