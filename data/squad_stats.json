@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:17:34Z",
+ "updated": "2026-12-03T07:23:11Z",
  "teams": {
   "Valencia": {
    "source": "https://www.laliga.com/es-GB/clubes/valencia-cf/estadisticas",
@@ -7777,18 +7777,20 @@
   "Fulham": {
    "sources": [
     "https://www.gambling.com/betbuilderai/leagues/team/fulham",
-    "https://www.fotmob.com/teams/9879/stats/fulham"
+    "https://www.fotmob.com/teams/9879/stats/fulham",
+    "https://statz.ai/team/fulham/fouls",
+    "https://statz.ai/team/fulham/fouls-drawn"
    ],
    "season": "2026/27",
    "players": [
     {
      "name": "Leno",
      "pos": "G",
-     "minutes": 990,
+     "minutes": 1080,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 0,
+     "fouls_drawn": 1
     },
     {
      "name": "Lecomte",
@@ -7796,17 +7798,17 @@
      "minutes": 0,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 0,
+     "fouls_drawn": 0
     },
     {
      "name": "Bassey",
      "pos": "D",
-     "minutes": 990,
+     "minutes": 1080,
      "yellow": 4,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": 18
+     "fouls": 15,
+     "fouls_drawn": 26
     },
     {
      "name": "Slade",
@@ -7823,8 +7825,8 @@
      "minutes": 90,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 0,
+     "fouls_drawn": 1
     },
     {
      "name": "Andersen",
@@ -7832,8 +7834,8 @@
      "minutes": 190,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 6,
+     "fouls_drawn": 3
     },
     {
      "name": "Affengruber",
@@ -7841,8 +7843,8 @@
      "minutes": 720,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 15,
+     "fouls_drawn": 1
     },
     {
      "name": "Tete",
@@ -7850,8 +7852,8 @@
      "minutes": 240,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 10,
+     "fouls_drawn": 4
     },
     {
      "name": "Castagne",
@@ -7860,7 +7862,7 @@
      "yellow": null,
      "red": null,
      "fouls": 13,
-     "fouls_drawn": null
+     "fouls_drawn": 6
     },
     {
      "name": "Sessegnon",
@@ -7868,8 +7870,8 @@
      "minutes": 252,
      "yellow": null,
      "red": 1,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 4,
+     "fouls_drawn": 0
     },
     {
      "name": "Robinson",
@@ -7877,8 +7879,8 @@
      "minutes": 811,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 12,
+     "fouls_drawn": 9
     },
     {
      "name": "Reed",
@@ -7886,8 +7888,8 @@
      "minutes": 0,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 3,
+     "fouls_drawn": 5
     },
     {
      "name": "Cairney",
@@ -7895,8 +7897,8 @@
      "minutes": 43,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 1,
+     "fouls_drawn": 0
     },
     {
      "name": "Berge",
@@ -7904,17 +7906,17 @@
      "minutes": 829,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 7,
+     "fouls_drawn": 3
     },
     {
      "name": "Charles",
      "pos": "M",
      "minutes": 825,
-     "yellow": 2,
+     "yellow": 3,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 7,
+     "fouls_drawn": 10
     },
     {
      "name": "Nwoko",
@@ -7922,8 +7924,8 @@
      "minutes": 0,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 0,
+     "fouls_drawn": 1
     },
     {
      "name": "Larsson",
@@ -7931,17 +7933,17 @@
      "minutes": 133,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 0,
+     "fouls_drawn": 0
     },
     {
      "name": "Joshua King",
      "pos": "M",
-     "minutes": 883,
+     "minutes": 973,
      "yellow": 3,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 11,
+     "fouls_drawn": 20
     },
     {
      "name": "Smith Rowe",
@@ -7949,8 +7951,8 @@
      "minutes": 48,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 3,
+     "fouls_drawn": 1
     },
     {
      "name": "César Palacios",
@@ -7958,8 +7960,8 @@
      "minutes": 293,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 11,
+     "fouls_drawn": 2
     },
     {
      "name": "Kevin",
@@ -7967,8 +7969,8 @@
      "minutes": 80,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 4,
+     "fouls_drawn": 3
     },
     {
      "name": "Oscar Bobb",
@@ -7976,8 +7978,8 @@
      "minutes": 816,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 8,
+     "fouls_drawn": 15
     },
     {
      "name": "Iwobi",
@@ -7985,8 +7987,8 @@
      "minutes": 897,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 4,
+     "fouls_drawn": 3
     },
     {
      "name": "Manuel Ángel",
@@ -7994,8 +7996,8 @@
      "minutes": 19,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 1,
+     "fouls_drawn": 0
     },
     {
      "name": "Gonzalo García",
@@ -8003,8 +8005,8 @@
      "minutes": 838,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 13,
+     "fouls_drawn": 7
     },
     {
      "name": "Zepa",
@@ -8030,10 +8032,20 @@
      "minutes": 184,
      "yellow": null,
      "red": null,
-     "fouls": null,
-     "fouls_drawn": null
+     "fouls": 7,
+     "fouls_drawn": 13
+    },
+    {
+     "name": "De Fougerolles",
+     "pos": "D",
+     "minutes": null,
+     "yellow": null,
+     "red": null,
+     "fouls": 0,
+     "fouls_drawn": 0
     }
-   ]
+   ],
+   "note": "fouls and fouls_drawn from statz.ai are ALL COMPETITIONS 2026/27 (up to 15 apps incl. Carabao Cup), not league-only; minutes/cards are league (FotMob/gambling.com). Fouls in the existing file for Castagne (13) matched."
   },
   "Bournemouth": {
    "sources": [
