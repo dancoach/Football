@@ -356,18 +356,18 @@
   ]
  },
  "Crystal Palace": {
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "xi": [
    "Henderson",
-   "Khalaili",
    "Richards",
+   "Disasi",
    "Canvot",
-   "Mitchell",
+   "Mingueza",
    "Wharton",
-   "Lerma",
    "Kamada",
+   "Chilwell",
+   "Osorio",
    "Pino",
-   "McNeil",
    "Mateta"
   ]
  },
@@ -462,8 +462,8 @@
    "Harwood-Bellis",
    "Gomes",
    "McGinn",
-   "Buendia",
    "Manzambi",
+   "Buendia",
    "Jackson"
   ]
  },
@@ -657,6 +657,38 @@
    "Enciso",
    "Davis",
    "Emersonn"
+  ]
+ },
+ "Vallecano": {
+  "date": "2026-12-05",
+  "xi": [
+   "Audero",
+   "Ratiu",
+   "Lejeune",
+   "Ciss",
+   "Pedrosa",
+   "Pedro Diaz",
+   "Bouare",
+   "Unai Lopez",
+   "Isi Palazon",
+   "De Frutos",
+   "Alvaro Garcia"
+  ]
+ },
+ "Levante": {
+  "date": "2026-12-05",
+  "xi": [
+   "Ryan",
+   "Nacho Perez",
+   "De la Fuente",
+   "Mandi",
+   "Marc Santos",
+   "Victor Garcia",
+   "Requena",
+   "Olasagasti",
+   "Thiago Fernandez",
+   "Ivan Romero",
+   "Brugui"
   ]
  }
 }

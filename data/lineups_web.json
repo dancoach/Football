@@ -1,7 +1,7 @@
 {
  "E0|2026-12-05|Man United|Coventry": {
   "status": "confirmed",
-  "fetched": "2026-12-05T14:42:26+00:00",
+  "fetched": "2026-12-05T14:43:36+00:00",
   "sources": [
    "https://sports.yahoo.com/soccer/articles/amid-tension-manchester-united-coventry-135700035.html",
    "https://www.101greatgoals.com/football/premier-league/manchester-united-v-coventry-confirmed-team-news-starting-lineups/"
@@ -65,14 +65,16 @@
   }
  },
  "E0|2026-12-05|Leeds|Ipswich": {
-  "status": "single-source",
-  "fetched": "2026-12-05T14:42:26+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T14:43:36+00:00",
   "sources": [
-   "https://dave.sport/news/leeds-vs-ipswich-line-ups-december-2026/"
+   "https://dave.sport/news/leeds-vs-ipswich-line-ups-december-2026/",
+   "https://www.ysscores.com/en/lineup/5795550/Leeds-United-vs-Ipswich-Town",
+   "https://insidefutbol.com/2026/12/05/joe-rodon-on-bench-leeds-united-team-vs-ipswich-town-confirmed/734382/"
   ],
-  "note": "One source only (published 14:04). No formation stated.",
+  "note": "dave.sport and ysscores agree 11/11 for both teams (InsideFutbol also matches Leeds). Leeds 4-2-3-1 per ysscores; Ipswich formation left null because the sources group the back line differently (ysscores 3-4-2-1, dave.sport a back four).",
   "home": {
-   "formation": null,
+   "formation": "4-2-3-1",
    "xi": [
     "Trafford",
     "Bogle",
@@ -121,14 +123,15 @@
   }
  },
  "E0|2026-12-05|Bournemouth|Hull": {
-  "status": "single-source",
-  "fetched": "2026-12-05T14:42:26+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T14:43:36+00:00",
   "sources": [
-   "https://dave.sport/news/bournemouth-vs-hull-line-ups-december-2026/"
+   "https://dave.sport/news/bournemouth-vs-hull-line-ups-december-2026/",
+   "https://www.ysscores.com/en/lineup/5795545/AFC-Bournemouth-vs-Hull-City"
   ],
-  "note": "One source only (published 14:04). No formation stated.",
+  "note": "dave.sport and ysscores agree 11/11 for both teams. Formations from ysscores.",
   "home": {
-   "formation": null,
+   "formation": "4-2-3-1",
    "xi": [
     "Petrovic",
     "Smith",
@@ -155,7 +158,7 @@
    }
   },
   "away": {
-   "formation": null,
+   "formation": "5-4-1",
    "xi": [
     "Tzolakis",
     "Norton-Cuffy",
@@ -189,14 +192,16 @@
   }
  },
  "E0|2026-12-05|Aston Villa|Crystal Palace": {
-  "status": "single-source",
-  "fetched": "2026-12-05T14:42:26+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T14:43:36+00:00",
   "sources": [
-   "https://www.avfc.co.uk/news/2026/december/05/prematch-aston-villa-v-crystal-palace-team-news/"
+   "https://www.avfc.co.uk/news/2026/december/05/prematch-aston-villa-v-crystal-palace-team-news/",
+   "https://dave.sport/news/aston-villa-vs-crystal-palace-line-ups-december-2026/",
+   "https://www.ysscores.com/en/lineup/5795546/Aston-Villa-vs-Crystal-Palace"
   ],
-  "note": "Villa XI from the club site only; Crystal Palace XI not yet found. No formation stated.",
+  "note": "Villa XI agrees across the club site, dave.sport and ysscores; Palace XI agrees across dave.sport and ysscores. Formations from ysscores.",
   "home": {
-   "formation": null,
+   "formation": "4-2-3-1",
    "xi": [
     "Suzuki",
     "Cash",
@@ -206,8 +211,8 @@
     "Harwood-Bellis",
     "Gomes",
     "McGinn",
-    "Buendia",
     "Manzambi",
+    "Buendia",
     "Jackson"
    ],
    "changes": {
@@ -223,22 +228,59 @@
    }
   },
   "away": {
-   "formation": null,
-   "xi": [],
+   "formation": "3-4-2-1",
+   "xi": [
+    "Henderson",
+    "Richards",
+    "Disasi",
+    "Canvot",
+    "Mingueza",
+    "Wharton",
+    "Kamada",
+    "Chilwell",
+    "Osorio",
+    "Pino",
+    "Mateta"
+   ],
    "changes": {
-    "out": [],
-    "in": [],
-    "from": null
+    "out": [
+     "Khalaili",
+     "Mitchell",
+     "Lerma",
+     "McNeil"
+    ],
+    "in": [
+     "Disasi",
+     "Mingueza",
+     "Chilwell",
+     "Osorio"
+    ],
+    "from": "last recorded XI (2026-12-02)"
    }
   }
  },
  "SP1|2026-12-05|Vallecano|Levante": {
-  "status": "pending",
-  "fetched": "2026-12-05T14:42:26+00:00",
-  "sources": [],
+  "status": "single-source",
+  "fetched": "2026-12-05T14:43:36+00:00",
+  "sources": [
+   "https://www.comuniate.com/noticias/39537/alineaciones-confirmadas-del-rayo-vallecano-levante-de-la-jornada-15"
+  ],
+  "note": "One source only; no formation stated, players kept in the listed order.",
   "home": {
    "formation": null,
-   "xi": [],
+   "xi": [
+    "Audero",
+    "Ratiu",
+    "Lejeune",
+    "Ciss",
+    "Pedrosa",
+    "Pedro Diaz",
+    "Bouare",
+    "Unai Lopez",
+    "Isi Palazon",
+    "De Frutos",
+    "Alvaro Garcia"
+   ],
    "changes": {
     "out": [],
     "in": [],
@@ -247,7 +289,19 @@
   },
   "away": {
    "formation": null,
-   "xi": [],
+   "xi": [
+    "Ryan",
+    "Nacho Perez",
+    "De la Fuente",
+    "Mandi",
+    "Marc Santos",
+    "Victor Garcia",
+    "Requena",
+    "Olasagasti",
+    "Thiago Fernandez",
+    "Ivan Romero",
+    "Brugui"
+   ],
    "changes": {
     "out": [],
     "in": [],
