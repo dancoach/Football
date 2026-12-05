@@ -1,7 +1,7 @@
 {
   "app": "FirstHalf Edge",
   "version": "4.0",
-  "updated": "2026-12-04T05:57:23+00:00",
+  "updated": "2026-12-05T14:21:31+00:00",
   "source": "https://www.football-data.co.uk",
   "leagues": {
     "E0": "Premier League",
@@ -21,7 +21,7 @@
       "div": "E0",
       "season": "2627",
       "kind": "results",
-      "rows": 129
+      "rows": 130
     },
     {
       "path": "results/SP1_2627.csv",
@@ -124,7 +124,7 @@
     {
       "path": "fixtures.csv",
       "kind": "fixtures",
-      "rows": 12
+      "rows": 48
     }
   ],
   "errors": []
