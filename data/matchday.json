@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:42:26+00:00",
+ "updated": "2026-12-05T15:42:13+00:00",
  "fixtures": {
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "home": {
@@ -347,6 +347,91 @@
     "https://www.dazn.com/es-ES/news/futbol/quien-es-jesus-gil-manzano-arbitro-rayo-levante-jornada-15-laliga/xcx159t84m0m1808irbckfb8c",
     "https://www.jornadaperfecta.com/blog/alineaciones-rayo-vallecano-levante-j15-26-27/",
     "https://www.soccerbase.com/referees/referee.sd?referee_id=1561"
+   ]
+  },
+  "F1|2026-12-05|Lille|Auxerre": {
+   "home": {
+    "absent": [
+     {
+      "name": "Nianzou",
+      "status": "out",
+      "reason": "unavailable (no reason given)"
+     },
+     {
+      "name": "Igamane",
+      "status": "out",
+      "reason": "unavailable (no reason given)"
+     },
+     {
+      "name": "Tiago Santos",
+      "status": "out",
+      "reason": "unavailable (no reason given)"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Tuanzebe",
+      "status": "suspended",
+      "reason": "suspension"
+     },
+     {
+      "name": "Faivre",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Danois",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Namaso",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Sy",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Okoh",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Fofana",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Dioussé",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     },
+     {
+      "name": "Zaddy",
+      "status": "out",
+      "reason": "absent (no reason given)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jérôme Brisard",
+    "source": "https://www.aja.fr/les-arbitres-de-losc-aja-j13/",
+    "games": 9,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "yellowPerGame": null,
+    "redPerGame": null,
+    "statsSource": "https://www.footmercato.net/france/ligue-1/statistique-arbitre"
+   },
+   "sources": [
+    "https://www.aja.fr/les-arbitres-de-losc-aja-j13/",
+    "https://www.footmercato.net/france/ligue-1/statistique-arbitre",
+    "https://www.kickfootball.fr/ligue-1/lille-auxerre-les-compositions-probables-les-absents-et-la-chaine-tv-204492"
    ]
   }
  }

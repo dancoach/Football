@@ -309,5 +309,56 @@
     "from": null
    }
   }
+ },
+ "F1|2026-12-05|Lille|Auxerre": {
+  "status": "confirmed",
+  "fetched": "2026-12-05T15:42:13+00:00",
+  "sources": [
+   "https://lepetitlillois.com/2026/12/05/compositions-officielles-losc-aj-auxerre/",
+   "https://www.foot01.com/ligue1/lille-auxerre-les-compos-17h15-sur-ligue1"
+  ],
+  "note": "Le Petit Lillois (line-by-line listing, used for order) and Foot01 agree 11/11 for both teams; no formation stated by either source. No expected XI or earlier recorded XI to compare.",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Özer",
+    "Goffi",
+    "Ngoy",
+    "Alexsandro",
+    "Verdonk",
+    "Mukau",
+    "Bentaleb",
+    "André",
+    "Mbappé",
+    "Ueda",
+    "Haraldsson"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Nardi",
+    "Senaya",
+    "Diomandé",
+    "Siwe",
+    "Mandengue",
+    "Piedfort",
+    "Ekwah",
+    "Ahamada",
+    "Cissokho",
+    "Archer",
+    "Labeau-Lascary"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
  }
 }
