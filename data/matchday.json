@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:42:13+00:00",
+ "updated": "2026-12-05T16:41:35Z",
  "fixtures": {
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "home": {
@@ -432,6 +432,32 @@
     "https://www.aja.fr/les-arbitres-de-losc-aja-j13/",
     "https://www.footmercato.net/france/ligue-1/statistique-arbitre",
     "https://www.kickfootball.fr/ligue-1/lille-auxerre-les-compositions-probables-les-absents-et-la-chaine-tv-204492"
+   ]
+  },
+  "I1|2026-12-05|Frosinone|Inter": {
+   "home": {
+    "absent": [
+     {
+      "name": "Kvernadze",
+      "status": "out",
+      "reason": "muscle problem"
+     }
+    ]
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Livio Marinelli",
+    "source": "https://www.tuttomercatoweb.com/serie-a/inter-ritrova-marinelli-giornata-scontro-lautaro-bastoni-2299782",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.tuttomercatoweb.com/serie-a/frosinone-inter-formazioni-ufficiali-2300717",
+    "https://www.sportal.it/calcio/serie-a/serie-a-2026-2027-frosinone-inter-le-formazioni-ufficiali-dove-vederla-in-tv.html",
+    "https://www.tuttomercatoweb.com/serie-a/inter-ritrova-marinelli-giornata-scontro-lautaro-bastoni-2299782"
    ]
   }
  }
