@@ -527,5 +527,157 @@
    "xi": [],
    "changes": null
   }
+ },
+ "F1|2026-12-05|Lens|Le Havre": {
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:15:19+00:00",
+  "sources": [
+   "https://www.foot01.com/ligue1/lens-le-havre-les-compos-20h45-sur-ligue12",
+   "https://www.rclensois.fr/match/compositions-officielles-rc-lens-le-havre/"
+  ],
+  "note": "XI in Foot01 order (published 19:56 CET). The sources agree on 10/11 for Lens (Foot01 has Mesloub, rclensois has Sotoca) and 9/11 for Le Havre (Foot01 has Sasso and Mizuta, rclensois has Richardson and Ebonog). rclensois gives 4-4-2 for both, but Foot01 order looks like a back three, so formation is left null. Positional order is not confirmed.",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Risser",
+    "Chavez",
+    "Todibo",
+    "Ganiou",
+    "Abdulhamid",
+    "Titraoui",
+    "Haidara",
+    "Udol",
+    "Mesloub",
+    "Thauvin",
+    "Sima"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Bodart",
+    "Ouziad",
+    "Touba",
+    "Seko",
+    "Sasso",
+    "Jelert",
+    "Nakamura",
+    "Ndiaye",
+    "Dongopandji",
+    "Maja",
+    "Mizuta"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "F1|2026-12-05|Monaco|Angers": {
+  "status": "pending",
+  "fetched": "2026-12-05T19:15:19+00:00",
+  "sources": [
+   "https://starting11.com/fixtures/monaco-vs-angers",
+   "https://www.flashscore.fr/match/football/angers-SAlF91iL/monaco-2PIvr8o4/?mid=dnT7lYpC"
+  ],
+  "note": "No confirmed XIs found at time of check; pages showed only predicted line-ups. Maxifoot/FootMercato 'compos' pages found refer to the 28 Feb 2026 meeting and were ignored.",
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "F1|2026-12-05|Paris FC|Le Mans": {
+  "status": "pending",
+  "fetched": "2026-12-05T19:15:19+00:00",
+  "sources": [
+   "https://m.maxifoot.fr/match/paris-mans-20261205.htm"
+  ],
+  "note": "No official XIs found yet: Maxifoot match page at 17:57 UTC had empty composition sections, and theScore showed no lineups. Predicted XIs deliberately not used.",
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "F1|2026-12-05|Strasbourg|Lorient": {
+  "status": "pending",
+  "fetched": "2026-12-05T19:15:19+00:00",
+  "sources": [],
+  "note": "No confirmed 2026/27 team sheets found at time of check (results for maxifoot/footmercato/ESPN were the 14 Dec 2025 fixture; Sports Mole XIs are predicted only). Not guessed.",
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "I1|2026-12-05|Napoli|Lecce": {
+  "status": "pending",
+  "fetched": "2026-12-05T19:15:19+00:00",
+  "sources": [],
+  "note": "Official lineups not yet published as of ~18:10 UTC. The search results for 'formazioni ufficiali' (TMW, Fanpage) were from the 14 Mar 2026 fixture and were discarded. No predicted XIs used.",
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
  }
 }

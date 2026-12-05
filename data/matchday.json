@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:15:08Z",
+ "updated": "2026-12-05T19:15:19Z",
  "fixtures": {
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "home": {
@@ -660,6 +660,389 @@
     "https://starting11.com/es/fixtures/villarreal-vs-real-sociedad",
     "https://www.comuniate.com/partido/26/10/15/villarreal-real-sociedad",
     "https://www.futbolfantasy.com/laliga/arbitros"
+   ]
+  },
+  "F1|2026-12-05|Lens|Le Havre": {
+   "home": {
+    "absent": [
+     {
+      "name": "Edouard",
+      "status": "out",
+      "reason": "adductor pain"
+     },
+     {
+      "name": "Aguilar",
+      "status": "doubtful",
+      "reason": "muscle strain"
+     },
+     {
+      "name": "Nawrocki",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Pembele",
+      "status": "doubtful",
+      "reason": "adductor pain (likely out)"
+     },
+     {
+      "name": "Mosengo",
+      "status": "doubtful",
+      "reason": "sore ankle"
+     },
+     {
+      "name": "Tincres",
+      "status": "doubtful",
+      "reason": "recovering from dental surgery"
+     },
+     {
+      "name": "Zagadou",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     },
+     {
+      "name": "Mpasi",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     },
+     {
+      "name": "Mambimbi",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     },
+     {
+      "name": "Mwanga",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Samatta",
+      "status": "out",
+      "reason": "suspended"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Azzedine Souifi",
+    "source": "https://www.rclensois.fr/match/compositions-officielles-rc-lens-le-havre/",
+    "games": 6,
+    "cardsPerGame": 3.0,
+    "season": "2026/27",
+    "yellowPerGame": 3.0,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.footmercato.net/arbitre/azzedine-souifi"
+   },
+   "sources": [
+    "https://www.footmercato.net/arbitre/azzedine-souifi",
+    "https://www.rclensois.fr/match/compositions-officielles-rc-lens-le-havre/",
+    "https://www.sportsmole.co.uk/football/lens/news/lens-vs-le-havre-prediction-team-news-lineups_610363.html"
+   ]
+  },
+  "F1|2026-12-05|Monaco|Angers": {
+   "home": {
+    "absent": [
+     {
+      "name": "Brunner",
+      "status": "out",
+      "reason": "hamstring injury (three months)"
+     },
+     {
+      "name": "Salisu",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Köhn",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Ansu Fati",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Golovin",
+      "status": "doubtful",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Idumbo",
+      "status": "doubtful",
+      "reason": "hamstring/groin injury, late decision"
+     },
+     {
+      "name": "Diop",
+      "status": "doubtful",
+      "reason": "knock/ankle"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Diatta",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Bermont",
+      "status": "out",
+      "reason": "loan agreement"
+     },
+     {
+      "name": "Lefort",
+      "status": "doubtful",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Zinga",
+      "status": "doubtful",
+      "reason": "knock"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Clément Turpin",
+    "source": "https://ligue1.com/fr/articles/l1_article_6158-",
+    "games": 6,
+    "cardsPerGame": 2.33,
+    "season": "2026/27",
+    "yellowPerGame": 2.33,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.footmercato.net/france/ligue-1/arbitre"
+   },
+   "sources": [
+    "https://ligue1.com/fr/articles/l1_article_6158-",
+    "https://starting11.com/fixtures/monaco-vs-angers",
+    "https://www.flashscore.fr/match/football/angers-SAlF91iL/monaco-2PIvr8o4/?mid=dnT7lYpC",
+    "https://www.footmercato.net/france/ligue-1/arbitre",
+    "https://www.sportsmole.co.uk/football/as-monaco/preview/monaco-vs-angers-prediction-team-news-lineups_610366.html"
+   ]
+  },
+  "F1|2026-12-05|Paris FC|Le Mans": {
+   "home": {
+    "absent": [
+     {
+      "name": "Sangui",
+      "status": "doubtful",
+      "reason": "Thigh injury, expected back early December"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Bourabaa",
+      "status": "out",
+      "reason": "Ankle injury (international duty), expected back early January"
+     },
+     {
+      "name": "Sidibe",
+      "status": "out",
+      "reason": "Foot injury, out until late January"
+     },
+     {
+      "name": "Eyoum",
+      "status": "doubtful",
+      "reason": "Not stated"
+     },
+     {
+      "name": "Rossignol",
+      "status": "doubtful",
+      "reason": "Not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Bastien Dechepy",
+    "source": "https://ligue1.com/fr/articles/l1_article_6158-",
+    "games": 8,
+    "cardsPerGame": 3.0,
+    "season": "2026/27",
+    "yellowPerGame": 3.0,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.footmercato.net/arbitre/bastien-dechepy",
+    "note": "Ligue 1 only: 8 games, 24 yellow, 0 red. The Foot Mercato columns are not clearly labelled, so the yellow and red split is our reading. The all-competitions row (16 games, 48 yellow) is exactly double the league row and looks like a duplicate."
+   },
+   "sources": [
+    "https://ligue1.com/fr/articles/l1_article_6158-",
+    "https://www.footmercato.net/arbitre/bastien-dechepy",
+    "https://www.sportsmole.co.uk/football/paris-fc/preview/paris-fc-vs-le-mans-prediction-team-news-lineups_610477.html"
+   ]
+  },
+  "F1|2026-12-05|Strasbourg|Lorient": {
+   "home": {
+    "absent": [
+     {
+      "name": "Doukouré",
+      "status": "out",
+      "reason": "ankle injury; not expected to play again in 2026"
+     },
+     {
+      "name": "Mitchell",
+      "status": "out",
+      "reason": "out since early November (reason not stated)"
+     },
+     {
+      "name": "Oso",
+      "status": "doubtful",
+      "reason": "out or highly doubtful (reason not stated)"
+     },
+     {
+      "name": "Antwi",
+      "status": "doubtful",
+      "reason": "out or highly doubtful (reason not stated)"
+     },
+     {
+      "name": "Yassine",
+      "status": "doubtful",
+      "reason": "kept in the gym on Tuesday as a precaution"
+     },
+     {
+      "name": "Essugo",
+      "status": "doubtful",
+      "reason": "still recovering"
+     },
+     {
+      "name": "Panichelli",
+      "status": "doubtful",
+      "reason": "still recovering"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Katseris",
+      "status": "out",
+      "reason": "adductor injury"
+     },
+     {
+      "name": "Bamba",
+      "status": "doubtful",
+      "reason": "not training with the group; not injured"
+     },
+     {
+      "name": "Touré",
+      "status": "doubtful",
+      "reason": "adductor; missed PSG trip but not on Wednesday's absentee list"
+     },
+     {
+      "name": "Fadiga",
+      "status": "doubtful",
+      "reason": "hamstring; missed PSG trip but not on Wednesday's absentee list"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Eric Wattellier",
+    "source": "https://ligue1.com/fr/articles/l1_article_6158-",
+    "games": 8,
+    "cardsPerGame": 3.63,
+    "season": "2026/27",
+    "yellowPerGame": 3.5,
+    "redPerGame": 0.13,
+    "statsSource": "https://www.footmercato.net/france/ligue-1/arbitre"
+   },
+   "sources": [
+    "https://ligue1.com/fr/articles/l1_article_6158-",
+    "https://www.footmercato.net/france/ligue-1/arbitre",
+    "https://www.sportsmole.co.uk/football/strasbourg/preview/strasbourg-vs-lorient-prediction-team-news-lineups_610410.html"
+   ]
+  },
+  "I1|2026-12-05|Napoli|Lecce": {
+   "home": {
+    "absent": [
+     {
+      "name": "De Bruyne",
+      "status": "doubtful",
+      "reason": "muscular fatigue, training individually (likely absent)"
+     },
+     {
+      "name": "Meret",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Alisson Santos",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Lobotka",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Buongiorno",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Vergara",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Danilo Veiga",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Pierotti",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Ilic",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Kaba",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Fatah",
+      "status": "doubtful",
+      "reason": "knock v Atalanta"
+     },
+     {
+      "name": "Gandelman",
+      "status": "doubtful",
+      "reason": "not stated"
+     },
+     {
+      "name": "Tiago Gabriel",
+      "status": "doubtful",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Luca Zufferli",
+    "source": "https://www.fantacalcio.it/serie-a/calendario/14/2026-27/napoli-lecce/18093",
+    "games": 5,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "yellowPerGame": null,
+    "redPerGame": null,
+    "statsSource": "https://www.fichajes.com/arbitro/luca-zufferli"
+   },
+   "sources": [
+    "https://www.fantacalcio.it/serie-a/calendario/14/2026-27/napoli-lecce/18093",
+    "https://www.fichajes.com/arbitro/luca-zufferli",
+    "https://www.sportsmole.co.uk/football/napoli/preview/napoli-vs-lecce-prediction-team-news-lineups_610428.html"
    ]
   }
  }
