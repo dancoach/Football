@@ -1,4 +1,353 @@
 {
- "updated": "2026-12-04T07:00:04Z",
- "fixtures": {}
+ "updated": "2026-12-05T14:42:26+00:00",
+ "fixtures": {
+  "E0|2026-12-05|Aston Villa|Crystal Palace": {
+   "home": {
+    "absent": [
+     {
+      "name": "Onana",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Ruggeri",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Wan-Bissaka",
+      "status": "doubtful",
+      "reason": "unspecified"
+     },
+     {
+      "name": "Kamara",
+      "status": "doubtful",
+      "reason": "knee"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Sarr",
+      "status": "out",
+      "reason": "groin"
+     },
+     {
+      "name": "Riad",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Tomiyasu",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Guessand",
+      "status": "out",
+      "reason": "ineligible"
+     },
+     {
+      "name": "Mitchell",
+      "status": "doubtful",
+      "reason": "knock"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Stuart Attwell",
+    "source": "fixture list",
+    "games": 7,
+    "cardsPerGame": 5.57,
+    "season": "2026/27",
+    "yellowPerGame": 5.14,
+    "redPerGame": 0.43,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+   },
+   "sources": [
+    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
+    "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-crystal-palace-injury-suspension-list-predicted-xis_610389.html"
+   ]
+  },
+  "E0|2026-12-05|Bournemouth|Hull": {
+   "home": {
+    "absent": [
+     {
+      "name": "Araujo",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Juanlu",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Toth",
+      "status": "out",
+      "reason": "hamstring"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "McBurnie",
+      "status": "suspended",
+      "reason": "suspension"
+     },
+     {
+      "name": "Stroud",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Gelhardt",
+      "status": "out",
+      "reason": "quad"
+     },
+     {
+      "name": "Iroegbunam",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Matazo",
+      "status": "out",
+      "reason": "ACL"
+     },
+     {
+      "name": "Morita",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Targett",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Vaz",
+      "status": "out",
+      "reason": "internal matter"
+     },
+     {
+      "name": "Coyle",
+      "status": "doubtful",
+      "reason": "quad"
+     },
+     {
+      "name": "Crooks",
+      "status": "doubtful",
+      "reason": "head"
+     },
+     {
+      "name": "Giles",
+      "status": "doubtful",
+      "reason": "discomfort"
+     },
+     {
+      "name": "Mendy",
+      "status": "doubtful",
+      "reason": "head"
+     },
+     {
+      "name": "Norton-Cuffy",
+      "status": "doubtful",
+      "reason": "knee"
+     }
+    ]
+   },
+   "referee": {
+    "name": "John Brooks",
+    "source": "fixture list",
+    "games": 8,
+    "cardsPerGame": 6.0,
+    "season": "2026/27",
+    "yellowPerGame": 5.5,
+    "redPerGame": 0.5,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+   },
+   "sources": [
+    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
+    "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/team-news/bournemouth-vs-hull-city-injury-suspension-list-predicted-xis_610483.html"
+   ]
+  },
+  "E0|2026-12-05|Leeds|Ipswich": {
+   "home": {
+    "absent": [
+     {
+      "name": "James",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Joseph",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Gudmundsson",
+      "status": "doubtful",
+      "reason": "back"
+     }
+    ]
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Josh Smith",
+    "source": "fixture list (J Smith; assumed Josh Smith, Lewis Smith also on PL list)",
+    "games": 1,
+    "cardsPerGame": 5.0,
+    "season": "2026/27",
+    "yellowPerGame": 5.0,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+   },
+   "sources": [
+    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
+    "https://www.sportsmole.co.uk/football/leeds-united/injury-news/team-news/leeds-vs-ipswich-injury-suspension-list-predicted-xis_610392.html"
+   ]
+  },
+  "E0|2026-12-05|Man United|Coventry": {
+   "home": {
+    "absent": [
+     {
+      "name": "Baleba",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Rashford",
+      "status": "out",
+      "reason": "hip"
+     },
+     {
+      "name": "Sesko",
+      "status": "out",
+      "reason": "shin"
+     },
+     {
+      "name": "Ugarte",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Mazraoui",
+      "status": "doubtful",
+      "reason": "illness"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Awoniyi",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Woolfenden",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Amenda",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Eccles",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Yirenkyi",
+      "status": "doubtful",
+      "reason": "unspecified"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Andy Madley",
+    "source": "fixture list",
+    "games": 7,
+    "cardsPerGame": 4.71,
+    "season": "2026/27",
+    "yellowPerGame": 4.71,
+    "redPerGame": 0.0,
+    "statsSource": "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+   },
+   "sources": [
+    "https://thefalse9.com/2026/12/man-utd-vs-coventry-predicted-lineup-team-news-5-december.html",
+    "https://www.aol.co.uk/articles/manchester-united-xi-vs-coventry-150252000.html",
+    "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+   ]
+  },
+  "SP1|2026-12-05|Vallecano|Levante": {
+   "home": {
+    "absent": [
+     {
+      "name": "Camello",
+      "status": "suspended",
+      "reason": "suspension (yellow card accumulation)"
+     },
+     {
+      "name": "Batalla",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Luiz Felipe",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Manu Sánchez",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Toljan",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Oriol Rey",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Iván Romero",
+      "status": "doubtful",
+      "reason": "unspecified"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jesús Gil Manzano",
+    "source": "https://unionrayo.es/gil-manzano-dirigira-el-rayo-levante-de-la-jornada-15-en-vallecas/",
+    "games": 6,
+    "cardsPerGame": 5.5,
+    "season": "2026/27",
+    "yellowPerGame": 5.33,
+    "redPerGame": 0.17,
+    "statsSource": "https://www.soccerbase.com/referees/referee.sd?referee_id=1561"
+   },
+   "sources": [
+    "https://pasionporelrayo.com/convocatoria-del-rayo-vallecano-contra-el-levante-jornada-15/",
+    "https://unionrayo.es/gil-manzano-dirigira-el-rayo-levante-de-la-jornada-15-en-vallecas/",
+    "https://www.dazn.com/es-ES/news/futbol/quien-es-jesus-gil-manzano-arbitro-rayo-levante-jornada-15-laliga/xcx159t84m0m1808irbckfb8c",
+    "https://www.jornadaperfecta.com/blog/alineaciones-rayo-vallecano-levante-j15-26-27/",
+    "https://www.soccerbase.com/referees/referee.sd?referee_id=1561"
+   ]
+  }
+ }
 }

@@ -1,71 +1,258 @@
 {
-  "E0|2026-12-03|Tottenham|Fulham": {
-    "status": "confirmed",
-    "fetched": "2026-12-03T19:36:06+00:00",
-    "sources": [
-      "https://www.tottenhamhotspur.com/news/1269980/confirmed-line-ups-spurs-vs-fulham-premier-league-december-2026",
-      "https://dave.sport/news/tottenham-vs-fulham-confirmed-line-ups/"
+ "E0|2026-12-05|Man United|Coventry": {
+  "status": "confirmed",
+  "fetched": "2026-12-05T14:42:26+00:00",
+  "sources": [
+   "https://sports.yahoo.com/soccer/articles/amid-tension-manchester-united-coventry-135700035.html",
+   "https://www.101greatgoals.com/football/premier-league/manchester-united-v-coventry-confirmed-team-news-starting-lineups/"
+  ],
+  "note": "Both sources agree on all 11 for both teams. Neither gives a formation; order follows Yahoo's line grouping (GK; back four; two midfielders; three behind the striker; striker).",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Lammens",
+    "Dalot",
+    "Yoro",
+    "Maguire",
+    "Shaw",
+    "Tielemans",
+    "Andrey Santos",
+    "Mbeumo",
+    "Fernandes",
+    "Mount",
+    "Cunha"
+   ],
+   "changes": {
+    "out": [
+     "De Ligt",
+     "Martinez",
+     "Mainoo",
+     "Amad",
+     "Dorgu",
+     "Zirkzee"
     ],
-    "note": "Both sources agree on all 11 players for both teams. Neither source gives a formation, so the XIs keep the club site's listed order (goalkeeper first) and are not rearranged by position.",
-    "home": {
-      "formation": null,
-      "xi": [
-        "Kinsky",
-        "Van Hecke",
-        "Gallagher",
-        "Udogie",
-        "Gray",
-        "Tonali",
-        "Fernandes",
-        "Marmoush",
-        "Pedro Porro",
-        "Van de Ven",
-        "Williams-Barnett"
-      ],
-      "changes": {
-        "out": [
-          "Senesi",
-          "Robertson",
-          "Kudus",
-          "Maddison",
-          "Solanke"
-        ],
-        "in": [
-          "Gallagher",
-          "Udogie",
-          "Marmoush",
-          "Pedro Porro",
-          "Van de Ven"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": null,
-      "xi": [
-        "Leno",
-        "Tete",
-        "Affengruber",
-        "Bassey",
-        "Robinson",
-        "Sessegnon",
-        "Berge",
-        "Charles",
-        "King",
-        "Iwobi",
-        "Muniz"
-      ],
-      "changes": {
-        "out": [
-          "Castagne",
-          "Palacios"
-        ],
-        "in": [
-          "Tete",
-          "Sessegnon"
-        ],
-        "from": "expected XI"
-      }
-    }
+    "in": [
+     "Dalot",
+     "Maguire",
+     "Andrey Santos",
+     "Mbeumo",
+     "Mount",
+     "Cunha"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Rushworth",
+    "Van Ewijk",
+    "Thomas",
+    "Pinnock",
+    "Mfuni",
+    "Torp",
+    "Grimes",
+    "Sakamoto",
+    "Rudoni",
+    "Gboho",
+    "Thomas-Asante"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
   }
+ },
+ "E0|2026-12-05|Leeds|Ipswich": {
+  "status": "single-source",
+  "fetched": "2026-12-05T14:42:26+00:00",
+  "sources": [
+   "https://dave.sport/news/leeds-vs-ipswich-line-ups-december-2026/"
+  ],
+  "note": "One source only (published 14:04). No formation stated.",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Trafford",
+    "Bogle",
+    "Elvedi",
+    "Muharemovic",
+    "Gudmundsson",
+    "Ampadu",
+    "Tanaka",
+    "Justin",
+    "Longstaff",
+    "Okafor",
+    "Calvert-Lewin"
+   ],
+   "changes": {
+    "out": [
+     "Rodon",
+     "Bard"
+    ],
+    "in": [
+     "Bogle",
+     "Gudmundsson"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Walton",
+    "Ouattara",
+    "Diop",
+    "O'Shea",
+    "Greaves",
+    "Florentino",
+    "Lukic",
+    "Fatawu",
+    "Enciso",
+    "Davis",
+    "Emersonn"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "E0|2026-12-05|Bournemouth|Hull": {
+  "status": "single-source",
+  "fetched": "2026-12-05T14:42:26+00:00",
+  "sources": [
+   "https://dave.sport/news/bournemouth-vs-hull-line-ups-december-2026/"
+  ],
+  "note": "One source only (published 14:04). No formation stated.",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Petrovic",
+    "Smith",
+    "Hill",
+    "Silva",
+    "Truffert",
+    "Adams",
+    "Scott",
+    "Rayan",
+    "Kluivert",
+    "Tavernier",
+    "Evanilson"
+   ],
+   "changes": {
+    "out": [
+     "Adli",
+     "Kroupi"
+    ],
+    "in": [
+     "Kluivert",
+     "Tavernier"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Tzolakis",
+    "Norton-Cuffy",
+    "Ajayi",
+    "Egan",
+    "Mendy",
+    "Giles",
+    "Crooks",
+    "Gourna-Douath",
+    "Slater",
+    "Cho",
+    "Thomas"
+   ],
+   "changes": {
+    "out": [
+     "Coyle",
+     "Herrington",
+     "Belloumi",
+     "Stroud",
+     "McBurnie"
+    ],
+    "in": [
+     "Norton-Cuffy",
+     "Egan",
+     "Giles",
+     "Gourna-Douath",
+     "Cho"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  }
+ },
+ "E0|2026-12-05|Aston Villa|Crystal Palace": {
+  "status": "single-source",
+  "fetched": "2026-12-05T14:42:26+00:00",
+  "sources": [
+   "https://www.avfc.co.uk/news/2026/december/05/prematch-aston-villa-v-crystal-palace-team-news/"
+  ],
+  "note": "Villa XI from the club site only; Crystal Palace XI not yet found. No formation stated.",
+  "home": {
+   "formation": null,
+   "xi": [
+    "Suzuki",
+    "Cash",
+    "Lindelof",
+    "Torres",
+    "Maatsen",
+    "Harwood-Bellis",
+    "Gomes",
+    "McGinn",
+    "Buendia",
+    "Manzambi",
+    "Jackson"
+   ],
+   "changes": {
+    "out": [
+     "Kamara",
+     "Alysson"
+    ],
+    "in": [
+     "Harwood-Bellis",
+     "Buendia"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ },
+ "SP1|2026-12-05|Vallecano|Levante": {
+  "status": "pending",
+  "fetched": "2026-12-05T14:42:26+00:00",
+  "sources": [],
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": null
+   }
+  }
+ }
 }
