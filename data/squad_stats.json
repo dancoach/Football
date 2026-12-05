@@ -11719,188 +11719,153 @@
   },
   "Nott'm Forest": {
    "sources": [
-    "https://www.statmuse.com/fc/ask/nottingham-forest-player-with-most-fouls"
+    "https://www.legz.com.au/epl/teams/nottingham-forest/player-stats"
    ],
    "season": "2026/27",
+   "note": "Source shows top-10 per category only; null = not in that top 10. Positions from Fotmob predicted lineup, null where not sourced. StatMuse blocked (permission timeout).",
    "players": [
     {
-     "name": "Delap",
-     "pos": null,
-     "minutes": 591,
+     "name": "Matz Sels",
+     "pos": "G",
+     "minutes": 1170,
      "yellow": null,
-     "red": null,
-     "fouls": 15,
+     "red": 0,
+     "fouls": null,
      "fouls_drawn": null
     },
     {
      "name": "Murillo",
-     "pos": null,
-     "minutes": 808,
+     "pos": "D",
+     "minutes": 1168,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 18,
+     "fouls_drawn": 5
+    },
+    {
+     "name": "Neco Williams",
+     "pos": "M",
+     "minutes": 1146,
      "yellow": null,
+     "red": 0,
+     "fouls": 15,
+     "fouls_drawn": 16
+    },
+    {
+     "name": "Morgan Gibbs-White",
+     "pos": "M",
+     "minutes": 1080,
+     "yellow": null,
+     "red": 0,
+     "fouls": 10,
+     "fouls_drawn": 11
+    },
+    {
+     "name": "James McAtee",
+     "pos": null,
+     "minutes": 999,
+     "yellow": 4,
      "red": null,
+     "fouls": 12,
+     "fouls_drawn": 22
+    },
+    {
+     "name": "Jair Cunha",
+     "pos": "D",
+     "minutes": 985,
+     "yellow": 2,
+     "red": null,
+     "fouls": null,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Xaver Schlager",
+     "pos": "M",
+     "minutes": 976,
+     "yellow": null,
+     "red": 0,
+     "fouls": 13,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Liam Delap",
+     "pos": null,
+     "minutes": 914,
+     "yellow": 5,
+     "red": null,
+     "fouls": 27,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Daniel Munoz",
+     "pos": "M",
+     "minutes": 901,
+     "yellow": 2,
+     "red": null,
+     "fouls": 16,
+     "fouls_drawn": null
+    },
+    {
+     "name": "Nikola Milenkovic",
+     "pos": "D",
+     "minutes": 720,
+     "yellow": 2,
+     "red": 0,
      "fouls": 12,
      "fouls_drawn": null
     },
     {
-     "name": "Muñoz",
-     "pos": null,
-     "minutes": 519,
-     "yellow": null,
-     "red": null,
-     "fouls": 11,
-     "fouls_drawn": null
-    },
-    {
-     "name": "McAtee",
-     "pos": null,
-     "minutes": 769,
-     "yellow": null,
-     "red": null,
-     "fouls": 10,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Milenković",
-     "pos": null,
-     "minutes": 450,
-     "yellow": null,
-     "red": null,
-     "fouls": 10,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Schlager",
-     "pos": null,
-     "minutes": 667,
-     "yellow": null,
-     "red": null,
-     "fouls": 10,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Ndoye",
-     "pos": null,
-     "minutes": 591,
-     "yellow": null,
-     "red": null,
-     "fouls": 9,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Williams",
-     "pos": null,
-     "minutes": 803,
-     "yellow": null,
-     "red": null,
-     "fouls": 8,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Jair",
-     "pos": null,
-     "minutes": 624,
-     "yellow": null,
-     "red": null,
-     "fouls": 8,
-     "fouls_drawn": null
-    },
-    {
      "name": "Igor Jesus",
-     "pos": null,
-     "minutes": 259,
-     "yellow": null,
+     "pos": "F",
+     "minutes": null,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 11
+    },
+    {
+     "name": "Dan Ndoye",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 2,
      "red": null,
-     "fouls": 7,
+     "fouls": 13,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Ola Aina",
+     "pos": null,
+     "minutes": null,
+     "yellow": 3,
+     "red": 0,
+     "fouls": null,
+     "fouls_drawn": 7
+    },
+    {
+     "name": "Luca Netz",
+     "pos": null,
+     "minutes": null,
+     "yellow": 1,
+     "red": null,
+     "fouls": null,
      "fouls_drawn": null
     },
     {
-     "name": "Aina",
+     "name": "Ibrahim Sangare",
      "pos": null,
-     "minutes": 433,
+     "minutes": null,
      "yellow": null,
-     "red": null,
-     "fouls": 6,
+     "red": 0,
+     "fouls": null,
      "fouls_drawn": null
     },
     {
-     "name": "Gibbs-White",
+     "name": "Chris Wood",
      "pos": null,
-     "minutes": 720,
+     "minutes": null,
      "yellow": null,
-     "red": null,
-     "fouls": 4,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Sangaré",
-     "pos": null,
-     "minutes": 149,
-     "yellow": null,
-     "red": null,
-     "fouls": 4,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Diomandé",
-     "pos": null,
-     "minutes": 343,
-     "yellow": null,
-     "red": null,
-     "fouls": 4,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Wood",
-     "pos": null,
-     "minutes": 117,
-     "yellow": null,
-     "red": null,
-     "fouls": 2,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Netz",
-     "pos": null,
-     "minutes": 37,
-     "yellow": null,
-     "red": null,
-     "fouls": 2,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Kalimuendo",
-     "pos": null,
-     "minutes": 53,
-     "yellow": null,
-     "red": null,
-     "fouls": 2,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Hudson-Odoi",
-     "pos": null,
-     "minutes": 48,
-     "yellow": null,
-     "red": null,
-     "fouls": 1,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Yates",
-     "pos": null,
-     "minutes": 45,
-     "yellow": null,
-     "red": null,
-     "fouls": 1,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Domínguez",
-     "pos": null,
-     "minutes": 74,
-     "yellow": null,
-     "red": null,
-     "fouls": 1,
+     "red": 0,
+     "fouls": null,
      "fouls_drawn": null
     }
    ]

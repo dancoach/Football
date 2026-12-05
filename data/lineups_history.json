@@ -80,17 +80,17 @@
   ]
  },
  "Villarreal": {
-  "date": "2026-11-29",
+  "date": "2026-12-05",
   "xi": [
-   "Gulacsi",
+   "Gulácsi",
    "Freeman",
+   "Mouriño",
    "Logan Costa",
-   "Veiga",
-   "Romero",
-   "Buchanan",
-   "Macia",
+   "Carlos Romero",
+   "Macià",
    "Gueye",
-   "Comesana",
+   "Buchanan",
+   "Moleiro",
    "Mikautadze",
    "Oluwaseyi"
   ]
@@ -196,18 +196,18 @@
   ]
  },
  "Sociedad": {
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "xi": [
    "Remiro",
-   "Fort",
+   "Aramburu",
+   "Zubeldia",
    "Jon Martín",
-   "Sarr",
-   "Aihen Muñoz",
+   "Sergio Gómez",
+   "Gorrotxategi",
    "Turrientes",
-   "Soler",
-   "Ochieng",
-   "Sucic",
    "Pablo Marín",
+   "Guedes",
+   "Sucic",
    "Oyarzabal"
   ]
  },
@@ -757,6 +757,38 @@
    "Dimarco",
    "Thuram",
    "Lautaro Martínez"
+  ]
+ },
+ "Ein Frankfurt": {
+  "date": "2026-12-05",
+  "xi": [
+   "Atubolu",
+   "Knauff",
+   "Koch",
+   "Brassier",
+   "Baum",
+   "Götze",
+   "Onyedika",
+   "Uzun",
+   "Chaibi",
+   "Ebnoutalib",
+   "Burkardt"
+  ]
+ },
+ "Werder Bremen": {
+  "date": "2026-12-05",
+  "xi": [
+   "Hein",
+   "Schmetgens",
+   "Pieper",
+   "Friedl",
+   "Deman",
+   "Reis",
+   "Regeer",
+   "Weiser",
+   "Chuki",
+   "Dinkci",
+   "Füllkrug"
   ]
  }
 }

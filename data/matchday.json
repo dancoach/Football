@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:41:35Z",
+ "updated": "2026-12-05T17:15:08Z",
  "fixtures": {
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "home": {
@@ -458,6 +458,208 @@
     "https://www.tuttomercatoweb.com/serie-a/frosinone-inter-formazioni-ufficiali-2300717",
     "https://www.sportal.it/calcio/serie-a/serie-a-2026-2027-frosinone-inter-le-formazioni-ufficiali-dove-vederla-in-tv.html",
     "https://www.tuttomercatoweb.com/serie-a/inter-ritrova-marinelli-giornata-scontro-lautaro-bastoni-2299782"
+   ]
+  },
+  "D1|2026-12-05|Ein Frankfurt|Werder Bremen": {
+   "home": {
+    "absent": []
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Robin Braun",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59385/frankfurt-bremen-bundesliga-im-liveticker.html",
+    "games": 6,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "yellowPerGame": null,
+    "redPerGame": null,
+    "statsSource": "https://www.fussballtransfers.com/schiedsrichter/robin-braun"
+   },
+   "sources": [
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59385/frankfurt-bremen-bundesliga-im-liveticker.html",
+    "https://www.fussballtransfers.com/schiedsrichter/robin-braun"
+   ]
+  },
+  "E0|2026-12-05|Nott'm Forest|Brighton": {
+   "home": {
+    "absent": [
+     {
+      "name": "Liam Delap",
+      "status": "suspended",
+      "reason": "fifth booking"
+     },
+     {
+      "name": "Nicolas Dominguez",
+      "status": "out",
+      "reason": "muscular/knock, expected back 30 Dec"
+     },
+     {
+      "name": "Nicolo Savona",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "James McAtee",
+      "status": "doubtful",
+      "reason": "hamstring/physical discomfort (75% FPL)"
+     },
+     {
+      "name": "Nikola Milenkovic",
+      "status": "doubtful",
+      "reason": "illness (75% FPL)"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Lewis Dunk",
+      "status": "out",
+      "reason": "knock/injury"
+     },
+     {
+      "name": "Matt O'Riley",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Malick Yalcouye",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Kaoru Mitoma",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Evan Ferguson",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Stefanos Tzimas",
+      "status": "out",
+      "reason": "cruciate ligament"
+     },
+     {
+      "name": "Zadok Yohanna",
+      "status": "out",
+      "reason": "knock"
+     },
+     {
+      "name": "Mats Wieffer",
+      "status": "doubtful",
+      "reason": "ankle (75% FPL)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Chris Kavanagh",
+    "source": "https://www.fotmob.com/en-GB/matches/nottm-forest-vs-brighton/3fzdi8",
+    "games": 10,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "yellowPerGame": null,
+    "redPerGame": null,
+    "statsSource": "https://www.footmercato.net/arbitre/chris-kavanagh"
+   },
+   "sources": [
+    "https://www.fotmob.com/en-GB/matches/nottm-forest-vs-brighton/3fzdi8",
+    "https://thefalse9.com/2026/12/nottingham-forest-vs-brighton-predicted-lineup-team-news-5-december.html"
+   ]
+  },
+  "SP1|2026-12-05|Villarreal|Sociedad": {
+   "home": {
+    "absent": [
+     {
+      "name": "Nathan Saliba",
+      "status": "out",
+      "reason": "left ankle ligament injury (ankle per Starting11; ~3 months per AS via Comuniate)"
+     },
+     {
+      "name": "Krépin Diatta",
+      "status": "out",
+      "reason": "left hamstring injury, long-term (5-6 months)"
+     },
+     {
+      "name": "Juan Foyth",
+      "status": "out",
+      "reason": "muscle discomfort; listed out vs Real Sociedad (5/12)"
+     },
+     {
+      "name": "Ilias Akhomach",
+      "status": "out",
+      "reason": "muscle injury; listed out vs Real Sociedad (5/12)"
+     },
+     {
+      "name": "Renato Veiga",
+      "status": "out",
+      "reason": "right knee hyperextension (Starting11 lists out; Comuniate: pending evolution)"
+     },
+     {
+      "name": "Gerard Moreno",
+      "status": "doubtful",
+      "reason": "muscle (Starting11); Comuniate headline says coach keeps doubt over him"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Álvaro Odriozola",
+      "status": "out",
+      "reason": "left knee ACL rupture"
+     },
+     {
+      "name": "Yangel Herrera",
+      "status": "out",
+      "reason": "left soleus muscle injury (foot per Starting11); unavailable until at least mid-December"
+     },
+     {
+      "name": "Ander Barrenetxea",
+      "status": "out",
+      "reason": "right hamstring origin injury, surgery; return expected March"
+     },
+     {
+      "name": "Folgado",
+      "status": "out",
+      "reason": "inactive (Starting11 only)"
+     },
+     {
+      "name": "Orri Óskarsson",
+      "status": "out",
+      "reason": "injury per Starting11; CONFLICT: Comuniate headline says Matarazzo has recovered him"
+     },
+     {
+      "name": "Martín Zubeldia",
+      "status": "doubtful",
+      "reason": "illness (Starting11 only)"
+     },
+     {
+      "name": "Astiazarán",
+      "status": "doubtful",
+      "reason": "knock (Starting11 only)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "José Luis Munuera Montero",
+    "source": "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-sociedad-15",
+    "games": 8,
+    "cardsPerGame": 3.25,
+    "season": "2026/27",
+    "yellowPerGame": 3.1,
+    "redPerGame": 0.1,
+    "statsSource": "https://www.futbolfantasy.com/laliga/arbitros"
+   },
+   "sources": [
+    "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-real-sociedad-15",
+    "https://starting11.com/es/fixtures/villarreal-vs-real-sociedad",
+    "https://www.comuniate.com/partido/26/10/15/villarreal-real-sociedad",
+    "https://www.futbolfantasy.com/laliga/arbitros"
    ]
   }
  }

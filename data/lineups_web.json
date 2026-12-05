@@ -402,5 +402,130 @@
    ],
    "changes": null
   }
+ },
+ "D1|2026-12-05|Ein Frankfurt|Werder Bremen": {
+  "status": "single-source",
+  "fetched": "2026-12-05T17:15:08Z",
+  "sources": [
+   "https://www.hersfelder-zeitung.de/sport/fussball/eintracht-frankfurt-gegen-werder-bremen-heute-live-im-ticker-aufstellung-zr-94624514.html"
+  ],
+  "home": {
+   "formation": "4-2-2-2",
+   "xi": [
+    "Atubolu",
+    "Knauff",
+    "Koch",
+    "Brassier",
+    "Baum",
+    "Götze",
+    "Onyedika",
+    "Uzun",
+    "Chaibi",
+    "Ebnoutalib",
+    "Burkardt"
+   ],
+   "changes": null
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Hein",
+    "Schmetgens",
+    "Pieper",
+    "Friedl",
+    "Deman",
+    "Reis",
+    "Regeer",
+    "Weiser",
+    "Chuki",
+    "Dinkci",
+    "Füllkrug"
+   ],
+   "changes": null
+  }
+ },
+ "SP1|2026-12-05|Villarreal|Sociedad": {
+  "status": "confirmed",
+  "fetched": "2026-12-05T17:15:08Z",
+  "sources": [
+   "https://www.eldesmarque.com/futbol/liga-1a-division/20261205/alineaciones-confirmadas-villarreal-real-sociedad-laliga-ea-sports_18_020904573.html",
+   "https://www.comuniate.com/noticias/39539/alineaciones-confirmadas-del-villarreal-real-sociedad-de-la-jornada-15",
+   "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-villarreal-real-sociedad-laliga-ea-sports/20261205170658164220.html"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Gulácsi",
+    "Freeman",
+    "Mouriño",
+    "Logan Costa",
+    "Carlos Romero",
+    "Macià",
+    "Gueye",
+    "Buchanan",
+    "Moleiro",
+    "Mikautadze",
+    "Oluwaseyi"
+   ],
+   "changes": {
+    "out": [
+     "Veiga",
+     "Comesana"
+    ],
+    "in": [
+     "Mouriño",
+     "Moleiro"
+    ],
+    "from": "last recorded XI (2026-11-29)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Remiro",
+    "Aramburu",
+    "Zubeldia",
+    "Jon Martín",
+    "Sergio Gómez",
+    "Gorrotxategi",
+    "Turrientes",
+    "Pablo Marín",
+    "Guedes",
+    "Sucic",
+    "Oyarzabal"
+   ],
+   "changes": {
+    "out": [
+     "Fort",
+     "Sarr",
+     "Aihen Muñoz",
+     "Soler",
+     "Ochieng"
+    ],
+    "in": [
+     "Aramburu",
+     "Zubeldia",
+     "Sergio Gómez",
+     "Gorrotxategi",
+     "Guedes"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  }
+ },
+ "E0|2026-12-05|Nott'm Forest|Brighton": {
+  "status": "pending",
+  "fetched": "2026-12-05T17:15:08Z",
+  "sources": [],
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": null
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": null
+  }
  }
 }
