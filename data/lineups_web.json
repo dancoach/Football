@@ -260,12 +260,13 @@
   }
  },
  "SP1|2026-12-05|Vallecano|Levante": {
-  "status": "single-source",
-  "fetched": "2026-12-05T14:43:36+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T15:07:25+00:00",
   "sources": [
-   "https://www.comuniate.com/noticias/39537/alineaciones-confirmadas-del-rayo-vallecano-levante-de-la-jornada-15"
+   "https://www.comuniate.com/noticias/39537/alineaciones-confirmadas-del-rayo-vallecano-levante-de-la-jornada-15",
+   "https://www.infobae.com/espana/agencias/2026/12/05/de-frutos-actuara-de-delantero-en-el-rayo-y-brugue-en-el-ataque-del-levante/"
   ],
-  "note": "One source only; no formation stated, players kept in the listed order.",
+  "note": "Comuniate and EFE (via Infobae) agree 11/11 for both teams; XI order follows EFE's line-by-line listing; no formation stated by either source. No earlier recorded XI or expected XI to compare.",
   "home": {
    "formation": null,
    "xi": [
@@ -274,12 +275,12 @@
     "Lejeune",
     "Ciss",
     "Pedrosa",
-    "Pedro Diaz",
     "Bouare",
     "Unai Lopez",
+    "Pedro Diaz",
     "Isi Palazon",
-    "De Frutos",
-    "Alvaro Garcia"
+    "Alvaro Garcia",
+    "De Frutos"
    ],
    "changes": {
     "out": [],
@@ -292,15 +293,15 @@
    "xi": [
     "Ryan",
     "Nacho Perez",
-    "De la Fuente",
     "Mandi",
+    "De la Fuente",
     "Marc Santos",
     "Victor Garcia",
-    "Requena",
     "Olasagasti",
+    "Requena",
     "Thiago Fernandez",
-    "Ivan Romero",
-    "Brugui"
+    "Brugui",
+    "Ivan Romero"
    ],
    "changes": {
     "out": [],
