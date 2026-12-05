@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:15:19Z",
+ "updated": "2026-12-05T19:45:33Z",
  "fixtures": {
   "E0|2026-12-05|Aston Villa|Crystal Palace": {
    "home": {
@@ -1043,6 +1043,114 @@
     "https://www.fantacalcio.it/serie-a/calendario/14/2026-27/napoli-lecce/18093",
     "https://www.fichajes.com/arbitro/luca-zufferli",
     "https://www.sportsmole.co.uk/football/napoli/preview/napoli-vs-lecce-prediction-team-news-lineups_610428.html"
+   ]
+  },
+  "E0|2026-12-05|Brentford|Man City": {
+   "home": {
+    "absent": [
+     {
+      "name": "Callum Wilson",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Aaron Hickey",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Rico Henry",
+      "status": "out",
+      "reason": "muscular issue"
+     },
+     {
+      "name": "Nathan Collins",
+      "status": "out",
+      "reason": "knee"
+     }
+    ]
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Jarred Gillett",
+    "source": "https://cityxtra.co.uk/match-coverage/confirmed-line-ups-brentford-vs-manchester-city-premier-league-1",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "yellowPerGame": null,
+    "redPerGame": null,
+    "statsSource": null,
+    "note": "No 2026/27 referee stats page found this run."
+   },
+   "sources": [
+    "https://cityxtra.co.uk/match-coverage/confirmed-line-ups-brentford-vs-manchester-city-premier-league-1",
+    "https://dave.sport/news/brentford-vs-man-city-line-ups-december-2026/"
+   ]
+  },
+  "SP1|2026-12-05|Barcelona|Celta": {
+   "home": {
+    "absent": [
+     {
+      "name": "Lamine Yamal",
+      "status": "out",
+      "reason": "right biceps femoris injury"
+     },
+     {
+      "name": "Andreas Christensen",
+      "status": "out",
+      "reason": "physical problems"
+     },
+     {
+      "name": "Frenkie de Jong",
+      "status": "out",
+      "reason": "physical problems"
+     },
+     {
+      "name": "Marc Bernal",
+      "status": "out",
+      "reason": "physical problems"
+     },
+     {
+      "name": "Xavi Espart",
+      "status": "out",
+      "reason": "physical problems"
+     },
+     {
+      "name": "Roony Bardghji",
+      "status": "out",
+      "reason": "physical problems"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Miguel Román",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Hugo González",
+      "status": "out",
+      "reason": "physical problems"
+     }
+    ]
+   },
+   "referee": {
+    "name": "José María Sánchez Martínez",
+    "source": "laliga.com match page (listed first among officials; role not stated)",
+    "games": 8,
+    "cardsPerGame": 5.5,
+    "season": "2026/27",
+    "yellowPerGame": 5.38,
+    "redPerGame": 0.13,
+    "statsSource": "https://www.futbolfantasy.com/laliga/arbitros"
+   },
+   "sources": [
+    "https://www.eldesmarque.com/futbol/liga-1a-division/20261205/alineaciones-fc-barcelona-laliga-ea_18_020904974.html",
+    "https://www.fcbarcelona.es"
    ]
   }
  }

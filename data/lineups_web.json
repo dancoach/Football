@@ -580,103 +580,328 @@
   }
  },
  "F1|2026-12-05|Monaco|Angers": {
-  "status": "pending",
-  "fetched": "2026-12-05T19:15:19+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:45:33Z",
   "sources": [
-   "https://starting11.com/fixtures/monaco-vs-angers",
-   "https://www.flashscore.fr/match/football/angers-SAlF91iL/monaco-2PIvr8o4/?mid=dnT7lYpC"
+   "https://www.foot01.com/ligue1/monaco-angers-les-compos-20h45-sur-ligue13",
+   "https://www.befoot.net/monaco-angers-compos-officielles/"
   ],
-  "note": "No confirmed XIs found at time of check; pages showed only predicted line-ups. Maxifoot/FootMercato 'compos' pages found refer to the 28 Feb 2026 meeting and were ignored.",
+  "note": "Both sources agree 11/11. Left/right order of Angers back five and Monaco centre-backs uncertain.",
   "home": {
-   "formation": null,
-   "xi": [],
+   "formation": "3-4-2-1",
+   "xi": [
+    "Hradecky",
+    "Teze",
+    "Sane",
+    "Dier",
+    "Vanderson",
+    "Camara",
+    "Zakaria",
+    "Mawissa",
+    "Minamino",
+    "Abline",
+    "Balogun"
+   ],
    "changes": {
     "out": [],
     "in": [],
-    "from": null
+    "from": "last recorded XI (2026-11-29)"
    }
   },
   "away": {
-   "formation": null,
-   "xi": [],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": null
-   }
+   "formation": "5-3-2",
+   "xi": [
+    "Lopes",
+    "Raolisoa",
+    "Biumla",
+    "Camara",
+    "Gernigon",
+    "Kalulu",
+    "Van den Boomen",
+    "Belkebla",
+    "Belkhdim",
+    "Sbai",
+    "El Ouazzani"
+   ],
+   "changes": null
   }
  },
  "F1|2026-12-05|Paris FC|Le Mans": {
-  "status": "pending",
-  "fetched": "2026-12-05T19:15:19+00:00",
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:45:33Z",
   "sources": [
-   "https://m.maxifoot.fr/match/paris-mans-20261205.htm"
+   "https://www.foot01.com/ligue1/paris-fc-le-mans-les-compos-20h45-sur-ligue15",
+   "https://www.befoot.net/paris-fc-le-mans-compos-officielles/"
   ],
-  "note": "No official XIs found yet: Maxifoot match page at 17:57 UTC had empty composition sections, and theScore showed no lineups. Predicted XIs deliberately not used.",
+  "note": "Both sources agree 11/11. Le Mans midfield order as published.",
   "home": {
-   "formation": null,
-   "xi": [],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": null
-   }
+   "formation": "4-2-3-1",
+   "xi": [
+    "Trapp",
+    "Traore",
+    "Coppola",
+    "Chergui",
+    "Camara",
+    "Lees-Melou",
+    "Lopez",
+    "Koleosho",
+    "Pagis",
+    "Kebbal",
+    "Sinayoko"
+   ],
+   "changes": null
   },
   "away": {
-   "formation": null,
-   "xi": [],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": null
-   }
+   "formation": "3-1-4-2",
+   "xi": [
+    "Kocik",
+    "Torrente",
+    "Yohou",
+    "Bamba",
+    "Bretelle",
+    "Calodat",
+    "Vercruysse",
+    "D. Traore",
+    "Buades",
+    "Gueye",
+    "Mafouta"
+   ],
+   "changes": null
   }
  },
  "F1|2026-12-05|Strasbourg|Lorient": {
-  "status": "pending",
-  "fetched": "2026-12-05T19:15:19+00:00",
-  "sources": [],
-  "note": "No confirmed 2026/27 team sheets found at time of check (results for maxifoot/footmercato/ESPN were the 14 Dec 2025 fixture; Sports Mole XIs are predicted only). Not guessed.",
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:45:33Z",
+  "sources": [
+   "https://news.maxifoot.fr/ligue-1/strasbourg-lorient-les-compos-foot-468991.htm",
+   "https://www.befoot.net/strasbourg-lorient-compositions-officielles/"
+  ],
+  "note": "Both sources agree 11/11. Lorient shape unclear (3-4-2-1 per Maxifoot, 4-3-3 per befoot).",
   "home": {
-   "formation": null,
-   "xi": [],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": null
-   }
+   "formation": "4-2-3-1",
+   "xi": [
+    "Jorgensen",
+    "Diop",
+    "Hogsberg",
+    "Coulibaly",
+    "Del Blanco",
+    "El Mourabet",
+    "Noubissie",
+    "Yassine",
+    "Nanasi",
+    "Godo",
+    "Harder"
+   ],
+   "changes": null
   },
   "away": {
-   "formation": null,
-   "xi": [],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": null
-   }
+   "formation": "3-4-2-1",
+   "xi": [
+    "Mvogo",
+    "Kuzmic",
+    "Talbi",
+    "Toure",
+    "Sylla",
+    "Cadiou",
+    "Avom",
+    "Le Bris",
+    "Makengo",
+    "Faye",
+    "Kone"
+   ],
+   "changes": null
   }
  },
  "I1|2026-12-05|Napoli|Lecce": {
-  "status": "pending",
-  "fetched": "2026-12-05T19:15:19+00:00",
-  "sources": [],
-  "note": "Official lineups not yet published as of ~18:10 UTC. The search results for 'formazioni ufficiali' (TMW, Fanpage) were from the 14 Mar 2026 fixture and were discarded. No predicted XIs used.",
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:45:33Z",
+  "sources": [
+   "https://www.spaziocalcio.it/calcio-italiano/serie-a/serie-a-le-formazioni-ufficiali-napoli-lecce/",
+   "https://azzurrissimo.it/napoli-lecce-le-formazioni-ufficiali-4-3-3-con-favasuli-nel-tridente/",
+   "https://www.ilnapolista.it/2026/12/napoli-lecce-le-formazioni-ufficiali-riecco-di-lorenzo-favasuli-preferito-a-politano/"
+  ],
+  "note": "Napoli 11/11 across all three; Lecce 11/11 across two (ilnapolista has Monteiro for Maleh).",
   "home": {
-   "formation": null,
-   "xi": [],
+   "formation": "4-3-3",
+   "xi": [
+    "Milinkovic-Savic",
+    "Di Lorenzo",
+    "Beukema",
+    "Rrahmani",
+    "Olivera",
+    "Anguissa",
+    "Gilmour",
+    "McTominay",
+    "Favasuli",
+    "Hojlund",
+    "Lang"
+   ],
+   "changes": null
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Falcone",
+    "Dembele",
+    "Gaspar",
+    "Siebert",
+    "Gallo",
+    "Maleh",
+    "Ngom",
+    "Coulibaly",
+    "N'Dri",
+    "Geubbels",
+    "Berisha"
+   ],
    "changes": {
-    "out": [],
-    "in": [],
-    "from": null
+    "out": [
+     "Danilo Veiga",
+     "Monteiro",
+     "Fatah"
+    ],
+    "in": [
+     "Dembele",
+     "Maleh",
+     "N'Dri"
+    ],
+    "from": "last recorded XI (2026-11-30)"
+   }
+  }
+ },
+ "E0|2026-12-05|Brentford|Man City": {
+  "status": "confirmed",
+  "fetched": "2026-12-05T19:45:33Z",
+  "sources": [
+   "https://dave.sport/news/brentford-vs-man-city-line-ups-december-2026/",
+   "https://cityxtra.co.uk/match-coverage/confirmed-line-ups-brentford-vs-manchester-city-premier-league-1"
+  ],
+  "note": "Both sources agree 11/11. Formations inferred from line grouping; Brentford attacking-midfield order differs between sources.",
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Kelleher",
+    "Kayode",
+    "Ajer",
+    "Van den Berg",
+    "Lewis-Potter",
+    "Sangaré",
+    "Janelt",
+    "Ouattara",
+    "Damsgaard",
+    "Anthony",
+    "Thiago"
+   ],
+   "changes": {
+    "out": [
+     "Schade"
+    ],
+    "in": [
+     "Thiago"
+    ],
+    "from": "last recorded XI (2026-12-02)"
    }
   },
   "away": {
-   "formation": null,
-   "xi": [],
+   "formation": "4-3-3",
+   "xi": [
+    "Donnarumma",
+    "Nunes",
+    "Dias",
+    "Guéhi",
+    "O'Reilly",
+    "Kovačić",
+    "Anderson",
+    "Fernández",
+    "Ndiaye",
+    "Semenyo",
+    "Haaland"
+   ],
    "changes": {
-    "out": [],
-    "in": [],
-    "from": null
+    "out": [
+     "Khusanov",
+     "Gvardiol",
+     "Bouaddi",
+     "Doku"
+    ],
+    "in": [
+     "Dias",
+     "O'Reilly",
+     "Kovačić",
+     "Semenyo"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  }
+ },
+ "SP1|2026-12-05|Barcelona|Celta": {
+  "status": "single-source",
+  "fetched": "2026-12-05T19:45:33Z",
+  "sources": [
+   "https://www.eldesmarque.com/futbol/liga-1a-division/20261205/alineaciones-fc-barcelona-laliga-ea_18_020904974.html"
+  ],
+  "note": "Only one source found ('Alineaciones confirmadas'). Formations inferred; Barcelona lines reversed to right-to-left by inference.",
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Joan García",
+    "Koundé",
+    "Eric García",
+    "Cubarsí",
+    "Cancelo",
+    "Rodri",
+    "Gavi",
+    "Fermín",
+    "Adeyemi",
+    "Gordon",
+    "Gabriel Jesus"
+   ],
+   "changes": {
+    "out": [
+     "Martin",
+     "Pedri",
+     "Yamal",
+     "Olmo",
+     "Raphinha"
+    ],
+    "in": [
+     "Cancelo",
+     "Gavi",
+     "Fermín",
+     "Adeyemi",
+     "Gabriel Jesus"
+    ],
+    "from": "last recorded XI (2026-12-02)"
+   }
+  },
+  "away": {
+   "formation": "3-4-3",
+   "xi": [
+    "Radu",
+    "Javi Rodríguez",
+    "Cáceres",
+    "Marcos Alonso",
+    "Javi Rueda",
+    "Ilaix Moriba",
+    "Álvaro",
+    "Carreira",
+    "Driouech",
+    "Pablo Durán",
+    "Antañón"
+   ],
+   "changes": {
+    "out": [
+     "Galan",
+     "Hugo Alvarez",
+     "Jutgla",
+     "Swedberg"
+    ],
+    "in": [
+     "Javi Rodríguez",
+     "Carreira",
+     "Driouech",
+     "Pablo Durán"
+    ],
+    "from": "last recorded XI (2026-11-29)"
    }
   }
  }
