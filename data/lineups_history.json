@@ -950,5 +950,41 @@
    "Adams",
    "Simeone"
   ]
- }
+ },
+ "Osasuna": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Herrera",
+    "Rosier",
+    "Catena",
+    "Boyomo",
+    "Rico",
+    "Torró",
+    "Moncayola",
+    "Oroz",
+    "Rubén García",
+    "Moro",
+    "Budimir"
+   ]
+  }
+ ],
+ "Elche": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Redondo",
+    "Revivo",
+    "Morcillo",
+    "Villar",
+    "Martim Neto",
+    "Cepeda",
+    "Valera",
+    "Niño"
+   ]
+  }
+ ]
 }

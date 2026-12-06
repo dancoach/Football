@@ -58,5 +58,56 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-06|Osasuna|Elche": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T12:41:34Z",
+  "sources": [
+   "https://www.eldesmarque.com/futbol/liga-1a-division/20261206/alineaciones-confirmadas-osasuna-elche-laliga-ea-sports_18_020906793.html",
+   "https://www.comuniate.com/noticias/39552/alineaciones-confirmadas-del-osasuna-elche-de-la-jornada-15",
+   "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-osasuna-elche-laliga-ea-sports/20261206125914164253.html"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Herrera",
+    "Rosier",
+    "Catena",
+    "Boyomo",
+    "Rico",
+    "Torró",
+    "Moncayola",
+    "Oroz",
+    "Rubén García",
+    "Moro",
+    "Budimir"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Redondo",
+    "Revivo",
+    "Morcillo",
+    "Villar",
+    "Martim Neto",
+    "Cepeda",
+    "Valera",
+    "Niño"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
  }
 }
