@@ -109,5 +109,239 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-06|Everton|Fulham": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T13:38:12Z",
+  "sources": [
+   "https://www.fantasyfootballscout.co.uk/2026/12/06/2pm-team-news-king-iwobi-benched-still-no-brobbey",
+   "https://insidefutbol.com/2026/12/06/merlin-rohl-starts-everton-team-vs-fulham-confirmed/734409/",
+   "https://www.westlondonsport.com/fulham/everton-v-fulham-line-ups-three-whites-changes"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Pickford",
+    "Rohl",
+    "Keane",
+    "Branthwaite",
+    "Mykolenko",
+    "Garner",
+    "Hackney",
+    "Dibling",
+    "Dewsbury-Hall",
+    "Grealish",
+    "Barry"
+   ],
+   "changes": {
+    "out": [
+     "O'Brien"
+    ],
+    "in": [
+     "Keane"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Leno",
+    "Castagne",
+    "Affengruber",
+    "Bassey",
+    "Robinson",
+    "Berge",
+    "Charles",
+    "Sessegnon",
+    "Larsson",
+    "Palacios",
+    "Muniz"
+   ],
+   "changes": {
+    "out": [
+     "Tete",
+     "King",
+     "Iwobi"
+    ],
+    "in": [
+     "Castagne",
+     "Larsson",
+     "Palacios"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-06|Newcastle|Sunderland": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T13:38:12Z",
+  "sources": [
+   "https://www.fantasyfootballscout.co.uk/2026/12/06/2pm-team-news-king-iwobi-benched-still-no-brobbey",
+   "https://dave.sport/news/newcastle-vs-sunderland-line-ups",
+   "https://insidefutbol.com/2026/12/06/joelinton-on-bench-newcastle-united-team-vs-sunderland-confirmed-2/734411/"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Hornicek",
+    "Livramento",
+    "Thiaw",
+    "Burn",
+    "Hall",
+    "Ramsey",
+    "Miley",
+    "Elanga",
+    "Willock",
+    "Barnes",
+    "Osula"
+   ],
+   "changes": {
+    "out": [
+     "Dedic"
+    ],
+    "in": [
+     "Livramento"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Roefs",
+    "Mukiele",
+    "Danso",
+    "O'Nien",
+    "Reinildo",
+    "Ahoka",
+    "Sadiki",
+    "Hume",
+    "Rigg",
+    "Talbi",
+    "Isidor"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
+ },
+ "F1|2026-12-06|Troyes|Lyon": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T13:38:12Z",
+  "sources": [
+   "https://www.footmercato.net/a7257908183012737059-troyes-olympique-lyonnais-les-compositions-officielles",
+   "https://m.maxifoot.fr/ligue-1/troyes-lyon-les-compos-foot-469045.htm"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Konaté",
+    "Maronnier",
+    "Monfray",
+    "Diaz",
+    "Boura",
+    "Mille",
+    "Karim",
+    "Diop",
+    "Ifnaoui",
+    "Nkada",
+    "Diawara"
+   ],
+   "changes": {
+    "out": [
+     "Ouzenadji",
+     "Le Douaron"
+    ],
+    "in": [
+     "Diaz",
+     "Nkada"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Greif",
+    "Athekame",
+    "Bacher",
+    "Niakhaté",
+    "Abner",
+    "Tolisso",
+    "Tessmann",
+    "Nuamah",
+    "Merah",
+    "Nakamura",
+    "Gomes Rodríguez"
+   ],
+   "changes": {
+    "out": [
+     "Tagliafico",
+     "Nartey"
+    ],
+    "in": [
+     "Abner",
+     "Gomes Rodríguez"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "I1|2026-12-06|Lazio|Atalanta": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T13:38:12Z",
+  "sources": [
+   "https://www.napolimagazine.com/calcio/articolo/serie-a-lazio-atalanta-le-formazioni-ufficiali-06-12-2026",
+   "https://www.fantamaster.it/formazioni-ufficiali-lazio-atalanta-seriea-2026-2027/"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Mandas",
+    "Floriani Mussolini",
+    "Doekhi",
+    "Provstgaard",
+    "Pedraza",
+    "Frattesi",
+    "Belahyane",
+    "Dele-Bashiru",
+    "Isaksen",
+    "Noslin",
+    "Zaccagni"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Sportiello",
+    "Bellanova",
+    "Scalvini",
+    "Kristensen",
+    "Zappacosta",
+    "Kessié",
+    "Pasalic",
+    "Elmas",
+    "De Ketelaere",
+    "Zalewski",
+    "Krstovic"
+   ],
+   "changes": {
+    "out": [
+     "Ederson"
+    ],
+    "in": [
+     "Pasalic"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }

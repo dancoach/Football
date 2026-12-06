@@ -1,16 +1,16 @@
 {
  "Everton": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "xi": [
    "Pickford",
-   "Maitland-Niles",
-   "O'Brien",
+   "Rohl",
+   "Keane",
    "Branthwaite",
    "Mykolenko",
    "Garner",
    "Hackney",
+   "Dibling",
    "Dewsbury-Hall",
-   "Rohl",
    "Grealish",
    "Barry"
   ]
@@ -132,19 +132,19 @@
   }
  ],
  "Lyon": {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "xi": [
    "Greif",
-   "Bacher",
-   "Niakhate",
-   "Kluivert",
    "Athekame",
-   "Tessmann",
-   "Tolisso",
+   "Bacher",
+   "Niakhaté",
    "Abner",
+   "Tolisso",
+   "Tessmann",
    "Nuamah",
    "Merah",
-   "Nakamura"
+   "Nakamura",
+   "Gomes Rodríguez"
   ]
  },
  "Monaco": {
@@ -244,7 +244,7 @@
   ]
  },
  "Atalanta": {
-  "date": "2026-11-30",
+  "date": "2026-12-06",
   "xi": [
    "Sportiello",
    "Bellanova",
@@ -404,7 +404,7 @@
   ]
  },
  "Sunderland": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "xi": [
    "Roefs",
    "Mukiele",
@@ -532,15 +532,15 @@
   ]
  },
  "Newcastle": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "xi": [
    "Hornicek",
-   "Dedic",
+   "Livramento",
    "Thiaw",
    "Burn",
    "Hall",
-   "Miley",
    "Ramsey",
+   "Miley",
    "Elanga",
    "Willock",
    "Barnes",
@@ -612,18 +612,18 @@
   ]
  },
  "Fulham": {
-  "date": "2026-12-03",
+  "date": "2026-12-06",
   "xi": [
    "Leno",
-   "Tete",
+   "Castagne",
    "Affengruber",
    "Bassey",
    "Robinson",
-   "Sessegnon",
    "Berge",
    "Charles",
-   "King",
-   "Iwobi",
+   "Sessegnon",
+   "Larsson",
+   "Palacios",
    "Muniz"
   ]
  },
@@ -986,5 +986,37 @@
     "Niño"
    ]
   }
- ]
+ ],
+ "Troyes": {
+  "date": "2026-12-06",
+  "xi": [
+   "Konaté",
+   "Maronnier",
+   "Monfray",
+   "Diaz",
+   "Boura",
+   "Mille",
+   "Karim",
+   "Diop",
+   "Ifnaoui",
+   "Nkada",
+   "Diawara"
+  ]
+ },
+ "Lazio": {
+  "date": "2026-12-06",
+  "xi": [
+   "Mandas",
+   "Floriani Mussolini",
+   "Doekhi",
+   "Provstgaard",
+   "Pedraza",
+   "Frattesi",
+   "Belahyane",
+   "Dele-Bashiru",
+   "Isaksen",
+   "Noslin",
+   "Zaccagni"
+  ]
+ }
 }

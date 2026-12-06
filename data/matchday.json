@@ -1117,12 +1117,12 @@
    "referee": {
     "name": "Sam Barrott",
     "source": "https://www.ysscores.com/en/news/14110904/premier-league-announces-referees-for-matchday-14-with-oliver-officiating-tottenham-vs-arsenal",
-    "games": null,
-    "cardsPerGame": null,
+    "games": 9,
+    "cardsPerGame": 3.22,
     "season": "2026/27",
-    "yellowPerGame": null,
-    "redPerGame": null,
-    "statsSource": null
+    "yellowPerGame": 3.11,
+    "redPerGame": 0.11,
+    "statsSource": "https://playerstats.football/referee/178"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/everton/preview/everton-vs-fulham-prediction-team-news-lineups_610516.html",
