@@ -659,5 +659,67 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-06|Getafe|Valencia": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T17:06:44Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39556/alineaciones-confirmadas-del-getafe-valencia-de-la-jornada-15",
+   "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-getafe-valencia-laliga-ea-sports/20261206171932164267.html"
+  ],
+  "home": {
+   "formation": "3-5-2",
+   "xi": [
+    "Soria",
+    "Boselli",
+    "Gudelj",
+    "Zaid Romero",
+    "Andrés García",
+    "Terrats",
+    "Mangala",
+    "Mario Martín",
+    "Mojica",
+    "Ünal",
+    "Satriano"
+   ],
+   "changes": {
+    "out": [
+     "Djené"
+    ],
+    "in": [
+     "Mario Martín"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-4-2",
+   "xi": [
+    "Dimitrievski",
+    "Arnau Martínez",
+    "Tárrega",
+    "Copete",
+    "Gayà",
+    "Maffeo",
+    "Ugrinic",
+    "Pepelu",
+    "Danjuma",
+    "Javier Guerra",
+    "Sadiq"
+   ],
+   "changes": {
+    "out": [
+     "Otorbi",
+     "Rioja",
+     "Hugo Duro"
+    ],
+    "in": [
+     "Maffeo",
+     "Danjuma",
+     "Javier Guerra"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
