@@ -95,38 +95,58 @@
    "Oluwaseyi"
   ]
  },
- "Dortmund": {
-  "date": "2026-12-06",
-  "xi": [
-   "Kobel",
-   "Gadou",
-   "Anton",
-   "Schlotterbeck",
-   "Beier",
-   "Bellingham",
-   "Veerman",
-   "Nmecha",
-   "Bensebaini",
-   "Silva",
-   "Guirassy"
-  ]
- },
- "Leverkusen": {
-  "date": "2026-11-29",
-  "xi": [
-   "Flekken",
-   "Quansah",
-   "Tapsoba",
-   "Medina",
-   "Gutierrez",
-   "Fernandez",
-   "Garcia",
-   "Tella",
-   "Maza",
-   "Moreira",
-   "Schick"
-  ]
- },
+ "Dortmund": [
+  {
+   "date": "2026-11-29",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Svensson",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Karetsas",
+    "Beier",
+    "Guirassy"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Beier",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Bensebaini",
+    "Silva",
+    "Guirassy"
+   ]
+  }
+ ],
+ "Leverkusen": [
+  {
+   "date": "2026-11-29",
+   "xi": [
+    "Flekken",
+    "Quansah",
+    "Tapsoba",
+    "Medina",
+    "Gutierrez",
+    "Fernandez",
+    "Garcia",
+    "Tella",
+    "Maza",
+    "Moreira",
+    "Schick"
+   ]
+  }
+ ],
  "Lyon": {
   "date": "2026-12-06",
   "xi": [
@@ -687,38 +707,42 @@
    "Ivan Romero"
   ]
  },
- "Lille": {
-  "date": "2026-12-05",
-  "xi": [
-   "Özer",
-   "Goffi",
-   "Ngoy",
-   "Alexsandro",
-   "Verdonk",
-   "Mukau",
-   "Bentaleb",
-   "André",
-   "Mbappé",
-   "Ueda",
-   "Haraldsson"
-  ]
- },
- "Auxerre": {
-  "date": "2026-12-05",
-  "xi": [
-   "Nardi",
-   "Senaya",
-   "Diomandé",
-   "Siwe",
-   "Mandengue",
-   "Piedfort",
-   "Ekwah",
-   "Ahamada",
-   "Cissokho",
-   "Archer",
-   "Labeau-Lascary"
-  ]
- },
+ "Lille": [
+  {
+   "date": "2026-12-05",
+   "xi": [
+    "Özer",
+    "Goffi",
+    "Ngoy",
+    "Alexsandro",
+    "Verdonk",
+    "Mukau",
+    "Bentaleb",
+    "André",
+    "Mbappé",
+    "Ueda",
+    "Haraldsson"
+   ]
+  }
+ ],
+ "Auxerre": [
+  {
+   "date": "2026-12-05",
+   "xi": [
+    "Nardi",
+    "Senaya",
+    "Diomandé",
+    "Siwe",
+    "Mandengue",
+    "Piedfort",
+    "Ekwah",
+    "Ahamada",
+    "Cissokho",
+    "Archer",
+    "Labeau-Lascary"
+   ]
+  }
+ ],
  "Frosinone": {
   "date": "2026-12-05",
   "xi": [
@@ -943,38 +967,42 @@
    "Simeone"
   ]
  },
- "Osasuna": {
-  "date": "2026-12-06",
-  "xi": [
-   "Herrera",
-   "Rosier",
-   "Catena",
-   "Boyomo",
-   "Rico",
-   "Torró",
-   "Moncayola",
-   "Oroz",
-   "Rubén García",
-   "Moro",
-   "Budimir"
-  ]
- },
- "Elche": {
-  "date": "2026-12-06",
-  "xi": [
-   "Dituro",
-   "Sangaré",
-   "Chust",
-   "Redondo",
-   "Revivo",
-   "Morcillo",
-   "Villar",
-   "Martim Neto",
-   "Cepeda",
-   "Valera",
-   "Niño"
-  ]
- },
+ "Osasuna": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Herrera",
+    "Rosier",
+    "Catena",
+    "Boyomo",
+    "Rico",
+    "Torró",
+    "Moncayola",
+    "Oroz",
+    "Rubén García",
+    "Moro",
+    "Budimir"
+   ]
+  }
+ ],
+ "Elche": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Redondo",
+    "Revivo",
+    "Morcillo",
+    "Villar",
+    "Martim Neto",
+    "Cepeda",
+    "Valera",
+    "Niño"
+   ]
+  }
+ ],
  "Troyes": {
   "date": "2026-12-06",
   "xi": [
@@ -1007,22 +1035,24 @@
    "Zaccagni"
   ]
  },
- "Schalke 04": {
-  "date": "2026-12-06",
-  "xi": [
-   "Karius",
-   "Ayhan",
-   "Katic",
-   "Kurucay",
-   "Becker",
-   "El-Faouzi",
-   "Ljubicic",
-   "Karaman",
-   "Aouchiche",
-   "Gosens",
-   "Sylla"
-  ]
- },
+ "Schalke 04": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Becker",
+    "El-Faouzi",
+    "Ljubicic",
+    "Karaman",
+    "Aouchiche",
+    "Gosens",
+    "Sylla"
+   ]
+  }
+ ],
  "Ath Bilbao": {
   "date": "2026-12-06",
   "xi": [
@@ -1103,52 +1133,58 @@
    "Sadiq"
   ]
  },
- "Parma": {
-  "date": "2026-12-06",
-  "xi": [
-   "Daffara",
-   "Diego Carlos",
-   "Troilo",
-   "Ndiaye",
-   "Delprato",
-   "Ordonez",
-   "Nicolussi Caviglia",
-   "Keita",
-   "Valeri",
-   "Elphege",
-   "Lontani"
-  ]
- },
- "Marseille": {
-  "date": "2026-12-06",
-  "xi": [
-   "De Lange",
-   "Weah",
-   "Egan-Riley",
-   "Aguerd",
-   "Garcia",
-   "Højbjerg",
-   "Nnadi",
-   "Harit",
-   "Abdelli",
-   "Paixão",
-   "Gouiri"
-  ]
- },
- "Nice": {
-  "date": "2026-12-06",
-  "xi": [
-   "Diouf",
-   "Seidu",
-   "Ndayishimiye",
-   "Abdelmonem",
-   "Clauss",
-   "Witsel",
-   "Boudaoui",
-   "Nkounkou",
-   "Hein",
-   "Wahi",
-   "Amoura"
-  ]
- }
+ "Parma": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Daffara",
+    "Diego Carlos",
+    "Troilo",
+    "Ndiaye",
+    "Delprato",
+    "Ordonez",
+    "Nicolussi Caviglia",
+    "Keita",
+    "Valeri",
+    "Elphege",
+    "Lontani"
+   ]
+  }
+ ],
+ "Marseille": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "De Lange",
+    "Weah",
+    "Egan-Riley",
+    "Aguerd",
+    "Garcia",
+    "Højbjerg",
+    "Nnadi",
+    "Harit",
+    "Abdelli",
+    "Paixão",
+    "Gouiri"
+   ]
+  }
+ ],
+ "Nice": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Diouf",
+    "Seidu",
+    "Ndayishimiye",
+    "Abdelmonem",
+    "Clauss",
+    "Witsel",
+    "Boudaoui",
+    "Nkounkou",
+    "Hein",
+    "Wahi",
+    "Amoura"
+   ]
+  }
+ ]
 }
