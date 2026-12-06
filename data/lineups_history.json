@@ -196,18 +196,18 @@
   ]
  },
  "Juventus": {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "xi": [
    "Vicario",
    "Kalulu",
    "Bremer",
-   "Lucumi",
+   "Kelly",
    "Celik",
    "McKennie",
-   "Sarr",
    "Koopmeiners",
    "Cambiaso",
-   "Kolo Muani",
+   "Conceicao",
+   "Alajbegovic",
    "Woltemade"
   ]
  },
@@ -1099,6 +1099,22 @@
    "Doumbia",
    "Versini",
    "Ajorque"
+  ]
+ },
+ "Udinese": {
+  "date": "2026-12-06",
+  "xi": [
+   "Okoye",
+   "Abankwah",
+   "Kabasele",
+   "Solet",
+   "Vojvoda",
+   "Karlstrom",
+   "Zarraga",
+   "Kamara",
+   "Lovric",
+   "Ekkelenkamp",
+   "Zaniolo"
   ]
  }
 }

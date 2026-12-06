@@ -603,5 +603,61 @@
    "xi": [],
    "changes": null
   }
+ },
+ "I1|2026-12-06|Juventus|Udinese": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T16:36:17Z",
+  "sources": [
+   "https://www.tuttomercatoweb.com/serie-a/juventus-udinese-formazioni-ufficiali-spalletti-torna-dietro-woltemade-9-2301072",
+   "https://www.fantamaster.it/formazioni-ufficiali-juventus-udinese-14-giornata-seriea-2026-2027/"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Vicario",
+    "Kalulu",
+    "Bremer",
+    "Kelly",
+    "Celik",
+    "McKennie",
+    "Koopmeiners",
+    "Cambiaso",
+    "Conceicao",
+    "Alajbegovic",
+    "Woltemade"
+   ],
+   "changes": {
+    "out": [
+     "Lucumi",
+     "Douglas Luiz"
+    ],
+    "in": [
+     "Kelly",
+     "Celik"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Okoye",
+    "Abankwah",
+    "Kabasele",
+    "Solet",
+    "Vojvoda",
+    "Karlstrom",
+    "Zarraga",
+    "Kamara",
+    "Lovric",
+    "Ekkelenkamp",
+    "Zaniolo"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
  }
 }
