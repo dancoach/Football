@@ -525,5 +525,83 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-06|Tottenham|Arsenal": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T16:07:56Z",
+  "sources": [
+   "https://www.sportsmole.co.uk/football/spurs/north-london-derby/news/saliba-maddison-rice-decisions-spurs-vs-arsenal-team-news-confirmed_610639.html",
+   "https://thefalse9.com/2026/12/tottenham-vs-arsenal-confirmed-lineups-saliba-benched-6-december.html",
+   "https://arsenalnews.co.uk/2026/12/06/confirmed-tottenham-vs-arsenal-line-ups/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Kinsky",
+    "Porro",
+    "Van Hecke",
+    "Van de Ven",
+    "Robertson",
+    "Tonali",
+    "Bentancur",
+    "Kudus",
+    "Maddison",
+    "Williams-Barnett",
+    "Solanke"
+   ],
+   "changes": {
+    "out": [
+     "Marmoush"
+    ],
+    "in": [
+     "Williams-Barnett"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Raya",
+    "Timber",
+    "Konsa",
+    "Gabriel",
+    "Calafiori",
+    "Guimaraes",
+    "Rice",
+    "Madueke",
+    "Odegaard",
+    "Eze",
+    "Havertz"
+   ],
+   "changes": {
+    "out": [
+     "White",
+     "Saliba",
+     "Hincapie"
+    ],
+    "in": [
+     "Timber",
+     "Konsa",
+     "Calafiori"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "D1|2026-12-06|Elversberg|Stuttgart": {
+  "status": "pending",
+  "fetched": "2026-12-06T16:07:56Z",
+  "sources": [],
+  "home": {
+   "formation": null,
+   "xi": [],
+   "changes": null
+  },
+  "away": {
+   "formation": null,
+   "xi": [],
+   "changes": null
+  }
  }
 }
