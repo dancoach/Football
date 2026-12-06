@@ -459,5 +459,71 @@
     "from": "expected XI"
    }
   }
+ },
+ "F1|2026-12-06|Rennes|Brest": {
+  "status": "single-source",
+  "fetched": "2026-12-06T15:36:54Z",
+  "sources": [
+   "https://www.foot01.com/ligue1/stade-rennais-brest-les-compositions-17h15-sur-ligue-1",
+   "https://www.butfootballclub.fr/1719448-stade-rennais-la-compo-de-tambouret-pour-le-derby-face-au-stade-brestois/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Belazzoug",
+    "Frankowski",
+    "Cresswell",
+    "Rouault",
+    "Nagida",
+    "Rongier",
+    "Thomasson",
+    "Mayenda",
+    "Szymanski",
+    "Dia",
+    "Lepaul"
+   ],
+   "changes": {
+    "out": [
+     "Lemaitre",
+     "Reynolds",
+     "Ait Boudlal",
+     "Merlin",
+     "Al-Tamari"
+    ],
+    "in": [
+     "Belazzoug",
+     "Frankowski",
+     "Cresswell",
+     "Nagida",
+     "Mayenda"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Selvik",
+    "Zogbé",
+    "Tousart",
+    "Lloris",
+    "Locko",
+    "Magnetti",
+    "Chotard",
+    "Mboup",
+    "Doumbia",
+    "Versini",
+    "Ajorque"
+   ],
+   "changes": {
+    "out": [
+     "Baldé"
+    ],
+    "in": [
+     "Versini"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
