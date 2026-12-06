@@ -343,5 +343,66 @@
     "from": "expected XI"
    }
   }
+ },
+ "D1|2026-12-06|Schalke 04|Dortmund": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T14:07:30Z",
+  "sources": [
+   "https://bulinews.com/confirmed-lineups-schalke-04-borussia-dortmund",
+   "https://schalketotal.de/2026/12/06/reaktion-gefordert-so-startet-schalke-04-im-derby/",
+   "https://footy.de/2026/12/06/mission-derbysieg-so-startet-der-bvb-auf-schalke"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Becker",
+    "El-Faouzi",
+    "Ljubicic",
+    "Karaman",
+    "Aouchiche",
+    "Gosens",
+    "Sylla"
+   ],
+   "changes": {
+    "out": [
+     "Tanaka"
+    ],
+    "in": [
+     "Becker"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Beier",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Bensebaini",
+    "Silva",
+    "Guirassy"
+   ],
+   "changes": {
+    "out": [
+     "Ryerson",
+     "Svensson"
+    ],
+    "in": [
+     "Veerman",
+     "Bensebaini"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }

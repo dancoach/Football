@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:29:09Z",
+ "updated": "2026-12-06T14:07:30Z",
  "fixtures": {
   "I1|2026-12-06|Genoa|Torino": {
    "home": {
@@ -1407,12 +1407,12 @@
    "referee": {
     "name": "Sven Jablonski",
     "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59388/schalke-dortmund-bundesliga-im-liveticker.html",
-    "games": null,
-    "cardsPerGame": null,
+    "games": 6,
+    "cardsPerGame": 1.83,
     "season": "2026/27",
-    "yellowPerGame": null,
-    "redPerGame": null,
-    "statsSource": null
+    "yellowPerGame": 1.67,
+    "redPerGame": 0.17,
+    "statsSource": "https://fussballtransfers.com/schiedsrichter/sven-jablonski"
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/schalke-04/bundesliga-title-race/preview/schalke-vs-dortmund-prediction-team-news-lineups_610545.html",

@@ -111,6 +111,22 @@
     "Beier",
     "Guirassy"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Beier",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Bensebaini",
+    "Silva",
+    "Guirassy"
+   ]
   }
  ],
  "Leverkusen": [
@@ -1018,5 +1034,23 @@
    "Noslin",
    "Zaccagni"
   ]
- }
+ },
+ "Schalke 04": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Becker",
+    "El-Faouzi",
+    "Ljubicic",
+    "Karaman",
+    "Aouchiche",
+    "Gosens",
+    "Sylla"
+   ]
+  }
+ ]
 }
