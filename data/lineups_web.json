@@ -721,5 +721,121 @@
     "from": "expected XI"
    }
   }
+ },
+ "I1|2026-12-06|Milan|Parma": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T19:07:19Z",
+  "sources": [
+   "https://www.pianetamilan.it/partite/formazioni-ufficiali/milan-parma-le-formazioni-ufficiali-amorim-ritrova-modric-tomori-per-gila/",
+   "https://www.sosfanta.com/squadra/milan/milan-parma-le-formazioni-ufficiali-la-scelta-su-modric-ramos-bernabe-lontani-pavlovic-cisse-e-hutchinson/"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Maignan",
+    "Tomori",
+    "De Winter",
+    "Diawara",
+    "Moreira",
+    "Modric",
+    "Musah",
+    "Bartesaghi",
+    "Rabiot",
+    "Pulisic",
+    "Goncalo Ramos"
+   ],
+   "changes": {
+    "out": [
+     "Gila",
+     "Pavlovic",
+     "Hutchinson"
+    ],
+    "in": [
+     "Tomori",
+     "Diawara",
+     "Bartesaghi"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Daffara",
+    "Diego Carlos",
+    "Troilo",
+    "Ndiaye",
+    "Delprato",
+    "Ordonez",
+    "Nicolussi Caviglia",
+    "Keita",
+    "Valeri",
+    "Elphege",
+    "Lontani"
+   ],
+   "changes": {
+    "out": [
+     "Cremaschi",
+     "Fabbian",
+     "Toure"
+    ],
+    "in": [
+     "Diego Carlos",
+     "Ordonez",
+     "Lontani"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "F1|2026-12-06|Marseille|Nice": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T19:07:19Z",
+  "sources": [
+   "https://www.footballclubdemarseille.fr/om-actualites/om-official-lineups-d3742ff6cf68.html",
+   "https://www.foot01.com/ligue1/om-nice-les-compos-20h45-sur-ligue-1-332762"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "De Lange",
+    "Weah",
+    "Egan-Riley",
+    "Aguerd",
+    "Garcia",
+    "Højbjerg",
+    "Nnadi",
+    "Harit",
+    "Abdelli",
+    "Paixão",
+    "Gouiri"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-3",
+   "xi": [
+    "Diouf",
+    "Seidu",
+    "Ndayishimiye",
+    "Abdelmonem",
+    "Clauss",
+    "Witsel",
+    "Boudaoui",
+    "Nkounkou",
+    "Hein",
+    "Wahi",
+    "Amoura"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
  }
 }
