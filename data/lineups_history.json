@@ -596,19 +596,19 @@
   ]
  },
  "Ath Madrid": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "xi": [
    "Oblak",
    "Llorente",
-   "Le Normand",
+   "Pubill",
    "Hancko",
-   "Grimaldo",
-   "Simeone",
+   "Daniel Martínez",
+   "Giuliano Simeone",
+   "Cardoso",
    "Barrios",
-   "Koke",
    "Baena",
-   "Lee",
-   "Alvarez"
+   "Jonathan David",
+   "Lee"
   ]
  },
  "Tottenham": {
@@ -1186,5 +1186,21 @@
     "Amoura"
    ]
   }
- ]
+ ],
+ "Betis": {
+  "date": "2026-12-06",
+  "xi": [
+   "Valles",
+   "Bellerín",
+   "Bartra",
+   "Natan",
+   "Fran García",
+   "Fornals",
+   "Isco",
+   "Roca",
+   "Deossa",
+   "Cucho Hernández",
+   "Abde"
+  ]
+ }
 }

@@ -837,5 +837,65 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-06|Ath Madrid|Betis": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T19:36:16Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39558/alineaciones-confirmadas-del-atletico-betis-de-la-jornada-15",
+   "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-atletico-madrid-real-betis-laliga-ea-sports/20261206194838164268.html"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Oblak",
+    "Llorente",
+    "Pubill",
+    "Hancko",
+    "Daniel Martínez",
+    "Giuliano Simeone",
+    "Cardoso",
+    "Barrios",
+    "Baena",
+    "Jonathan David",
+    "Lee"
+   ],
+   "changes": {
+    "out": [
+     "Grimaldo",
+     "Julián Álvarez"
+    ],
+    "in": [
+     "Daniel Martínez",
+     "Lee"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Valles",
+    "Bellerín",
+    "Bartra",
+    "Natan",
+    "Fran García",
+    "Fornals",
+    "Isco",
+    "Roca",
+    "Deossa",
+    "Cucho Hernández",
+    "Abde"
+   ],
+   "changes": {
+    "out": [
+     "Antony"
+    ],
+    "in": [
+     "Deossa"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
