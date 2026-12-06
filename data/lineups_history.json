@@ -340,19 +340,19 @@
   ]
  },
  "Real Madrid": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "xi": [
    "Courtois",
    "Valverde",
-   "Rudiger",
+   "Rüdiger",
    "Huijsen",
    "Cucurella",
-   "Tchouameni",
+   "Tchouaméni",
    "Camavinga",
+   "Güler",
+   "Bellingham",
    "Diomande",
-   "Guler",
-   "Vinicius",
-   "Mbappe"
+   "Vinícius"
   ]
  },
  "Chelsea": {
@@ -1052,5 +1052,21 @@
     "Sylla"
    ]
   }
- ]
+ ],
+ "Ath Bilbao": {
+  "date": "2026-12-06",
+  "xi": [
+   "Simón",
+   "Rincón",
+   "Paredes",
+   "Laporte",
+   "Berchiche",
+   "Gerenabarrena",
+   "Canales",
+   "Berenguer",
+   "Sancet",
+   "Nico Williams",
+   "Iñaki Williams"
+  ]
+ }
 }

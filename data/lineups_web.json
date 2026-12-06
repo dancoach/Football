@@ -404,5 +404,60 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-06|Ath Bilbao|Real Madrid": {
+  "status": "confirmed",
+  "fetched": "2026-12-06T14:36:31Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39555/alineaciones-confirmadas-del-athletic-club-real-madrid-de-la-jornada-15",
+   "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-athletic-club-real-madrid-laliga-ea-sports/20261206153141164266.html",
+   "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-starting-lineup-140200320.html"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Simón",
+    "Rincón",
+    "Paredes",
+    "Laporte",
+    "Berchiche",
+    "Gerenabarrena",
+    "Canales",
+    "Berenguer",
+    "Sancet",
+    "Nico Williams",
+    "Iñaki Williams"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Courtois",
+    "Valverde",
+    "Rüdiger",
+    "Huijsen",
+    "Cucurella",
+    "Tchouaméni",
+    "Camavinga",
+    "Güler",
+    "Bellingham",
+    "Diomande",
+    "Vinícius"
+   ],
+   "changes": {
+    "out": [
+     "Mbappé"
+    ],
+    "in": [
+     "Diomande"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
