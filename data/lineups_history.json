@@ -228,18 +228,18 @@
     ]
   },
   "Sevilla": {
-    "date": "2026-11-29",
+    "date": "2026-12-07",
     "xi": [
       "Vlachodimos",
-      "Iglesias",
-      "Castrin",
-      "Salas",
+      "Juan Iglesias",
+      "Castrín",
+      "Kike Salas",
       "Suazo",
-      "Agoume",
-      "Guridi",
+      "Agoumé",
+      "Kochorashvili",
+      "Rubén Vargas",
       "Fofana",
-      "Vargas",
-      "Correia",
+      "Félix Correia",
       "Stassin"
     ]
   },
@@ -1250,5 +1250,23 @@
       "Pedro Goncalves",
       "Pellegrino"
     ]
-  }
+  },
+  "Malaga": [
+    {
+      "date": "2026-12-07",
+      "xi": [
+        "Herrero",
+        "Puga",
+        "Murillo",
+        "Recio",
+        "Larrubia",
+        "Izan Merino",
+        "Cajuste",
+        "Pablo Martínez",
+        "Joaquín Muñoz",
+        "Chupe",
+        "Adrián Niño"
+      ]
+    }
+  ]
 }

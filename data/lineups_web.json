@@ -121,5 +121,67 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-07|Sevilla|Malaga": {
+    "status": "confirmed",
+    "fetched": "2026-12-07T19:36:23Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39575/alineaciones-confirmadas-del-sevilla-malaga-de-la-jornada-15",
+      "https://www.eldesmarque.com/futbol/liga-1a-division/20261207/alineaciones-confirmadas-sevilla-malaga-jornada-15_18_020912152.html",
+      "https://rcdm.es/alineaciones-de-sevilla-contra-malaga/",
+      "https://www.merchanendirecto.es/alineaciones-malaga-sevilla-laliga/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Vlachodimos",
+        "Juan Iglesias",
+        "Castrín",
+        "Kike Salas",
+        "Suazo",
+        "Agoumé",
+        "Kochorashvili",
+        "Rubén Vargas",
+        "Fofana",
+        "Félix Correia",
+        "Stassin"
+      ],
+      "changes": {
+        "out": [
+          "Guridi"
+        ],
+        "in": [
+          "Kochorashvili"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-5-2",
+      "xi": [
+        "Herrero",
+        "Puga",
+        "Murillo",
+        "Recio",
+        "Larrubia",
+        "Izan Merino",
+        "Cajuste",
+        "Pablo Martínez",
+        "Joaquín Muñoz",
+        "Chupe",
+        "Adrián Niño"
+      ],
+      "changes": {
+        "out": [
+          "Aznou",
+          "Rodríguez"
+        ],
+        "in": [
+          "Izan Merino",
+          "Chupe"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
