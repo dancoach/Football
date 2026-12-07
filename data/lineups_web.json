@@ -56,5 +56,70 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-12-07|Fiorentina|Cagliari": {
+    "status": "confirmed",
+    "fetched": "2026-12-07T19:06:08Z",
+    "sources": [
+      "https://www.gianlucadimarzio.com/news-calcio/fiorentina-cagliari-formazioni-ufficiali-serie-a-2026-2027-500420",
+      "https://www.cagliarinews24.com/formazioni-ufficiali-fiorentina-cagliari-14a/",
+      "https://www.firenzeviola.it/copertina/fiorentina-cagliari-formazioni-ufficiali-gioca-490615"
+    ],
+    "home": {
+      "formation": "4-3-2-1",
+      "xi": [
+        "De Gea",
+        "Jimenez",
+        "Dragusin",
+        "Ranieri",
+        "Valdepenas",
+        "Ndour",
+        "Oulai",
+        "Brescianini",
+        "Mastantuono",
+        "Pedro Goncalves",
+        "Pellegrino"
+      ],
+      "changes": {
+        "out": [
+          "Christensen",
+          "Joao Mario",
+          "Fagioli",
+          "Njie"
+        ],
+        "in": [
+          "De Gea",
+          "Valdepenas",
+          "Oulai",
+          "Pedro Goncalves"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Caprile",
+        "Ze Pedro",
+        "Deiola",
+        "Rodriguez",
+        "Obert",
+        "Romano",
+        "Winks",
+        "Adopo",
+        "Fazzini",
+        "Maldini",
+        "Mendy"
+      ],
+      "changes": {
+        "out": [
+          "Fadera"
+        ],
+        "in": [
+          "Fazzini"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

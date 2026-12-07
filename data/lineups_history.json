@@ -276,18 +276,18 @@
     ]
   },
   "Cagliari": {
-    "date": "2026-11-30",
+    "date": "2026-12-07",
     "xi": [
       "Caprile",
       "Ze Pedro",
-      "Kofler",
+      "Deiola",
       "Rodriguez",
       "Obert",
       "Romano",
       "Winks",
       "Adopo",
+      "Fazzini",
       "Maldini",
-      "Fadera",
       "Mendy"
     ]
   },
@@ -1233,6 +1233,22 @@
       "Berardi",
       "Bowie",
       "Lauriente"
+    ]
+  },
+  "Fiorentina": {
+    "date": "2026-12-07",
+    "xi": [
+      "De Gea",
+      "Jimenez",
+      "Dragusin",
+      "Ranieri",
+      "Valdepenas",
+      "Ndour",
+      "Oulai",
+      "Brescianini",
+      "Mastantuono",
+      "Pedro Goncalves",
+      "Pellegrino"
     ]
   }
 }
