@@ -465,10 +465,10 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Calzavara",
+    "source": "https://www.tuttomercatoweb.com/serie-a/udinese-frosinone-formazioni-ufficiali-alaba-titolare-centro-difesa-2302806 ; stats https://www.pianetafanta.it/statistiche-fantacalcio/arbitri?a=CALZAVARA+A. (2 games, 3 Y, 0 R)",
+    "games": 2,
+    "cardsPerGame": 1.5,
     "season": "2026/27"
    },
    "sources": [

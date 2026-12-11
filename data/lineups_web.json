@@ -1,184 +1,173 @@
 {
-  "I1|2026-12-07|Venezia|Sassuolo": {
-    "status": "confirmed",
-    "fetched": "2026-12-07T17:06:46Z",
+  "D1|2026-12-11|Hamburg|Schalke 04": {
+    "status": "single-source",
+    "fetched": "2026-12-11T19:12:24Z",
     "sources": [
-      "https://www.tuttomercatoweb.com/serie-a/venezia-sassuolo-formazioni-ufficiali-yeboah-adams-aversa-bowie-2301435",
-      "https://www.fantacalcio.it/news/calcio-italia/07_12_2026/venezia-sassuolo-le-formazioni-ufficiali-501692"
+      "https://www.whoscored.com/news/dsEbpm0YKEKzlbMKFODSbA/show/hamburger-sv-vs-schalke-04-confirmed-lineups"
     ],
     "home": {
-      "formation": "3-5-2",
+      "formation": "3-4-2-1",
       "xi": [
-        "Stankovic",
-        "Halhal",
-        "Moreno",
-        "Juan Jesus",
-        "Hainaut",
-        "Kike Perez",
-        "Sohm",
-        "Busio",
-        "Haps",
-        "Yeboah",
-        "Akor Adams"
+        "Heuer Fernandes",
+        "Bornauw",
+        "Vušković",
+        "Capaldo",
+        "El Ouahdi",
+        "Adeline",
+        "Grønbæk",
+        "Møller Wolfe",
+        "Røssing-Lelesiit",
+        "Fábio Vieira",
+        "Stange"
       ],
       "changes": {
-        "out": [
-          "Bella-Kotchap"
-        ],
-        "in": [
-          "Moreno"
-        ],
+        "out": [],
+        "in": [],
         "from": "expected XI"
       }
     },
     "away": {
-      "formation": "4-3-3",
+      "formation": "3-4-2-1",
       "xi": [
-        "Muric",
-        "Walukiewicz",
-        "Idzes",
-        "Caleta-Car",
-        "Doig",
-        "Thorstvedt",
-        "Matic",
-        "Bakola",
-        "Berardi",
-        "Bowie",
-        "Lauriente"
+        "Karius",
+        "Katić",
+        "Ayhan",
+        "Kuruçay",
+        "Gosens",
+        "V. Becker",
+        "Ljubičić",
+        "El-Faouzi",
+        "Karaman",
+        "Hwang Hee-Chan",
+        "Sylla"
       ],
       "changes": {
         "out": [
-          "Esposito"
+          "Aouchiche"
         ],
         "in": [
-          "Bowie"
+          "Hwang Hee-Chan"
         ],
         "from": "expected XI"
       }
     }
   },
-  "I1|2026-12-07|Fiorentina|Cagliari": {
+  "I1|2026-12-11|Udinese|Frosinone": {
     "status": "confirmed",
-    "fetched": "2026-12-07T19:06:08Z",
+    "fetched": "2026-12-11T19:12:24Z",
     "sources": [
-      "https://www.gianlucadimarzio.com/news-calcio/fiorentina-cagliari-formazioni-ufficiali-serie-a-2026-2027-500420",
-      "https://www.cagliarinews24.com/formazioni-ufficiali-fiorentina-cagliari-14a/",
-      "https://www.firenzeviola.it/copertina/fiorentina-cagliari-formazioni-ufficiali-gioca-490615"
+      "https://www.tuttomercatoweb.com/serie-a/udinese-frosinone-formazioni-ufficiali-alaba-titolare-centro-difesa-2302806",
+      "https://www.gianlucadimarzio.com/news-calcio/udinese-frosinone-formazioni-ufficiali-serie-a-500602"
     ],
     "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Okoye",
+        "Abankwah",
+        "Alaba",
+        "Solet",
+        "Vojvoda",
+        "Lovric",
+        "Karlstrom",
+        "Ekkelenkamp",
+        "Kamara",
+        "Zaniolo",
+        "Bayo"
+      ],
+      "changes": {
+        "out": [
+          "Kabasele",
+          "Zarraga"
+        ],
+        "in": [
+          "Alaba",
+          "Bayo"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Palmisani",
+        "Oyono",
+        "Cittadini",
+        "Monterisi",
+        "Bracaglia",
+        "Calò",
+        "Masini",
+        "Ghedjemis",
+        "Schmid",
+        "Zerbin",
+        "Bobček"
+      ],
+      "changes": {
+        "out": [
+          "Calvani"
+        ],
+        "in": [
+          "Cittadini"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-11|Auxerre|Toulouse": {
+    "status": "single-source",
+    "fetched": "2026-12-11T19:12:24Z",
+    "sources": [
+      "https://www.ysscores.com/en/lineup/5803019/AJ-Auxerre-vs-FC-Toulouse"
+    ],
+    "home": {
+      "formation": "3-4-3",
+      "xi": [
+        "Nardi",
+        "Siwe",
+        "Diomande",
+        "Piedfort",
+        "Senaya",
+        "Ekwah",
+        "Ahamada",
+        "Mandengue",
+        "Cissokho",
+        "Labeau Lascary",
+        "Archer"
+      ],
+      "changes": {
+        "out": [
+          "Makosso",
+          "Oppegard"
+        ],
+        "in": [
+          "Piedfort",
+          "Cissokho"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
       "formation": "4-3-2-1",
       "xi": [
-        "De Gea",
-        "Jimenez",
-        "Dragusin",
-        "Ranieri",
-        "Valdepenas",
-        "Ndour",
-        "Oulai",
-        "Brescianini",
-        "Mastantuono",
-        "Pedro Goncalves",
-        "Pellegrino"
+        "Restes",
+        "Tapé",
+        "McKenzie",
+        "Koumbassa",
+        "Diallo",
+        "Sigur",
+        "Junior",
+        "Jørgensen",
+        "Oppong",
+        "Dønnum",
+        "Tengstedt"
       ],
       "changes": {
         "out": [
-          "Christensen",
-          "Joao Mario",
-          "Fagioli",
-          "Njie"
+          "Casseres",
+          "Russell-Rowe"
         ],
         "in": [
-          "De Gea",
-          "Valdepenas",
-          "Oulai",
-          "Pedro Goncalves"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Caprile",
-        "Ze Pedro",
-        "Deiola",
-        "Rodriguez",
-        "Obert",
-        "Romano",
-        "Winks",
-        "Adopo",
-        "Fazzini",
-        "Maldini",
-        "Mendy"
-      ],
-      "changes": {
-        "out": [
-          "Fadera"
-        ],
-        "in": [
-          "Fazzini"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "SP1|2026-12-07|Sevilla|Malaga": {
-    "status": "confirmed",
-    "fetched": "2026-12-07T19:36:23Z",
-    "sources": [
-      "https://www.comuniate.com/noticias/39575/alineaciones-confirmadas-del-sevilla-malaga-de-la-jornada-15",
-      "https://www.eldesmarque.com/futbol/liga-1a-division/20261207/alineaciones-confirmadas-sevilla-malaga-jornada-15_18_020912152.html",
-      "https://rcdm.es/alineaciones-de-sevilla-contra-malaga/",
-      "https://www.merchanendirecto.es/alineaciones-malaga-sevilla-laliga/"
-    ],
-    "home": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Vlachodimos",
-        "Juan Iglesias",
-        "Castrín",
-        "Kike Salas",
-        "Suazo",
-        "Agoumé",
-        "Kochorashvili",
-        "Rubén Vargas",
-        "Fofana",
-        "Félix Correia",
-        "Stassin"
-      ],
-      "changes": {
-        "out": [
-          "Guridi"
-        ],
-        "in": [
-          "Kochorashvili"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-5-2",
-      "xi": [
-        "Herrero",
-        "Puga",
-        "Murillo",
-        "Recio",
-        "Larrubia",
-        "Izan Merino",
-        "Cajuste",
-        "Pablo Martínez",
-        "Joaquín Muñoz",
-        "Chupe",
-        "Adrián Niño"
-      ],
-      "changes": {
-        "out": [
-          "Aznou",
-          "Rodríguez"
-        ],
-        "in": [
-          "Izan Merino",
-          "Chupe"
+          "Junior",
+          "Dønnum"
         ],
         "from": "expected XI"
       }

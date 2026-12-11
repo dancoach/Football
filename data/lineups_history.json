@@ -741,22 +741,38 @@
         "Archer",
         "Labeau-Lascary"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "xi": [
+        "Nardi",
+        "Siwe",
+        "Diomande",
+        "Piedfort",
+        "Senaya",
+        "Ekwah",
+        "Ahamada",
+        "Mandengue",
+        "Cissokho",
+        "Labeau Lascary",
+        "Archer"
+      ]
     }
   ],
   "Frosinone": {
-    "date": "2026-12-05",
+    "date": "2026-12-11",
     "xi": [
       "Palmisani",
       "Oyono",
       "Cittadini",
       "Monterisi",
       "Bracaglia",
-      "Masini",
       "Calò",
+      "Masini",
       "Ghedjemis",
       "Schmid",
       "Zerbin",
-      "Bobcek"
+      "Bobček"
     ]
   },
   "Inter": {
@@ -1051,6 +1067,22 @@
         "Gosens",
         "Sylla"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "xi": [
+        "Karius",
+        "Katić",
+        "Ayhan",
+        "Kuruçay",
+        "Gosens",
+        "V. Becker",
+        "Ljubičić",
+        "El-Faouzi",
+        "Karaman",
+        "Hwang Hee-Chan",
+        "Sylla"
+      ]
     }
   ],
   "Ath Bilbao": {
@@ -1102,19 +1134,19 @@
     ]
   },
   "Udinese": {
-    "date": "2026-12-06",
+    "date": "2026-12-11",
     "xi": [
       "Okoye",
       "Abankwah",
-      "Kabasele",
+      "Alaba",
       "Solet",
       "Vojvoda",
-      "Karlstrom",
-      "Zarraga",
-      "Kamara",
       "Lovric",
+      "Karlstrom",
       "Ekkelenkamp",
-      "Zaniolo"
+      "Kamara",
+      "Zaniolo",
+      "Bayo"
     ]
   },
   "Valencia": {
@@ -1268,5 +1300,37 @@
         "Adrián Niño"
       ]
     }
-  ]
+  ],
+  "Hamburg": {
+    "date": "2026-12-11",
+    "xi": [
+      "Heuer Fernandes",
+      "Bornauw",
+      "Vušković",
+      "Capaldo",
+      "El Ouahdi",
+      "Adeline",
+      "Grønbæk",
+      "Møller Wolfe",
+      "Røssing-Lelesiit",
+      "Fábio Vieira",
+      "Stange"
+    ]
+  },
+  "Toulouse": {
+    "date": "2026-12-11",
+    "xi": [
+      "Restes",
+      "Tapé",
+      "McKenzie",
+      "Koumbassa",
+      "Diallo",
+      "Sigur",
+      "Junior",
+      "Jørgensen",
+      "Oppong",
+      "Dønnum",
+      "Tengstedt"
+    ]
+  }
 }
