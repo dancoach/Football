@@ -113,13 +113,15 @@
     }
   },
   "F1|2026-12-11|Auxerre|Toulouse": {
-    "status": "single-source",
-    "fetched": "2026-12-11T19:12:24Z",
+    "status": "confirmed",
+    "fetched": "2026-12-11T19:36:29Z",
     "sources": [
-      "https://www.ysscores.com/en/lineup/5803019/AJ-Auxerre-vs-FC-Toulouse"
+      "https://www.ysscores.com/en/lineup/5803019/AJ-Auxerre-vs-FC-Toulouse",
+      "https://www.whoscored.com/news/5ZAey_Ah-Ei8-l_z16zd4A/show/auxerre-vs-toulouse-confirmed-lineups",
+      "https://www.befoot.net/aj-auxerre-toulouse-compositions-officielles/"
     ],
     "home": {
-      "formation": "3-4-3",
+      "formation": "3-4-2-1",
       "xi": [
         "Nardi",
         "Siwe",
@@ -146,29 +148,83 @@
       }
     },
     "away": {
-      "formation": "4-3-2-1",
+      "formation": "4-4-2",
       "xi": [
         "Restes",
-        "Tapé",
+        "Diallo",
         "McKenzie",
         "Koumbassa",
-        "Diallo",
-        "Sigur",
-        "Junior",
-        "Jørgensen",
-        "Oppong",
+        "Tapé",
         "Dønnum",
-        "Tengstedt"
+        "Sigur",
+        "Cásseres",
+        "Jørgensen",
+        "Tengstedt",
+        "Oppong"
       ],
       "changes": {
         "out": [
-          "Casseres",
           "Russell-Rowe"
         ],
         "in": [
-          "Junior",
           "Dønnum"
         ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "SP1|2026-12-11|Elche|Sevilla": {
+    "status": "confirmed",
+    "fetched": "2026-12-11T19:36:29Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39683/alineaciones-confirmadas-del-elche-sevilla-de-la-jornada-16",
+      "https://www.whoscored.com/news/fzLAIAdKuUamH5_ldzgIpw/show/elche-vs-sevilla-confirmed-lineups"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Dituro",
+        "Sangaré",
+        "Chust",
+        "Bigas",
+        "Revivo",
+        "Martim Neto",
+        "Villar",
+        "Aguado",
+        "Tete Morente",
+        "Fer Niño",
+        "Valera"
+      ],
+      "changes": {
+        "out": [
+          "Morcillo",
+          "Lemar"
+        ],
+        "in": [
+          "Martim Neto",
+          "Tete Morente"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Vlachodimos",
+        "Juan Iglesias",
+        "Castrín",
+        "Kike Salas",
+        "Suazo",
+        "Agoumé",
+        "Fofana",
+        "Kochorashvili",
+        "Rubén Vargas",
+        "Stassin",
+        "Félix Correia"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
         "from": "expected XI"
       }
     }

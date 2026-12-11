@@ -228,7 +228,7 @@
     ]
   },
   "Sevilla": {
-    "date": "2026-12-07",
+    "date": "2026-12-11",
     "xi": [
       "Vlachodimos",
       "Juan Iglesias",
@@ -236,11 +236,11 @@
       "Kike Salas",
       "Suazo",
       "Agoumé",
+      "Fofana",
       "Kochorashvili",
       "Rubén Vargas",
-      "Fofana",
-      "Félix Correia",
-      "Stassin"
+      "Stassin",
+      "Félix Correia"
     ]
   },
   "Lecce": {
@@ -1017,6 +1017,22 @@
         "Valera",
         "Niño"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "xi": [
+        "Dituro",
+        "Sangaré",
+        "Chust",
+        "Bigas",
+        "Revivo",
+        "Martim Neto",
+        "Villar",
+        "Aguado",
+        "Tete Morente",
+        "Fer Niño",
+        "Valera"
+      ]
     }
   ],
   "Troyes": {
@@ -1321,16 +1337,16 @@
     "date": "2026-12-11",
     "xi": [
       "Restes",
-      "Tapé",
+      "Diallo",
       "McKenzie",
       "Koumbassa",
-      "Diallo",
-      "Sigur",
-      "Junior",
-      "Jørgensen",
-      "Oppong",
+      "Tapé",
       "Dønnum",
-      "Tengstedt"
+      "Sigur",
+      "Cásseres",
+      "Jørgensen",
+      "Tengstedt",
+      "Oppong"
     ]
   }
 }
