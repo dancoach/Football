@@ -3220,6 +3220,541 @@
     "https://www.radionervion.com/2026/12/11/rc-deportivo-athletic-club-alineaciones-probables-de-la-jornada-16-de-laliga-ea-sports/",
     "https://www.jornadaperfecta.com/blog/alineaciones-deportivo-athletic-j16-26-27/"
    ]
+  },
+  "F1|2026-12-13|Rennes|Monaco": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Belazzoug",
+     "Frankowski",
+     "Cresswell",
+     "Ait Boudlal",
+     "Nagida",
+     "Rongier",
+     "Thomasson",
+     "Blas",
+     "Szymanski",
+     "Dia",
+     "Lepaul"
+    ],
+    "absent": [
+     {
+      "name": "Samba",
+      "status": "out",
+      "reason": "hip surgery"
+     },
+     {
+      "name": "Camara",
+      "status": "doubt",
+      "reason": "ankle strain"
+     },
+     {
+      "name": "Merlin",
+      "status": "doubt",
+      "reason": "groin"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Hradecky",
+     "Teze",
+     "Salisu",
+     "Mawissa",
+     "Vanderson",
+     "Camara",
+     "Zakaria",
+     "Nazinho",
+     "Minamino",
+     "Abline",
+     "Balogun"
+    ],
+    "absent": [
+     {
+      "name": "Brunner",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Fati",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Golovin",
+      "status": "doubt",
+      "reason": "calf"
+     },
+     {
+      "name": "Kohn",
+      "status": "doubt",
+      "reason": "muscle injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Romain Lissorgue",
+    "source": "LFP ligue1.com J14 appointments (https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027); stats fussballtransfers.com/schiedsrichter/romain-lissorgue (5 games, 9 Y, 1 R; card columns inferred, red/match 0.2 per footmercato)",
+    "games": 5,
+    "cardsPerGame": 2.0,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/rennes/preview/rennes-vs-monaco-prediction-team-news-lineups_611004.html",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027",
+    "https://www.fussballtransfers.com/schiedsrichter/romain-lissorgue",
+    "https://www.footmercato.net/france/ligue-1/statistique-arbitre"
+   ]
+  },
+  "E0|2026-12-13|Coventry|Aston Villa": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Rushworth",
+     "van Ewijk",
+     "Thomas",
+     "Pinnock",
+     "Mfuni",
+     "Torp",
+     "Grimes",
+     "Sakamoto",
+     "Rudoni",
+     "Gboho",
+     "Thomas-Asante"
+    ],
+    "absent": [
+     {
+      "name": "Awoniyi",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Wright",
+      "status": "out",
+      "reason": "injury / lack of match fitness"
+     },
+     {
+      "name": "Eccles",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Woolfenden",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Amenda",
+      "status": "doubt",
+      "reason": "calf (Squawka lists out; onsidearena 75%)"
+     },
+     {
+      "name": "Yirenkyi",
+      "status": "doubt",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Suzuki",
+     "Cash",
+     "Lindelof",
+     "Torres",
+     "Maatsen",
+     "Harwood-Bellis",
+     "Gomes",
+     "McGinn",
+     "Manzambi",
+     "Buendia",
+     "Jackson"
+    ],
+    "absent": [
+     {
+      "name": "Onana",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Mings",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Ruggeri",
+      "status": "doubt",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jarred Gillett",
+    "source": "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials ; fixture pairing via twentyclubs.com/referees",
+    "games": 9,
+    "cardsPerGame": 4.89,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/",
+    "https://onsidearena.com/match/coventry-city-vs-aston-villa-gw15-143",
+    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
+    "https://twentyclubs.com/referees",
+    "https://www.soccerbase.com/referees/home.sd"
+   ]
+  },
+  "D1|2026-12-13|Hoffenheim|Bayern Munich": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Baumann",
+     "Coufal",
+     "Machida",
+     "Rots",
+     "Daghim",
+     "Avdullahu",
+     "Prass",
+     "Wimmer",
+     "Conté",
+     "Asllani",
+     "Hložek"
+    ],
+    "absent": [
+     {
+      "name": "Kabak",
+      "status": "out",
+      "reason": "suspension (red card)"
+     },
+     {
+      "name": "Bernardo",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Gendrey",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "De Cat",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Hajdari",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Kramarić",
+      "status": "out",
+      "reason": "injury, not stated"
+     },
+     {
+      "name": "Hranáč",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Burger",
+      "status": "out",
+      "reason": "rib injury"
+     },
+     {
+      "name": "Gjasula",
+      "status": "out",
+      "reason": "not in squad"
+     },
+     {
+      "name": "Engelns",
+      "status": "out",
+      "reason": "not in squad"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Urbig",
+     "Stanišić",
+     "Upamecano",
+     "Tah",
+     "Ito",
+     "Bischof",
+     "Pavlović",
+     "Karl",
+     "Brown",
+     "Díaz",
+     "Codjo-Evora"
+    ],
+    "absent": [
+     {
+      "name": "Kimmich",
+      "status": "out",
+      "reason": "suspension (red card)"
+     },
+     {
+      "name": "Musiala",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Kane",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Neuer",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Saibari",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Laimer",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Gnabry",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Davies",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Olise",
+      "status": "doubt",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Urbig",
+      "status": "doubt",
+      "reason": "head injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Felix Zwayer",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59399/hoffenheim-bayern-bundesliga-im-liveticker.html",
+    "games": 6,
+    "cardsPerGame": 4.5,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen/lineup",
+    "https://starting11.com/fixtures/1899-hoffenheim-vs-bayern-m-nchen-20261213",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59399/hoffenheim-bayern-bundesliga-im-liveticker.html",
+    "https://valuestats.com/en/referee/15400-f-zwayer"
+   ]
+  },
+  "I1|2026-12-13|Parma|Fiorentina": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Daffara",
+     "Diego Carlos",
+     "Troilo",
+     "Ndiaye",
+     "Delprato",
+     "Keita",
+     "Nicolussi Caviglia",
+     "Ordonez",
+     "Valeri",
+     "Lontani",
+     "Elphege"
+    ],
+    "absent": [
+     {
+      "name": "Fabbian",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Britschgi",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Valentini",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "De Martis",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "De Gea",
+     "Jimenez",
+     "Dragusin",
+     "Ranieri",
+     "Joao Mario",
+     "Ndour",
+     "Oulai",
+     "Brescianini",
+     "Mastantuono",
+     "Pellegrino",
+     "Goncalves"
+    ],
+    "absent": [
+     {
+      "name": "Pongracic",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Valdepenas",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Vieira",
+      "status": "out",
+      "reason": "injury (expected back 16/12)"
+     },
+     {
+      "name": "Parisi",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Massa",
+    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "games": 5,
+    "cardsPerGame": 3.4,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://www.fussballtransfers.com/schiedsrichter/davide-massa"
+   ]
+  },
+  "SP1|2026-12-13|Sociedad|Getafe": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Remiro",
+     "Aramburu",
+     "Mamadou Sarr",
+     "Jon Martín",
+     "Sergio Gómez",
+     "Carlos Soler",
+     "Gorrotxategi",
+     "Guedes",
+     "Sucic",
+     "Oyarzabal",
+     "Óskarsson"
+    ],
+    "absent": [
+     {
+      "name": "Zubeldia",
+      "status": "out",
+      "reason": "Suspended (yellow-card accumulation)"
+     },
+     {
+      "name": "Barrenetxea",
+      "status": "out",
+      "reason": "Injury"
+     },
+     {
+      "name": "Odriozola",
+      "status": "out",
+      "reason": "Injury, partial training"
+     },
+     {
+      "name": "Yangel Herrera",
+      "status": "doubt",
+      "reason": "Soleus injury recovery"
+     }
+    ]
+   },
+   "away": {
+    "formation": "5-3-2",
+    "xi": [
+     "David Soria",
+     "Andrés García",
+     "Gudelj",
+     "Sazonov",
+     "Zaid Romero",
+     "Mojica",
+     "Mario Martín",
+     "Mangala",
+     "Francho Serrano",
+     "Enes Ünal",
+     "Satriano"
+    ],
+    "absent": [
+     {
+      "name": "Terrats",
+      "status": "out",
+      "reason": "Suspended (5th yellow)"
+     },
+     {
+      "name": "Boselli",
+      "status": "out",
+      "reason": "Suspended (red card)"
+     },
+     {
+      "name": "Juanmi",
+      "status": "out",
+      "reason": "Injury"
+     },
+     {
+      "name": "Uche",
+      "status": "out",
+      "reason": "Injury"
+     },
+     {
+      "name": "Carvajal",
+      "status": "doubt",
+      "reason": "Pending evolution"
+     },
+     {
+      "name": "Djené",
+      "status": "doubt",
+      "reason": "Pending evolution"
+     },
+     {
+      "name": "Abqar",
+      "status": "doubt",
+      "reason": "Pending evolution"
+     },
+     {
+      "name": "Femenía",
+      "status": "doubt",
+      "reason": "Pending evolution"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
+    "https://www.futbolfantasy.com/laliga/noticias/157068-posibles-alineaciones-y-previa-fantasy-del-real-sociedad-getafe"
+   ]
   }
  }
 }
