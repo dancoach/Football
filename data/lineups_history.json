@@ -372,18 +372,18 @@
     ]
   },
   "Chelsea": {
-    "date": "2026-12-02",
+    "date": "2026-12-12",
     "xi": [
       "Martinez",
-      "Gusto",
-      "Caicedo",
+      "Palestra",
+      "Acheampong",
       "Colwill",
       "Chavarria",
-      "Henderson",
+      "Caicedo",
       "Lavia",
-      "Neto",
       "Palmer",
       "Rogers",
+      "Neto",
       "Emegha"
     ]
   },
@@ -452,18 +452,18 @@
     ]
   },
   "Man City": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Donnarumma",
-      "Nunes",
+      "Khusanov",
       "Dias",
       "Guéhi",
-      "O'Reilly",
-      "Kovačić",
+      "Gvardiol",
+      "Bouaddi",
       "Anderson",
       "Fernández",
-      "Ndiaye",
       "Semenyo",
+      "Doku",
       "Haaland"
     ]
   },
@@ -596,19 +596,19 @@
     ]
   },
   "Barcelona": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Joan García",
       "Koundé",
-      "Eric García",
       "Cubarsí",
-      "Cancelo",
-      "Rodri",
-      "Gavi",
+      "Eric García",
+      "Gerard Martín",
       "Fermín",
+      "Rodri Hernández",
+      "Olmo",
       "Adeyemi",
-      "Gordon",
-      "Gabriel Jesus"
+      "Raphinha",
+      "Gordon"
     ]
   },
   "Ath Madrid": {
@@ -808,17 +808,17 @@
     ]
   },
   "Ein Frankfurt": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Atubolu",
       "Knauff",
-      "Koch",
+      "Maluze",
       "Brassier",
       "Baum",
-      "Götze",
       "Onyedika",
+      "Aséko",
+      "Chaïbi",
       "Uzun",
-      "Chaibi",
       "Ebnoutalib",
       "Burkardt"
     ]
@@ -1331,6 +1331,22 @@
         "Chupe",
         "Adrián Niño"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Herrero",
+        "Puga",
+        "Recio",
+        "Berrocal",
+        "Óscar González",
+        "Juan Cruz",
+        "Rafa Rodríguez",
+        "Dani Lorenzo",
+        "Pablo Martínez",
+        "Chupe",
+        "Adrián Niño"
+      ]
     }
   ],
   "Hamburg": {
@@ -1521,6 +1537,22 @@
       "Ndjantou",
       "Ferran Torres",
       "Godts"
+    ]
+  },
+  "M'gladbach": {
+    "date": "2026-12-12",
+    "xi": [
+      "Batz",
+      "Diks",
+      "Sander",
+      "Chiarodia",
+      "Scally",
+      "Uno",
+      "Neuhaus",
+      "Castrop",
+      "Honorat",
+      "Mohya",
+      "Machino"
     ]
   }
 }

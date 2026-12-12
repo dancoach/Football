@@ -743,5 +743,189 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-12|Man City|Chelsea": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T17:06:47Z",
+    "sources": [
+      "https://www.mancity.com/news/mens/manchester-city-v-chelsea-team-news-and-tactics-63932686",
+      "https://www.101greatgoals.com/football/premier-league/manchester-city-v-chelsea-confirmed-team-news-line-ups/"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Donnarumma",
+        "Khusanov",
+        "Dias",
+        "Guéhi",
+        "Gvardiol",
+        "Bouaddi",
+        "Anderson",
+        "Fernández",
+        "Semenyo",
+        "Doku",
+        "Haaland"
+      ],
+      "changes": {
+        "out": [
+          "Nunes",
+          "O'Reilly",
+          "Kovacic",
+          "Ndiaye"
+        ],
+        "in": [
+          "Khusanov",
+          "Gvardiol",
+          "Bouaddi",
+          "Doku"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": null,
+      "xi": [
+        "Martinez",
+        "Palestra",
+        "Acheampong",
+        "Colwill",
+        "Chavarria",
+        "Caicedo",
+        "Lavia",
+        "Palmer",
+        "Rogers",
+        "Neto",
+        "Emegha"
+      ],
+      "changes": {
+        "out": [
+          "Welbeck"
+        ],
+        "in": [
+          "Emegha"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "D1|2026-12-12|M'gladbach|Ein Frankfurt": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T17:06:47Z",
+    "sources": [
+      "https://www.whoscored.com/news/Z6fAjblJZ0ei3chb30bdZw/show/borussia-m-gladbach-vs-eintracht-frankfurt-confirmed-lineups",
+      "https://www.gladbachtotal.de/startelf-mit-dieser-aufstellung-beginnt-gladbach-gegen-eintracht-frankfurt/"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Batz",
+        "Diks",
+        "Sander",
+        "Chiarodia",
+        "Scally",
+        "Uno",
+        "Neuhaus",
+        "Castrop",
+        "Honorat",
+        "Mohya",
+        "Machino"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Atubolu",
+        "Knauff",
+        "Maluze",
+        "Brassier",
+        "Baum",
+        "Onyedika",
+        "Aséko",
+        "Chaïbi",
+        "Uzun",
+        "Ebnoutalib",
+        "Burkardt"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
+  },
+  "SP1|2026-12-12|Malaga|Barcelona": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T17:06:47Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39696/alineaciones-confirmadas-del-malaga-barcelona-de-la-jornada-16",
+      "https://www.infobae.com/espana/agencias/2026/12/12/el-barcelona-con-raphina-y-dani-olmo-en-el-once-inicial-ante-un-malaga-con-dos-puntas/"
+    ],
+    "home": {
+      "formation": "4-4-2",
+      "xi": [
+        "Herrero",
+        "Puga",
+        "Recio",
+        "Berrocal",
+        "Óscar González",
+        "Juan Cruz",
+        "Rafa Rodríguez",
+        "Dani Lorenzo",
+        "Pablo Martínez",
+        "Chupe",
+        "Adrián Niño"
+      ],
+      "changes": {
+        "out": [
+          "Pastor",
+          "José Salinas",
+          "Cajuste",
+          "Izan Merino",
+          "Larrubia",
+          "Joaquín Muñoz"
+        ],
+        "in": [
+          "Berrocal",
+          "Óscar González",
+          "Juan Cruz",
+          "Rafa Rodríguez",
+          "Dani Lorenzo",
+          "Chupe"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-3",
+      "xi": [
+        "Joan García",
+        "Koundé",
+        "Cubarsí",
+        "Eric García",
+        "Gerard Martín",
+        "Fermín",
+        "Rodri Hernández",
+        "Olmo",
+        "Adeyemi",
+        "Raphinha",
+        "Gordon"
+      ],
+      "changes": {
+        "out": [
+          "Cancelo",
+          "Gavi"
+        ],
+        "in": [
+          "Koundé",
+          "Fermín"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
