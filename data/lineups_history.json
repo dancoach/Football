@@ -692,19 +692,19 @@
     ]
   },
   "Levante": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Ryan",
-      "Nacho Perez",
+      "Nacho Pérez",
       "Mandi",
-      "De la Fuente",
+      "Dela",
       "Marc Santos",
-      "Victor Garcia",
       "Olasagasti",
       "Requena",
-      "Thiago Fernandez",
-      "Brugui",
-      "Ivan Romero"
+      "Bardeli",
+      "Brugué",
+      "Iván Romero",
+      "Ratkov"
     ]
   },
   "Lille": [
@@ -1347,6 +1347,22 @@
       "Jørgensen",
       "Tengstedt",
       "Oppong"
+    ]
+  },
+  "Alaves": {
+    "date": "2026-12-12",
+    "xi": [
+      "Sivera",
+      "Ángel Pérez",
+      "Tenaglia",
+      "Koski",
+      "Valentini",
+      "Yusi Enríquez",
+      "Antonio Blanco",
+      "Guevara",
+      "Denis Suárez",
+      "Toni Martínez",
+      "Mariano Díaz"
     ]
   }
 }
