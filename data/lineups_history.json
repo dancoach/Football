@@ -16,18 +16,18 @@
     ]
   },
   "Liverpool": {
-    "date": "2026-12-02",
+    "date": "2026-12-12",
     "xi": [
       "Alisson",
       "Araujo",
+      "Gomez",
       "Jacquet",
-      "Van Dijk",
-      "Tsimikas",
+      "Kerkez",
       "Nyoni",
       "Szoboszlai",
-      "Ngumoha",
-      "Wirtz",
       "Munoz",
+      "Wirtz",
+      "Gakpo",
       "Isak"
     ]
   },
@@ -80,19 +80,19 @@
     ]
   },
   "Villarreal": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
-      "Gulácsi",
+      "Luiz Júnior",
       "Freeman",
       "Mouriño",
       "Logan Costa",
-      "Carlos Romero",
+      "Sergi Cardona",
+      "Pépé",
       "Macià",
-      "Gueye",
-      "Buchanan",
+      "Comesaña",
+      "Carlos Romero",
       "Moleiro",
-      "Mikautadze",
-      "Oluwaseyi"
+      "Mikautadze"
     ]
   },
   "Dortmund": [
@@ -468,18 +468,18 @@
     ]
   },
   "Leeds": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Trafford",
-      "Bogle",
+      "Justin",
       "Elvedi",
       "Muharemovic",
-      "Gudmundsson",
+      "Bogle",
       "Ampadu",
       "Tanaka",
-      "Justin",
+      "Gudmundsson",
       "Longstaff",
-      "Okafor",
+      "Wilson",
       "Calvert-Lewin"
     ]
   },
@@ -532,19 +532,19 @@
     ]
   },
   "Brentford": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Kelleher",
       "Kayode",
-      "Ajer",
-      "Van den Berg",
-      "Lewis-Potter",
-      "Sangaré",
+      "van den Berg",
       "Janelt",
-      "Ouattara",
+      "Lewis-Potter",
+      "Yarmoliuk",
+      "Sangare",
       "Damsgaard",
-      "Anthony",
-      "Thiago"
+      "Ouattara",
+      "Thiago",
+      "Anthony"
     ]
   },
   "Arsenal": {
@@ -564,19 +564,19 @@
     ]
   },
   "Newcastle": {
-    "date": "2026-12-06",
+    "date": "2026-12-12",
     "xi": [
       "Hornicek",
-      "Livramento",
+      "Miley",
       "Thiaw",
       "Burn",
       "Hall",
+      "Joelinton",
+      "Gonzalez",
       "Ramsey",
-      "Miley",
-      "Elanga",
-      "Willock",
-      "Barnes",
-      "Osula"
+      "Murphy",
+      "Fernandez-Pardo",
+      "Barnes"
     ]
   },
   "Man United": {
@@ -644,18 +644,18 @@
     ]
   },
   "Fulham": {
-    "date": "2026-12-06",
+    "date": "2026-12-12",
     "xi": [
       "Leno",
-      "Castagne",
+      "Tete",
       "Affengruber",
-      "Bassey",
+      "Cuenca",
       "Robinson",
       "Berge",
       "Charles",
-      "Sessegnon",
-      "Larsson",
+      "Kevin",
       "Palacios",
+      "Iwobi",
       "Muniz"
     ]
   },
@@ -676,35 +676,35 @@
     ]
   },
   "Ipswich": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Walton",
-      "Ouattara",
       "Diop",
       "O'Shea",
       "Greaves",
-      "Florentino",
+      "Ouattara",
       "Lukic",
+      "Florentino",
+      "Davis",
       "Fatawu",
       "Enciso",
-      "Davis",
       "Emersonn"
     ]
   },
   "Vallecano": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Audero",
       "Ratiu",
       "Lejeune",
-      "Ciss",
-      "Pedrosa",
-      "Bouare",
-      "Unai Lopez",
-      "Pedro Diaz",
-      "Isi Palazon",
-      "Alvaro Garcia",
-      "De Frutos"
+      "Pathé Ciss",
+      "Vertrouwd",
+      "Pedro Díaz",
+      "Isi Palazón",
+      "Óscar Valentín",
+      "Tsitaishvili",
+      "Camello",
+      "Álvaro García"
     ]
   },
   "Levante": {

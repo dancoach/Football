@@ -371,5 +371,255 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-12|Fulham|Brentford": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:37:13Z",
+    "sources": [
+      "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
+      "https://www.whoscored.com/news/kSzSr8zwAk2_0ynHwW5BSQ/show/fulham-vs-brentford-confirmed-lineups"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Leno",
+        "Tete",
+        "Affengruber",
+        "Cuenca",
+        "Robinson",
+        "Berge",
+        "Charles",
+        "Kevin",
+        "Palacios",
+        "Iwobi",
+        "Muniz"
+      ],
+      "changes": {
+        "out": [
+          "Castagne",
+          "Bassey",
+          "Sessegnon",
+          "Larsson"
+        ],
+        "in": [
+          "Tete",
+          "Cuenca",
+          "Kevin",
+          "Iwobi"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-3",
+      "xi": [
+        "Kelleher",
+        "Kayode",
+        "van den Berg",
+        "Janelt",
+        "Lewis-Potter",
+        "Yarmoliuk",
+        "Sangare",
+        "Damsgaard",
+        "Ouattara",
+        "Thiago",
+        "Anthony"
+      ],
+      "changes": {
+        "out": [
+          "Ajer"
+        ],
+        "in": [
+          "Yarmoliuk"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-12|Ipswich|Newcastle": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:37:13Z",
+    "sources": [
+      "https://creativezone.whoscored.com/news/CpsV6aivWEuCMrvHC_XBPA/show/ipswich-vs-newcastle-confirmed-lineups",
+      "https://dave.sport/news/ipswich-v-newcastle-line-ups-december-2026/"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Walton",
+        "Diop",
+        "O'Shea",
+        "Greaves",
+        "Ouattara",
+        "Lukic",
+        "Florentino",
+        "Davis",
+        "Fatawu",
+        "Enciso",
+        "Emersonn"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-3",
+      "xi": [
+        "Hornicek",
+        "Miley",
+        "Thiaw",
+        "Burn",
+        "Hall",
+        "Joelinton",
+        "Gonzalez",
+        "Ramsey",
+        "Murphy",
+        "Fernandez-Pardo",
+        "Barnes"
+      ],
+      "changes": {
+        "out": [
+          "Livramento",
+          "Elanga",
+          "Willock",
+          "Osula"
+        ],
+        "in": [
+          "Joelinton",
+          "Gonzalez",
+          "Murphy",
+          "Fernandez-Pardo"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-12|Liverpool|Leeds": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:37:13Z",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/liverpool/news/van-dijk-out-gomez-in-liverpool-leeds-starting-lineups-confirmed_611081.html",
+      "https://www.whoscored.com/news/m4uaGpwHfUyBfOAbZalj5w/show/cng112-20261212-liverpool-vs-leeds-confirmed-lineup-1797083765",
+      "https://lfcglobe.co.uk/liverpool-vs-leeds-united-starting-xi-12-december-2026/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Alisson",
+        "Araujo",
+        "Gomez",
+        "Jacquet",
+        "Kerkez",
+        "Nyoni",
+        "Szoboszlai",
+        "Munoz",
+        "Wirtz",
+        "Gakpo",
+        "Isak"
+      ],
+      "changes": {
+        "out": [
+          "van Dijk",
+          "Ngumoha"
+        ],
+        "in": [
+          "Gomez",
+          "Gakpo"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Trafford",
+        "Justin",
+        "Elvedi",
+        "Muharemovic",
+        "Bogle",
+        "Ampadu",
+        "Tanaka",
+        "Gudmundsson",
+        "Longstaff",
+        "Wilson",
+        "Calvert-Lewin"
+      ],
+      "changes": {
+        "out": [
+          "Okafor"
+        ],
+        "in": [
+          "Wilson"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "SP1|2026-12-12|Villarreal|Vallecano": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:37:13Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39694/alineaciones-confirmadas-del-villarreal-rayo-vallecano-de-la-jornada-16",
+      "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-villarreal-rayo-vallecano-alineaciones-horario-donde-ver-tv-laliga-easports/20261212150740164489.html",
+      "https://www.whoscored.com/news/sCRelv5YK0CZXH-iqxkFpg/show/villarreal-vs-rayo-vallecano-confirmed-lineups"
+    ],
+    "home": {
+      "formation": "4-4-2",
+      "xi": [
+        "Luiz Júnior",
+        "Freeman",
+        "Mouriño",
+        "Logan Costa",
+        "Sergi Cardona",
+        "Pépé",
+        "Macià",
+        "Comesaña",
+        "Carlos Romero",
+        "Moleiro",
+        "Mikautadze"
+      ],
+      "changes": {
+        "out": [
+          "Gulácsi",
+          "Oluwaseyi"
+        ],
+        "in": [
+          "Luiz Júnior",
+          "Sergi Cardona"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Audero",
+        "Ratiu",
+        "Lejeune",
+        "Pathé Ciss",
+        "Vertrouwd",
+        "Pedro Díaz",
+        "Isi Palazón",
+        "Óscar Valentín",
+        "Tsitaishvili",
+        "Camello",
+        "Álvaro García"
+      ],
+      "changes": {
+        "out": [
+          "Sadick",
+          "Pedrosa",
+          "De Frutos"
+        ],
+        "in": [
+          "Vertrouwd",
+          "Pedro Díaz",
+          "Tsitaishvili"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
