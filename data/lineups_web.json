@@ -125,5 +125,251 @@
         "from": "expected XI"
       }
     }
+  },
+  "D1|2026-12-12|Dortmund|Augsburg": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:13:05Z",
+    "sources": [
+      "https://bulinews.com/confirmed-lineups-borussia-dortmund-augsburg-1",
+      "https://vavel.com/en/football/2026/12/12/1283458-borussia-dortmund-vs-augsburg-live-bundesliga-score-lineups-and-match-updates.html",
+      "https://footy.de/2026/12/12/abc-so-startet-der-bvb-gegen-augsburg",
+      "https://www.sport1.de/news/fussball/bundesliga/2026/12/bundesliga-hier-lauft-bvb-augsburg-heute-live-im-tv-stream-ticker"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Meyer",
+        "Gadou",
+        "Anton",
+        "Schlotterbeck",
+        "Ryerson",
+        "Veerman",
+        "Bellingham",
+        "Beier",
+        "Nmecha",
+        "Silva",
+        "Guirassy"
+      ],
+      "changes": {
+        "out": [
+          "Bensebaini"
+        ],
+        "in": [
+          "Anton"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Dahmen",
+        "Bah",
+        "Matsima",
+        "Brackelmann",
+        "Wolf",
+        "Fellhauer",
+        "Rieder",
+        "Behrens",
+        "Kade",
+        "Kömür",
+        "Ribeiro"
+      ],
+      "changes": {
+        "out": [
+          "Keitel",
+          "Ibrahimović"
+        ],
+        "in": [
+          "Matsima",
+          "Kömür"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "D1|2026-12-12|Stuttgart|Union Berlin": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:13:05Z",
+    "sources": [
+      "https://bulinews.com/confirmed-lineups-vfb-stuttgart-union-berlin-1",
+      "https://www.ysscores.com/en/lineup/5881258/VfB-Stuttgart-vs-1.FC-Union-Berlin"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Bredlow",
+        "Jeltsch",
+        "Zagadou",
+        "Karazor",
+        "Assignon",
+        "Nartey",
+        "Stiller",
+        "Führich",
+        "El Khannouss",
+        "Tomás",
+        "Pejčinović"
+      ],
+      "changes": {
+        "out": [
+          "Seimen",
+          "Jaquez",
+          "Hendriks",
+          "Leweling",
+          "Prömel",
+          "Undav"
+        ],
+        "in": [
+          "Bredlow",
+          "Zagadou",
+          "Karazor",
+          "Assignon",
+          "Nartey",
+          "Tomás"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Rønnow",
+        "Friedrich",
+        "Querfeld",
+        "Rothe",
+        "Haberer",
+        "Aebischer",
+        "Schäfer",
+        "Köhn",
+        "Jeong",
+        "Ilić",
+        "Latte Lath"
+      ],
+      "changes": {
+        "out": [
+          "van den Bosch"
+        ],
+        "in": [
+          "Friedrich"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "D1|2026-12-12|FC Koln|RB Leipzig": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:13:05Z",
+    "sources": [
+      "https://bulinews.com/confirmed-lineups-1-koln-leipzig-1",
+      "https://www.ysscores.com/en/lineup/5881253/1.FC-K%C3%B6ln-vs-RB-Leipzig"
+    ],
+    "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Zieler",
+        "Sebulonsen",
+        "Simpson-Pusey",
+        "Krauß",
+        "Lochoshvili",
+        "Maina",
+        "Okon-Engstler",
+        "Jóhannesson",
+        "Sosa",
+        "Moore",
+        "El Mala"
+      ],
+      "changes": {
+        "out": [
+          "Schwäbe",
+          "Thielmann",
+          "Bülter"
+        ],
+        "in": [
+          "Zieler",
+          "Lochoshvili",
+          "Jóhannesson"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Vandevoordt",
+        "Baku",
+        "Orbán",
+        "Koné",
+        "Raum",
+        "El Aynaoui",
+        "Banzuzi",
+        "Gruda",
+        "Baumgartner",
+        "Nusa",
+        "Rômulo"
+      ],
+      "changes": {
+        "out": [
+          "Lukeba"
+        ],
+        "in": [
+          "Koné"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "D1|2026-12-12|Paderborn|Elversberg": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T14:13:05Z",
+    "sources": [
+      "https://bulinews.com/confirmed-lineups-paderborn-07-elversberg",
+      "https://www.ysscores.com/en/lineup/5881257/SC-Paderborn-07-vs-SV-07-Elversberg"
+    ],
+    "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Noll",
+        "Götze",
+        "Scheller",
+        "Hansen",
+        "ter Horst",
+        "Baack",
+        "Castañeda",
+        "Müller",
+        "Lippmann",
+        "Marino",
+        "Tigges"
+      ],
+      "changes": {
+        "out": [
+          "Obermair"
+        ],
+        "in": [
+          "ter Horst"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Kristof",
+        "Sirch",
+        "Pinckert",
+        "Rohr",
+        "Günther",
+        "Keidel",
+        "Poręba",
+        "Petkov",
+        "Onyeka",
+        "Zimmerschied",
+        "Futkeu"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }

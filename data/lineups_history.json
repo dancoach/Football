@@ -127,6 +127,22 @@
         "Silva",
         "Guirassy"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Meyer",
+        "Gadou",
+        "Anton",
+        "Schlotterbeck",
+        "Ryerson",
+        "Veerman",
+        "Bellingham",
+        "Beier",
+        "Nmecha",
+        "Silva",
+        "Guirassy"
+      ]
     }
   ],
   "Leverkusen": [
@@ -1364,5 +1380,131 @@
       "Toni Martínez",
       "Mariano Díaz"
     ]
-  }
+  },
+  "Augsburg": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Dahmen",
+        "Bah",
+        "Matsima",
+        "Brackelmann",
+        "Wolf",
+        "Fellhauer",
+        "Rieder",
+        "Behrens",
+        "Kade",
+        "Kömür",
+        "Ribeiro"
+      ]
+    }
+  ],
+  "Stuttgart": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Bredlow",
+        "Jeltsch",
+        "Zagadou",
+        "Karazor",
+        "Assignon",
+        "Nartey",
+        "Stiller",
+        "Führich",
+        "El Khannouss",
+        "Tomás",
+        "Pejčinović"
+      ]
+    }
+  ],
+  "Union Berlin": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Rønnow",
+        "Friedrich",
+        "Querfeld",
+        "Rothe",
+        "Haberer",
+        "Aebischer",
+        "Schäfer",
+        "Köhn",
+        "Jeong",
+        "Ilić",
+        "Latte Lath"
+      ]
+    }
+  ],
+  "FC Koln": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Zieler",
+        "Sebulonsen",
+        "Simpson-Pusey",
+        "Krauß",
+        "Lochoshvili",
+        "Maina",
+        "Okon-Engstler",
+        "Jóhannesson",
+        "Sosa",
+        "Moore",
+        "El Mala"
+      ]
+    }
+  ],
+  "RB Leipzig": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Vandevoordt",
+        "Baku",
+        "Orbán",
+        "Koné",
+        "Raum",
+        "El Aynaoui",
+        "Banzuzi",
+        "Gruda",
+        "Baumgartner",
+        "Nusa",
+        "Rômulo"
+      ]
+    }
+  ],
+  "Paderborn": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Noll",
+        "Götze",
+        "Scheller",
+        "Hansen",
+        "ter Horst",
+        "Baack",
+        "Castañeda",
+        "Müller",
+        "Lippmann",
+        "Marino",
+        "Tigges"
+      ]
+    }
+  ],
+  "Elversberg": [
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Kristof",
+        "Sirch",
+        "Pinckert",
+        "Rohr",
+        "Günther",
+        "Keidel",
+        "Poręba",
+        "Petkov",
+        "Onyeka",
+        "Zimmerschied",
+        "Futkeu"
+      ]
+    }
+  ]
 }
