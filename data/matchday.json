@@ -838,8 +838,8 @@
      },
      {
       "name": "Furlong",
-      "status": "doubt",
-      "reason": "knee"
+      "status": "out",
+      "reason": "knee (starting11 now lists out)"
      }
     ]
    },
@@ -877,7 +877,7 @@
      {
       "name": "Fernandez-Pardo",
       "status": "doubt",
-      "reason": "ankle/foot (Squawka doubt; starting11 lists out)"
+      "reason": "heel/ankle/foot (Squawka doubt; starting11 lists out)"
      },
      {
       "name": "Joelinton",
@@ -1009,7 +1009,7 @@
      {
       "name": "Okafor",
       "status": "doubt",
-      "reason": "calf"
+      "reason": "calf (Khel Now 10 Dec XI starts Wilson instead of Okafor)"
      },
      {
       "name": "Gudmundsson",
@@ -1031,7 +1031,8 @@
     "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-liverpool-noah-okafor-dan-james-alexis-mac-allister-bradley-barcola-9490876",
     "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
-    "https://www.soccerbase.com/referees/home.sd?comp_id=1"
+    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
+    "https://khelnow.com/football/liverpool-vs-leeds-united-preview-premier-league-202612"
    ]
   },
   "SP1|2026-12-12|Villarreal|Vallecano": {
@@ -1112,17 +1113,20 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not yet announced (RFEF had only published Friday's designation)",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Javier Alberola Rojas",
+    "source": "https://actualidadcastellon.com/villarreal-rayo-vallecano-previa-inigo-perez/ (11 Dec 2026)",
+    "games": 8,
+    "cardsPerGame": 4.88,
     "season": "2026/27"
    },
    "sources": [
     "https://www.futbolfantasy.com/laliga/noticias/156969-posibles-alineaciones-y-previa-fantasy-del-villarreal-rayo",
     "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
     "https://www.comuniate.com/partido/26/10/16/villarreal-rayo-vallecano",
-    "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16"
+    "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16",
+    "https://actualidadcastellon.com/villarreal-rayo-vallecano-previa-inigo-perez/",
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-16-villarreal-vs-rayo-vallecano/",
+    "https://www.fichajes.com/espana/primera-division/arbitros"
    ]
   },
   "F1|2026-12-12|Paris SG|Paris FC": {
