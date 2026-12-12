@@ -1671,7 +1671,6 @@
    ]
   },
   "F1|2026-12-12|Angers|Strasbourg": {
-   "kickoff_check": "19:45 UK (20:45 CET) - matches",
    "home": {
     "formation": "5-3-2",
     "xi": [
@@ -1765,7 +1764,7 @@
    },
    "referee": {
     "name": "Jérémie Pignard",
-    "source": "fichajes.com match page (Foot Mercato group) + starting11.com; stats fichajes.com/arbitro/jeremie-pignard (8 games, 23 Y, 0 R; card columns inferred)",
+    "source": "LFP ligue1.com J14 appointments confirm; fichajes.com match page (Foot Mercato group) + starting11.com; stats fichajes.com/arbitro/jeremie-pignard (8 games, 23 Y, 0 R; card columns inferred)",
     "games": 8,
     "cardsPerGame": 2.88,
     "season": "2026/27"
@@ -1774,11 +1773,11 @@
     "https://www.sportsmole.co.uk/football/angers/preview/angers-vs-strasbourg-prediction-team-news-lineups_610954.html",
     "https://starting11.com/fixtures/angers-vs-strasbourg-20261212",
     "https://www.fichajes.com/directo/7983485780186867864-angers-vs-estrasburgo",
-    "https://www.fichajes.com/arbitro/jeremie-pignard"
+    "https://www.fichajes.com/arbitro/jeremie-pignard",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
    ]
   },
   "F1|2026-12-12|Brest|Troyes": {
-   "kickoff_check": "19:45 UK (20:45 CET, Foot Mercato) - matches",
    "home": {
     "formation": "4-2-3-1",
     "xi": [
@@ -1857,7 +1856,7 @@
    },
    "referee": {
     "name": "Marc Bollengier",
-    "source": "footmercato.net live match page; stats fussballtransfers.com (7 games, 21 Y, 0 R; card columns inferred)",
+    "source": "LFP ligue1.com J14 appointments confirm; footmercato.net live match page; stats fussballtransfers.com (7 games, 21 Y, 0 R; card columns inferred)",
     "games": 7,
     "cardsPerGame": 3.0,
     "season": "2026/27"
@@ -1865,11 +1864,11 @@
    "sources": [
     "https://www.sportsmole.co.uk/football/brest/preview/brest-vs-troyes-prediction-team-news-lineups_610858.html",
     "https://www.footmercato.net/live/7395221661383487362-brest-vs-troyes",
-    "https://www.fussballtransfers.com/schiedsrichter/marc-bollengier"
+    "https://www.fussballtransfers.com/schiedsrichter/marc-bollengier",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
    ]
   },
   "F1|2026-12-12|Le Havre|Le Mans": {
-   "kickoff_check": "19:45 UK (20:45 CET) - matches",
    "home": {
     "formation": "4-3-3",
     "xi": [
@@ -1983,7 +1982,7 @@
    },
    "referee": {
     "name": "Thomas Vincent",
-    "source": "fichajes.com match page (Foot Mercato group); valuestats shows only Ligue 2 games in 2026/27 (7 games, 33 Y) - no L1 card data found",
+    "source": "LFP ligue1.com J14 appointments confirm; fichajes.com match page (Foot Mercato group); valuestats shows only Ligue 2 games in 2026/27 (7 games, 33 Y) - no L1 card data found",
     "games": null,
     "cardsPerGame": null,
     "season": "2026/27"
@@ -1992,11 +1991,11 @@
     "https://www.sportsmole.co.uk/football/le-havre/preview/le-havre-vs-le-mans-prediction-team-news-lineups_610953.html",
     "https://starting11.com/fixtures/le-havre-vs-le-mans-20261212",
     "https://www.fichajes.com/directo/857487561157086437-le-havre-vs-le-mans",
-    "https://valuestats.com/en/referee/1160002-thomas-vincent"
+    "https://valuestats.com/en/referee/1160002-thomas-vincent",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
    ]
   },
   "F1|2026-12-12|Nice|Lens": {
-   "kickoff_check": "19:45 UK (20:45 CET) - matches",
    "home": {
     "formation": "3-4-2-1",
     "xi": [
@@ -2115,7 +2114,7 @@
    },
    "referee": {
     "name": "Eric Wattellier",
-    "source": "starting11.com + livefoot.fr match pages; stats fussballtransfers.com (9 games, 29 Y, 1 R; card columns inferred)",
+    "source": "LFP ligue1.com J14 appointments confirm; starting11.com + livefoot.fr match pages; stats fussballtransfers.com (9 games, 29 Y, 1 R; card columns inferred)",
     "games": 9,
     "cardsPerGame": 3.33,
     "season": "2026/27"
@@ -2124,7 +2123,8 @@
     "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-lens-prediction-team-news-lineups_610859.html",
     "https://starting11.com/fixtures/nice-vs-lens-20261212",
     "https://www.livefoot.fr/direct/ligue-1-france/match-nice-vs-lens-5c9f5638",
-    "https://www.fussballtransfers.com/schiedsrichter/eric-wattellier"
+    "https://www.fussballtransfers.com/schiedsrichter/eric-wattellier",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
    ]
   },
   "I1|2026-12-12|Como|Bologna": {
@@ -2135,10 +2135,10 @@
      "Couto",
      "Chalobah",
      "Ramon",
-     "Valle",
+     "Kaiki",
      "Perrone",
-     "Ricci",
      "Da Cunha",
+     "Diao",
      "Nico Paz",
      "Baturina",
      "Douvikas"
@@ -2205,16 +2205,19 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": null,
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Guida",
+    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "games": 5,
+    "cardsPerGame": 2.6,
     "season": "2026/27"
    },
    "sources": [
     "https://www.fantamaster.it/probabili-formazioni-como-bologna-seriea-2026-2027-notizie-fantacalcio/",
     "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
-    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata"
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://statz.ai/referee/marco-guida"
    ]
   },
   "SP1|2026-12-12|Betis|Santander": {
