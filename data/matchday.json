@@ -3755,6 +3755,614 @@
     "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
     "https://www.futbolfantasy.com/laliga/noticias/157068-posibles-alineaciones-y-previa-fantasy-del-real-sociedad-getafe"
    ]
+  },
+  "D1|2026-12-13|Werder Bremen|Leverkusen": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Hein",
+     "Arthur",
+     "Pieper",
+     "Friedl",
+     "Schmetgens",
+     "Reis",
+     "Regeer",
+     "Dinkçi",
+     "Chuki",
+     "Grüll",
+     "Füllkrug"
+    ],
+    "absent": [
+     {
+      "name": "Weiser",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Stage",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Alvero",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Agu",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "N'Diaye",
+      "status": "out",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Musah",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Topp",
+      "status": "out",
+      "reason": "knee injury (ACL)"
+     },
+     {
+      "name": "Deman",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Njinmah",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Stark",
+      "status": "doubt",
+      "reason": "illness"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Flekken",
+     "Quansah",
+     "Tapsoba",
+     "Badé",
+     "Gutiérrez",
+     "García",
+     "Fernández",
+     "Diaby",
+     "Maza",
+     "Moreira",
+     "Schick"
+    ],
+    "absent": [
+     {
+      "name": "Medina",
+      "status": "out",
+      "reason": "suspension (red card)"
+     },
+     {
+      "name": "Terrier",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Eichhorn",
+      "status": "out",
+      "reason": "illness"
+     },
+     {
+      "name": "Andrich",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Boniface",
+      "status": "out",
+      "reason": "not in squad"
+     },
+     {
+      "name": "Oermann",
+      "status": "out",
+      "reason": "not in squad"
+     },
+     {
+      "name": "Vázquez",
+      "status": "out",
+      "reason": "injury, not stated"
+     },
+     {
+      "name": "Schick",
+      "status": "doubt",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Diaby",
+      "status": "doubt",
+      "reason": "knock"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Sören Storks",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59398/bremen-leverkusen-bundesliga-im-liveticker.html",
+    "games": 5,
+    "cardsPerGame": 3.6,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen/lineup",
+    "https://starting11.com/fixtures/werder-bremen-vs-bayer-leverkusen-20261213",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59398/bremen-leverkusen-bundesliga-im-liveticker.html",
+    "https://valuestats.com/en/referee/17210-soren-storks"
+   ]
+  },
+  "E0|2026-12-13|Crystal Palace|Man United": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Henderson",
+     "Richards",
+     "Disasi",
+     "Canvot",
+     "Mingueza",
+     "Wharton",
+     "Kamada",
+     "Chilwell",
+     "Osorio",
+     "Pino",
+     "Mateta"
+    ],
+    "absent": [
+     {
+      "name": "Riad",
+      "status": "out",
+      "reason": "knee (jumper's knee)"
+     },
+     {
+      "name": "Sarr",
+      "status": "out",
+      "reason": "groin/hip"
+     },
+     {
+      "name": "Tomiyasu",
+      "status": "doubt",
+      "reason": "calf (starting11 out; Squawka doubt; readmanutd says available again)"
+     },
+     {
+      "name": "Guessand",
+      "status": "doubt",
+      "reason": "not stated (Squawka out; readmanutd says he can be recalled)"
+     },
+     {
+      "name": "Mitchell",
+      "status": "doubt",
+      "reason": "knee"
+     },
+     {
+      "name": "Chilwell",
+      "status": "doubt",
+      "reason": "illness (starting11); did not travel to Poland"
+     },
+     {
+      "name": "Larsen",
+      "status": "doubt",
+      "reason": "injury (type not stated)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Lammens",
+     "Dalot",
+     "de Ligt",
+     "Maguire",
+     "Shaw",
+     "Tielemans",
+     "Heaven",
+     "Fernandes",
+     "Mbeumo",
+     "Mount",
+     "Cunha"
+    ],
+    "absent": [
+     {
+      "name": "Yoro",
+      "status": "out",
+      "reason": "hamstring (starting11/readmanutd; Squawka XI included him)"
+     },
+     {
+      "name": "Ugarte",
+      "status": "out",
+      "reason": "knee (ACL)"
+     },
+     {
+      "name": "Sesko",
+      "status": "out",
+      "reason": "leg"
+     },
+     {
+      "name": "Baleba",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Martinez",
+      "status": "out",
+      "reason": "injury (readmanutd expects him to remain sidelined; starting11 doubt)"
+     },
+     {
+      "name": "Rashford",
+      "status": "doubt",
+      "reason": "hip"
+     },
+     {
+      "name": "Mainoo",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Shaw",
+      "status": "doubt",
+      "reason": "injury (substituted v Leipzig)"
+     },
+     {
+      "name": "Maguire",
+      "status": "doubt",
+      "reason": "injury (starting11; readmanutd expects him available)"
+     },
+     {
+      "name": "de Ligt",
+      "status": "doubt",
+      "reason": "injury (type not stated)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Simon Hooper",
+    "source": "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials ; fixture pairing via twentyclubs.com/referees and readmanutd.com",
+    "games": 4,
+    "cardsPerGame": 6.25,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-manchester-united-13-12-26-premier-league/",
+    "https://starting11.com/fixtures/crystal-palace-vs-manchester-united",
+    "https://readmanutd.com/2026/12/11/crystal-palace-man-utd-how-to-watch-team-news-match-details/",
+    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
+    "https://twentyclubs.com/referees",
+    "https://www.soccerbase.com/referees/home.sd"
+   ]
+  },
+  "I1|2026-12-13|Napoli|Milan": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Milinkovic-Savic",
+     "Di Lorenzo",
+     "Beukema",
+     "Rrahmani",
+     "Politano",
+     "De Bruyne",
+     "Gilmour",
+     "McTominay",
+     "Olivera",
+     "Lang",
+     "Hojlund"
+    ],
+    "absent": [
+     {
+      "name": "Meret",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Buongiorno",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Vergara",
+      "status": "out",
+      "reason": "injury (expected back 23/02)"
+     },
+     {
+      "name": "Neres",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Maignan",
+     "Tomori",
+     "De Winter",
+     "Diawara",
+     "Moreira",
+     "Musah",
+     "Modric",
+     "Bartesaghi",
+     "Cisse",
+     "Pulisic",
+     "Ramos"
+    ],
+    "absent": [
+     {
+      "name": "Terracciano",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Gabbia",
+      "status": "out",
+      "reason": "injury (expected back 13/01)"
+     },
+     {
+      "name": "Gila",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Chukwueze",
+      "status": "out",
+      "reason": "injury (expected back 04/02)"
+     },
+     {
+      "name": "Loftus-Cheek",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Rabiot",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Saelemaekers",
+      "status": "out",
+      "reason": "injury (expected back 08/02)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Marcenaro",
+    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "games": 7,
+    "cardsPerGame": 4.14,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://statz.ai/referee/matteo-marcenaro"
+   ]
+  },
+  "F1|2026-12-13|Lyon|Marseille": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Greif",
+     "Athekame",
+     "Bacher",
+     "Niakhate",
+     "Abner",
+     "Merah",
+     "Tessmann",
+     "Tolisso",
+     "Nuamah",
+     "Himbert",
+     "Nakamura"
+    ],
+    "absent": [
+     {
+      "name": "Sulc",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Ouedraogo",
+      "status": "out",
+      "reason": "ACL"
+     },
+     {
+      "name": "Mata",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Gomes Rodriguez",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Openda",
+      "status": "out",
+      "reason": "leg (Rotowire: questionable)"
+     },
+     {
+      "name": "Morton",
+      "status": "out",
+      "reason": "groin/pelvis (Squawka: 50%)"
+     },
+     {
+      "name": "Diarra",
+      "status": "out",
+      "reason": "injury, not stated"
+     },
+     {
+      "name": "Duranville",
+      "status": "out",
+      "reason": "inactive (starting11)"
+     },
+     {
+      "name": "Bidstrup",
+      "status": "doubt",
+      "reason": "foot"
+     },
+     {
+      "name": "Nakamura",
+      "status": "doubt",
+      "reason": "injury (starting11); in Rotowire/Squawka XI"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "De Lange",
+     "Weah",
+     "Egan-Riley",
+     "Aguerd",
+     "Garcia",
+     "Hojbjerg",
+     "Nnadi",
+     "Harit",
+     "Abdelli",
+     "Paixao",
+     "Gouiri"
+    ],
+    "absent": [
+     {
+      "name": "Cornelius",
+      "status": "out",
+      "reason": "hip"
+     },
+     {
+      "name": "Emerson",
+      "status": "out",
+      "reason": "knee (Squawka: 50%)"
+     },
+     {
+      "name": "Kondogbia",
+      "status": "doubt",
+      "reason": "tendon (starting11)"
+     },
+     {
+      "name": "Hojbjerg",
+      "status": "doubt",
+      "reason": "rest (starting11 lists out); in Rotowire/Squawka XI"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Clément Turpin",
+    "source": "LFP ligue1.com J14 appointments (https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027); stats footmercato.net/arbitre/clement-turpin (7 games, 17 Y, 0 R; card columns inferred)",
+    "games": 7,
+    "cardsPerGame": 2.43,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.rotowire.com/soccer/article/lyon-vs-marseille-prediction-lineups-team-news-150762",
+    "https://starting11.com/fixtures/lyon-vs-marseille-20261213",
+    "https://www.squawka.com/en/news/previews/lyon-vs-marseille-predictions-sunday-13-12-2026/",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027",
+    "https://www.footmercato.net/arbitre/clement-turpin"
+   ]
+  },
+  "SP1|2026-12-13|Real Madrid|Osasuna": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Courtois",
+     "Valverde",
+     "Konaté",
+     "Huijsen",
+     "Cucurella",
+     "Arda Güler",
+     "Camavinga",
+     "Bellingham",
+     "Bernardo Silva",
+     "Mbappé",
+     "Vinícius"
+    ],
+    "absent": [
+     {
+      "name": "Tchouaméni",
+      "status": "out",
+      "reason": "Suspended (red card)"
+     },
+     {
+      "name": "Valverde",
+      "status": "doubt",
+      "reason": "Achilles tendon discomfort"
+     },
+     {
+      "name": "Rodrygo",
+      "status": "out",
+      "reason": "Knee injury, partial return not cleared"
+     },
+     {
+      "name": "Asencio",
+      "status": "out",
+      "reason": "Tibia surgery"
+     },
+     {
+      "name": "Rüdiger",
+      "status": "doubt",
+      "reason": "Partial training only"
+     }
+    ]
+   },
+   "away": {
+    "formation": "5-3-2",
+    "xi": [
+     "Sergio Herrera",
+     "Rosier",
+     "Boyomo",
+     "Herrando",
+     "Catena",
+     "Diego Rico",
+     "Moncayola",
+     "Torró",
+     "Aimar Oroz",
+     "Budimir",
+     "Raúl Moro"
+    ],
+    "absent": [
+     {
+      "name": "Aitor Fernández",
+      "status": "out",
+      "reason": "Injury"
+     },
+     {
+      "name": "Bretones",
+      "status": "doubt",
+      "reason": "Not in full group training"
+     },
+     {
+      "name": "Moi Gómez",
+      "status": "doubt",
+      "reason": "Not in full group training"
+     },
+     {
+      "name": "Yeboah",
+      "status": "doubt",
+      "reason": "Knee sprain, partial return"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.futbolfantasy.com/laliga/noticias/156979-posibles-alineaciones-y-previa-fantasy-del-real-madrid-osasuna",
+    "https://www.comuniate.com/noticias/39589/real-madrid-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
+   ]
   }
  }
 }
