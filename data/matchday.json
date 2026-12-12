@@ -2225,13 +2225,13 @@
     "formation": "4-2-3-1",
     "xi": [
      "Álvaro Valles",
-     "Bellerín",
+     "Ángel Ortiz",
      "Bartra",
      "Valentín Gómez",
      "Fran García",
      "Marc Roca",
      "Deossa",
-     "Morante",
+     "Ruibal",
      "Isco",
      "Abde",
      "Cucho Hernández"
@@ -2259,8 +2259,8 @@
      },
      {
       "name": "Fornals",
-      "status": "doubt",
-      "reason": "Physical discomfort, depends on final training"
+      "status": "out",
+      "reason": "Physical problem, not in squad"
      }
     ]
    },
@@ -2268,10 +2268,10 @@
     "formation": "4-2-3-1",
     "xi": [
      "Agirrezabala",
-     "Hugo Pérez",
+     "Jorge Salinas",
      "Pedro Felipe",
      "Belocian",
-     "Jorge Salinas",
+     "Aarón Martín",
      "Iván Martín",
      "Prati",
      "Iker Luque",
@@ -2308,16 +2308,418 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not yet announced (RFEF had only published Friday's designation)",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Miguel Ángel Ortiz Arias",
+    "source": "https://mundobetis.com/2026/12/11/ortiz-arias-betis-racing-precedentes-arbitro/ ; also futbolfantasy preview",
+    "games": 7,
+    "cardsPerGame": 3.57,
     "season": "2026/27"
    },
    "sources": [
     "https://www.futbolfantasy.com/laliga/noticias/156975-posibles-alineaciones-y-previa-fantasy-del-betis-racing",
     "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/partido/26/7/16/betis-racing"
+    "https://www.comuniate.com/partido/26/7/16/betis-racing",
+    "https://mundobetis.com/2026/12/11/ortiz-arias-betis-racing-precedentes-arbitro/",
+    "https://www.futbolfantasy.com/laliga/noticias/157125-bellerin-vuelve-a-la-convocatoria-del-betis-para-recibir-al-racing",
+    "https://www.comuniate.com/noticias/39672/pellegrini-confirma-cinco-bajas-ante-el-racing-recupera-a-bellerin-y-despeja-las-dudas-sobre-isco-y-abde",
+    "https://www.fichajes.com/espana/primera-division/arbitros"
+   ]
+  },
+  "I1|2026-12-13|Lazio|Roma": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Mandas",
+     "Floriani Mussolini",
+     "Doekhi",
+     "Provstgaard",
+     "Tavares",
+     "Frattesi",
+     "Belahyane",
+     "Taylor",
+     "Isaksen",
+     "Noslin",
+     "Zaccagni"
+    ],
+    "absent": [
+     {
+      "name": "Marusic",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Sutalo",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Furlanetto",
+      "status": "out",
+      "reason": "ACL knee injury"
+     },
+     {
+      "name": "Dele-Bashiru",
+      "status": "out",
+      "reason": "suspended (red card)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Svilar",
+     "Balerdi",
+     "Ndicka",
+     "Hermoso",
+     "Molina",
+     "Kone",
+     "Cristante",
+     "Lulli",
+     "Dybala",
+     "Soule",
+     "Malen"
+    ],
+    "absent": [
+     {
+      "name": "Mancini",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Wesley",
+      "status": "out",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Rensch",
+      "status": "out",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Pellegrini",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Vasquez",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Maresca",
+    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "games": 6,
+    "cardsPerGame": 4.17,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-lazio-roma-15-giornata-seriea-2026-2027/",
+    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
+    "https://www.squawka.com/en/news/previews/lazio-vs-roma-predictions-betting-tips-13-12-26/",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://statz.ai/referee/fabio-maresca"
+   ]
+  },
+  "SP1|2026-12-13|Ath Madrid|Valencia": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Oblak",
+     "Llorente",
+     "Pubill",
+     "Hancko",
+     "Grimaldo",
+     "Giuliano Simeone",
+     "Hjulmand",
+     "Barrios",
+     "Kang-In Lee",
+     "Julián Álvarez",
+     "Jonathan David"
+    ],
+    "absent": [
+     {
+      "name": "Baena",
+      "status": "out",
+      "reason": "Left thigh muscle injury"
+     },
+     {
+      "name": "Sørloth",
+      "status": "out",
+      "reason": "Calf injury"
+     },
+     {
+      "name": "Lookman",
+      "status": "out",
+      "reason": "Knee sprain"
+     },
+     {
+      "name": "Cristian Romero",
+      "status": "doubt",
+      "reason": "Missed Eindhoven trip for personal reasons; expected back"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Dimitrievski",
+     "Arnau Martínez",
+     "Tárrega",
+     "Copete",
+     "Gayà",
+     "Guido Rodríguez",
+     "Javi Guerra",
+     "Pepelu",
+     "Maffeo",
+     "Umar Sadiq",
+     "Danjuma"
+    ],
+    "absent": [
+     {
+      "name": "Jesús Vázquez",
+      "status": "doubt",
+      "reason": "Only partial training"
+     },
+     {
+      "name": "Van Oevelen",
+      "status": "out",
+      "reason": "Right knee discomfort, pending tests"
+     },
+     {
+      "name": "Foulquier",
+      "status": "doubt",
+      "reason": "Missing from training, not stated"
+     },
+     {
+      "name": "Dieng",
+      "status": "out",
+      "reason": "In recovery (injury)"
+     },
+     {
+      "name": "Diego López",
+      "status": "out",
+      "reason": "In recovery (injury)"
+     },
+     {
+      "name": "Canós",
+      "status": "out",
+      "reason": "In recovery (injury)"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
+    "https://www.futbolfantasy.com/laliga/noticias/156976-posibles-alineaciones-y-previa-fantasy-del-atletico-valencia"
+   ]
+  },
+  "E0|2026-12-13|Arsenal|Bournemouth": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Raya",
+     "Timber",
+     "Gabriel",
+     "Konsa",
+     "Calafiori",
+     "Guimaraes",
+     "Rice",
+     "Madueke",
+     "Odegaard",
+     "Eze",
+     "Havertz"
+    ],
+    "absent": [
+     {
+      "name": "Saka",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Zubimendi",
+      "status": "doubt",
+      "reason": "thigh/muscle (Squawka lists out; starting11 doubtful, back in training)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Petrovic",
+     "Smith",
+     "Hill",
+     "Silva",
+     "Truffert",
+     "Adams",
+     "Scott",
+     "Rayan",
+     "Kluivert",
+     "Tavernier",
+     "Evanilson"
+    ],
+    "absent": [
+     {
+      "name": "Araujo",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Sanchez",
+      "status": "out",
+      "reason": "ankle/foot"
+     },
+     {
+      "name": "Toth",
+      "status": "out",
+      "reason": "thigh/muscle"
+     },
+     {
+      "name": "Faivre",
+      "status": "out",
+      "reason": "hamstring (starting11)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Andy Madley",
+    "source": "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials ; fixture pairing via starting11.com and twentyclubs.com/referees",
+    "games": 8,
+    "cardsPerGame": 4.5,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/",
+    "https://starting11.com/fixtures/arsenal-vs-bournemouth-20261213",
+    "https://www.soccerbase.com/referees/home.sd",
+    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
+    "https://twentyclubs.com/referees"
+   ]
+  },
+  "E0|2026-12-13|Brighton|Everton": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Verbruggen",
+     "Costinha",
+     "Vuskovic",
+     "Struijk",
+     "Kadioglu",
+     "Gross",
+     "Hinshelwood",
+     "Gomez",
+     "Ayari",
+     "De Cuyper",
+     "Rutter"
+    ],
+    "absent": [
+     {
+      "name": "Andres",
+      "status": "out",
+      "reason": "suspended (yellow cards) per starting11 and onsidearena; Squawka XI included him, replaced by Hinshelwood per onsidearena XI"
+     },
+     {
+      "name": "Dunk",
+      "status": "out",
+      "reason": "hip (Squawka lists doubt)"
+     },
+     {
+      "name": "Mitoma",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Ferguson",
+      "status": "out",
+      "reason": "sprained ankle"
+     },
+     {
+      "name": "Yalcouye",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Yohanna",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Azeez",
+      "status": "out",
+      "reason": "abdominal strain"
+     },
+     {
+      "name": "O'Riley",
+      "status": "doubt",
+      "reason": "ankle (Squawka/starting11 out; onsidearena 75%)"
+     },
+     {
+      "name": "Tzimas",
+      "status": "doubt",
+      "reason": "jumper's knee / match fitness (starting11 out; onsidearena 50%)"
+     },
+     {
+      "name": "Wieffer",
+      "status": "doubt",
+      "reason": "ankle"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Pickford",
+     "Rohl",
+     "Keane",
+     "Branthwaite",
+     "Mykolenko",
+     "Hackney",
+     "Garner",
+     "Dibling",
+     "Dewsbury-Hall",
+     "Grealish",
+     "Barry"
+    ],
+    "absent": [
+     {
+      "name": "Tarkowski",
+      "status": "out",
+      "reason": "suspended (Squawka)"
+     },
+     {
+      "name": "Norgaard",
+      "status": "out",
+      "reason": "Achilles"
+     },
+     {
+      "name": "Travers",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Darren England",
+    "source": "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials ; fixture pairing via twentyclubs.com/referees",
+    "games": 8,
+    "cardsPerGame": 3.88,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/",
+    "https://starting11.com/fixtures/brighton-vs-everton",
+    "https://onsidearena.com/match/brighton-vs-everton-gw15-142",
+    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
+    "https://twentyclubs.com/referees",
+    "https://www.soccerbase.com/referees/home.sd"
    ]
   }
  }
