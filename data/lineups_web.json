@@ -62,5 +62,68 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-12-12|Cagliari|Venezia": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T13:36:30Z",
+    "sources": [
+      "https://www.sosfanta.com/squadra/cagliari/cagliari-venezia-le-formazioni-ufficiali-la-scelta-su-maldini-adorante-nzola-sohm-fazzini-busio-e-adams/",
+      "https://www.tuttoveneziasport.it/notizie/cagliari-venezia-formazioni-ufficiali-27081",
+      "https://www.calciocasteddu.it/2026/12/12/cagliari-venezia-le-formazioni-ufficiali-sugawara-e-nzola-dal-1/"
+    ],
+    "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Caprile",
+        "Ze Pedro",
+        "Rodriguez",
+        "Obert",
+        "Sugawara",
+        "Romano",
+        "Winks",
+        "Adopo",
+        "Grandu",
+        "Maldini",
+        "Nzola"
+      ],
+      "changes": {
+        "out": [
+          "Fazzini"
+        ],
+        "in": [
+          "Sugawara"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-5-2",
+      "xi": [
+        "Stankovic",
+        "Halhal",
+        "Bella-Kotchap",
+        "Juan Jesus",
+        "Hainaut",
+        "Basic",
+        "Sohm",
+        "Busio",
+        "Mazzocchi",
+        "Yeboah",
+        "Adams"
+      ],
+      "changes": {
+        "out": [
+          "Moreno",
+          "Kike Perez",
+          "Haps"
+        ],
+        "in": [
+          "Bella-Kotchap",
+          "Basic",
+          "Mazzocchi"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
