@@ -1,1590 +1,1606 @@
 {
-  "Everton": {
-    "date": "2026-12-06",
-    "xi": [
-      "Pickford",
-      "Rohl",
-      "Keane",
-      "Branthwaite",
-      "Mykolenko",
-      "Garner",
-      "Hackney",
-      "Dibling",
-      "Dewsbury-Hall",
-      "Grealish",
-      "Barry"
-    ]
-  },
-  "Liverpool": {
-    "date": "2026-12-12",
-    "xi": [
-      "Alisson",
-      "Araujo",
-      "Gomez",
-      "Jacquet",
-      "Kerkez",
-      "Nyoni",
-      "Szoboszlai",
-      "Munoz",
-      "Wirtz",
-      "Gakpo",
-      "Isak"
-    ]
-  },
-  "Roma": {
-    "date": "2026-11-29",
-    "xi": [
-      "Svilar",
-      "Balerdi",
-      "Ndicka",
-      "Hermoso",
-      "Lulli",
-      "Cristante",
-      "Kone",
-      "Wesley",
-      "Soule",
-      "Mora",
-      "Malen"
-    ]
-  },
-  "Monza": {
-    "date": "2026-11-29",
-    "xi": [
-      "Tornqvist",
-      "Kouadio",
-      "Goglichidze",
-      "Carboni",
-      "Birindelli",
-      "Pessina",
-      "Colombo",
-      "Mangas",
-      "Mota",
-      "Robinson",
-      "Varela"
-    ]
-  },
-  "Celta": {
-    "date": "2026-12-05",
-    "xi": [
-      "Radu",
-      "Javi Rodríguez",
-      "Cáceres",
-      "Marcos Alonso",
-      "Javi Rueda",
-      "Ilaix Moriba",
-      "Álvaro",
-      "Carreira",
-      "Driouech",
-      "Pablo Durán",
-      "Antañón"
-    ]
-  },
-  "Villarreal": {
-    "date": "2026-12-12",
-    "xi": [
-      "Luiz Júnior",
-      "Freeman",
-      "Mouriño",
-      "Logan Costa",
-      "Sergi Cardona",
-      "Pépé",
-      "Macià",
-      "Comesaña",
-      "Carlos Romero",
-      "Moleiro",
-      "Mikautadze"
-    ]
-  },
-  "Dortmund": [
-    {
-      "date": "2026-11-29",
-      "xi": [
-        "Kobel",
-        "Gadou",
-        "Anton",
-        "Schlotterbeck",
-        "Svensson",
-        "Bellingham",
-        "Veerman",
-        "Nmecha",
-        "Karetsas",
-        "Beier",
-        "Guirassy"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Kobel",
-        "Gadou",
-        "Anton",
-        "Schlotterbeck",
-        "Beier",
-        "Bellingham",
-        "Veerman",
-        "Nmecha",
-        "Bensebaini",
-        "Silva",
-        "Guirassy"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Meyer",
-        "Gadou",
-        "Anton",
-        "Schlotterbeck",
-        "Ryerson",
-        "Veerman",
-        "Bellingham",
-        "Beier",
-        "Nmecha",
-        "Silva",
-        "Guirassy"
-      ]
-    }
-  ],
-  "Leverkusen": [
-    {
-      "date": "2026-11-29",
-      "xi": [
-        "Flekken",
-        "Quansah",
-        "Tapsoba",
-        "Medina",
-        "Gutierrez",
-        "Fernandez",
-        "Garcia",
-        "Tella",
-        "Maza",
-        "Moreira",
-        "Schick"
-      ]
-    }
-  ],
-  "Lyon": {
-    "date": "2026-12-06",
-    "xi": [
-      "Greif",
-      "Athekame",
-      "Bacher",
-      "Niakhaté",
-      "Abner",
-      "Tolisso",
-      "Tessmann",
-      "Nuamah",
-      "Merah",
-      "Nakamura",
-      "Gomes Rodríguez"
-    ]
-  },
-  "Monaco": {
-    "date": "2026-12-05",
-    "xi": [
-      "Hradecky",
-      "Teze",
-      "Sane",
-      "Dier",
-      "Vanderson",
-      "Camara",
-      "Zakaria",
-      "Mawissa",
-      "Minamino",
-      "Abline",
-      "Balogun"
-    ]
-  },
-  "Como": {
-    "date": "2026-12-12",
-    "xi": [
-      "Butez",
-      "Chalobah",
-      "Ramon",
-      "Kempf",
-      "Kaiki",
-      "Da Cunha",
-      "Ricci",
-      "Addai",
-      "Nico Paz",
-      "Baturina",
-      "Douvikas"
-    ]
-  },
-  "Juventus": {
-    "date": "2026-12-06",
-    "xi": [
-      "Vicario",
-      "Kalulu",
-      "Bremer",
-      "Kelly",
-      "Celik",
-      "McKennie",
-      "Koopmeiners",
-      "Cambiaso",
-      "Conceicao",
-      "Alajbegovic",
-      "Woltemade"
-    ]
-  },
-  "Sociedad": {
-    "date": "2026-12-05",
-    "xi": [
-      "Remiro",
-      "Aramburu",
-      "Zubeldia",
-      "Jon Martín",
-      "Sergio Gómez",
-      "Gorrotxategi",
-      "Turrientes",
-      "Pablo Marín",
-      "Guedes",
-      "Sucic",
-      "Oyarzabal"
-    ]
-  },
-  "Sevilla": {
-    "date": "2026-12-11",
-    "xi": [
-      "Vlachodimos",
-      "Juan Iglesias",
-      "Castrín",
-      "Kike Salas",
-      "Suazo",
-      "Agoumé",
-      "Fofana",
-      "Kochorashvili",
-      "Rubén Vargas",
-      "Stassin",
-      "Félix Correia"
-    ]
-  },
-  "Lecce": {
-    "date": "2026-12-12",
-    "xi": [
-      "Falcone",
-      "Veiga",
-      "Siebert",
-      "Tiago Gabriel",
-      "Gallo",
-      "Coulibaly",
-      "Ngom",
-      "Maleh",
-      "N'Dri",
-      "Geubbels",
-      "Monteiro"
-    ]
-  },
-  "Atalanta": {
-    "date": "2026-12-06",
-    "xi": [
-      "Sportiello",
-      "Bellanova",
-      "Scalvini",
-      "Kristensen",
-      "Zappacosta",
-      "Kessié",
-      "Pasalic",
-      "Elmas",
-      "De Ketelaere",
-      "Zalewski",
-      "Krstovic"
-    ]
-  },
-  "Cagliari": {
-    "date": "2026-12-12",
-    "xi": [
-      "Caprile",
-      "Ze Pedro",
-      "Rodriguez",
-      "Obert",
-      "Sugawara",
-      "Romano",
-      "Winks",
-      "Adopo",
-      "Grandu",
-      "Maldini",
-      "Nzola"
-    ]
-  },
-  "Milan": {
-    "date": "2026-12-06",
-    "xi": [
-      "Maignan",
-      "Tomori",
-      "De Winter",
-      "Diawara",
-      "Moreira",
-      "Modric",
-      "Musah",
-      "Bartesaghi",
-      "Rabiot",
-      "Pulisic",
-      "Goncalo Ramos"
-    ]
-  },
-  "Espanol": {
-    "date": "2026-11-30",
-    "xi": [
-      "Fortuno",
-      "El Hilali",
-      "Cabrera",
-      "Quilindschy",
-      "Hinojo",
-      "Lozano",
-      "Bauza",
-      "Santiago",
-      "Bryan Zaragoza",
-      "Puado",
-      "Roberto Fernandez"
-    ]
-  },
-  "Getafe": {
-    "date": "2026-12-06",
-    "xi": [
-      "Soria",
-      "Boselli",
-      "Gudelj",
-      "Zaid Romero",
-      "Andrés García",
-      "Terrats",
-      "Mangala",
-      "Mario Martín",
-      "Mojica",
-      "Ünal",
-      "Satriano"
-    ]
-  },
-  "Real Madrid": {
-    "date": "2026-12-06",
-    "xi": [
-      "Courtois",
-      "Valverde",
-      "Rüdiger",
-      "Huijsen",
-      "Cucurella",
-      "Tchouaméni",
-      "Camavinga",
-      "Güler",
-      "Bellingham",
-      "Diomande",
-      "Vinícius"
-    ]
-  },
-  "Chelsea": {
-    "date": "2026-12-12",
-    "xi": [
-      "Martinez",
-      "Palestra",
-      "Acheampong",
-      "Colwill",
-      "Chavarria",
-      "Caicedo",
-      "Lavia",
-      "Palmer",
-      "Rogers",
-      "Neto",
-      "Emegha"
-    ]
-  },
-  "Crystal Palace": {
-    "date": "2026-12-05",
-    "xi": [
-      "Henderson",
-      "Richards",
-      "Disasi",
-      "Canvot",
-      "Mingueza",
-      "Wharton",
-      "Kamada",
-      "Chilwell",
-      "Osorio",
-      "Pino",
-      "Mateta"
-    ]
-  },
-  "Hull": {
-    "date": "2026-12-05",
-    "xi": [
-      "Tzolakis",
-      "Norton-Cuffy",
-      "Ajayi",
-      "Egan",
-      "Mendy",
-      "Giles",
-      "Crooks",
-      "Gourna-Douath",
-      "Slater",
-      "Cho",
-      "Thomas"
-    ]
-  },
-  "Nott'm Forest": {
-    "date": "2026-12-02",
-    "xi": [
-      "Sels",
-      "Cunha",
-      "Diomande",
-      "Murillo",
-      "Munoz",
-      "McAtee",
-      "Schlager",
-      "Williams",
-      "Jesus",
-      "Gibbs-White",
-      "Delap"
-    ]
-  },
-  "Sunderland": {
-    "date": "2026-12-06",
-    "xi": [
-      "Roefs",
-      "Mukiele",
-      "Danso",
-      "O'Nien",
-      "Reinildo",
-      "Ahoka",
-      "Sadiki",
-      "Hume",
-      "Rigg",
-      "Talbi",
-      "Isidor"
-    ]
-  },
-  "Man City": {
-    "date": "2026-12-12",
-    "xi": [
-      "Donnarumma",
-      "Khusanov",
-      "Dias",
-      "Guéhi",
-      "Gvardiol",
-      "Bouaddi",
-      "Anderson",
-      "Fernández",
-      "Semenyo",
-      "Doku",
-      "Haaland"
-    ]
-  },
-  "Leeds": {
-    "date": "2026-12-12",
-    "xi": [
-      "Trafford",
-      "Justin",
-      "Elvedi",
-      "Muharemovic",
-      "Bogle",
-      "Ampadu",
-      "Tanaka",
-      "Gudmundsson",
-      "Longstaff",
-      "Wilson",
-      "Calvert-Lewin"
-    ]
-  },
-  "Aston Villa": {
-    "date": "2026-12-05",
-    "xi": [
-      "Suzuki",
-      "Cash",
-      "Lindelof",
-      "Torres",
-      "Maatsen",
-      "Harwood-Bellis",
-      "Gomes",
-      "McGinn",
-      "Manzambi",
-      "Buendia",
-      "Jackson"
-    ]
-  },
-  "Bournemouth": {
-    "date": "2026-12-05",
-    "xi": [
-      "Petrovic",
-      "Smith",
-      "Hill",
-      "Silva",
-      "Truffert",
-      "Adams",
-      "Scott",
-      "Rayan",
-      "Kluivert",
-      "Tavernier",
-      "Evanilson"
-    ]
-  },
-  "Brighton": {
-    "date": "2026-12-02",
-    "xi": [
-      "Verbruggen",
-      "Costinha",
-      "Vuskovic",
-      "Struijk",
-      "Kadioglu",
-      "Hinshelwood",
-      "Chema",
-      "Gomez",
-      "De Cuyper",
-      "Gross",
-      "Kostoulas"
-    ]
-  },
-  "Brentford": {
-    "date": "2026-12-12",
-    "xi": [
-      "Kelleher",
-      "Kayode",
-      "van den Berg",
-      "Janelt",
-      "Lewis-Potter",
-      "Yarmoliuk",
-      "Sangare",
-      "Damsgaard",
-      "Ouattara",
-      "Thiago",
-      "Anthony"
-    ]
-  },
-  "Arsenal": {
-    "date": "2026-12-06",
-    "xi": [
-      "Raya",
-      "Timber",
-      "Konsa",
-      "Gabriel",
-      "Calafiori",
-      "Guimaraes",
-      "Rice",
-      "Madueke",
-      "Odegaard",
-      "Eze",
-      "Havertz"
-    ]
-  },
-  "Newcastle": {
-    "date": "2026-12-12",
-    "xi": [
-      "Hornicek",
-      "Miley",
-      "Thiaw",
-      "Burn",
-      "Hall",
-      "Joelinton",
-      "Gonzalez",
-      "Ramsey",
-      "Murphy",
-      "Fernandez-Pardo",
-      "Barnes"
-    ]
-  },
-  "Man United": {
-    "date": "2026-12-05",
-    "xi": [
-      "Lammens",
-      "Dalot",
-      "Yoro",
-      "Maguire",
-      "Shaw",
-      "Tielemans",
-      "Andrey Santos",
-      "Mbeumo",
-      "Fernandes",
-      "Mount",
-      "Cunha"
-    ]
-  },
-  "Barcelona": {
-    "date": "2026-12-12",
-    "xi": [
-      "Joan García",
-      "Koundé",
-      "Cubarsí",
-      "Eric García",
-      "Gerard Martín",
-      "Fermín",
-      "Rodri Hernández",
-      "Olmo",
-      "Adeyemi",
-      "Raphinha",
-      "Gordon"
-    ]
-  },
-  "Ath Madrid": {
-    "date": "2026-12-06",
-    "xi": [
-      "Oblak",
-      "Llorente",
-      "Pubill",
-      "Hancko",
-      "Daniel Martínez",
-      "Giuliano Simeone",
-      "Cardoso",
-      "Barrios",
-      "Baena",
-      "Jonathan David",
-      "Lee"
-    ]
-  },
-  "Tottenham": {
-    "date": "2026-12-06",
-    "xi": [
-      "Kinsky",
-      "Porro",
-      "Van Hecke",
-      "Van de Ven",
-      "Robertson",
-      "Tonali",
-      "Bentancur",
-      "Kudus",
-      "Maddison",
-      "Williams-Barnett",
-      "Solanke"
-    ]
-  },
-  "Fulham": {
-    "date": "2026-12-12",
-    "xi": [
-      "Leno",
-      "Tete",
-      "Affengruber",
-      "Cuenca",
-      "Robinson",
-      "Berge",
-      "Charles",
-      "Kevin",
-      "Palacios",
-      "Iwobi",
-      "Muniz"
-    ]
-  },
-  "Coventry": {
-    "date": "2026-12-05",
-    "xi": [
-      "Rushworth",
-      "Van Ewijk",
-      "Thomas",
-      "Pinnock",
-      "Mfuni",
-      "Torp",
-      "Grimes",
-      "Sakamoto",
-      "Rudoni",
-      "Gboho",
-      "Thomas-Asante"
-    ]
-  },
-  "Ipswich": {
-    "date": "2026-12-12",
-    "xi": [
-      "Walton",
-      "Diop",
-      "O'Shea",
-      "Greaves",
-      "Ouattara",
-      "Lukic",
-      "Florentino",
-      "Davis",
-      "Fatawu",
-      "Enciso",
-      "Emersonn"
-    ]
-  },
-  "Vallecano": {
-    "date": "2026-12-12",
-    "xi": [
-      "Audero",
-      "Ratiu",
-      "Lejeune",
-      "Pathé Ciss",
-      "Vertrouwd",
-      "Pedro Díaz",
-      "Isi Palazón",
-      "Óscar Valentín",
-      "Tsitaishvili",
-      "Camello",
-      "Álvaro García"
-    ]
-  },
-  "Levante": {
-    "date": "2026-12-12",
-    "xi": [
-      "Ryan",
-      "Nacho Pérez",
-      "Mandi",
-      "Dela",
-      "Marc Santos",
-      "Olasagasti",
-      "Requena",
-      "Bardeli",
-      "Brugué",
-      "Iván Romero",
-      "Ratkov"
-    ]
-  },
-  "Lille": [
-    {
-      "date": "2026-12-05",
-      "xi": [
-        "Özer",
-        "Goffi",
-        "Ngoy",
-        "Alexsandro",
-        "Verdonk",
-        "Mukau",
-        "Bentaleb",
-        "André",
-        "Mbappé",
-        "Ueda",
-        "Haraldsson"
-      ]
-    }
-  ],
-  "Auxerre": [
-    {
-      "date": "2026-12-05",
-      "xi": [
-        "Nardi",
-        "Senaya",
-        "Diomandé",
-        "Siwe",
-        "Mandengue",
-        "Piedfort",
-        "Ekwah",
-        "Ahamada",
-        "Cissokho",
-        "Archer",
-        "Labeau-Lascary"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "xi": [
-        "Nardi",
-        "Siwe",
-        "Diomande",
-        "Piedfort",
-        "Senaya",
-        "Ekwah",
-        "Ahamada",
-        "Mandengue",
-        "Cissokho",
-        "Labeau Lascary",
-        "Archer"
-      ]
-    }
-  ],
-  "Frosinone": {
-    "date": "2026-12-11",
-    "xi": [
-      "Palmisani",
-      "Oyono",
-      "Cittadini",
-      "Monterisi",
-      "Bracaglia",
-      "Calò",
-      "Masini",
-      "Ghedjemis",
-      "Schmid",
-      "Zerbin",
-      "Bobček"
-    ]
-  },
-  "Inter": {
-    "date": "2026-12-05",
-    "xi": [
-      "Provedel",
-      "Akanji",
-      "Stones",
-      "Carlos Augusto",
-      "Spence",
-      "Barella",
-      "Sucic",
-      "Zielinski",
-      "Dimarco",
-      "Thuram",
-      "Lautaro Martínez"
-    ]
-  },
-  "Ein Frankfurt": {
-    "date": "2026-12-12",
-    "xi": [
-      "Atubolu",
-      "Knauff",
-      "Maluze",
-      "Brassier",
-      "Baum",
-      "Onyedika",
-      "Aséko",
-      "Chaïbi",
-      "Uzun",
-      "Ebnoutalib",
-      "Burkardt"
-    ]
-  },
-  "Werder Bremen": {
-    "date": "2026-12-05",
-    "xi": [
-      "Hein",
-      "Schmetgens",
-      "Pieper",
-      "Friedl",
-      "Deman",
-      "Reis",
-      "Regeer",
-      "Weiser",
-      "Chuki",
-      "Dinkci",
-      "Füllkrug"
-    ]
-  },
-  "Lens": {
-    "date": "2026-12-12",
-    "xi": [
-      "Risser",
-      "Ganiou",
-      "Todibo",
-      "Baidoo",
-      "Abdulhamid",
-      "Bulatovic",
-      "Titraoui",
-      "Udol",
-      "Thauvin",
-      "Sotoca",
-      "Ivanovic"
-    ]
-  },
-  "Le Havre": {
-    "date": "2026-12-12",
-    "xi": [
-      "Bodart",
-      "Sasso",
-      "Touba",
-      "Ouziad",
-      "Jelert",
-      "Seko",
-      "Ndiaye",
-      "Nakamura",
-      "Mizuta",
-      "Dongopandji",
-      "Maja"
-    ]
-  },
-  "Angers": {
-    "date": "2026-12-12",
-    "xi": [
-      "Lopes",
-      "Kalulu",
-      "Lefort",
-      "Camara",
-      "Arcus",
-      "Biumla",
-      "Van den Boomen",
-      "Belkhdim",
-      "Sbai",
-      "Belkebla",
-      "El Ouazzani"
-    ]
-  },
-  "Paris FC": {
-    "date": "2026-12-12",
-    "xi": [
-      "Trapp",
-      "Camara",
-      "Coppola",
-      "Otavio",
-      "Traoré",
-      "Lopez",
-      "Lees-Melou",
-      "Matondo",
-      "Kebbal",
-      "Sinayoko",
-      "Koleosho"
-    ]
-  },
-  "Le Mans": {
-    "date": "2026-12-12",
-    "xi": [
-      "Kocik",
-      "Voyer",
-      "Yohou",
-      "Bamba",
-      "Bretelle",
-      "Buades",
-      "Calodat",
-      "Traore",
-      "Vercruysse",
-      "Gueye",
-      "Mafouta"
-    ]
-  },
-  "Strasbourg": {
-    "date": "2026-12-12",
-    "xi": [
-      "Jorgensen",
-      "Hogsberg",
-      "Mitchell",
-      "Coulibaly",
-      "Del Blanco",
-      "Diop",
-      "El Mourabet",
-      "Yassine",
-      "Reyna",
-      "Godo",
-      "Harder"
-    ]
-  },
-  "Lorient": {
-    "date": "2026-12-05",
-    "xi": [
-      "Mvogo",
-      "Kuzmic",
-      "Talbi",
-      "Toure",
-      "Sylla",
-      "Cadiou",
-      "Avom",
-      "Le Bris",
-      "Makengo",
-      "Faye",
-      "Kone"
-    ]
-  },
-  "Napoli": {
-    "date": "2026-12-05",
-    "xi": [
-      "Milinkovic-Savic",
-      "Di Lorenzo",
-      "Beukema",
-      "Rrahmani",
-      "Olivera",
-      "Anguissa",
-      "Gilmour",
-      "McTominay",
-      "Favasuli",
-      "Hojlund",
-      "Lang"
-    ]
-  },
-  "Genoa": {
-    "date": "2026-12-06",
-    "xi": [
-      "Bijlow",
-      "Ehizibue",
-      "Marcandalli",
-      "Vasquez",
-      "Ellertsson",
-      "Frendrup",
-      "Sow",
-      "Traore",
-      "Mitaj",
-      "Messias",
-      "Osmajic"
-    ]
-  },
-  "Torino": {
-    "date": "2026-12-06",
-    "xi": [
-      "Perri",
-      "Patterson",
-      "Comuzzo",
-      "Coco",
-      "Gineitis",
-      "Vlasic",
-      "Mandragora",
-      "Casadei",
-      "Fortini",
-      "Adams",
-      "Simeone"
-    ]
-  },
-  "Osasuna": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Herrera",
-        "Rosier",
-        "Catena",
-        "Boyomo",
-        "Rico",
-        "Torró",
-        "Moncayola",
-        "Oroz",
-        "Rubén García",
-        "Moro",
-        "Budimir"
-      ]
-    }
-  ],
-  "Elche": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Dituro",
-        "Sangaré",
-        "Chust",
-        "Redondo",
-        "Revivo",
-        "Morcillo",
-        "Villar",
-        "Martim Neto",
-        "Cepeda",
-        "Valera",
-        "Niño"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "xi": [
-        "Dituro",
-        "Sangaré",
-        "Chust",
-        "Bigas",
-        "Revivo",
-        "Martim Neto",
-        "Villar",
-        "Aguado",
-        "Tete Morente",
-        "Fer Niño",
-        "Valera"
-      ]
-    }
-  ],
-  "Troyes": {
-    "date": "2026-12-12",
-    "xi": [
-      "Konate",
-      "Maronnier",
-      "Monfray",
-      "Diaz",
-      "Ouzenadji",
-      "Dermane",
-      "Diop",
-      "Mille",
-      "Picard",
-      "Ifnaoui",
-      "Nkada"
-    ]
-  },
-  "Lazio": {
-    "date": "2026-12-06",
-    "xi": [
-      "Mandas",
-      "Floriani Mussolini",
-      "Doekhi",
-      "Provstgaard",
-      "Pedraza",
-      "Frattesi",
-      "Belahyane",
-      "Dele-Bashiru",
-      "Isaksen",
-      "Noslin",
-      "Zaccagni"
-    ]
-  },
-  "Schalke 04": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Karius",
-        "Ayhan",
-        "Katic",
-        "Kurucay",
-        "Becker",
-        "El-Faouzi",
-        "Ljubicic",
-        "Karaman",
-        "Aouchiche",
-        "Gosens",
-        "Sylla"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "xi": [
-        "Karius",
-        "Katić",
-        "Ayhan",
-        "Kuruçay",
-        "Gosens",
-        "V. Becker",
-        "Ljubičić",
-        "El-Faouzi",
-        "Karaman",
-        "Hwang Hee-Chan",
-        "Sylla"
-      ]
-    }
-  ],
-  "Ath Bilbao": {
-    "date": "2026-12-06",
-    "xi": [
-      "Simón",
-      "Rincón",
-      "Paredes",
-      "Laporte",
-      "Berchiche",
-      "Gerenabarrena",
-      "Canales",
-      "Berenguer",
-      "Sancet",
-      "Nico Williams",
-      "Iñaki Williams"
-    ]
-  },
-  "Rennes": {
-    "date": "2026-12-06",
-    "xi": [
-      "Belazzoug",
-      "Frankowski",
-      "Cresswell",
-      "Rouault",
-      "Nagida",
-      "Rongier",
-      "Thomasson",
-      "Mayenda",
-      "Szymanski",
-      "Dia",
-      "Lepaul"
-    ]
-  },
-  "Brest": {
-    "date": "2026-12-12",
-    "xi": [
-      "Selvik",
-      "Zogbe",
-      "Tousart",
-      "Lloris",
-      "Locko",
-      "Magnetti",
-      "Chotard",
-      "Versini",
-      "Boende",
-      "Balde",
-      "Ajorique"
-    ]
-  },
-  "Udinese": {
-    "date": "2026-12-11",
-    "xi": [
-      "Okoye",
-      "Abankwah",
-      "Alaba",
-      "Solet",
-      "Vojvoda",
-      "Lovric",
-      "Karlstrom",
-      "Ekkelenkamp",
-      "Kamara",
-      "Zaniolo",
-      "Bayo"
-    ]
-  },
-  "Valencia": {
-    "date": "2026-12-06",
-    "xi": [
-      "Dimitrievski",
-      "Arnau Martínez",
-      "Tárrega",
-      "Copete",
-      "Gayà",
-      "Maffeo",
-      "Ugrinic",
-      "Pepelu",
-      "Danjuma",
-      "Javier Guerra",
-      "Sadiq"
-    ]
-  },
-  "Parma": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Daffara",
-        "Diego Carlos",
-        "Troilo",
-        "Ndiaye",
-        "Delprato",
-        "Ordonez",
-        "Nicolussi Caviglia",
-        "Keita",
-        "Valeri",
-        "Elphege",
-        "Lontani"
-      ]
-    }
-  ],
-  "Marseille": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "De Lange",
-        "Weah",
-        "Egan-Riley",
-        "Aguerd",
-        "Garcia",
-        "Højbjerg",
-        "Nnadi",
-        "Harit",
-        "Abdelli",
-        "Paixão",
-        "Gouiri"
-      ]
-    }
-  ],
-  "Nice": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Diouf",
-        "Seidu",
-        "Ndayishimiye",
-        "Abdelmonem",
-        "Clauss",
-        "Witsel",
-        "Boudaoui",
-        "Nkounkou",
-        "Hein",
-        "Wahi",
-        "Amoura"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Diouf",
-        "Seidu",
-        "Ndayishimiye",
-        "Abdelmonem",
-        "Clauss",
-        "Coulibaly",
-        "Witsel",
-        "Nkounkou",
-        "Hein",
-        "Amoura",
-        "Wahi"
-      ]
-    }
-  ],
-  "Betis": {
-    "date": "2026-12-06",
-    "xi": [
-      "Valles",
-      "Bellerín",
-      "Bartra",
-      "Natan",
-      "Fran García",
-      "Fornals",
-      "Isco",
-      "Roca",
-      "Deossa",
-      "Cucho Hernández",
-      "Abde"
-    ]
-  },
-  "Venezia": {
-    "date": "2026-12-12",
-    "xi": [
-      "Stankovic",
-      "Halhal",
-      "Bella-Kotchap",
-      "Juan Jesus",
-      "Hainaut",
-      "Basic",
-      "Sohm",
-      "Busio",
-      "Mazzocchi",
-      "Yeboah",
-      "Adams"
-    ]
-  },
-  "Sassuolo": {
-    "date": "2026-12-12",
-    "xi": [
-      "Muric",
-      "Van der Brempt",
-      "Idzes",
-      "Caleta-Car",
-      "Obrador",
-      "Thorstvedt",
-      "Matic",
-      "Sulemana",
-      "Berardi",
-      "Esposito",
-      "Laurienté"
-    ]
-  },
-  "Fiorentina": {
-    "date": "2026-12-07",
-    "xi": [
-      "De Gea",
-      "Jimenez",
-      "Dragusin",
-      "Ranieri",
-      "Valdepenas",
-      "Ndour",
-      "Oulai",
-      "Brescianini",
-      "Mastantuono",
-      "Pedro Goncalves",
-      "Pellegrino"
-    ]
-  },
-  "Malaga": [
-    {
-      "date": "2026-12-07",
-      "xi": [
-        "Herrero",
-        "Puga",
-        "Murillo",
-        "Recio",
-        "Larrubia",
-        "Izan Merino",
-        "Cajuste",
-        "Pablo Martínez",
-        "Joaquín Muñoz",
-        "Chupe",
-        "Adrián Niño"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Herrero",
-        "Puga",
-        "Recio",
-        "Berrocal",
-        "Óscar González",
-        "Juan Cruz",
-        "Rafa Rodríguez",
-        "Dani Lorenzo",
-        "Pablo Martínez",
-        "Chupe",
-        "Adrián Niño"
-      ]
-    }
-  ],
-  "Hamburg": {
-    "date": "2026-12-11",
-    "xi": [
-      "Heuer Fernandes",
-      "Bornauw",
-      "Vušković",
-      "Capaldo",
-      "El Ouahdi",
-      "Adeline",
-      "Grønbæk",
-      "Møller Wolfe",
-      "Røssing-Lelesiit",
-      "Fábio Vieira",
-      "Stange"
-    ]
-  },
-  "Toulouse": {
-    "date": "2026-12-11",
-    "xi": [
-      "Restes",
-      "Diallo",
-      "McKenzie",
-      "Koumbassa",
-      "Tapé",
-      "Dønnum",
-      "Sigur",
-      "Cásseres",
-      "Jørgensen",
-      "Tengstedt",
-      "Oppong"
-    ]
-  },
-  "Alaves": {
-    "date": "2026-12-12",
-    "xi": [
-      "Sivera",
-      "Ángel Pérez",
-      "Tenaglia",
-      "Koski",
-      "Valentini",
-      "Yusi Enríquez",
-      "Antonio Blanco",
-      "Guevara",
-      "Denis Suárez",
-      "Toni Martínez",
-      "Mariano Díaz"
-    ]
-  },
-  "Augsburg": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Dahmen",
-        "Bah",
-        "Matsima",
-        "Brackelmann",
-        "Wolf",
-        "Fellhauer",
-        "Rieder",
-        "Behrens",
-        "Kade",
-        "Kömür",
-        "Ribeiro"
-      ]
-    }
-  ],
-  "Stuttgart": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Bredlow",
-        "Jeltsch",
-        "Zagadou",
-        "Karazor",
-        "Assignon",
-        "Nartey",
-        "Stiller",
-        "Führich",
-        "El Khannouss",
-        "Tomás",
-        "Pejčinović"
-      ]
-    }
-  ],
-  "Union Berlin": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Rønnow",
-        "Friedrich",
-        "Querfeld",
-        "Rothe",
-        "Haberer",
-        "Aebischer",
-        "Schäfer",
-        "Köhn",
-        "Jeong",
-        "Ilić",
-        "Latte Lath"
-      ]
-    }
-  ],
-  "FC Koln": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Zieler",
-        "Sebulonsen",
-        "Simpson-Pusey",
-        "Krauß",
-        "Lochoshvili",
-        "Maina",
-        "Okon-Engstler",
-        "Jóhannesson",
-        "Sosa",
-        "Moore",
-        "El Mala"
-      ]
-    }
-  ],
-  "RB Leipzig": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Vandevoordt",
-        "Baku",
-        "Orbán",
-        "Koné",
-        "Raum",
-        "El Aynaoui",
-        "Banzuzi",
-        "Gruda",
-        "Baumgartner",
-        "Nusa",
-        "Rômulo"
-      ]
-    }
-  ],
-  "Paderborn": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Noll",
-        "Götze",
-        "Scheller",
-        "Hansen",
-        "ter Horst",
-        "Baack",
-        "Castañeda",
-        "Müller",
-        "Lippmann",
-        "Marino",
-        "Tigges"
-      ]
-    }
-  ],
-  "Elversberg": [
-    {
-      "date": "2026-12-12",
-      "xi": [
-        "Kristof",
-        "Sirch",
-        "Pinckert",
-        "Rohr",
-        "Günther",
-        "Keidel",
-        "Poręba",
-        "Petkov",
-        "Onyeka",
-        "Zimmerschied",
-        "Futkeu"
-      ]
-    }
-  ],
-  "Paris SG": {
-    "date": "2026-12-12",
-    "xi": [
-      "Safonov",
-      "Hakimi",
-      "Marquinhos",
-      "Pacho",
-      "Hernandez",
-      "Dro Fernández",
-      "Vitinha",
-      "Zaïre-Emery",
-      "Ndjantou",
-      "Ferran Torres",
-      "Godts"
-    ]
-  },
-  "M'gladbach": {
-    "date": "2026-12-12",
-    "xi": [
-      "Batz",
-      "Diks",
-      "Sander",
-      "Chiarodia",
-      "Scally",
-      "Uno",
-      "Neuhaus",
-      "Castrop",
-      "Honorat",
-      "Mohya",
-      "Machino"
-    ]
-  },
-  "Bologna": {
-    "date": "2026-12-12",
-    "xi": [
-      "Skorupski",
-      "Darmian",
-      "Casale",
-      "Theate",
-      "Zortea",
-      "Ferguson",
-      "Pobega",
-      "Miranda",
-      "Orsolini",
-      "Odgaard",
-      "Cambiaghi"
-    ]
+ "Everton": {
+  "date": "2026-12-06",
+  "xi": [
+   "Pickford",
+   "Rohl",
+   "Keane",
+   "Branthwaite",
+   "Mykolenko",
+   "Garner",
+   "Hackney",
+   "Dibling",
+   "Dewsbury-Hall",
+   "Grealish",
+   "Barry"
+  ]
+ },
+ "Liverpool": {
+  "date": "2026-12-12",
+  "xi": [
+   "Alisson",
+   "Araujo",
+   "Gomez",
+   "Jacquet",
+   "Kerkez",
+   "Nyoni",
+   "Szoboszlai",
+   "Munoz",
+   "Wirtz",
+   "Gakpo",
+   "Isak"
+  ]
+ },
+ "Roma": {
+  "date": "2026-11-29",
+  "xi": [
+   "Svilar",
+   "Balerdi",
+   "Ndicka",
+   "Hermoso",
+   "Lulli",
+   "Cristante",
+   "Kone",
+   "Wesley",
+   "Soule",
+   "Mora",
+   "Malen"
+  ]
+ },
+ "Monza": {
+  "date": "2026-11-29",
+  "xi": [
+   "Tornqvist",
+   "Kouadio",
+   "Goglichidze",
+   "Carboni",
+   "Birindelli",
+   "Pessina",
+   "Colombo",
+   "Mangas",
+   "Mota",
+   "Robinson",
+   "Varela"
+  ]
+ },
+ "Celta": {
+  "date": "2026-12-05",
+  "xi": [
+   "Radu",
+   "Javi Rodríguez",
+   "Cáceres",
+   "Marcos Alonso",
+   "Javi Rueda",
+   "Ilaix Moriba",
+   "Álvaro",
+   "Carreira",
+   "Driouech",
+   "Pablo Durán",
+   "Antañón"
+  ]
+ },
+ "Villarreal": {
+  "date": "2026-12-12",
+  "xi": [
+   "Luiz Júnior",
+   "Freeman",
+   "Mouriño",
+   "Logan Costa",
+   "Sergi Cardona",
+   "Pépé",
+   "Macià",
+   "Comesaña",
+   "Carlos Romero",
+   "Moleiro",
+   "Mikautadze"
+  ]
+ },
+ "Dortmund": [
+  {
+   "date": "2026-11-29",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Svensson",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Karetsas",
+    "Beier",
+    "Guirassy"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Kobel",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Beier",
+    "Bellingham",
+    "Veerman",
+    "Nmecha",
+    "Bensebaini",
+    "Silva",
+    "Guirassy"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Meyer",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Ryerson",
+    "Veerman",
+    "Bellingham",
+    "Beier",
+    "Nmecha",
+    "Silva",
+    "Guirassy"
+   ]
   }
+ ],
+ "Leverkusen": [
+  {
+   "date": "2026-11-29",
+   "xi": [
+    "Flekken",
+    "Quansah",
+    "Tapsoba",
+    "Medina",
+    "Gutierrez",
+    "Fernandez",
+    "Garcia",
+    "Tella",
+    "Maza",
+    "Moreira",
+    "Schick"
+   ]
+  }
+ ],
+ "Lyon": {
+  "date": "2026-12-06",
+  "xi": [
+   "Greif",
+   "Athekame",
+   "Bacher",
+   "Niakhaté",
+   "Abner",
+   "Tolisso",
+   "Tessmann",
+   "Nuamah",
+   "Merah",
+   "Nakamura",
+   "Gomes Rodríguez"
+  ]
+ },
+ "Monaco": {
+  "date": "2026-12-05",
+  "xi": [
+   "Hradecky",
+   "Teze",
+   "Sane",
+   "Dier",
+   "Vanderson",
+   "Camara",
+   "Zakaria",
+   "Mawissa",
+   "Minamino",
+   "Abline",
+   "Balogun"
+  ]
+ },
+ "Como": {
+  "date": "2026-12-12",
+  "xi": [
+   "Butez",
+   "Chalobah",
+   "Ramon",
+   "Kempf",
+   "Kaiki",
+   "Da Cunha",
+   "Ricci",
+   "Addai",
+   "Nico Paz",
+   "Baturina",
+   "Douvikas"
+  ]
+ },
+ "Juventus": {
+  "date": "2026-12-06",
+  "xi": [
+   "Vicario",
+   "Kalulu",
+   "Bremer",
+   "Kelly",
+   "Celik",
+   "McKennie",
+   "Koopmeiners",
+   "Cambiaso",
+   "Conceicao",
+   "Alajbegovic",
+   "Woltemade"
+  ]
+ },
+ "Sociedad": {
+  "date": "2026-12-05",
+  "xi": [
+   "Remiro",
+   "Aramburu",
+   "Zubeldia",
+   "Jon Martín",
+   "Sergio Gómez",
+   "Gorrotxategi",
+   "Turrientes",
+   "Pablo Marín",
+   "Guedes",
+   "Sucic",
+   "Oyarzabal"
+  ]
+ },
+ "Sevilla": {
+  "date": "2026-12-11",
+  "xi": [
+   "Vlachodimos",
+   "Juan Iglesias",
+   "Castrín",
+   "Kike Salas",
+   "Suazo",
+   "Agoumé",
+   "Fofana",
+   "Kochorashvili",
+   "Rubén Vargas",
+   "Stassin",
+   "Félix Correia"
+  ]
+ },
+ "Lecce": {
+  "date": "2026-12-12",
+  "xi": [
+   "Falcone",
+   "Veiga",
+   "Siebert",
+   "Tiago Gabriel",
+   "Gallo",
+   "Coulibaly",
+   "Ngom",
+   "Maleh",
+   "N'Dri",
+   "Geubbels",
+   "Monteiro"
+  ]
+ },
+ "Atalanta": {
+  "date": "2026-12-06",
+  "xi": [
+   "Sportiello",
+   "Bellanova",
+   "Scalvini",
+   "Kristensen",
+   "Zappacosta",
+   "Kessié",
+   "Pasalic",
+   "Elmas",
+   "De Ketelaere",
+   "Zalewski",
+   "Krstovic"
+  ]
+ },
+ "Cagliari": {
+  "date": "2026-12-12",
+  "xi": [
+   "Caprile",
+   "Ze Pedro",
+   "Rodriguez",
+   "Obert",
+   "Sugawara",
+   "Romano",
+   "Winks",
+   "Adopo",
+   "Grandu",
+   "Maldini",
+   "Nzola"
+  ]
+ },
+ "Milan": {
+  "date": "2026-12-06",
+  "xi": [
+   "Maignan",
+   "Tomori",
+   "De Winter",
+   "Diawara",
+   "Moreira",
+   "Modric",
+   "Musah",
+   "Bartesaghi",
+   "Rabiot",
+   "Pulisic",
+   "Goncalo Ramos"
+  ]
+ },
+ "Espanol": {
+  "date": "2026-11-30",
+  "xi": [
+   "Fortuno",
+   "El Hilali",
+   "Cabrera",
+   "Quilindschy",
+   "Hinojo",
+   "Lozano",
+   "Bauza",
+   "Santiago",
+   "Bryan Zaragoza",
+   "Puado",
+   "Roberto Fernandez"
+  ]
+ },
+ "Getafe": {
+  "date": "2026-12-06",
+  "xi": [
+   "Soria",
+   "Boselli",
+   "Gudelj",
+   "Zaid Romero",
+   "Andrés García",
+   "Terrats",
+   "Mangala",
+   "Mario Martín",
+   "Mojica",
+   "Ünal",
+   "Satriano"
+  ]
+ },
+ "Real Madrid": {
+  "date": "2026-12-06",
+  "xi": [
+   "Courtois",
+   "Valverde",
+   "Rüdiger",
+   "Huijsen",
+   "Cucurella",
+   "Tchouaméni",
+   "Camavinga",
+   "Güler",
+   "Bellingham",
+   "Diomande",
+   "Vinícius"
+  ]
+ },
+ "Chelsea": {
+  "date": "2026-12-12",
+  "xi": [
+   "Martinez",
+   "Palestra",
+   "Acheampong",
+   "Colwill",
+   "Chavarria",
+   "Caicedo",
+   "Lavia",
+   "Palmer",
+   "Rogers",
+   "Neto",
+   "Emegha"
+  ]
+ },
+ "Crystal Palace": {
+  "date": "2026-12-05",
+  "xi": [
+   "Henderson",
+   "Richards",
+   "Disasi",
+   "Canvot",
+   "Mingueza",
+   "Wharton",
+   "Kamada",
+   "Chilwell",
+   "Osorio",
+   "Pino",
+   "Mateta"
+  ]
+ },
+ "Hull": {
+  "date": "2026-12-05",
+  "xi": [
+   "Tzolakis",
+   "Norton-Cuffy",
+   "Ajayi",
+   "Egan",
+   "Mendy",
+   "Giles",
+   "Crooks",
+   "Gourna-Douath",
+   "Slater",
+   "Cho",
+   "Thomas"
+  ]
+ },
+ "Nott'm Forest": {
+  "date": "2026-12-02",
+  "xi": [
+   "Sels",
+   "Cunha",
+   "Diomande",
+   "Murillo",
+   "Munoz",
+   "McAtee",
+   "Schlager",
+   "Williams",
+   "Jesus",
+   "Gibbs-White",
+   "Delap"
+  ]
+ },
+ "Sunderland": {
+  "date": "2026-12-06",
+  "xi": [
+   "Roefs",
+   "Mukiele",
+   "Danso",
+   "O'Nien",
+   "Reinildo",
+   "Ahoka",
+   "Sadiki",
+   "Hume",
+   "Rigg",
+   "Talbi",
+   "Isidor"
+  ]
+ },
+ "Man City": {
+  "date": "2026-12-12",
+  "xi": [
+   "Donnarumma",
+   "Khusanov",
+   "Dias",
+   "Guéhi",
+   "Gvardiol",
+   "Bouaddi",
+   "Anderson",
+   "Fernández",
+   "Semenyo",
+   "Doku",
+   "Haaland"
+  ]
+ },
+ "Leeds": {
+  "date": "2026-12-12",
+  "xi": [
+   "Trafford",
+   "Justin",
+   "Elvedi",
+   "Muharemovic",
+   "Bogle",
+   "Ampadu",
+   "Tanaka",
+   "Gudmundsson",
+   "Longstaff",
+   "Wilson",
+   "Calvert-Lewin"
+  ]
+ },
+ "Aston Villa": {
+  "date": "2026-12-05",
+  "xi": [
+   "Suzuki",
+   "Cash",
+   "Lindelof",
+   "Torres",
+   "Maatsen",
+   "Harwood-Bellis",
+   "Gomes",
+   "McGinn",
+   "Manzambi",
+   "Buendia",
+   "Jackson"
+  ]
+ },
+ "Bournemouth": {
+  "date": "2026-12-05",
+  "xi": [
+   "Petrovic",
+   "Smith",
+   "Hill",
+   "Silva",
+   "Truffert",
+   "Adams",
+   "Scott",
+   "Rayan",
+   "Kluivert",
+   "Tavernier",
+   "Evanilson"
+  ]
+ },
+ "Brighton": {
+  "date": "2026-12-02",
+  "xi": [
+   "Verbruggen",
+   "Costinha",
+   "Vuskovic",
+   "Struijk",
+   "Kadioglu",
+   "Hinshelwood",
+   "Chema",
+   "Gomez",
+   "De Cuyper",
+   "Gross",
+   "Kostoulas"
+  ]
+ },
+ "Brentford": {
+  "date": "2026-12-12",
+  "xi": [
+   "Kelleher",
+   "Kayode",
+   "van den Berg",
+   "Janelt",
+   "Lewis-Potter",
+   "Yarmoliuk",
+   "Sangare",
+   "Damsgaard",
+   "Ouattara",
+   "Thiago",
+   "Anthony"
+  ]
+ },
+ "Arsenal": {
+  "date": "2026-12-06",
+  "xi": [
+   "Raya",
+   "Timber",
+   "Konsa",
+   "Gabriel",
+   "Calafiori",
+   "Guimaraes",
+   "Rice",
+   "Madueke",
+   "Odegaard",
+   "Eze",
+   "Havertz"
+  ]
+ },
+ "Newcastle": {
+  "date": "2026-12-12",
+  "xi": [
+   "Hornicek",
+   "Miley",
+   "Thiaw",
+   "Burn",
+   "Hall",
+   "Joelinton",
+   "Gonzalez",
+   "Ramsey",
+   "Murphy",
+   "Fernandez-Pardo",
+   "Barnes"
+  ]
+ },
+ "Man United": {
+  "date": "2026-12-05",
+  "xi": [
+   "Lammens",
+   "Dalot",
+   "Yoro",
+   "Maguire",
+   "Shaw",
+   "Tielemans",
+   "Andrey Santos",
+   "Mbeumo",
+   "Fernandes",
+   "Mount",
+   "Cunha"
+  ]
+ },
+ "Barcelona": {
+  "date": "2026-12-12",
+  "xi": [
+   "Joan García",
+   "Koundé",
+   "Cubarsí",
+   "Eric García",
+   "Gerard Martín",
+   "Fermín",
+   "Rodri Hernández",
+   "Olmo",
+   "Adeyemi",
+   "Raphinha",
+   "Gordon"
+  ]
+ },
+ "Ath Madrid": {
+  "date": "2026-12-06",
+  "xi": [
+   "Oblak",
+   "Llorente",
+   "Pubill",
+   "Hancko",
+   "Daniel Martínez",
+   "Giuliano Simeone",
+   "Cardoso",
+   "Barrios",
+   "Baena",
+   "Jonathan David",
+   "Lee"
+  ]
+ },
+ "Tottenham": {
+  "date": "2026-12-06",
+  "xi": [
+   "Kinsky",
+   "Porro",
+   "Van Hecke",
+   "Van de Ven",
+   "Robertson",
+   "Tonali",
+   "Bentancur",
+   "Kudus",
+   "Maddison",
+   "Williams-Barnett",
+   "Solanke"
+  ]
+ },
+ "Fulham": {
+  "date": "2026-12-12",
+  "xi": [
+   "Leno",
+   "Tete",
+   "Affengruber",
+   "Cuenca",
+   "Robinson",
+   "Berge",
+   "Charles",
+   "Kevin",
+   "Palacios",
+   "Iwobi",
+   "Muniz"
+  ]
+ },
+ "Coventry": {
+  "date": "2026-12-05",
+  "xi": [
+   "Rushworth",
+   "Van Ewijk",
+   "Thomas",
+   "Pinnock",
+   "Mfuni",
+   "Torp",
+   "Grimes",
+   "Sakamoto",
+   "Rudoni",
+   "Gboho",
+   "Thomas-Asante"
+  ]
+ },
+ "Ipswich": {
+  "date": "2026-12-12",
+  "xi": [
+   "Walton",
+   "Diop",
+   "O'Shea",
+   "Greaves",
+   "Ouattara",
+   "Lukic",
+   "Florentino",
+   "Davis",
+   "Fatawu",
+   "Enciso",
+   "Emersonn"
+  ]
+ },
+ "Vallecano": {
+  "date": "2026-12-12",
+  "xi": [
+   "Audero",
+   "Ratiu",
+   "Lejeune",
+   "Pathé Ciss",
+   "Vertrouwd",
+   "Pedro Díaz",
+   "Isi Palazón",
+   "Óscar Valentín",
+   "Tsitaishvili",
+   "Camello",
+   "Álvaro García"
+  ]
+ },
+ "Levante": {
+  "date": "2026-12-12",
+  "xi": [
+   "Ryan",
+   "Nacho Pérez",
+   "Mandi",
+   "Dela",
+   "Marc Santos",
+   "Olasagasti",
+   "Requena",
+   "Bardeli",
+   "Brugué",
+   "Iván Romero",
+   "Ratkov"
+  ]
+ },
+ "Lille": [
+  {
+   "date": "2026-12-05",
+   "xi": [
+    "Özer",
+    "Goffi",
+    "Ngoy",
+    "Alexsandro",
+    "Verdonk",
+    "Mukau",
+    "Bentaleb",
+    "André",
+    "Mbappé",
+    "Ueda",
+    "Haraldsson"
+   ]
+  }
+ ],
+ "Auxerre": [
+  {
+   "date": "2026-12-05",
+   "xi": [
+    "Nardi",
+    "Senaya",
+    "Diomandé",
+    "Siwe",
+    "Mandengue",
+    "Piedfort",
+    "Ekwah",
+    "Ahamada",
+    "Cissokho",
+    "Archer",
+    "Labeau-Lascary"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "xi": [
+    "Nardi",
+    "Siwe",
+    "Diomande",
+    "Piedfort",
+    "Senaya",
+    "Ekwah",
+    "Ahamada",
+    "Mandengue",
+    "Cissokho",
+    "Labeau Lascary",
+    "Archer"
+   ]
+  }
+ ],
+ "Frosinone": {
+  "date": "2026-12-11",
+  "xi": [
+   "Palmisani",
+   "Oyono",
+   "Cittadini",
+   "Monterisi",
+   "Bracaglia",
+   "Calò",
+   "Masini",
+   "Ghedjemis",
+   "Schmid",
+   "Zerbin",
+   "Bobček"
+  ]
+ },
+ "Inter": {
+  "date": "2026-12-05",
+  "xi": [
+   "Provedel",
+   "Akanji",
+   "Stones",
+   "Carlos Augusto",
+   "Spence",
+   "Barella",
+   "Sucic",
+   "Zielinski",
+   "Dimarco",
+   "Thuram",
+   "Lautaro Martínez"
+  ]
+ },
+ "Ein Frankfurt": {
+  "date": "2026-12-12",
+  "xi": [
+   "Atubolu",
+   "Knauff",
+   "Maluze",
+   "Brassier",
+   "Baum",
+   "Onyedika",
+   "Aséko",
+   "Chaïbi",
+   "Uzun",
+   "Ebnoutalib",
+   "Burkardt"
+  ]
+ },
+ "Werder Bremen": {
+  "date": "2026-12-05",
+  "xi": [
+   "Hein",
+   "Schmetgens",
+   "Pieper",
+   "Friedl",
+   "Deman",
+   "Reis",
+   "Regeer",
+   "Weiser",
+   "Chuki",
+   "Dinkci",
+   "Füllkrug"
+  ]
+ },
+ "Lens": {
+  "date": "2026-12-12",
+  "xi": [
+   "Risser",
+   "Ganiou",
+   "Todibo",
+   "Baidoo",
+   "Abdulhamid",
+   "Bulatovic",
+   "Titraoui",
+   "Udol",
+   "Thauvin",
+   "Sotoca",
+   "Ivanovic"
+  ]
+ },
+ "Le Havre": {
+  "date": "2026-12-12",
+  "xi": [
+   "Bodart",
+   "Sasso",
+   "Touba",
+   "Ouziad",
+   "Jelert",
+   "Seko",
+   "Ndiaye",
+   "Nakamura",
+   "Mizuta",
+   "Dongopandji",
+   "Maja"
+  ]
+ },
+ "Angers": {
+  "date": "2026-12-12",
+  "xi": [
+   "Lopes",
+   "Kalulu",
+   "Lefort",
+   "Camara",
+   "Arcus",
+   "Biumla",
+   "Van den Boomen",
+   "Belkhdim",
+   "Sbai",
+   "Belkebla",
+   "El Ouazzani"
+  ]
+ },
+ "Paris FC": {
+  "date": "2026-12-12",
+  "xi": [
+   "Trapp",
+   "Camara",
+   "Coppola",
+   "Otavio",
+   "Traoré",
+   "Lopez",
+   "Lees-Melou",
+   "Matondo",
+   "Kebbal",
+   "Sinayoko",
+   "Koleosho"
+  ]
+ },
+ "Le Mans": {
+  "date": "2026-12-12",
+  "xi": [
+   "Kocik",
+   "Voyer",
+   "Yohou",
+   "Bamba",
+   "Bretelle",
+   "Buades",
+   "Calodat",
+   "Traore",
+   "Vercruysse",
+   "Gueye",
+   "Mafouta"
+  ]
+ },
+ "Strasbourg": {
+  "date": "2026-12-12",
+  "xi": [
+   "Jorgensen",
+   "Hogsberg",
+   "Mitchell",
+   "Coulibaly",
+   "Del Blanco",
+   "Diop",
+   "El Mourabet",
+   "Yassine",
+   "Reyna",
+   "Godo",
+   "Harder"
+  ]
+ },
+ "Lorient": {
+  "date": "2026-12-05",
+  "xi": [
+   "Mvogo",
+   "Kuzmic",
+   "Talbi",
+   "Toure",
+   "Sylla",
+   "Cadiou",
+   "Avom",
+   "Le Bris",
+   "Makengo",
+   "Faye",
+   "Kone"
+  ]
+ },
+ "Napoli": {
+  "date": "2026-12-05",
+  "xi": [
+   "Milinkovic-Savic",
+   "Di Lorenzo",
+   "Beukema",
+   "Rrahmani",
+   "Olivera",
+   "Anguissa",
+   "Gilmour",
+   "McTominay",
+   "Favasuli",
+   "Hojlund",
+   "Lang"
+  ]
+ },
+ "Genoa": {
+  "date": "2026-12-06",
+  "xi": [
+   "Bijlow",
+   "Ehizibue",
+   "Marcandalli",
+   "Vasquez",
+   "Ellertsson",
+   "Frendrup",
+   "Sow",
+   "Traore",
+   "Mitaj",
+   "Messias",
+   "Osmajic"
+  ]
+ },
+ "Torino": {
+  "date": "2026-12-06",
+  "xi": [
+   "Perri",
+   "Patterson",
+   "Comuzzo",
+   "Coco",
+   "Gineitis",
+   "Vlasic",
+   "Mandragora",
+   "Casadei",
+   "Fortini",
+   "Adams",
+   "Simeone"
+  ]
+ },
+ "Osasuna": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Herrera",
+    "Rosier",
+    "Catena",
+    "Boyomo",
+    "Rico",
+    "Torró",
+    "Moncayola",
+    "Oroz",
+    "Rubén García",
+    "Moro",
+    "Budimir"
+   ]
+  }
+ ],
+ "Elche": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Redondo",
+    "Revivo",
+    "Morcillo",
+    "Villar",
+    "Martim Neto",
+    "Cepeda",
+    "Valera",
+    "Niño"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Bigas",
+    "Revivo",
+    "Martim Neto",
+    "Villar",
+    "Aguado",
+    "Tete Morente",
+    "Fer Niño",
+    "Valera"
+   ]
+  }
+ ],
+ "Troyes": {
+  "date": "2026-12-12",
+  "xi": [
+   "Konate",
+   "Maronnier",
+   "Monfray",
+   "Diaz",
+   "Ouzenadji",
+   "Dermane",
+   "Diop",
+   "Mille",
+   "Picard",
+   "Ifnaoui",
+   "Nkada"
+  ]
+ },
+ "Lazio": {
+  "date": "2026-12-06",
+  "xi": [
+   "Mandas",
+   "Floriani Mussolini",
+   "Doekhi",
+   "Provstgaard",
+   "Pedraza",
+   "Frattesi",
+   "Belahyane",
+   "Dele-Bashiru",
+   "Isaksen",
+   "Noslin",
+   "Zaccagni"
+  ]
+ },
+ "Schalke 04": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Becker",
+    "El-Faouzi",
+    "Ljubicic",
+    "Karaman",
+    "Aouchiche",
+    "Gosens",
+    "Sylla"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "xi": [
+    "Karius",
+    "Katić",
+    "Ayhan",
+    "Kuruçay",
+    "Gosens",
+    "V. Becker",
+    "Ljubičić",
+    "El-Faouzi",
+    "Karaman",
+    "Hwang Hee-Chan",
+    "Sylla"
+   ]
+  }
+ ],
+ "Ath Bilbao": {
+  "date": "2026-12-06",
+  "xi": [
+   "Simón",
+   "Rincón",
+   "Paredes",
+   "Laporte",
+   "Berchiche",
+   "Gerenabarrena",
+   "Canales",
+   "Berenguer",
+   "Sancet",
+   "Nico Williams",
+   "Iñaki Williams"
+  ]
+ },
+ "Rennes": {
+  "date": "2026-12-06",
+  "xi": [
+   "Belazzoug",
+   "Frankowski",
+   "Cresswell",
+   "Rouault",
+   "Nagida",
+   "Rongier",
+   "Thomasson",
+   "Mayenda",
+   "Szymanski",
+   "Dia",
+   "Lepaul"
+  ]
+ },
+ "Brest": {
+  "date": "2026-12-12",
+  "xi": [
+   "Selvik",
+   "Zogbe",
+   "Tousart",
+   "Lloris",
+   "Locko",
+   "Magnetti",
+   "Chotard",
+   "Versini",
+   "Boende",
+   "Balde",
+   "Ajorique"
+  ]
+ },
+ "Udinese": {
+  "date": "2026-12-11",
+  "xi": [
+   "Okoye",
+   "Abankwah",
+   "Alaba",
+   "Solet",
+   "Vojvoda",
+   "Lovric",
+   "Karlstrom",
+   "Ekkelenkamp",
+   "Kamara",
+   "Zaniolo",
+   "Bayo"
+  ]
+ },
+ "Valencia": {
+  "date": "2026-12-06",
+  "xi": [
+   "Dimitrievski",
+   "Arnau Martínez",
+   "Tárrega",
+   "Copete",
+   "Gayà",
+   "Maffeo",
+   "Ugrinic",
+   "Pepelu",
+   "Danjuma",
+   "Javier Guerra",
+   "Sadiq"
+  ]
+ },
+ "Parma": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Daffara",
+    "Diego Carlos",
+    "Troilo",
+    "Ndiaye",
+    "Delprato",
+    "Ordonez",
+    "Nicolussi Caviglia",
+    "Keita",
+    "Valeri",
+    "Elphege",
+    "Lontani"
+   ]
+  }
+ ],
+ "Marseille": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "De Lange",
+    "Weah",
+    "Egan-Riley",
+    "Aguerd",
+    "Garcia",
+    "Højbjerg",
+    "Nnadi",
+    "Harit",
+    "Abdelli",
+    "Paixão",
+    "Gouiri"
+   ]
+  }
+ ],
+ "Nice": [
+  {
+   "date": "2026-12-06",
+   "xi": [
+    "Diouf",
+    "Seidu",
+    "Ndayishimiye",
+    "Abdelmonem",
+    "Clauss",
+    "Witsel",
+    "Boudaoui",
+    "Nkounkou",
+    "Hein",
+    "Wahi",
+    "Amoura"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Diouf",
+    "Seidu",
+    "Ndayishimiye",
+    "Abdelmonem",
+    "Clauss",
+    "Coulibaly",
+    "Witsel",
+    "Nkounkou",
+    "Hein",
+    "Amoura",
+    "Wahi"
+   ]
+  }
+ ],
+ "Betis": {
+  "date": "2026-12-12",
+  "xi": [
+   "Álvaro Valles",
+   "Ángel Ortiz",
+   "Bartra",
+   "Diego Llorente",
+   "Fran García",
+   "Marc Roca",
+   "Isco",
+   "Deossa",
+   "Riquelme",
+   "Cucho Hernández",
+   "Abde"
+  ]
+ },
+ "Venezia": {
+  "date": "2026-12-12",
+  "xi": [
+   "Stankovic",
+   "Halhal",
+   "Bella-Kotchap",
+   "Juan Jesus",
+   "Hainaut",
+   "Basic",
+   "Sohm",
+   "Busio",
+   "Mazzocchi",
+   "Yeboah",
+   "Adams"
+  ]
+ },
+ "Sassuolo": {
+  "date": "2026-12-12",
+  "xi": [
+   "Muric",
+   "Van der Brempt",
+   "Idzes",
+   "Caleta-Car",
+   "Obrador",
+   "Thorstvedt",
+   "Matic",
+   "Sulemana",
+   "Berardi",
+   "Esposito",
+   "Laurienté"
+  ]
+ },
+ "Fiorentina": {
+  "date": "2026-12-07",
+  "xi": [
+   "De Gea",
+   "Jimenez",
+   "Dragusin",
+   "Ranieri",
+   "Valdepenas",
+   "Ndour",
+   "Oulai",
+   "Brescianini",
+   "Mastantuono",
+   "Pedro Goncalves",
+   "Pellegrino"
+  ]
+ },
+ "Malaga": [
+  {
+   "date": "2026-12-07",
+   "xi": [
+    "Herrero",
+    "Puga",
+    "Murillo",
+    "Recio",
+    "Larrubia",
+    "Izan Merino",
+    "Cajuste",
+    "Pablo Martínez",
+    "Joaquín Muñoz",
+    "Chupe",
+    "Adrián Niño"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Herrero",
+    "Puga",
+    "Recio",
+    "Berrocal",
+    "Óscar González",
+    "Juan Cruz",
+    "Rafa Rodríguez",
+    "Dani Lorenzo",
+    "Pablo Martínez",
+    "Chupe",
+    "Adrián Niño"
+   ]
+  }
+ ],
+ "Hamburg": {
+  "date": "2026-12-11",
+  "xi": [
+   "Heuer Fernandes",
+   "Bornauw",
+   "Vušković",
+   "Capaldo",
+   "El Ouahdi",
+   "Adeline",
+   "Grønbæk",
+   "Møller Wolfe",
+   "Røssing-Lelesiit",
+   "Fábio Vieira",
+   "Stange"
+  ]
+ },
+ "Toulouse": {
+  "date": "2026-12-11",
+  "xi": [
+   "Restes",
+   "Diallo",
+   "McKenzie",
+   "Koumbassa",
+   "Tapé",
+   "Dønnum",
+   "Sigur",
+   "Cásseres",
+   "Jørgensen",
+   "Tengstedt",
+   "Oppong"
+  ]
+ },
+ "Alaves": {
+  "date": "2026-12-12",
+  "xi": [
+   "Sivera",
+   "Ángel Pérez",
+   "Tenaglia",
+   "Koski",
+   "Valentini",
+   "Yusi Enríquez",
+   "Antonio Blanco",
+   "Guevara",
+   "Denis Suárez",
+   "Toni Martínez",
+   "Mariano Díaz"
+  ]
+ },
+ "Augsburg": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Dahmen",
+    "Bah",
+    "Matsima",
+    "Brackelmann",
+    "Wolf",
+    "Fellhauer",
+    "Rieder",
+    "Behrens",
+    "Kade",
+    "Kömür",
+    "Ribeiro"
+   ]
+  }
+ ],
+ "Stuttgart": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Bredlow",
+    "Jeltsch",
+    "Zagadou",
+    "Karazor",
+    "Assignon",
+    "Nartey",
+    "Stiller",
+    "Führich",
+    "El Khannouss",
+    "Tomás",
+    "Pejčinović"
+   ]
+  }
+ ],
+ "Union Berlin": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Rønnow",
+    "Friedrich",
+    "Querfeld",
+    "Rothe",
+    "Haberer",
+    "Aebischer",
+    "Schäfer",
+    "Köhn",
+    "Jeong",
+    "Ilić",
+    "Latte Lath"
+   ]
+  }
+ ],
+ "FC Koln": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Zieler",
+    "Sebulonsen",
+    "Simpson-Pusey",
+    "Krauß",
+    "Lochoshvili",
+    "Maina",
+    "Okon-Engstler",
+    "Jóhannesson",
+    "Sosa",
+    "Moore",
+    "El Mala"
+   ]
+  }
+ ],
+ "RB Leipzig": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Vandevoordt",
+    "Baku",
+    "Orbán",
+    "Koné",
+    "Raum",
+    "El Aynaoui",
+    "Banzuzi",
+    "Gruda",
+    "Baumgartner",
+    "Nusa",
+    "Rômulo"
+   ]
+  }
+ ],
+ "Paderborn": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Noll",
+    "Götze",
+    "Scheller",
+    "Hansen",
+    "ter Horst",
+    "Baack",
+    "Castañeda",
+    "Müller",
+    "Lippmann",
+    "Marino",
+    "Tigges"
+   ]
+  }
+ ],
+ "Elversberg": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Kristof",
+    "Sirch",
+    "Pinckert",
+    "Rohr",
+    "Günther",
+    "Keidel",
+    "Poręba",
+    "Petkov",
+    "Onyeka",
+    "Zimmerschied",
+    "Futkeu"
+   ]
+  }
+ ],
+ "Paris SG": {
+  "date": "2026-12-12",
+  "xi": [
+   "Safonov",
+   "Hakimi",
+   "Marquinhos",
+   "Pacho",
+   "Hernandez",
+   "Dro Fernández",
+   "Vitinha",
+   "Zaïre-Emery",
+   "Ndjantou",
+   "Ferran Torres",
+   "Godts"
+  ]
+ },
+ "M'gladbach": {
+  "date": "2026-12-12",
+  "xi": [
+   "Batz",
+   "Diks",
+   "Sander",
+   "Chiarodia",
+   "Scally",
+   "Uno",
+   "Neuhaus",
+   "Castrop",
+   "Honorat",
+   "Mohya",
+   "Machino"
+  ]
+ },
+ "Bologna": {
+  "date": "2026-12-12",
+  "xi": [
+   "Skorupski",
+   "Darmian",
+   "Casale",
+   "Theate",
+   "Zortea",
+   "Ferguson",
+   "Pobega",
+   "Miranda",
+   "Orsolini",
+   "Odgaard",
+   "Cambiaghi"
+  ]
+ },
+ "Santander": {
+  "date": "2026-12-12",
+  "xi": [
+   "Agirrezabala",
+   "Jorge Salinas",
+   "Pedro Felipe",
+   "Facu González",
+   "Aarón Martín",
+   "Prati",
+   "Canales",
+   "André Almeida",
+   "Iker Luque",
+   "Zabiri",
+   "Íñigo Vicente"
+  ]
+ }
 }
