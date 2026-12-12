@@ -2721,6 +2721,505 @@
     "https://twentyclubs.com/referees",
     "https://www.soccerbase.com/referees/home.sd"
    ]
+  },
+  "E0|2026-12-13|Sunderland|Nott'm Forest": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Roefs",
+     "Mukiele",
+     "Danso",
+     "O'Nien",
+     "Reinildo",
+     "Ahoka",
+     "Sadiki",
+     "Hume",
+     "Rigg",
+     "Talbi",
+     "Isidor"
+    ],
+    "absent": [
+     {
+      "name": "Meunier",
+      "status": "out",
+      "reason": "suspended (red card)"
+     },
+     {
+      "name": "Ballard",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Mundle",
+      "status": "out",
+      "reason": "jumper's knee"
+     },
+     {
+      "name": "Le Fee",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Xhaka",
+      "status": "out",
+      "reason": "calf (Squawka lists doubt)"
+     },
+     {
+      "name": "Alderete",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Diarra",
+      "status": "doubt",
+      "reason": "not stated"
+     },
+     {
+      "name": "Brobbey",
+      "status": "doubt",
+      "reason": "thigh knock"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Sels",
+     "Cunha",
+     "Diomande",
+     "Murillo",
+     "Munoz",
+     "Schlager",
+     "Yates",
+     "Williams",
+     "Ndoye",
+     "Gibbs-White",
+     "Igor Jesus"
+    ],
+    "absent": [
+     {
+      "name": "Delap",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "McAtee",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Dominguez",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Savona",
+      "status": "out",
+      "reason": "jumper's knee (Squawka lists doubt)"
+     },
+     {
+      "name": "Igor Jesus",
+      "status": "doubt",
+      "reason": "illness (starting11)"
+     },
+     {
+      "name": "Milenkovic",
+      "status": "doubt",
+      "reason": "illness (starting11)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Rob Jones",
+    "source": "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials ; fixture pairing via twentyclubs.com/referees and starting11.com",
+    "games": 8,
+    "cardsPerGame": 3.0,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-sunderland-vs-nottingham-forest-13-12-26-premier-league/",
+    "https://starting11.com/fixtures/sunderland-vs-nottingham-forest-20261213",
+    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
+    "https://twentyclubs.com/referees",
+    "https://www.soccerbase.com/referees/home.sd"
+   ]
+  },
+  "I1|2026-12-13|Inter|Torino": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Provedel",
+     "Akanji",
+     "Pavard",
+     "Bisseck",
+     "Spence",
+     "Barella",
+     "Sucic",
+     "Jones",
+     "Dimarco",
+     "Lautaro Martinez",
+     "Esposito"
+    ],
+    "absent": [
+     {
+      "name": "Bastoni",
+      "status": "out",
+      "reason": "injury (expected back 22/12)"
+     },
+     {
+      "name": "Calhanoglu",
+      "status": "out",
+      "reason": "injury (expected back 22/12)"
+     },
+     {
+      "name": "Carlos Augusto",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Zielinski",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Thuram",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-1-2",
+    "xi": [
+     "Perri",
+     "Patterson",
+     "Coco",
+     "Comuzzo",
+     "Fortini",
+     "Casadei",
+     "Mandragora",
+     "Gineitis",
+     "Vlasic",
+     "Adams",
+     "Simeone"
+    ],
+    "absent": [
+     {
+      "name": "Belghali",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Cacciamani",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "R. Rodriguez",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Zufferli",
+    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "games": 5,
+    "cardsPerGame": 2.8,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://statz.ai/referee/luca-zufferli"
+   ]
+  },
+  "F1|2026-12-13|Lorient|Lille": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "Mvogo",
+     "Kuzmic",
+     "Talbi",
+     "Toure",
+     "Sylla",
+     "Cadiou",
+     "Avom",
+     "Le Bris",
+     "Makengo",
+     "Kone",
+     "Jensen"
+    ],
+    "absent": [
+     {
+      "name": "Katseris",
+      "status": "out",
+      "reason": "muscle strain"
+     },
+     {
+      "name": "Adjei",
+      "status": "out",
+      "reason": "foot (starting11)"
+     },
+     {
+      "name": "Bamba",
+      "status": "doubt",
+      "reason": "physical discomfort (starting11 lists out)"
+     },
+     {
+      "name": "Fadiga",
+      "status": "doubt",
+      "reason": "hamstring/muscle (starting11 lists out)"
+     },
+     {
+      "name": "Toure",
+      "status": "doubt",
+      "reason": "groin (starting11 lists out); in Sports Mole XI"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Ozer",
+     "Ngoy",
+     "Goffi",
+     "Cossier",
+     "Verdonk",
+     "Mukau",
+     "Bentaleb",
+     "Andre",
+     "Perrin",
+     "Ueda",
+     "Haraldsson"
+    ],
+    "absent": [
+     {
+      "name": "Santos",
+      "status": "out",
+      "reason": "ACL"
+     },
+     {
+      "name": "Igamane",
+      "status": "out",
+      "reason": "ACL/knee"
+     },
+     {
+      "name": "Nianzou",
+      "status": "doubt",
+      "reason": "muscle/leg (starting11 lists out)"
+     },
+     {
+      "name": "Ueda",
+      "status": "doubt",
+      "reason": "foot (starting11 lists out); in Sports Mole XI"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Jérémy Stinat",
+    "source": "LFP ligue1.com J14 appointments (https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027); stats fussballtransfers.com/schiedsrichter/jeremy-stinat (9 games, 26 Y, 1 R; card columns inferred)",
+    "games": 9,
+    "cardsPerGame": 3.0,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/lorient/preview/lorient-vs-lille-prediction-team-news-lineups_610952.html",
+    "https://starting11.com/fixtures/lorient-vs-lille-20261213",
+    "https://www.squawka.com/en/news/previews/lorient-vs-lille-predictions-betting-tips-13-12-26/",
+    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027",
+    "https://www.fussballtransfers.com/schiedsrichter/jeremy-stinat"
+   ]
+  },
+  "D1|2026-12-13|Mainz|Freiburg": {
+   "home": {
+    "formation": "3-3-2-2",
+    "xi": [
+     "Zentner",
+     "da Costa",
+     "Gruber",
+     "Posch",
+     "Widmer",
+     "Sano",
+     "Caci",
+     "Martel",
+     "Amiri",
+     "Königsdörffer",
+     "Tietz"
+    ],
+    "absent": [
+     {
+      "name": "Mvumpa",
+      "status": "out",
+      "reason": "broken shinbone"
+     },
+     {
+      "name": "Potulski",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Kohr",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Mwene",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Sano",
+      "status": "doubt",
+      "reason": "injury, not stated (listed out by starting11, in bundesliga.com predicted XI)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Backhaus",
+     "Treu",
+     "Ginter",
+     "Lienhart",
+     "Makengo",
+     "Eggestein",
+     "Engelhardt",
+     "Beste",
+     "Suzuki",
+     "Grifo",
+     "Matanović"
+    ],
+    "absent": [
+     {
+      "name": "Scherhant",
+      "status": "out",
+      "reason": "toe injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Sascha Stegemann",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/mainz-freiburg-bundesliga-im-liveticker.html",
+    "games": 5,
+    "cardsPerGame": 3.4,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/1-fsv-mainz-05-vs-sport-club-freiburg/lineup",
+    "https://starting11.com/fixtures/fsv-mainz-05-vs-sc-freiburg-20261213",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/mainz-freiburg-bundesliga-im-liveticker.html",
+    "https://valuestats.com/en/referee/17352-sascha-stegemann"
+   ]
+  },
+  "SP1|2026-12-13|La Coruna|Ath Bilbao": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Leo Román",
+     "Altimira",
+     "Loureiro",
+     "José Giménez",
+     "Quagliata",
+     "Mella",
+     "Amatucci",
+     "Casadó",
+     "Mario Soriano",
+     "Nsongo",
+     "Aubameyang"
+    ],
+    "absent": [
+     {
+      "name": "Bright Ede",
+      "status": "doubt",
+      "reason": "Hamstring (biceps femoris) injury, partial group training; unlikely"
+     },
+     {
+      "name": "Noé Carrillo",
+      "status": "out",
+      "reason": "Soleus/thigh injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Unai Simón",
+     "Hugo Rincón",
+     "Paredes",
+     "Laporte",
+     "Yuri",
+     "Ruiz de Galarreta",
+     "Peio Canales",
+     "Berenguer",
+     "Sancet",
+     "Nico Williams",
+     "Iñaki Williams"
+    ],
+    "absent": [
+     {
+      "name": "Gerenabarrena",
+      "status": "out",
+      "reason": "Suspended (5 yellow cards)"
+     },
+     {
+      "name": "Guruzeta",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Egiluz",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Imga",
+      "status": "out",
+      "reason": "With Spain U17 squad"
+     },
+     {
+      "name": "Laporte",
+      "status": "doubt",
+      "reason": "Missed training, not stated"
+     },
+     {
+      "name": "Berenguer",
+      "status": "doubt",
+      "reason": "Missed training, not stated"
+     },
+     {
+      "name": "Yuri",
+      "status": "doubt",
+      "reason": "Left out vs Rayo, availability uncertain"
+     },
+     {
+      "name": "Vivian",
+      "status": "doubt",
+      "reason": "Muscle injury, back in group training"
+     },
+     {
+      "name": "Sannadi",
+      "status": "doubt",
+      "reason": "Muscle injury, back in group training"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
+    "https://www.futbolfantasy.com/laliga/noticias/156977-posibles-alineaciones-y-previa-fantasy-del-deportivo-athletic",
+    "https://futbolfantasy.com/laliga/noticias/157095-rincon-canales-y-nico-williams-apuntan-al-once-del-athletic-en-riazor",
+    "https://www.radionervion.com/2026/12/11/rc-deportivo-athletic-club-alineaciones-probables-de-la-jornada-16-de-laliga-ea-sports/",
+    "https://www.jornadaperfecta.com/blog/alineaciones-deportivo-athletic-j16-26-27/"
+   ]
   }
  }
 }
