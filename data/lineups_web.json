@@ -927,5 +927,307 @@
         "from": "expected XI"
       }
     }
+  },
+  "F1|2026-12-12|Angers|Strasbourg": {
+    "status": "single-source",
+    "fetched": "2026-12-12T19:07:35Z",
+    "sources": [
+      "https://www.ysscores.com/en/lineup/5803018/Angers-SCO-vs-RC-Strasbourg-Alsace",
+      "https://www.alsasports.fr/football/rc-strasbourg/angers-racing-compo-officielle/89845/"
+    ],
+    "home": {
+      "formation": "5-4-1",
+      "xi": [
+        "Lopes",
+        "Kalulu",
+        "Lefort",
+        "Camara",
+        "Arcus",
+        "Biumla",
+        "Van den Boomen",
+        "Belkhdim",
+        "Sbai",
+        "Belkebla",
+        "El Ouazzani"
+      ],
+      "changes": {
+        "out": [
+          "Raolisoa"
+        ],
+        "in": [
+          "Arcus"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Jorgensen",
+        "Hogsberg",
+        "Mitchell",
+        "Coulibaly",
+        "Del Blanco",
+        "Diop",
+        "El Mourabet",
+        "Yassine",
+        "Reyna",
+        "Godo",
+        "Harder"
+      ],
+      "changes": {
+        "out": [
+          "Oso"
+        ],
+        "in": [
+          "Del Blanco"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-12|Brest|Troyes": {
+    "status": "single-source",
+    "fetched": "2026-12-12T19:07:35Z",
+    "sources": [
+      "https://www.ysscores.com/en/lineup/5803020/Stade-Brestois-29-vs-ESTAC-Troyes"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Selvik",
+        "Zogbe",
+        "Tousart",
+        "Lloris",
+        "Locko",
+        "Magnetti",
+        "Chotard",
+        "Versini",
+        "Boende",
+        "Balde",
+        "Ajorique"
+      ],
+      "changes": {
+        "out": [
+          "Bourgault",
+          "Doumbia",
+          "Mboup"
+        ],
+        "in": [
+          "Locko",
+          "Boende",
+          "Balde"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-3",
+      "xi": [
+        "Konate",
+        "Maronnier",
+        "Monfray",
+        "Diaz",
+        "Ouzenadji",
+        "Dermane",
+        "Diop",
+        "Mille",
+        "Picard",
+        "Ifnaoui",
+        "Nkada"
+      ],
+      "changes": {
+        "out": [
+          "Boura",
+          "Karim",
+          "Batola",
+          "Diawara"
+        ],
+        "in": [
+          "Ouzenadji",
+          "Dermane",
+          "Picard",
+          "Ifnaoui"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-12|Le Havre|Le Mans": {
+    "status": "single-source",
+    "fetched": "2026-12-12T19:07:35Z",
+    "sources": [
+      "https://www.ysscores.com/en/lineup/5803021/Le-Havre-AC-vs-Le-Mans-FC"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Bodart",
+        "Sasso",
+        "Touba",
+        "Ouziad",
+        "Jelert",
+        "Seko",
+        "Ndiaye",
+        "Nakamura",
+        "Mizuta",
+        "Dongopandji",
+        "Maja"
+      ],
+      "changes": {
+        "out": [
+          "Mwanga"
+        ],
+        "in": [
+          "Seko"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-1-4-2",
+      "xi": [
+        "Kocik",
+        "Voyer",
+        "Yohou",
+        "Bamba",
+        "Bretelle",
+        "Buades",
+        "Calodat",
+        "Traore",
+        "Vercruysse",
+        "Gueye",
+        "Mafouta"
+      ],
+      "changes": {
+        "out": [
+          "Torrente"
+        ],
+        "in": [
+          "Voyer"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-12|Nice|Lens": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T19:07:35Z",
+    "sources": [
+      "https://www.footmercato.net/a160279688085032107-nice-lens-les-compositions-officielles",
+      "https://www.ysscores.com/en/lineup/5803023/OGC-Nice-vs-RC-Lens"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Diouf",
+        "Seidu",
+        "Ndayishimiye",
+        "Abdelmonem",
+        "Clauss",
+        "Coulibaly",
+        "Witsel",
+        "Nkounkou",
+        "Hein",
+        "Amoura",
+        "Wahi"
+      ],
+      "changes": {
+        "out": [
+          "Boudaoui",
+          "Ngoumou"
+        ],
+        "in": [
+          "Coulibaly",
+          "Amoura"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Risser",
+        "Ganiou",
+        "Todibo",
+        "Baidoo",
+        "Abdulhamid",
+        "Bulatovic",
+        "Titraoui",
+        "Udol",
+        "Thauvin",
+        "Sotoca",
+        "Ivanovic"
+      ],
+      "changes": {
+        "out": [
+          "Gradit",
+          "Haidara"
+        ],
+        "in": [
+          "Todibo",
+          "Titraoui"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "I1|2026-12-12|Como|Bologna": {
+    "status": "confirmed",
+    "fetched": "2026-12-12T19:07:35Z",
+    "sources": [
+      "https://www.fantamaster.it/formazioni-ufficiali-como-bologna-seriea-2026-2027/",
+      "https://www.gianlucadimarzio.com/news-calcio/como-bologna-formazioni-ufficiali-dove-vedere-serie-a-2026-2027-500637"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Butez",
+        "Chalobah",
+        "Ramon",
+        "Kempf",
+        "Kaiki",
+        "Da Cunha",
+        "Ricci",
+        "Addai",
+        "Nico Paz",
+        "Baturina",
+        "Douvikas"
+      ],
+      "changes": {
+        "out": [
+          "Couto",
+          "Perrone",
+          "Diao"
+        ],
+        "in": [
+          "Kempf",
+          "Ricci",
+          "Addai"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-3",
+      "xi": [
+        "Skorupski",
+        "Darmian",
+        "Casale",
+        "Theate",
+        "Zortea",
+        "Ferguson",
+        "Pobega",
+        "Miranda",
+        "Orsolini",
+        "Odgaard",
+        "Cambiaghi"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }

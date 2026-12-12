@@ -196,17 +196,17 @@
     ]
   },
   "Como": {
-    "date": "2026-11-29",
+    "date": "2026-12-12",
     "xi": [
       "Butez",
-      "Couto",
-      "Ramon",
       "Chalobah",
-      "Valle",
-      "Milla",
-      "Perrone",
+      "Ramon",
+      "Kempf",
+      "Kaiki",
       "Da Cunha",
-      "Paz",
+      "Ricci",
+      "Addai",
+      "Nico Paz",
       "Baturina",
       "Douvikas"
     ]
@@ -840,50 +840,50 @@
     ]
   },
   "Lens": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Risser",
-      "Chavez",
-      "Todibo",
       "Ganiou",
+      "Todibo",
+      "Baidoo",
       "Abdulhamid",
+      "Bulatovic",
       "Titraoui",
-      "Haidara",
       "Udol",
-      "Mesloub",
       "Thauvin",
-      "Sima"
+      "Sotoca",
+      "Ivanovic"
     ]
   },
   "Le Havre": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Bodart",
-      "Ouziad",
-      "Touba",
-      "Seko",
       "Sasso",
+      "Touba",
+      "Ouziad",
       "Jelert",
-      "Nakamura",
+      "Seko",
       "Ndiaye",
+      "Nakamura",
+      "Mizuta",
       "Dongopandji",
-      "Maja",
-      "Mizuta"
+      "Maja"
     ]
   },
   "Angers": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Lopes",
-      "Raolisoa",
-      "Biumla",
-      "Camara",
-      "Gernigon",
       "Kalulu",
+      "Lefort",
+      "Camara",
+      "Arcus",
+      "Biumla",
       "Van den Boomen",
-      "Belkebla",
       "Belkhdim",
       "Sbai",
+      "Belkebla",
       "El Ouazzani"
     ]
   },
@@ -904,33 +904,33 @@
     ]
   },
   "Le Mans": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Kocik",
-      "Torrente",
+      "Voyer",
       "Yohou",
       "Bamba",
       "Bretelle",
-      "Calodat",
-      "Vercruysse",
-      "D. Traore",
       "Buades",
+      "Calodat",
+      "Traore",
+      "Vercruysse",
       "Gueye",
       "Mafouta"
     ]
   },
   "Strasbourg": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Jorgensen",
-      "Diop",
       "Hogsberg",
+      "Mitchell",
       "Coulibaly",
       "Del Blanco",
+      "Diop",
       "El Mourabet",
-      "Noubissie",
       "Yassine",
-      "Nanasi",
+      "Reyna",
       "Godo",
       "Harder"
     ]
@@ -1052,19 +1052,19 @@
     }
   ],
   "Troyes": {
-    "date": "2026-12-06",
+    "date": "2026-12-12",
     "xi": [
-      "Konaté",
+      "Konate",
       "Maronnier",
       "Monfray",
       "Diaz",
-      "Boura",
-      "Mille",
-      "Karim",
+      "Ouzenadji",
+      "Dermane",
       "Diop",
+      "Mille",
+      "Picard",
       "Ifnaoui",
-      "Nkada",
-      "Diawara"
+      "Nkada"
     ]
   },
   "Lazio": {
@@ -1150,19 +1150,19 @@
     ]
   },
   "Brest": {
-    "date": "2026-12-06",
+    "date": "2026-12-12",
     "xi": [
       "Selvik",
-      "Zogbé",
+      "Zogbe",
       "Tousart",
       "Lloris",
       "Locko",
       "Magnetti",
       "Chotard",
-      "Mboup",
-      "Doumbia",
       "Versini",
-      "Ajorque"
+      "Boende",
+      "Balde",
+      "Ajorique"
     ]
   },
   "Udinese": {
@@ -1248,6 +1248,22 @@
         "Hein",
         "Wahi",
         "Amoura"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "xi": [
+        "Diouf",
+        "Seidu",
+        "Ndayishimiye",
+        "Abdelmonem",
+        "Clauss",
+        "Coulibaly",
+        "Witsel",
+        "Nkounkou",
+        "Hein",
+        "Amoura",
+        "Wahi"
       ]
     }
   ],
@@ -1553,6 +1569,22 @@
       "Honorat",
       "Mohya",
       "Machino"
+    ]
+  },
+  "Bologna": {
+    "date": "2026-12-12",
+    "xi": [
+      "Skorupski",
+      "Darmian",
+      "Casale",
+      "Theate",
+      "Zortea",
+      "Ferguson",
+      "Pobega",
+      "Miranda",
+      "Orsolini",
+      "Odgaard",
+      "Cambiaghi"
     ]
   }
 }
