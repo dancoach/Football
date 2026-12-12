@@ -623,18 +623,67 @@
     }
   },
   "F1|2026-12-12|Paris SG|Paris FC": {
-    "status": "pending",
-    "fetched": "2026-12-12T15:36:32Z",
-    "sources": [],
+    "status": "confirmed",
+    "fetched": "2026-12-12T16:06:30Z",
+    "sources": [
+      "https://www.vipsg.fr/ligue1-psg/psg-paris-fc-les-compos-officielles-luis-enrique-fait-tourner-301331/",
+      "https://news.footeo.com/2026/12/12/psg-paris-fc-les-compositions-officielles-du-derby-20027"
+    ],
     "home": {
       "formation": null,
-      "xi": [],
-      "changes": null
+      "xi": [
+        "Safonov",
+        "Hakimi",
+        "Marquinhos",
+        "Pacho",
+        "Hernandez",
+        "Dro Fernández",
+        "Vitinha",
+        "Zaïre-Emery",
+        "Ndjantou",
+        "Ferran Torres",
+        "Godts"
+      ],
+      "changes": {
+        "out": [
+          "Mendes",
+          "Neves",
+          "Akliouche",
+          "Dembele"
+        ],
+        "in": [
+          "Hernandez",
+          "Dro Fernández",
+          "Zaïre-Emery",
+          "Ndjantou"
+        ],
+        "from": "expected XI"
+      }
     },
     "away": {
       "formation": null,
-      "xi": [],
-      "changes": null
+      "xi": [
+        "Trapp",
+        "Camara",
+        "Coppola",
+        "Otavio",
+        "Traoré",
+        "Lopez",
+        "Lees-Melou",
+        "Matondo",
+        "Kebbal",
+        "Sinayoko",
+        "Koleosho"
+      ],
+      "changes": {
+        "out": [
+          "Pagis"
+        ],
+        "in": [
+          "Matondo"
+        ],
+        "from": "expected XI"
+      }
     }
   }
 }

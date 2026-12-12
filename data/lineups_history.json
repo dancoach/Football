@@ -888,19 +888,19 @@
     ]
   },
   "Paris FC": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "xi": [
       "Trapp",
-      "Traore",
-      "Coppola",
-      "Chergui",
       "Camara",
-      "Lees-Melou",
+      "Coppola",
+      "Otavio",
+      "Traoré",
       "Lopez",
-      "Koleosho",
-      "Pagis",
+      "Lees-Melou",
+      "Matondo",
       "Kebbal",
-      "Sinayoko"
+      "Sinayoko",
+      "Koleosho"
     ]
   },
   "Le Mans": {
@@ -1506,5 +1506,21 @@
         "Futkeu"
       ]
     }
-  ]
+  ],
+  "Paris SG": {
+    "date": "2026-12-12",
+    "xi": [
+      "Safonov",
+      "Hakimi",
+      "Marquinhos",
+      "Pacho",
+      "Hernandez",
+      "Dro Fernández",
+      "Vitinha",
+      "Zaïre-Emery",
+      "Ndjantou",
+      "Ferran Torres",
+      "Godts"
+    ]
+  }
 }
