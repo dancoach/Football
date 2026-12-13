@@ -728,5 +728,68 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-12-13|Parma|Fiorentina": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T16:36:23Z",
+    "sources": [
+      "https://www.tuttomercatoweb.com/serie-a/parma-fiorentina-formazioni-ufficiali-2303374",
+      "https://www.sosfanta.com/news/parma-fiorentina-le-formazioni-ufficiali-atta-dal-1-la-scelta-su-goncalves-bernabe-njie-romero-e-toure/",
+      "https://www.fiorentinanews.com/news/272197914118/le-formazioni-ufficiali-di-parma-fiorentina-c-e-atta-dal-primo-minuto-joao-mario-a-sinistra-conferme-in-mediana"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Daffara",
+        "Delprato",
+        "Troilo",
+        "Ndiaye",
+        "Valeri",
+        "Bernabé",
+        "Nicolussi Caviglia",
+        "Keita",
+        "Frigan",
+        "Elphege",
+        "Almqvist"
+      ],
+      "changes": {
+        "out": [
+          "Diego Carlos",
+          "Ordonez",
+          "Lontani"
+        ],
+        "in": [
+          "Bernabé",
+          "Frigan",
+          "Almqvist"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-2-1",
+      "xi": [
+        "De Gea",
+        "Jimenez",
+        "Dragusin",
+        "Ranieri",
+        "Joao Mario",
+        "Ndour",
+        "Oulai",
+        "Brescianini",
+        "Mastantuono",
+        "Atta",
+        "Pellegrino"
+      ],
+      "changes": {
+        "out": [
+          "Goncalves"
+        ],
+        "in": [
+          "Atta"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
