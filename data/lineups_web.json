@@ -52,5 +52,69 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-13|Ath Madrid|Valencia": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T12:36:36Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39703/alineaciones-confirmadas-del-atletico-valencia-de-la-jornada-16",
+      "https://www.infobae.com/espana/agencias/2026/12/13/cuti-romero-vuelve-al-once-de-simeone-y-aguirre-sale-de-inicio-con-ugrinic-y-rioja/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Oblak",
+        "Llorente",
+        "Cristian Romero",
+        "Hancko",
+        "Grimaldo",
+        "Johnny Cardoso",
+        "Koke",
+        "Giuliano Simeone",
+        "Barrios",
+        "Kang-In Lee",
+        "Jonathan David"
+      ],
+      "changes": {
+        "out": [
+          "Pubill",
+          "Hjulmand",
+          "Julián Álvarez"
+        ],
+        "in": [
+          "Cristian Romero",
+          "Johnny Cardoso",
+          "Koke"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Dimitrievski",
+        "Arnau Martínez",
+        "Tárrega",
+        "Copete",
+        "Gayà",
+        "Rioja",
+        "Ugrinic",
+        "Guido Rodríguez",
+        "Danjuma",
+        "Javi Guerra",
+        "Umar Sadiq"
+      ],
+      "changes": {
+        "out": [
+          "Pepelu",
+          "Maffeo"
+        ],
+        "in": [
+          "Rioja",
+          "Ugrinic"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
