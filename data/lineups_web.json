@@ -424,5 +424,61 @@
         "from": "expected XI"
       }
     }
+  },
+  "D1|2026-12-13|Mainz|Freiburg": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T14:11:10Z",
+    "sources": [
+      "https://www.whoscored.com/news/qP2wsPHA_0-kjINyibW9nA/show/mainz-05-vs-freiburg-confirmed-lineups",
+      "https://bulinews.com/confirmed-lineups-mainz-05-freiburg"
+    ],
+    "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Zentner",
+        "da Costa",
+        "Gruber",
+        "Posch",
+        "Widmer",
+        "Amiri",
+        "Martel",
+        "Sano",
+        "Caci",
+        "Tietz",
+        "Königsdörffer"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Backhaus",
+        "Kübler",
+        "Ginter",
+        "Lienhart",
+        "Treu",
+        "Eggestein",
+        "Engelhardt",
+        "Suzuki",
+        "Höler",
+        "Beste",
+        "Matanović"
+      ],
+      "changes": {
+        "out": [
+          "Makengo",
+          "Grifo"
+        ],
+        "in": [
+          "Kübler",
+          "Höler"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
