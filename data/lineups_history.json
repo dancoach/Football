@@ -180,19 +180,19 @@
     }
   ],
   "Lyon": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Greif",
       "Athekame",
       "Bacher",
-      "Niakhaté",
-      "Abner",
-      "Tolisso",
-      "Tessmann",
-      "Nuamah",
+      "Niakhate",
+      "Tagliafico",
       "Merah",
-      "Nakamura",
-      "Gomes Rodríguez"
+      "Tessmann",
+      "Abner",
+      "Nuamah",
+      "Tolisso",
+      "Nakamura"
     ]
   },
   "Monaco": {
@@ -324,19 +324,19 @@
     ]
   },
   "Milan": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Maignan",
-      "Tomori",
+      "Gila",
       "De Winter",
-      "Diawara",
-      "Moreira",
-      "Modric",
+      "Pavlovic",
+      "Tomori",
       "Musah",
-      "Bartesaghi",
-      "Rabiot",
-      "Pulisic",
-      "Goncalo Ramos"
+      "Modric",
+      "Moreira",
+      "Hutchinson",
+      "Ramos",
+      "Pulisic"
     ]
   },
   "Espanol": {
@@ -1002,17 +1002,17 @@
     ]
   },
   "Napoli": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
       "Milinkovic-Savic",
       "Di Lorenzo",
       "Beukema",
       "Rrahmani",
       "Olivera",
-      "Anguissa",
+      "De Bruyne",
       "Gilmour",
       "McTominay",
-      "Favasuli",
+      "Giovane",
       "Hojlund",
       "Lang"
     ]
@@ -1281,24 +1281,22 @@
       ]
     }
   ],
-  "Marseille": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "De Lange",
-        "Weah",
-        "Egan-Riley",
-        "Aguerd",
-        "Garcia",
-        "Højbjerg",
-        "Nnadi",
-        "Harit",
-        "Abdelli",
-        "Paixão",
-        "Gouiri"
-      ]
-    }
-  ],
+  "Marseille": {
+    "date": "2026-12-13",
+    "xi": [
+      "De Lange",
+      "Weah",
+      "Egan-Riley",
+      "Aguerd",
+      "Garcia",
+      "Hojbjerg",
+      "Nnadi",
+      "Harit",
+      "Abdelli",
+      "Paixao",
+      "Gouiri"
+    ]
+  },
   "Nice": [
     {
       "date": "2026-12-06",

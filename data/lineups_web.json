@@ -967,5 +967,121 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-12-13|Napoli|Milan": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T19:06:18Z",
+    "sources": [
+      "https://www.napolimagazine.com/in-evidenza/articolo/serie-a-napoli-milan-ecco-le-formazioni-ufficiali-del-match-13-12-2026",
+      "https://www.sosfanta.com/squadra/napoli/napoli-milan-formazioni-ufficiali-politano-gila-de-bruyne/"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Milinkovic-Savic",
+        "Di Lorenzo",
+        "Beukema",
+        "Rrahmani",
+        "Olivera",
+        "De Bruyne",
+        "Gilmour",
+        "McTominay",
+        "Giovane",
+        "Hojlund",
+        "Lang"
+      ],
+      "changes": {
+        "out": [
+          "Politano"
+        ],
+        "in": [
+          "Giovane"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-3",
+      "xi": [
+        "Maignan",
+        "Gila",
+        "De Winter",
+        "Pavlovic",
+        "Tomori",
+        "Musah",
+        "Modric",
+        "Moreira",
+        "Hutchinson",
+        "Ramos",
+        "Pulisic"
+      ],
+      "changes": {
+        "out": [
+          "Diawara",
+          "Bartesaghi",
+          "Cisse"
+        ],
+        "in": [
+          "Gila",
+          "Pavlovic",
+          "Hutchinson"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-13|Lyon|Marseille": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T19:06:18Z",
+    "sources": [
+      "https://news.footeo.com/2026/12/13/ol-om-tolisso-en-faux-numero-9-hojbjerg-titulaire-les-compositions-officielles-de-lolympico-20114",
+      "https://www.foot01.com/ligue1/ol-om-les-compos-de-lolympico-20h45-sur-ligue-1"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Greif",
+        "Athekame",
+        "Bacher",
+        "Niakhate",
+        "Tagliafico",
+        "Merah",
+        "Tessmann",
+        "Abner",
+        "Nuamah",
+        "Tolisso",
+        "Nakamura"
+      ],
+      "changes": {
+        "out": [
+          "Himbert"
+        ],
+        "in": [
+          "Tagliafico"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "De Lange",
+        "Weah",
+        "Egan-Riley",
+        "Aguerd",
+        "Garcia",
+        "Hojbjerg",
+        "Nnadi",
+        "Harit",
+        "Abdelli",
+        "Paixao",
+        "Gouiri"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }
