@@ -603,5 +603,130 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-13|Coventry|Aston Villa": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T16:06:46Z",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/aston-villa/news/coventry-aston-villa-starting-lineups-confirmed-emery-makes-surprise-decisions-for-midlands-game_611139.html",
+      "https://www.ysscores.com/en/lineup/5795557/Coventry-City-vs-Aston-Villa"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Rushworth",
+        "van Ewijk",
+        "Thomas",
+        "Pinnock",
+        "Mfuni",
+        "Hamer",
+        "Torp",
+        "Sakamoto",
+        "Rudoni",
+        "Dasilva",
+        "Thomas-Asante"
+      ],
+      "changes": {
+        "out": [
+          "Grimes",
+          "Gboho"
+        ],
+        "in": [
+          "Hamer",
+          "Dasilva"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Suzuki",
+        "Harwood-Bellis",
+        "Lindelof",
+        "Mings",
+        "Maatsen",
+        "Kamara",
+        "Goretzka",
+        "Mbaye",
+        "McGinn",
+        "Manzambi",
+        "Jackson"
+      ],
+      "changes": {
+        "out": [
+          "Cash",
+          "Torres",
+          "Gomes",
+          "Buendia"
+        ],
+        "in": [
+          "Mings",
+          "Kamara",
+          "Goretzka",
+          "Mbaye"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "D1|2026-12-13|Hoffenheim|Bayern Munich": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T16:06:46Z",
+    "sources": [
+      "https://bulinews.com/confirmed-lineups-tsg-hoffenheim-bayern",
+      "https://www.sport1.de/news/fussball/bundesliga/2026/12/bundesliga-hier-lauft-fc-bayern-in-hoffenheim-heute-live-im-tv-stream-ticker",
+      "https://fcbinside.de/2026/12/13/wer-ersetzt-olise-so-startet-der-fc-bayern-bei-der-tsg-hoffenheim/"
+    ],
+    "home": {
+      "formation": "4-1-3-2",
+      "xi": [
+        "Baumann",
+        "Coufal",
+        "Hranáč",
+        "Machida",
+        "Rots",
+        "Avdullahu",
+        "Daghim",
+        "Prass",
+        "Conté",
+        "Asllani",
+        "Hložek"
+      ],
+      "changes": {
+        "out": [
+          "Wimmer"
+        ],
+        "in": [
+          "Hranáč"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Ulreich",
+        "Stanišić",
+        "Upamecano",
+        "Tah",
+        "Ito",
+        "Pavlović",
+        "Bischof",
+        "Karl",
+        "Brown",
+        "Díaz",
+        "Codjo-Evora"
+      ],
+      "changes": {
+        "out": [
+          "Urbig"
+        ],
+        "in": [
+          "Ulreich"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

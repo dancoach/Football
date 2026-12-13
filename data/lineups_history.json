@@ -484,18 +484,18 @@
     ]
   },
   "Aston Villa": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
       "Suzuki",
-      "Cash",
-      "Lindelof",
-      "Torres",
-      "Maatsen",
       "Harwood-Bellis",
-      "Gomes",
+      "Lindelof",
+      "Mings",
+      "Maatsen",
+      "Kamara",
+      "Goretzka",
+      "Mbaye",
       "McGinn",
       "Manzambi",
-      "Buendia",
       "Jackson"
     ]
   },
@@ -660,18 +660,18 @@
     ]
   },
   "Coventry": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
       "Rushworth",
-      "Van Ewijk",
+      "van Ewijk",
       "Thomas",
       "Pinnock",
       "Mfuni",
+      "Hamer",
       "Torp",
-      "Grimes",
       "Sakamoto",
       "Rudoni",
-      "Gboho",
+      "Dasilva",
       "Thomas-Asante"
     ]
   },
@@ -1665,6 +1665,38 @@
       "Mario Soriano",
       "Nsongo",
       "Aubameyang"
+    ]
+  },
+  "Hoffenheim": {
+    "date": "2026-12-13",
+    "xi": [
+      "Baumann",
+      "Coufal",
+      "Hranáč",
+      "Machida",
+      "Rots",
+      "Avdullahu",
+      "Daghim",
+      "Prass",
+      "Conté",
+      "Asllani",
+      "Hložek"
+    ]
+  },
+  "Bayern Munich": {
+    "date": "2026-12-13",
+    "xi": [
+      "Ulreich",
+      "Stanišić",
+      "Upamecano",
+      "Tah",
+      "Ito",
+      "Pavlović",
+      "Bischof",
+      "Karl",
+      "Brown",
+      "Díaz",
+      "Codjo-Evora"
     ]
   }
 }
