@@ -161,6 +161,22 @@
         "Moreira",
         "Schick"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "xi": [
+        "Flekken",
+        "Quansah",
+        "Badé",
+        "Tapsoba",
+        "Gutiérrez",
+        "Fernández",
+        "García",
+        "Diaby",
+        "Maza",
+        "Moreira",
+        "Kofane"
+      ]
     }
   ],
   "Lyon": {
@@ -839,22 +855,40 @@
       "Burkardt"
     ]
   },
-  "Werder Bremen": {
-    "date": "2026-12-05",
-    "xi": [
-      "Hein",
-      "Schmetgens",
-      "Pieper",
-      "Friedl",
-      "Deman",
-      "Reis",
-      "Regeer",
-      "Weiser",
-      "Chuki",
-      "Dinkci",
-      "Füllkrug"
-    ]
-  },
+  "Werder Bremen": [
+    {
+      "date": "2026-12-05",
+      "xi": [
+        "Hein",
+        "Schmetgens",
+        "Pieper",
+        "Friedl",
+        "Deman",
+        "Reis",
+        "Regeer",
+        "Weiser",
+        "Chuki",
+        "Dinkci",
+        "Füllkrug"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "xi": [
+        "Hein",
+        "Arthur",
+        "Pieper",
+        "Friedl",
+        "Schmetgens",
+        "Reis",
+        "Regeer",
+        "Dinkçi",
+        "Chuki",
+        "Grüll",
+        "Füllkrug"
+      ]
+    }
+  ],
   "Lens": {
     "date": "2026-12-12",
     "xi": [

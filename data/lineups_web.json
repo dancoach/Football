@@ -856,5 +856,60 @@
         "from": "expected XI"
       }
     }
+  },
+  "D1|2026-12-13|Werder Bremen|Leverkusen": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T18:11:20Z",
+    "sources": [
+      "https://www.whoscored.com/news/30c-8w-99U-T9roYUeq00Q/show/werder-bremen-vs-bayer-leverkusen-confirmed-lineups",
+      "https://bulinews.com/confirmed-lineups-werder-bremen-bayer-leverkusen",
+      "https://www.vavel.com/en/football/2026/12/13/1283650-werder-bremen-vs-bayer-leverkusen-live-latest-score-goals-and-bundesliga-updates.html"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Hein",
+        "Arthur",
+        "Pieper",
+        "Friedl",
+        "Schmetgens",
+        "Reis",
+        "Regeer",
+        "Dinkçi",
+        "Chuki",
+        "Grüll",
+        "Füllkrug"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Flekken",
+        "Quansah",
+        "Badé",
+        "Tapsoba",
+        "Gutiérrez",
+        "Fernández",
+        "García",
+        "Diaby",
+        "Maza",
+        "Moreira",
+        "Kofane"
+      ],
+      "changes": {
+        "out": [
+          "Schick"
+        ],
+        "in": [
+          "Kofane"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
