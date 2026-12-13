@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:14:14Z",
+ "updated": "2026-12-13T07:14:17Z",
  "teams": {
   "Valencia": {
    "sources": [
@@ -5058,37 +5058,43 @@
    ]
   },
   "Espanol": {
+   "sources": [
+    "https://africa.espn.com/football/team/squad/_/id/88/sort/position",
+    "https://www.espn.com/soccer/team/squad/_/id/88",
+    "minutes for 16 players carried over from the previous squad_stats snapshot where this run found none"
+   ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:17Z",
    "players": [
     {
-     "name": "Àngel Fortuño",
+     "name": "Ángel Fortuño",
      "pos": "G",
      "minutes": 540,
-     "yellow": 1,
+     "yellow": 0,
      "red": 0,
      "fouls": 0,
      "fouls_drawn": 1
     },
     {
-     "name": "Quilindschy",
+     "name": "Marko Dmitrović",
+     "pos": "G",
+     "minutes": 630,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Quilindschy Hartman",
      "pos": "D",
-     "minutes": 494,
+     "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 6,
      "fouls_drawn": 0
     },
     {
-     "name": "Urko",
-     "pos": "M",
-     "minutes": 480,
-     "yellow": 3,
-     "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 5
-    },
-    {
-     "name": "Riedel",
+     "name": "Clemens Riedel",
      "pos": "D",
      "minutes": 633,
      "yellow": 5,
@@ -5097,7 +5103,7 @@
      "fouls_drawn": 3
     },
     {
-     "name": "Cabrera",
+     "name": "Leandro Cabrera",
      "pos": "D",
      "minutes": 900,
      "yellow": 1,
@@ -5106,13 +5112,58 @@
      "fouls_drawn": 4
     },
     {
-     "name": "Puado",
-     "pos": "F",
-     "minutes": 40,
+     "name": "Unai Núñez",
+     "pos": "D",
+     "minutes": 455,
      "yellow": 1,
      "red": 0,
-     "fouls": 1,
-     "fouls_drawn": null
+     "fouls": 3,
+     "fouls_drawn": 4
+    },
+    {
+     "name": "Vanja Drkušić",
+     "pos": "D",
+     "minutes": null,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4,
+     "fouls_drawn": 4
+    },
+    {
+     "name": "Roger Hinojo",
+     "pos": "D",
+     "minutes": 760,
+     "yellow": 5,
+     "red": 0,
+     "fouls": 10,
+     "fouls_drawn": 4
+    },
+    {
+     "name": "Omar El Hilali",
+     "pos": "D",
+     "minutes": 1065,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 23,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "José Ángel López",
+     "pos": "D",
+     "minutes": null,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 3,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Urko González",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 9,
+     "fouls_drawn": 5
     },
     {
      "name": "Edu Expósito",
@@ -5122,15 +5173,6 @@
      "red": 0,
      "fouls": 10,
      "fouls_drawn": 12
-    },
-    {
-     "name": "Roberto",
-     "pos": "F",
-     "minutes": 1137,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 26,
-     "fouls_drawn": 14
     },
     {
      "name": "Pol Lozano",
@@ -5151,76 +5193,13 @@
      "fouls_drawn": 4
     },
     {
-     "name": "Dmitrovic",
-     "pos": "G",
-     "minutes": 630,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 1
-    },
-    {
-     "name": "Nuñez",
-     "pos": "D",
-     "minutes": 455,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 3,
-     "fouls_drawn": 4
-    },
-    {
-     "name": "Bryan",
-     "pos": "F",
-     "minutes": 457,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 15
-    },
-    {
-     "name": "Vanja",
-     "pos": "D",
-     "minutes": 361,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 4
-    },
-    {
-     "name": "Jofre",
-     "pos": "F",
-     "minutes": 18,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Marcos",
-     "pos": "F",
-     "minutes": 244,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "G. Moscardo",
+     "name": "Gabriel Moscardo",
      "pos": "M",
      "minutes": 229,
      "yellow": 2,
      "red": 0,
      "fouls": 3,
      "fouls_drawn": 2
-    },
-    {
-     "name": "R. Hinojo",
-     "pos": "D",
-     "minutes": 760,
-     "yellow": 5,
-     "red": 0,
-     "fouls": 10,
-     "fouls_drawn": 4
     },
     {
      "name": "Cala",
@@ -5232,25 +5211,7 @@
      "fouls_drawn": 8
     },
     {
-     "name": "El Hilali",
-     "pos": "D",
-     "minutes": 1065,
-     "yellow": 2,
-     "red": 1,
-     "fouls": 23,
-     "fouls_drawn": 9
-    },
-    {
-     "name": "Dolan",
-     "pos": "F",
-     "minutes": 640,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 10
-    },
-    {
-     "name": "Bauza",
+     "name": "Rafael Bauzà",
      "pos": "M",
      "minutes": 233,
      "yellow": 2,
@@ -5259,34 +5220,79 @@
      "fouls_drawn": 9
     },
     {
-     "name": "Javi H.",
+     "name": "Javi Hernández",
      "pos": "M",
-     "minutes": 907,
+     "minutes": null,
      "yellow": 2,
      "red": 0,
      "fouls": 22,
      "fouls_drawn": 18
     },
     {
-     "name": "Jose Angel",
-     "pos": "D",
-     "minutes": 119,
-     "yellow": 0,
+     "name": "Javi Puado",
+     "pos": "F",
+     "minutes": 40,
+     "yellow": 1,
      "red": 0,
-     "fouls": 3,
-     "fouls_drawn": null
+     "fouls": 1,
+     "fouls_drawn": 0
     },
     {
-     "name": "Jan Peries",
+     "name": "Roberto Fernández",
      "pos": "F",
-     "minutes": 13,
+     "minutes": null,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 26,
+     "fouls_drawn": 14
+    },
+    {
+     "name": "Bryan Zaragoza",
+     "pos": "F",
+     "minutes": null,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 4,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Jofre Carreras",
+     "pos": "F",
+     "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": null
+     "fouls_drawn": 1
     },
     {
-     "name": "A. Santiago",
+     "name": "Marcos Fernández",
+     "pos": "F",
+     "minutes": null,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 7,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Tyrhys Dolan",
+     "pos": "F",
+     "minutes": 640,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 11,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Jan Peries Duran",
+     "pos": "F",
+     "minutes": null,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Alejandro Santiago",
      "pos": "F",
      "minutes": 249,
      "yellow": 1,
@@ -5294,12 +5300,6 @@
      "fouls": 6,
      "fouls_drawn": 5
     }
-   ],
-   "sources": [
-    "https://www.laliga.com/clubes/rcd-espanyol/estadisticas",
-    "https://www.statmuse.com/fc/ask/girona-and-espanyol-player-most-fouls-won-per-minute-this-season?l=laliga",
-    "https://www.statmuse.com/fc/ask/player-with-most-fouls-committed-on-espanyol-in-la-liga",
-    "https://www.fotmob.com/teams/8558/stats/players"
    ]
   },
   "Getafe": {
@@ -9021,14 +9021,15 @@
   },
   "Leverkusen": {
    "sources": [
+    "https://africa.espn.com/football/team/squad/_/id/131/sort/foulsCommitted",
     "https://www.espn.com/soccer/team/squad/_/id/131",
-    "https://www.fotmob.com/teams/8178/stats/players",
-    "https://statz.ai/team/bayer-04-leverkusen/fouls"
+    "minutes for 3 players carried over from the previous squad_stats snapshot where this run found none"
    ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:17Z",
    "players": [
     {
-     "name": "Flekken",
+     "name": "Mark Flekken",
      "pos": "G",
      "minutes": 900,
      "yellow": 0,
@@ -9037,61 +9038,7 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Blaswich",
-     "pos": "G",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Medina",
-     "pos": "D",
-     "minutes": null,
-     "yellow": 4,
-     "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 6
-    },
-    {
-     "name": "Gutiérrez",
-     "pos": "D",
-     "minutes": 893,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 8,
-     "fouls_drawn": 7
-    },
-    {
-     "name": "Quansah",
-     "pos": "D",
-     "minutes": null,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 10,
-     "fouls_drawn": 5
-    },
-    {
-     "name": "Badé",
-     "pos": "D",
-     "minutes": null,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 2,
-     "fouls_drawn": 1
-    },
-    {
-     "name": "Tapsoba",
-     "pos": "D",
-     "minutes": 888,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 5
-    },
-    {
-     "name": "Oermann",
+     "name": "Tim Oermann",
      "pos": "D",
      "minutes": null,
      "yellow": 0,
@@ -9109,7 +9056,16 @@
      "fouls_drawn": 3
     },
     {
-     "name": "Doué",
+     "name": "Loïc Badé",
+     "pos": "D",
+     "minutes": null,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 2,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Guela Doué",
      "pos": "D",
      "minutes": null,
      "yellow": 1,
@@ -9118,88 +9074,52 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Equi Fernández",
-     "pos": "M",
-     "minutes": null,
-     "yellow": 3,
+     "name": "Edmond Tapsoba",
+     "pos": "D",
+     "minutes": 888,
+     "yellow": 2,
      "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 18
+     "fouls": 6,
+     "fouls_drawn": 6
     },
     {
-     "name": "Hofmann",
-     "pos": "M",
+     "name": "Jarell Quansah",
+     "pos": "D",
      "minutes": null,
      "yellow": 1,
      "red": 0,
-     "fouls": 2,
-     "fouls_drawn": 0
+     "fouls": 10,
+     "fouls_drawn": 5
     },
     {
-     "name": "Andrich",
-     "pos": "M",
-     "minutes": null,
-     "yellow": 0,
+     "name": "Miguel Gutiérrez",
+     "pos": "D",
+     "minutes": 893,
+     "yellow": 2,
      "red": 0,
-     "fouls": 6,
-     "fouls_drawn": 3
-    },
-    {
-     "name": "Tillman",
-     "pos": "M",
-     "minutes": null,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 5,
+     "fouls": 12,
      "fouls_drawn": 8
     },
     {
-     "name": "Aleix García",
-     "pos": "M",
+     "name": "Facundo Medina",
+     "pos": "D",
      "minutes": null,
-     "yellow": 2,
+     "yellow": 4,
      "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 4
+     "fouls": 14,
+     "fouls_drawn": 7
     },
     {
-     "name": "Maza",
-     "pos": "M",
-     "minutes": null,
-     "yellow": 3,
-     "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 16
-    },
-    {
-     "name": "Doğanay",
-     "pos": "M",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Culbreath",
-     "pos": "M",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Moreira",
+     "name": "Victor Boniface",
      "pos": "F",
      "minutes": null,
-     "yellow": 2,
+     "yellow": 0,
      "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 13
+     "fouls": 0,
+     "fouls_drawn": 0
     },
     {
-     "name": "Terrier",
+     "name": "Martin Terrier",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
@@ -9208,70 +9128,105 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Schick",
-     "pos": "F",
+     "name": "Jonas Hofmann",
+     "pos": "M",
      "minutes": null,
      "yellow": 1,
      "red": 0,
-     "fouls": 10,
-     "fouls_drawn": 8
+     "fouls": 2,
+     "fouls_drawn": 1
     },
     {
-     "name": "Diaby",
+     "name": "Aleix García",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 4,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Nathan Tella",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "Boniface",
-     "pos": "F",
-     "minutes": null,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Tella",
-     "pos": "F",
-     "minutes": null,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 3,
+     "fouls": 4,
      "fouls_drawn": 3
     },
     {
-     "name": "Ben Seghir",
-     "pos": "F",
-     "minutes": 0,
+     "name": "Robert Andrich",
+     "pos": "M",
+     "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
+     "fouls": 6,
+     "fouls_drawn": 3
     },
     {
-     "name": "Kofane",
+     "name": "Malik Tillman",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 6,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Moussa Diaby",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 1
+     "fouls_drawn": 2
     },
     {
-     "name": "Buck",
+     "name": "Ezequiel Fernández",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 8,
+     "fouls_drawn": 19
+    },
+    {
+     "name": "Christian Kofane",
      "pos": "F",
-     "minutes": 0,
+     "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
+     "fouls": 8,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Patrik Schick",
+     "pos": "F",
+     "minutes": null,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 10,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Afonso Moreira",
+     "pos": "F",
+     "minutes": null,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 11,
+     "fouls_drawn": 19
+    },
+    {
+     "name": "Ibrahim Maza",
+     "pos": "M",
+     "minutes": null,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 20
     }
-   ],
-   "note": "Cards/fouls/fouls drawn: ESPN squad page (Bundesliga 2026/27). Minutes only for Fotmob league top-3 (Flekken 900, Gutiérrez 893, Tapsoba 888) and 0 for players with 0 ESPN league apps; others null (no league-only minutes table reachable)."
+   ]
   },
   "Lyon": {
    "sources": [
@@ -17775,9 +17730,12 @@
   },
   "Torino": {
    "sources": [
-    "https://www.espn.com/soccer/team/squad/_/id/239/torino"
+    "https://www.espn.com/soccer/team/squad/_/id/239",
+    "https://www.espn.co.uk/football/team/stats/_/id/239",
+    "https://www.fotmob.com/teams/9804/stats/torino/players"
    ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:17Z",
    "players": [
     {
      "name": "Lucas Perri",
@@ -17786,8 +17744,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0,
-     "apps": 11
+     "fouls_drawn": 0
     },
     {
      "name": "Diego Mascardi",
@@ -17796,8 +17753,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0,
-     "apps": 2
+     "fouls_drawn": 0
     },
     {
      "name": "Nathan Patterson",
@@ -17806,8 +17762,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 6,
-     "fouls_drawn": 2,
-     "apps": 6
+     "fouls_drawn": 3
     },
     {
      "name": "Eray Cömert",
@@ -17816,8 +17771,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 2,
-     "fouls_drawn": 3,
-     "apps": 5
+     "fouls_drawn": 3
     },
     {
      "name": "Ricardo Rodríguez",
@@ -17826,28 +17780,25 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0,
-     "apps": 2
+     "fouls_drawn": 0
     },
     {
      "name": "Pietro Comuzzo",
      "pos": "D",
-     "minutes": null,
+     "minutes": 1055,
      "yellow": 2,
      "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 2,
-     "apps": 12
+     "fouls": 13,
+     "fouls_drawn": 2
     },
     {
      "name": "Saúl Coco",
      "pos": "D",
-     "minutes": null,
+     "minutes": 1120,
      "yellow": 2,
      "red": 0,
      "fouls": 9,
-     "fouls_drawn": 12,
-     "apps": 13
+     "fouls_drawn": 13
     },
     {
      "name": "Niccolò Fortini",
@@ -17856,18 +17807,16 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 5,
-     "apps": 6
+     "fouls_drawn": 5
     },
     {
-     "name": "Adrian Ismajli",
+     "name": "Ardian Ismajli",
      "pos": "D",
      "minutes": null,
      "yellow": 2,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 4,
-     "apps": 11
+     "fouls_drawn": 5
     },
     {
      "name": "Rafik Belghali",
@@ -17875,49 +17824,44 @@
      "minutes": null,
      "yellow": 2,
      "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 0,
-     "apps": 10
+     "fouls": 12,
+     "fouls_drawn": 1
     },
     {
-     "name": "Emirhan Ilkhan",
+     "name": "Emirhan İlkhan",
      "pos": "M",
      "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 2,
-     "fouls_drawn": 7,
-     "apps": 7
+     "fouls_drawn": 7
     },
     {
      "name": "Rolando Mandragora",
      "pos": "M",
      "minutes": null,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 12,
-     "apps": 8
+     "fouls": 14,
+     "fouls_drawn": 12
     },
     {
-     "name": "Nikola Vlasic",
+     "name": "Nikola Vlašić",
      "pos": "M",
-     "minutes": null,
+     "minutes": 992,
      "yellow": 0,
      "red": 0,
      "fouls": 11,
-     "fouls_drawn": 7,
-     "apps": 13
+     "fouls_drawn": 7
     },
     {
      "name": "Gaetano Oristanio",
      "pos": "M",
      "minutes": null,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
-     "fouls": 1,
-     "fouls_drawn": 3,
-     "apps": 5
+     "fouls": 3,
+     "fouls_drawn": 4
     },
     {
      "name": "Daniel Bragança",
@@ -17926,8 +17870,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 11,
-     "apps": 11
+     "fouls_drawn": 11
     },
     {
      "name": "Cesare Casadei",
@@ -17935,9 +17878,8 @@
      "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 3,
-     "fouls_drawn": 2,
-     "apps": 5
+     "fouls": 4,
+     "fouls_drawn": 3
     },
     {
      "name": "Kian Fitz-Jim",
@@ -17946,18 +17888,16 @@
      "yellow": 0,
      "red": 0,
      "fouls": 2,
-     "fouls_drawn": 6,
-     "apps": 8
+     "fouls_drawn": 6
     },
     {
      "name": "Gvidas Gineitis",
      "pos": "M",
      "minutes": null,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 14,
-     "apps": 12
+     "fouls": 13,
+     "fouls_drawn": 16
     },
     {
      "name": "Alessio Cacciamani",
@@ -17966,8 +17906,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 9,
-     "fouls_drawn": 19,
-     "apps": 12
+     "fouls_drawn": 19
     },
     {
      "name": "Zakaria Aboukhlal",
@@ -17976,8 +17915,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 4,
-     "fouls_drawn": 2,
-     "apps": 7
+     "fouls_drawn": 2
     },
     {
      "name": "Pietro Pellegri",
@@ -17986,18 +17924,16 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 1,
-     "apps": 1
+     "fouls_drawn": 1
     },
     {
-     "name": "Sandro Kulenovic",
+     "name": "Sandro Kulenović",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 4,
-     "fouls_drawn": 0,
-     "apps": 9
+     "fouls_drawn": 0
     },
     {
      "name": "Giovanni Simeone",
@@ -18006,8 +17942,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 9,
-     "fouls_drawn": 18,
-     "apps": 13
+     "fouls_drawn": 22
     },
     {
      "name": "Ché Adams",
@@ -18015,9 +17950,8 @@
      "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 8,
-     "apps": 11
+     "fouls": 7,
+     "fouls_drawn": 8
     },
     {
      "name": "Duván Zapata",
@@ -18025,19 +17959,19 @@
      "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 2,
-     "fouls_drawn": 4,
-     "apps": 6
+     "fouls": 3,
+     "fouls_drawn": 4
     }
-   ],
-   "updated": "2026-12-06T07:29:21Z"
+   ]
   },
   "Lazio": {
    "sources": [
-    "https://global.espn.com/football/team/squad/_/id/112/ita.lazio_rome",
-    "minutes for 17 players: https://www.statmuse.com/fc/ask/lazio-players-with-most-shots-this-season (Serie A 2026-27, players with a shot only)"
+    "https://espndeportes.espn.com/futbol/equipo/plantel/_/id/112/ita.1",
+    "https://africa.espn.com/football/team/squad/_/id/112/sort/goalsConceded",
+    "minutes for 17 players carried over from the previous squad_stats snapshot where this run found none"
    ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:17Z",
    "players": [
     {
      "name": "Christos Mandas",
@@ -18045,9 +17979,8 @@
      "minutes": null,
      "yellow": 0,
      "red": 0,
-     "fouls": 1,
-     "fouls_drawn": 1,
-     "apps": 13
+     "fouls": 2,
+     "fouls_drawn": 1
     },
     {
      "name": "Diogo Leite",
@@ -18056,8 +17989,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 2,
-     "apps": 7
+     "fouls_drawn": 2
     },
     {
      "name": "Luca Pellegrini",
@@ -18066,8 +17998,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 2,
-     "fouls_drawn": 0,
-     "apps": 1
+     "fouls_drawn": 0
     },
     {
      "name": "Danilho Doekhi",
@@ -18075,9 +18006,8 @@
      "minutes": 502,
      "yellow": 1,
      "red": 0,
-     "fouls": 6,
-     "fouls_drawn": 4,
-     "apps": 6
+     "fouls": 8,
+     "fouls_drawn": 5
     },
     {
      "name": "Romano Floriani",
@@ -18086,8 +18016,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 15,
-     "fouls_drawn": 6,
-     "apps": 13
+     "fouls_drawn": 6
     },
     {
      "name": "Nuno Tavares",
@@ -18096,18 +18025,16 @@
      "yellow": 0,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 10,
-     "apps": 11
+     "fouls_drawn": 10
     },
     {
      "name": "Alfonso Pedraza",
      "pos": "D",
      "minutes": 424,
-     "yellow": 1,
+     "yellow": 2,
      "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 5,
-     "apps": 12
+     "fouls": 6,
+     "fouls_drawn": 5
     },
     {
      "name": "Oliver Provstgaard",
@@ -18116,28 +18043,25 @@
      "yellow": 3,
      "red": 0,
      "fouls": 17,
-     "fouls_drawn": 1,
-     "apps": 11
+     "fouls_drawn": 1
     },
     {
-     "name": "Josip Sutalo",
+     "name": "Josip Šutalo",
      "pos": "D",
      "minutes": 596,
      "yellow": 0,
      "red": 0,
      "fouls": 3,
-     "fouls_drawn": 2,
-     "apps": 8
+     "fouls_drawn": 2
     },
     {
-     "name": "Adam Marusic",
+     "name": "Adam Marušić",
      "pos": "D",
      "minutes": null,
      "yellow": 0,
      "red": 0,
      "fouls": 1,
-     "fouls_drawn": 1,
-     "apps": 1
+     "fouls_drawn": 1
     },
     {
      "name": "Nicolò Rovella",
@@ -18146,18 +18070,16 @@
      "yellow": 0,
      "red": 0,
      "fouls": 2,
-     "fouls_drawn": 3,
-     "apps": 4
+     "fouls_drawn": 3
     },
     {
      "name": "Fisayo Dele-Bashiru",
      "pos": "M",
      "minutes": 320,
      "yellow": 0,
-     "red": 0,
-     "fouls": 1,
-     "fouls_drawn": 5,
-     "apps": 9
+     "red": 1,
+     "fouls": 2,
+     "fouls_drawn": 5
     },
     {
      "name": "Mattia Zaccagni",
@@ -18165,9 +18087,8 @@
      "minutes": 910,
      "yellow": 3,
      "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 22,
-     "apps": 11
+     "fouls": 10,
+     "fouls_drawn": 23
     },
     {
      "name": "Davide Frattesi",
@@ -18176,8 +18097,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 13,
-     "fouls_drawn": 16,
-     "apps": 13
+     "fouls_drawn": 17
     },
     {
      "name": "Reda Belahyane",
@@ -18186,8 +18106,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 5,
-     "fouls_drawn": 3,
-     "apps": 12
+     "fouls_drawn": 3
     },
     {
      "name": "Kenneth Taylor",
@@ -18196,8 +18115,7 @@
      "yellow": 2,
      "red": 0,
      "fouls": 10,
-     "fouls_drawn": 15,
-     "apps": 12
+     "fouls_drawn": 15
     },
     {
      "name": "Manuel Lazzari",
@@ -18206,8 +18124,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 4,
-     "fouls_drawn": 3,
-     "apps": 8
+     "fouls_drawn": 4
     },
     {
      "name": "Danilo Cataldi",
@@ -18216,8 +18133,7 @@
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0,
-     "apps": 1
+     "fouls_drawn": 0
     },
     {
      "name": "Andrea Pinamonti",
@@ -18226,8 +18142,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 8,
-     "fouls_drawn": 3,
-     "apps": 11
+     "fouls_drawn": 6
     },
     {
      "name": "Gustav Isaksen",
@@ -18236,8 +18151,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 10,
-     "fouls_drawn": 28,
-     "apps": 13
+     "fouls_drawn": 33
     },
     {
      "name": "Tijjani Noslin",
@@ -18245,9 +18159,8 @@
      "minutes": 816,
      "yellow": 0,
      "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 5,
-     "apps": 12
+     "fouls": 6,
+     "fouls_drawn": 5
     },
     {
      "name": "Matteo Cancellieri",
@@ -18256,8 +18169,7 @@
      "yellow": 1,
      "red": 0,
      "fouls": 8,
-     "fouls_drawn": 8,
-     "apps": 9
+     "fouls_drawn": 9
     },
     {
      "name": "Albert Gudmundsson",
@@ -18266,11 +18178,9 @@
      "yellow": 0,
      "red": 0,
      "fouls": 5,
-     "fouls_drawn": 0,
-     "apps": 5
+     "fouls_drawn": 0
     }
-   ],
-   "updated": "2026-12-06T07:29:21Z"
+   ]
   },
   "Udinese": {
    "sources": [
