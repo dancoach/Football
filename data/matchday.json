@@ -1,2329 +1,6 @@
 {
- "updated": "2026-12-12T07:13:34Z",
+ "updated": "2026-12-13T07:13:51Z",
  "fixtures": {
-  "SP1|2026-12-12|Levante|Alaves": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Ryan",
-     "Nacho Pérez",
-     "Dela",
-     "Mandi",
-     "Marc Santos",
-     "Olasagasti",
-     "Requena",
-     "Brugué",
-     "Iván Romero",
-     "Thiago Fernández",
-     "Etta Eyong"
-    ],
-    "absent": [
-     {
-      "name": "Oriol Rey",
-      "status": "out",
-      "reason": "Left thigh muscle injury"
-     },
-     {
-      "name": "Toljan",
-      "status": "out",
-      "reason": "Right hamstring injury"
-     },
-     {
-      "name": "Manu Sánchez",
-      "status": "out",
-      "reason": "Torn left ACL and meniscus"
-     }
-    ]
-   },
-   "away": {
-    "formation": "5-3-2",
-    "xi": [
-     "Sivera",
-     "Ángel Pérez",
-     "Tenaglia",
-     "Koski",
-     "Jonny",
-     "Abde Rebbach",
-     "Pablo Ibáñez",
-     "Denis Suárez",
-     "Antonio Blanco",
-     "Toni Martínez",
-     "Mariano Díaz"
-    ],
-    "absent": [
-     {
-      "name": "Facundo Garcés",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Mikel Rodríguez",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Lucas Boyé",
-      "status": "doubt",
-      "reason": "Gracilis muscle injury; trained with group, decision at last minute"
-     },
-     {
-      "name": "Hugo Novoa",
-      "status": "doubt",
-      "reason": "Hamstring injury, partially back in training"
-     },
-     {
-      "name": "Guevara",
-      "status": "doubt",
-      "reason": "Facial (cheekbone) fracture, training with mask"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Mateo Busquets Ferrer",
-    "source": "https://nortexpres.com/previa-levante-alaves-crisis-local/ (11 Dec 2026, citing CTA designation)",
-    "games": 8,
-    "cardsPerGame": 3.5,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.futbolfantasy.com/laliga/noticias/156864-posibles-alineaciones-y-previa-fantasy-del-levante-alaves",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/partido/26/5/16/levante-alaves",
-    "https://rfef.es/es/federacion/arbitros/designaciones",
-    "https://nortexpres.com/previa-levante-alaves-crisis-local/",
-    "https://www.comuniate.com/noticias/39614/levante-alaves-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
-    "https://www.fichajes.com/espana/primera-division/arbitros"
-   ]
-  },
-  "I1|2026-12-12|Cagliari|Venezia": {
-   "home": {
-    "formation": "4-3-2-1",
-    "xi": [
-     "Caprile",
-     "Ze Pedro",
-     "Rodriguez",
-     "Obert",
-     "Grandu",
-     "Romano",
-     "Winks",
-     "Adopo",
-     "Fazzini",
-     "Maldini",
-     "Nzola"
-    ],
-    "absent": [
-     {
-      "name": "Mendy",
-      "status": "out",
-      "reason": "suspended (red card, 2 matches)"
-     },
-     {
-      "name": "Deiola",
-      "status": "out",
-      "reason": "suspended (yellow card accumulation)"
-     },
-     {
-      "name": "Mina",
-      "status": "out",
-      "reason": "thigh injury"
-     },
-     {
-      "name": "Felici",
-      "status": "out",
-      "reason": "ACL knee injury (expected back 09/02)"
-     },
-     {
-      "name": "Liteta",
-      "status": "out",
-      "reason": "MCL knee injury"
-     },
-     {
-      "name": "Kofler",
-      "status": "doubt",
-      "reason": "knee injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-5-2",
-    "xi": [
-     "Stankovic",
-     "Halhal",
-     "Moreno",
-     "Juan Jesus",
-     "Hainaut",
-     "Kike Perez",
-     "Sohm",
-     "Busio",
-     "Haps",
-     "Yeboah",
-     "Adams"
-    ],
-    "absent": [
-     {
-      "name": "Pozzi",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Franjic",
-      "status": "doubt",
-      "reason": "shoulder injury"
-     },
-     {
-      "name": "Sverko",
-      "status": "out",
-      "reason": "hip injury"
-     },
-     {
-      "name": "Duncan",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Feliciani",
-    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "games": 4,
-    "cardsPerGame": 2.0,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.fantamaster.it/probabili-formazioni-cagliari-venezia-15-giornata-seriea-2026-2027/",
-    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
-    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
-    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
-    "https://www.squawka.com/en/news/previews/cagliari-vs-venezia-predictions-betting-tips-12-12-26/",
-    "https://www.sportsgambler.com/betting-tips/football/cagliari-vs-venezia-prediction-lineups-odds-2026-12-12/",
-    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "https://statz.ai/referee/ermanno-feliciani"
-   ]
-  },
-  "D1|2026-12-12|Dortmund|Augsburg": {
-   "home": {
-    "formation": "3-3-2-2",
-    "xi": [
-     "Meyer",
-     "Gadou",
-     "Schlotterbeck",
-     "Bensebaini",
-     "Ryerson",
-     "Veerman",
-     "Beier",
-     "Bellingham",
-     "Nmecha",
-     "Silva",
-     "Guirassy"
-    ],
-    "absent": [
-     {
-      "name": "Can",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Kobel",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Konstantelias",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Lerma",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "Karetsas",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Reggiani",
-      "status": "out",
-      "reason": "foot"
-     },
-     {
-      "name": "Inacio",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Svensson",
-      "status": "doubt",
-      "reason": "hip"
-     },
-     {
-      "name": "Sabitzer",
-      "status": "doubt",
-      "reason": "illness"
-     },
-     {
-      "name": "Anton",
-      "status": "doubt",
-      "reason": "knock"
-     },
-     {
-      "name": "dos Santos",
-      "status": "doubt",
-      "reason": "illness"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Dahmen",
-     "Bah",
-     "Keitel",
-     "Brackelmann",
-     "Wolf",
-     "Fellhauer",
-     "Rieder",
-     "Behrens",
-     "Kade",
-     "Ibrahimović",
-     "Ribeiro"
-    ],
-    "absent": [
-     {
-      "name": "Banks",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Mounie",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Matsima",
-      "status": "doubt",
-      "reason": "groin"
-     },
-     {
-      "name": "Gouweleeuw",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Massengo",
-      "status": "out",
-      "reason": "muscle"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Bastian Dankert",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59394/dortmund-augsburg-bundesliga-im-liveticker.html",
-    "games": 5,
-    "cardsPerGame": 4.0,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-dortmund-vs-fc-augsburg/lineup",
-    "https://buli-tipphilfe.de/1-bundesliga-events/borussia-dortmund/fc-augsburg",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59394/dortmund-augsburg-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/14473-bastian-dankert",
-    "https://starting11.com/fixtures/borussia-dortmund-vs-fc-augsburg-20261212"
-   ]
-  },
-  "D1|2026-12-12|Stuttgart|Union Berlin": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Seimen",
-     "Jeltsch",
-     "Jaquez",
-     "Hendriks",
-     "Leweling",
-     "Prömel",
-     "Stiller",
-     "Führich",
-     "El Khannouss",
-     "Undav",
-     "Pejčinović"
-    ],
-    "absent": [
-     {
-      "name": "Chabot",
-      "status": "out",
-      "reason": "thigh muscle injury"
-     },
-     {
-      "name": "Spalt",
-      "status": "out",
-      "reason": "hip injury"
-     },
-     {
-      "name": "Zagadou",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Diehl",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Stergiou",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Drljaca",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Mittelstädt",
-      "status": "doubt",
-      "reason": "muscular problems"
-     },
-     {
-      "name": "Hendriks",
-      "status": "doubt",
-      "reason": "blow to metatarsal"
-     },
-     {
-      "name": "Prömel",
-      "status": "doubt",
-      "reason": "availability open"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-3-2-2",
-    "xi": [
-     "Rønnow",
-     "van den Bosch",
-     "Querfeld",
-     "Rothe",
-     "Haberer",
-     "Aebischer",
-     "Köhn",
-     "Jeong",
-     "Schäfer",
-     "Ilić",
-     "Latte Lath"
-    ],
-    "absent": [
-     {
-      "name": "Markgraf",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Uduokhai",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Juranovic",
-      "status": "out",
-      "reason": "illness"
-     },
-     {
-      "name": "Khedira",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Skov",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Nsoki",
-      "status": "out",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Matthias Jöllenbeck",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59400/stuttgart-union-bundesliga-im-liveticker.html",
-    "games": 4,
-    "cardsPerGame": 5.0,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/vfb-stuttgart-vs-1-fc-union-berlin/lineup",
-    "https://buli-tipphilfe.de/1-bundesliga-events/vfb-stuttgart/union-berlin",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59400/stuttgart-union-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/12145-matthias-jollenbeck"
-   ]
-  },
-  "D1|2026-12-12|FC Koln|RB Leipzig": {
-   "home": {
-    "formation": "3-3-2-2",
-    "xi": [
-     "Schwäbe",
-     "Sebulonsen",
-     "Simpson-Pusey",
-     "Krauß",
-     "Thielmann",
-     "Okon-Engstler",
-     "Sosa",
-     "Maina",
-     "Moore",
-     "Bülter",
-     "El Mala"
-    ],
-    "absent": [
-     {
-      "name": "Castro-Montes",
-      "status": "out",
-      "reason": "calf injury"
-     },
-     {
-      "name": "Skhiri",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Rondic",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "Schmied",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "van den Berg",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "Dallinga",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Hubers",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Lochoshvili",
-      "status": "doubt",
-      "reason": "minor knock"
-     },
-     {
-      "name": "Schwäbe",
-      "status": "doubt",
-      "reason": "back problems"
-     },
-     {
-      "name": "Krauß",
-      "status": "doubt",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Vandevoordt",
-     "Baku",
-     "Orbán",
-     "Lukeba",
-     "Raum",
-     "El Aynaoui",
-     "Banzuzi",
-     "Gruda",
-     "Baumgartner",
-     "Nusa",
-     "Rômulo"
-    ],
-    "absent": [
-     {
-      "name": "Ouedraogo",
-      "status": "out",
-      "reason": "shoulder"
-     },
-     {
-      "name": "Guiu",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Seiwald",
-      "status": "out",
-      "reason": "calf"
-     },
-     {
-      "name": "Zingerle",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Estève",
-      "status": "out",
-      "reason": "face injury"
-     },
-     {
-      "name": "Lukeba",
-      "status": "doubt",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Robert Hartmann",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59392/koeln-leipzig-bundesliga-im-liveticker.html",
-    "games": 4,
-    "cardsPerGame": 5.5,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/1-fc-koeln-vs-rb-leipzig/lineup",
-    "https://www.buli-tipphilfe.de/1-bundesliga-events/1-fc-koeln/rb-leipzig",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59392/koeln-leipzig-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/15803-robert-hartmann",
-    "https://starting11.com/fixtures/1-fc-k-ln-vs-rb-leipzig-20261212"
-   ]
-  },
-  "D1|2026-12-12|Paderborn|Elversberg": {
-   "home": {
-    "formation": "3-3-2-2",
-    "xi": [
-     "Noll",
-     "Götze",
-     "Scheller",
-     "Hansen",
-     "Lippmann",
-     "Castañeda",
-     "Obermair",
-     "Müller",
-     "Baack",
-     "Marino",
-     "Tigges"
-    ],
-    "absent": [
-     {
-      "name": "Curda",
-      "status": "out",
-      "reason": "thigh fracture (approx. four months)"
-     },
-     {
-      "name": "Hoffmeier",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Gayret",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Vidović",
-      "status": "doubt",
-      "reason": "shin injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Kristof",
-     "Sirch",
-     "Pinckert",
-     "Rohr",
-     "Günther",
-     "Keidel",
-     "Poręba",
-     "Petkov",
-     "Onyeka",
-     "Zimmerschied",
-     "Futkeu"
-    ],
-    "absent": [
-     {
-      "name": "Campbell",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Seifert",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Mickelson",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Gyamerah",
-      "status": "doubt",
-      "reason": "illness"
-     },
-     {
-      "name": "Darvich",
-      "status": "doubt",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Florian Badstübner",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59397/paderborn-elversberg-bundesliga-im-liveticker.html",
-    "games": 6,
-    "cardsPerGame": 3.5,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/sc-paderborn-07-vs-sv-elversberg/lineup",
-    "https://www.buli-tipphilfe.de/sportwetten-tipps/paderborn-elversberg-wett-tipp-prognose-bundesliga-2026-27",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59397/paderborn-elversberg-bundesliga-im-liveticker.html",
-    "https://valuestats.com/pt/arbitro/11719-florian-badstubner",
-    "https://starting11.com/fixtures/sc-paderborn-07-vs-sv-elversberg-20261212"
-   ]
-  },
-  "E0|2026-12-12|Fulham|Brentford": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Leno",
-     "Castagne",
-     "Affengruber",
-     "Bassey",
-     "Robinson",
-     "Berge",
-     "Charles",
-     "Sessegnon",
-     "Larsson",
-     "Palacios",
-     "Muniz"
-    ],
-    "absent": [
-     {
-      "name": "Bassey",
-      "status": "out",
-      "reason": "suspended (yellow cards) per starting11; conflicts with Squawka XI which includes him"
-     },
-     {
-      "name": "Lecomte",
-      "status": "out",
-      "reason": "calf (Squawka) / Achilles (starting11)"
-     },
-     {
-      "name": "Bobb",
-      "status": "out",
-      "reason": "groin"
-     },
-     {
-      "name": "Smith Rowe",
-      "status": "doubt",
-      "reason": "groin (Squawka doubt; starting11 lists out)"
-     },
-     {
-      "name": "Andersen",
-      "status": "doubt",
-      "reason": "knee (Squawka doubt; starting11 lists out)"
-     },
-     {
-      "name": "Sessegnon",
-      "status": "doubt",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Larsson",
-      "status": "doubt",
-      "reason": "muscle"
-     },
-     {
-      "name": "King",
-      "status": "doubt",
-      "reason": "ankle"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Kelleher",
-     "Kayode",
-     "Ajer",
-     "van den Berg",
-     "Lewis-Potter",
-     "Sangare",
-     "Janelt",
-     "Anthony",
-     "Damsgaard",
-     "Ouattara",
-     "Thiago"
-    ],
-    "absent": [
-     {
-      "name": "Hickey",
-      "status": "out",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Wilson",
-      "status": "out",
-      "reason": "foot"
-     },
-     {
-      "name": "Collins",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Henry",
-      "status": "out",
-      "reason": "hip"
-     },
-     {
-      "name": "Furo",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Milambo",
-      "status": "doubt",
-      "reason": "not stated"
-     },
-     {
-      "name": "Schuster",
-      "status": "doubt",
-      "reason": "injury (type not stated)"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Chris Kavanagh",
-    "source": "starting11.com fixture page (fixture pairing); premierleague.com MW15 2026/27 appointments list (published 10 Dec 2026) confirms Kavanagh appointed as a MW15 referee",
-    "games": 10,
-    "cardsPerGame": 4.6,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.squawka.com/us/news/premier-league/match-preview-fulham-vs-brentford-12-12-26-premier-league/",
-    "https://starting11.com/fixtures/fulham-vs-brentford-20261212",
-    "https://www.sportsmole.co.uk/football/premier-league/fulham-vs-brentford_game_264324.html",
-    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
-    "https://www.soccerbase.com/referees/home.sd?comp_id=1"
-   ]
-  },
-  "E0|2026-12-12|Ipswich|Newcastle": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Walton",
-     "O'Shea",
-     "Diop",
-     "Greaves",
-     "Ouattara",
-     "Florentino",
-     "Lukic",
-     "Davis",
-     "Fatawu",
-     "Enciso",
-     "Emersonn"
-    ],
-    "absent": [
-     {
-      "name": "Palacios",
-      "status": "out",
-      "reason": "thigh/hamstring"
-     },
-     {
-      "name": "Furlong",
-      "status": "out",
-      "reason": "knee (starting11 now lists out)"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Hornicek",
-     "Livramento",
-     "Thiaw",
-     "Burn",
-     "Hall",
-     "Miley",
-     "Ramsey",
-     "Elanga",
-     "Willock",
-     "Barnes",
-     "Osula"
-    ],
-    "absent": [
-     {
-      "name": "Dedic",
-      "status": "out",
-      "reason": "suspended (red card)"
-     },
-     {
-      "name": "Jaouen",
-      "status": "out",
-      "reason": "thigh/hamstring"
-     },
-     {
-      "name": "Livramento",
-      "status": "out",
-      "reason": "hamstring per starting11 and onsidearena; conflicts with Squawka XI which includes him"
-     },
-     {
-      "name": "Fernandez-Pardo",
-      "status": "doubt",
-      "reason": "heel/ankle/foot (Squawka doubt; starting11 lists out)"
-     },
-     {
-      "name": "Joelinton",
-      "status": "doubt",
-      "reason": "thigh/muscle"
-     },
-     {
-      "name": "Steur",
-      "status": "doubt",
-      "reason": "illness"
-     },
-     {
-      "name": "Wissa",
-      "status": "doubt",
-      "reason": "illness"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Peter Bankes",
-    "source": "starting11.com fixture page (fixture pairing); premierleague.com MW15 2026/27 appointments list (published 10 Dec 2026) confirms Bankes appointed as a MW15 referee",
-    "games": 8,
-    "cardsPerGame": 5.13,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-newcastle-12-12-26-premier-league/",
-    "https://starting11.com/fixtures/ipswich-vs-newcastle-20261212",
-    "https://onsidearena.com/match/ipswich-town-vs-newcastle-gw15-147",
-    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
-    "https://www.soccerbase.com/referees/home.sd?comp_id=1"
-   ]
-  },
-  "E0|2026-12-12|Liverpool|Leeds": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Alisson",
-     "Araujo",
-     "van Dijk",
-     "Jacquet",
-     "Kerkez",
-     "Szoboszlai",
-     "Nyoni",
-     "Wirtz",
-     "Munoz",
-     "Ngumoha",
-     "Isak"
-    ],
-    "absent": [
-     {
-      "name": "Barcola",
-      "status": "out",
-      "reason": "suspended (sent off v Chelsea, two bookings) - club statement"
-     },
-     {
-      "name": "Mac Allister",
-      "status": "out",
-      "reason": "suspended (fifth PL booking) - club statement"
-     },
-     {
-      "name": "Ekitike",
-      "status": "out",
-      "reason": "Achilles"
-     },
-     {
-      "name": "Bradley",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Leoni",
-      "status": "out",
-      "reason": "knee (ACL rehab)"
-     },
-     {
-      "name": "Gravenberch",
-      "status": "out",
-      "reason": "heel"
-     },
-     {
-      "name": "Nallo",
-      "status": "out",
-      "reason": "leg"
-     },
-     {
-      "name": "Gakpo",
-      "status": "out",
-      "reason": "calf (Squawka lists doubt)"
-     },
-     {
-      "name": "Frimpong",
-      "status": "out",
-      "reason": "illness (Squawka lists doubt)"
-     },
-     {
-      "name": "van Dijk",
-      "status": "doubt",
-      "reason": "not stated (starting11 crowd check)"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Trafford",
-     "Justin",
-     "Elvedi",
-     "Muharemovic",
-     "Bogle",
-     "Ampadu",
-     "Tanaka",
-     "Gudmundsson",
-     "Longstaff",
-     "Okafor",
-     "Calvert-Lewin"
-    ],
-    "absent": [
-     {
-      "name": "Joseph",
-      "status": "out",
-      "reason": "ACL knee"
-     },
-     {
-      "name": "James",
-      "status": "out",
-      "reason": "muscle"
-     },
-     {
-      "name": "Okafor",
-      "status": "doubt",
-      "reason": "calf (Khel Now 10 Dec XI starts Wilson instead of Okafor)"
-     },
-     {
-      "name": "Gudmundsson",
-      "status": "doubt",
-      "reason": "back"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Stuart Attwell",
-    "source": "starting11.com fixture page (fixture pairing); premierleague.com MW15 2026/27 appointments list (published 10 Dec 2026) confirms Attwell appointed as a MW15 referee",
-    "games": 8,
-    "cardsPerGame": 5.63,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://starting11.com/fixtures/liverpool-vs-leeds-20261212",
-    "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-leeds-12-12-26-premier-league/",
-    "https://www.liverpoolfc.com/news/bradley-barcola-and-alexis-mac-allister-suspended-for-liverpool-v-leeds",
-    "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-liverpool-noah-okafor-dan-james-alexis-mac-allister-bradley-barcola-9490876",
-    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
-    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
-    "https://khelnow.com/football/liverpool-vs-leeds-united-preview-premier-league-202612"
-   ]
-  },
-  "SP1|2026-12-12|Villarreal|Vallecano": {
-   "home": {
-    "formation": "4-4-2",
-    "xi": [
-     "Gulácsi",
-     "Freeman",
-     "Mouriño",
-     "Logan Costa",
-     "Carlos Romero",
-     "Pépé",
-     "Macià",
-     "Comesaña",
-     "Moleiro",
-     "Mikautadze",
-     "Oluwaseyi"
-    ],
-    "absent": [
-     {
-      "name": "Buchanan",
-      "status": "out",
-      "reason": "Right hamstring (biceps femoris) injury"
-     },
-     {
-      "name": "Renato Veiga",
-      "status": "doubt",
-      "reason": "Knee sprain/hyperextension"
-     },
-     {
-      "name": "Diatta",
-      "status": "out",
-      "reason": "Long-term left hamstring injury"
-     },
-     {
-      "name": "Saliba",
-      "status": "out",
-      "reason": "Left ankle ligament injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Audero",
-     "Ratiu",
-     "Sadick",
-     "Lejeune",
-     "Pedrosa",
-     "Pathé Ciss",
-     "Óscar Valentín",
-     "Isi Palazón",
-     "De Frutos",
-     "Álvaro García",
-     "Camello"
-    ],
-    "absent": [
-     {
-      "name": "Unai López",
-      "status": "out",
-      "reason": "Suspended (5 yellow cards)"
-     },
-     {
-      "name": "Luiz Felipe",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Batalla",
-      "status": "out",
-      "reason": "Tibia fracture"
-     },
-     {
-      "name": "Kumbulla",
-      "status": "doubt",
-      "reason": "Pending evolution"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Javier Alberola Rojas",
-    "source": "https://actualidadcastellon.com/villarreal-rayo-vallecano-previa-inigo-perez/ (11 Dec 2026)",
-    "games": 8,
-    "cardsPerGame": 4.88,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.futbolfantasy.com/laliga/noticias/156969-posibles-alineaciones-y-previa-fantasy-del-villarreal-rayo",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/partido/26/10/16/villarreal-rayo-vallecano",
-    "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-villarreal-cf-rayo-vallecano-16",
-    "https://actualidadcastellon.com/villarreal-rayo-vallecano-previa-inigo-perez/",
-    "https://asesoriasfantasy.com/previa-fantasy-jornada-16-villarreal-vs-rayo-vallecano/",
-    "https://www.fichajes.com/espana/primera-division/arbitros"
-   ]
-  },
-  "F1|2026-12-12|Paris SG|Paris FC": {
-   "home": {
-    "formation": "4-2-2-2",
-    "xi": [
-     "Safonov",
-     "Hakimi",
-     "Marquinhos",
-     "Pacho",
-     "Mendes",
-     "Neves",
-     "Vitinha",
-     "Akliouche",
-     "Godts",
-     "Dembele",
-     "Torres"
-    ],
-    "absent": [
-     {
-      "name": "Kvaratskhelia",
-      "status": "out",
-      "reason": "ACL injury"
-     },
-     {
-      "name": "Doue",
-      "status": "out",
-      "reason": "ACL injury"
-     },
-     {
-      "name": "Mayulu",
-      "status": "out",
-      "reason": "suspended (red card v Toulouse)"
-     },
-     {
-      "name": "Longoni",
-      "status": "out",
-      "reason": "injury, not stated"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Trapp",
-     "Traore",
-     "Otavio",
-     "Coppola",
-     "Camara",
-     "Lees-Melou",
-     "Lopez",
-     "Koleosho",
-     "Pagis",
-     "Kebbal",
-     "Sinayoko"
-    ],
-    "absent": [
-     {
-      "name": "Chergui",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Sangui",
-      "status": "out",
-      "reason": "long-term muscle problem"
-     }
-    ]
-   },
-   "referee": {
-    "name": "François Letexier",
-    "source": "LFP ligue1.com J14 appointments confirm; livefoot.fr match page (F. Letexier); stats footmercato.net/arbitre/francois-letexier (9 games, 23 Y, 1 R)",
-    "games": 9,
-    "cardsPerGame": 2.67,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/psg/ligue-1-title-race/preview/psg-vs-paris-fc-prediction-team-news-lineups_610883.html",
-    "https://www.livefoot.fr/direct/ligue-1-france/match-paris-saint-germain-vs-paris-12052e5d",
-    "https://www.footmercato.net/arbitre/francois-letexier",
-    "https://www.vipsg.fr/ligue1-psg/psg-paris-fc-les-compos-probables-de-la-presse-luis-enrique-prepare-des-surprises-301298/",
-    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
-   ]
-  },
-  "I1|2026-12-12|Lecce|Sassuolo": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Falcone",
-     "Veiga",
-     "Siebert",
-     "Tiago Gabriel",
-     "Gallo",
-     "Coulibaly",
-     "Ngom",
-     "Maleh",
-     "N'Dri",
-     "Geubbels",
-     "Monteiro"
-    ],
-    "absent": [
-     {
-      "name": "Gasparini",
-      "status": "out",
-      "reason": "suspended"
-     },
-     {
-      "name": "Penev",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Berisha",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Gandelman",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Ilic",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Kaba",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Laerke",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Pierotti",
-      "status": "out",
-      "reason": "injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "Muric",
-     "Walukiewicz",
-     "Idzes",
-     "Caleta-Car",
-     "Doig",
-     "Thorstvedt",
-     "Matic",
-     "Bakola",
-     "Berardi",
-     "Esposito",
-     "Laurienté"
-    ],
-    "absent": [
-     {
-      "name": "Bowie",
-      "status": "out",
-      "reason": "suspended"
-     },
-     {
-      "name": "Leysen",
-      "status": "out",
-      "reason": "injury (expected back 11/05)"
-     },
-     {
-      "name": "I. Koné",
-      "status": "out",
-      "reason": "injury (expected back 17/01)"
-     },
-     {
-      "name": "Russo",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Turati",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Paz",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Adzic",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Boloca",
-      "status": "out",
-      "reason": "injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Mariani",
-    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "games": 4,
-    "cardsPerGame": 4.0,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.fantamaster.it/probabili-formazioni-lecce-sassuolo-seriea-2026-2027-notizie-fantacalcio/",
-    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
-    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
-    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
-    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "https://statz.ai/referee/maurizio-mariani"
-   ]
-  },
-  "E0|2026-12-12|Man City|Chelsea": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Donnarumma",
-     "Nunes",
-     "Dias",
-     "Guehi",
-     "O'Reilly",
-     "Anderson",
-     "Kovacic",
-     "Ndiaye",
-     "Fernandez",
-     "Semenyo",
-     "Haaland"
-    ],
-    "absent": [
-     {
-      "name": "Anderson",
-      "status": "doubt",
-      "reason": "hip (starting11 lists out; Squawka reports no City fitness concerns)"
-     },
-     {
-      "name": "Cherki",
-      "status": "doubt",
-      "reason": "illness"
-     },
-     {
-      "name": "Nunes",
-      "status": "doubt",
-      "reason": "injury (starting11)"
-     },
-     {
-      "name": "Kovacic",
-      "status": "doubt",
-      "reason": "lack of fitness per starting11 and Khel Now (Khel Now XI has Bouaddi and Gvardiol instead of Kovacic and O'Reilly)"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Martinez",
-     "Palestra",
-     "Acheampong",
-     "Colwill",
-     "Chavarria",
-     "Caicedo",
-     "Lavia",
-     "Palmer",
-     "Rogers",
-     "Neto",
-     "Welbeck"
-    ],
-    "absent": [
-     {
-      "name": "James",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Anselmino",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Hato",
-      "status": "out",
-      "reason": "back"
-     },
-     {
-      "name": "Lacroix",
-      "status": "out",
-      "reason": "hamstring/thigh (back in training, Sports Mole expects him not to be risked)"
-     },
-     {
-      "name": "Bynoe-Gittens",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Joao Pedro",
-      "status": "doubt",
-      "reason": "thigh"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Sam Barrott",
-    "source": "starting11.com fixture page (fixture pairing); premierleague.com MW15 2026/27 appointments list (published 10 Dec 2026) confirms Barrott appointed as a MW15 referee",
-    "games": 10,
-    "cardsPerGame": 3.1,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/",
-    "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212",
-    "https://www.mancity.com/news/mens/city-v-chelsea-match-preview-pl-12-dec-63932350",
-    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-handed-major-injury-boost-ahead-of-man-city-pl-clash_610764.html",
-    "https://www.premierleague.com/en/news/4777677/premier-league-referee-appointments-matchweek-15-officials",
-    "https://www.soccerbase.com/referees/home.sd?comp_id=1",
-    "https://khelnow.com/football/manchester-city-vs-chelsea-preview-premier-league-202612"
-   ]
-  },
-  "D1|2026-12-12|M'gladbach|Ein Frankfurt": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Batz",
-     "Diks",
-     "Sander",
-     "Chiarodia",
-     "Scally",
-     "Uno",
-     "Neuhaus",
-     "Castrop",
-     "Honorat",
-     "Mohya",
-     "Machino"
-    ],
-    "absent": [
-     {
-      "name": "Hashioka",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Leopold",
-      "status": "out",
-      "reason": "cruciate ligament tear"
-     },
-     {
-      "name": "Leszczyński",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Ullrich",
-      "status": "out",
-      "reason": "broken collarbone"
-     },
-     {
-      "name": "Hack",
-      "status": "doubt",
-      "reason": "back in training after muscle injury"
-     },
-     {
-      "name": "Fleck",
-      "status": "doubt",
-      "reason": "back in training"
-     },
-     {
-      "name": "Honorat",
-      "status": "doubt",
-      "reason": "neck problems after blow to head"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-4-2",
-    "xi": [
-     "Atubolu",
-     "Knauff",
-     "Maluze",
-     "Brassier",
-     "Baum",
-     "Chaïbi",
-     "Onyedika",
-     "Aséko",
-     "Uzun",
-     "Ebnoutalib",
-     "Burkardt"
-    ],
-    "absent": [
-     {
-      "name": "Koch",
-      "status": "out",
-      "reason": "procedure, until end of year"
-     },
-     {
-      "name": "Ngankam",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Højlund",
-      "status": "out",
-      "reason": "injured"
-     },
-     {
-      "name": "Dōan",
-      "status": "out",
-      "reason": "ankle"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Martin Petersen",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59395/gladbach-frankfurt-bundesliga-im-liveticker.html",
-    "games": 4,
-    "cardsPerGame": 4.5,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/borussia-moenchengladbach-vs-eintracht-frankfurt/lineup",
-    "https://www.buli-tipphilfe.de/sportwetten-tipps/gladbach-frankfurt-wett-tipp-prognose-bundesliga-2026-27",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59395/gladbach-frankfurt-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/15399-martin-petersen"
-   ]
-  },
-  "SP1|2026-12-12|Malaga|Barcelona": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Herrero",
-     "Puga",
-     "Pastor",
-     "Recio",
-     "José Salinas",
-     "Cajuste",
-     "Izan Merino",
-     "Pablo Martínez",
-     "Larrubia",
-     "Adrián Niño",
-     "Joaquín Muñoz"
-    ],
-    "absent": [
-     {
-      "name": "Murillo",
-      "status": "out",
-      "reason": "Muscle/knee discomfort"
-     },
-     {
-      "name": "Dotor",
-      "status": "out",
-      "reason": "Right hamstring (biceps femoris) injury"
-     },
-     {
-      "name": "Lobete",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Rafita Garrido",
-      "status": "out",
-      "reason": "Left hamstring injury"
-     },
-     {
-      "name": "Aarón Ochoa",
-      "status": "out",
-      "reason": "Meniscus injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-3-3",
-    "xi": [
-     "Joan García",
-     "Cancelo",
-     "Eric García",
-     "Cubarsí",
-     "Gerard Martín",
-     "Gavi",
-     "Olmo",
-     "Rodri Hernández",
-     "Adeyemi",
-     "Raphinha",
-     "Gordon"
-    ],
-    "absent": [
-     {
-      "name": "Pedri",
-      "status": "out",
-      "reason": "Mild right adductor injury"
-     },
-     {
-      "name": "Lamine Yamal",
-      "status": "out",
-      "reason": "Mild right hamstring injury"
-     },
-     {
-      "name": "De Jong",
-      "status": "out",
-      "reason": "Left calf injury"
-     },
-     {
-      "name": "Xavi Espart",
-      "status": "out",
-      "reason": "Right ankle syndesmosis injury"
-     },
-     {
-      "name": "Bardghji",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Hamza Abdelkarim",
-      "status": "out",
-      "reason": "Thigh muscle injury"
-     },
-     {
-      "name": "Christensen",
-      "status": "out",
-      "reason": "Muscle discomfort (calf), not in squad"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Miguel Sesma Espinosa",
-    "source": "https://www.infobae.com/america/agencias/2026/12/11/previa-del-malaga-cf-fc-barcelona/ (EFE); VAR Pizarro Gómez per okdiario/Goal",
-    "games": 8,
-    "cardsPerGame": 4.75,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona",
-    "https://www.futbolfantasy.com/partidos/22605-malaga-barcelona",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/partido/26/6/16/malaga-barcelona",
-    "https://asesoriasfantasy.com/previa-fantasy-jornada-16-malaga-vs-barcelona/",
-    "https://www.infobae.com/america/agencias/2026/12/11/previa-del-malaga-cf-fc-barcelona/",
-    "https://okdiario.com/deportes/sesma-espinosa-arbitrara-barcelona-segunda-vez-debuto-primera-ano-pasado-21381296",
-    "https://www.goal.com/es-mx/noticias/un-arbitro-desconocido-acapara-los-focos-antes-del-choque-entre-el-barcelona-y-el-colista/blt1a761e392ce4de40",
-    "https://www.fichajes.com/espana/primera-division/arbitros"
-   ]
-  },
-  "F1|2026-12-12|Angers|Strasbourg": {
-   "home": {
-    "formation": "5-3-2",
-    "xi": [
-     "Lopes",
-     "Raolisoa",
-     "Biumla",
-     "Camara",
-     "Lefort",
-     "Kalulu",
-     "Van den Boomen",
-     "Belkebla",
-     "Belkhdim",
-     "Sbai",
-     "El Ouazzani"
-    ],
-    "absent": [
-     {
-      "name": "Gernigon",
-      "status": "doubt",
-      "reason": "thigh (limped off v Monaco)"
-     },
-     {
-      "name": "Diatta",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Zinga",
-      "status": "out",
-      "reason": "sidelined, no reason given"
-     },
-     {
-      "name": "Lefort",
-      "status": "doubt",
-      "reason": "groin/adductor (listed out by starting11; back in full training per Sports Mole)"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Jorgensen",
-     "Hogsberg",
-     "Coulibaly",
-     "Mitchell",
-     "Oso",
-     "El Mourabet",
-     "Diop",
-     "Yassine",
-     "Reyna",
-     "Godo",
-     "Harder"
-    ],
-    "absent": [
-     {
-      "name": "Doukoure",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Antwi",
-      "status": "out",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Essugo",
-      "status": "out",
-      "reason": "knee/muscle, out until new year"
-     },
-     {
-      "name": "Balde",
-      "status": "out",
-      "reason": "leg/muscle injury"
-     },
-     {
-      "name": "Panichelli",
-      "status": "out",
-      "reason": "ACL recovery"
-     },
-     {
-      "name": "Oso",
-      "status": "doubt",
-      "reason": "returning from injury, fitness uncertain"
-     },
-     {
-      "name": "Coulibaly",
-      "status": "doubt",
-      "reason": "missed training 8 Dec"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Jérémie Pignard",
-    "source": "LFP ligue1.com J14 appointments confirm; fichajes.com match page (Foot Mercato group) + starting11.com; stats fichajes.com/arbitro/jeremie-pignard (8 games, 23 Y, 0 R; card columns inferred)",
-    "games": 8,
-    "cardsPerGame": 2.88,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/angers/preview/angers-vs-strasbourg-prediction-team-news-lineups_610954.html",
-    "https://starting11.com/fixtures/angers-vs-strasbourg-20261212",
-    "https://www.fichajes.com/directo/7983485780186867864-angers-vs-estrasburgo",
-    "https://www.fichajes.com/arbitro/jeremie-pignard",
-    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
-   ]
-  },
-  "F1|2026-12-12|Brest|Troyes": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Selvik",
-     "Zogbe",
-     "Tousart",
-     "Lloris",
-     "Bourgault",
-     "Chotard",
-     "Magnetti",
-     "Versini",
-     "Doumbia",
-     "Mboup",
-     "Ajorique"
-    ],
-    "absent": [
-     {
-      "name": "Le Guen",
-      "status": "out",
-      "reason": "broken fibula"
-     },
-     {
-      "name": "Locko",
-      "status": "doubt",
-      "reason": "knock"
-     },
-     {
-      "name": "Diambou",
-      "status": "doubt",
-      "reason": "thigh / minor injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-1-2-3",
-    "xi": [
-     "Konate",
-     "Maronnier",
-     "Monfray",
-     "Diaz",
-     "Boura",
-     "Karim",
-     "Mille",
-     "Diop",
-     "Batola",
-     "Nkada",
-     "Diawara"
-    ],
-    "absent": [
-     {
-      "name": "Kone",
-      "status": "out",
-      "reason": "knee (ACL)"
-     },
-     {
-      "name": "Titi",
-      "status": "doubt",
-      "reason": "thigh/leg"
-     },
-     {
-      "name": "Gozzi",
-      "status": "doubt",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Boura",
-      "status": "doubt",
-      "reason": "thigh/hip"
-     },
-     {
-      "name": "Ripart",
-      "status": "doubt",
-      "reason": "knock"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Marc Bollengier",
-    "source": "LFP ligue1.com J14 appointments confirm; footmercato.net live match page; stats fussballtransfers.com (7 games, 21 Y, 0 R; card columns inferred)",
-    "games": 7,
-    "cardsPerGame": 3.0,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/brest/preview/brest-vs-troyes-prediction-team-news-lineups_610858.html",
-    "https://www.footmercato.net/live/7395221661383487362-brest-vs-troyes",
-    "https://www.fussballtransfers.com/schiedsrichter/marc-bollengier",
-    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
-   ]
-  },
-  "F1|2026-12-12|Le Havre|Le Mans": {
-   "home": {
-    "formation": "4-3-3",
-    "xi": [
-     "Bodart",
-     "Jelert",
-     "Touba",
-     "Sasso",
-     "Ouziad",
-     "Mizuta",
-     "Mwanga",
-     "Ndiaye",
-     "Maja",
-     "Dongopandji",
-     "Nakamura"
-    ],
-    "absent": [
-     {
-      "name": "Samatta",
-      "status": "out",
-      "reason": "suspended (2nd game of red-card ban)"
-     },
-     {
-      "name": "Zagadou",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Mpasi",
-      "status": "doubt",
-      "reason": "Achilles (nearing return; starting11 lists out)"
-     },
-     {
-      "name": "Mambimbi",
-      "status": "doubt",
-      "reason": "Achilles (nearing return; starting11 lists out)"
-     },
-     {
-      "name": "Pembele",
-      "status": "doubt",
-      "reason": "muscle (starting11 lists out)"
-     },
-     {
-      "name": "Dongopandji",
-      "status": "doubt",
-      "reason": "injury (starting11); in Sports Mole predicted XI"
-     },
-     {
-      "name": "Mosengo",
-      "status": "doubt",
-      "reason": "ankle"
-     },
-     {
-      "name": "Ebonog",
-      "status": "doubt",
-      "reason": "ankle"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-5-2",
-    "xi": [
-     "Kocik",
-     "Bamba",
-     "Yohou",
-     "Torrente",
-     "Calodat",
-     "Vercruysse",
-     "Traore",
-     "Bretelle",
-     "Buades",
-     "Gueye",
-     "Mafouta"
-    ],
-    "absent": [
-     {
-      "name": "Bourabaa",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Sidibe",
-      "status": "out",
-      "reason": "foot"
-     },
-     {
-      "name": "Rossignol",
-      "status": "doubt",
-      "reason": "returning from long layoff"
-     },
-     {
-      "name": "Eyoum",
-      "status": "doubt",
-      "reason": "returning from long layoff"
-     },
-     {
-      "name": "Buades",
-      "status": "doubt",
-      "reason": "unspecified (starting11/fichajes); in Sports Mole XI"
-     },
-     {
-      "name": "Yohou",
-      "status": "doubt",
-      "reason": "thigh (fichajes absence list); in Sports Mole XI"
-     },
-     {
-      "name": "Colas",
-      "status": "out",
-      "reason": "back"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Thomas Vincent",
-    "source": "LFP ligue1.com J14 appointments confirm; fichajes.com match page (Foot Mercato group); valuestats shows only Ligue 2 games in 2026/27 (7 games, 33 Y) - no L1 card data found",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/le-havre/preview/le-havre-vs-le-mans-prediction-team-news-lineups_610953.html",
-    "https://starting11.com/fixtures/le-havre-vs-le-mans-20261212",
-    "https://www.fichajes.com/directo/857487561157086437-le-havre-vs-le-mans",
-    "https://valuestats.com/en/referee/1160002-thomas-vincent",
-    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
-   ]
-  },
-  "F1|2026-12-12|Nice|Lens": {
-   "home": {
-    "formation": "3-4-2-1",
-    "xi": [
-     "Diouf",
-     "Seidu",
-     "Ndayishimiye",
-     "Abdelmonem",
-     "Clauss",
-     "Boudaoui",
-     "Witsel",
-     "Nkounkou",
-     "Hein",
-     "Ngoumou",
-     "Wahi"
-    ],
-    "absent": [
-     {
-      "name": "Mendy",
-      "status": "out",
-      "reason": "ACL"
-     },
-     {
-      "name": "Abergel",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Lumpungu",
-      "status": "out",
-      "reason": "leg"
-     },
-     {
-      "name": "Diop",
-      "status": "doubt",
-      "reason": "ankle (starting11 lists out)"
-     },
-     {
-      "name": "Boudaoui",
-      "status": "doubt",
-      "reason": "calf; in Sports Mole XI"
-     },
-     {
-      "name": "Bombito",
-      "status": "doubt",
-      "reason": "lower-leg problem"
-     },
-     {
-      "name": "Abdul Samed",
-      "status": "doubt",
-      "reason": "knock"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-4-3",
-    "xi": [
-     "Risser",
-     "Gradit",
-     "Baidoo",
-     "Ganiou",
-     "Abdulhamid",
-     "Bulatovic",
-     "Haidara",
-     "Udol",
-     "Thauvin",
-     "Ivanovic",
-     "Sotoca"
-    ],
-    "absent": [
-     {
-      "name": "Nawrocki",
-      "status": "out",
-      "reason": "cruciate ligament / knee"
-     },
-     {
-      "name": "Edouard",
-      "status": "doubt",
-      "reason": "groin/adductor (starting11 lists out)"
-     },
-     {
-      "name": "Sima",
-      "status": "out",
-      "reason": "muscle bruise"
-     },
-     {
-      "name": "Aguilar",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Baidoo",
-      "status": "doubt",
-      "reason": "illness (starting11 lists out); in Sports Mole XI"
-     },
-     {
-      "name": "Jourdren",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Chavez",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Diarra",
-      "status": "out",
-      "reason": "not in squad"
-     },
-     {
-      "name": "Soares",
-      "status": "doubt",
-      "reason": "injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Eric Wattellier",
-    "source": "LFP ligue1.com J14 appointments confirm; starting11.com + livefoot.fr match pages; stats fussballtransfers.com (9 games, 29 Y, 1 R; card columns inferred)",
-    "games": 9,
-    "cardsPerGame": 3.33,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/nice/preview/nice-vs-lens-prediction-team-news-lineups_610859.html",
-    "https://starting11.com/fixtures/nice-vs-lens-20261212",
-    "https://www.livefoot.fr/direct/ligue-1-france/match-nice-vs-lens-5c9f5638",
-    "https://www.fussballtransfers.com/schiedsrichter/eric-wattellier",
-    "https://ligue1.com/fr/articles/l1_article_6180-les-arbitres-de-la-14e-journee-de-ligue-1-mc-donald-s-2026-2027"
-   ]
-  },
-  "I1|2026-12-12|Como|Bologna": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Butez",
-     "Couto",
-     "Chalobah",
-     "Ramon",
-     "Kaiki",
-     "Perrone",
-     "Da Cunha",
-     "Diao",
-     "Nico Paz",
-     "Baturina",
-     "Douvikas"
-    ],
-    "absent": [
-     {
-      "name": "Jesus Rodriguez",
-      "status": "out",
-      "reason": "injury (expected back 21/12)"
-     },
-     {
-      "name": "Kambwala",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Milla",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Keane",
-      "status": "out",
-      "reason": "injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-4-3",
-    "xi": [
-     "Skorupski",
-     "Darmian",
-     "Casale",
-     "Theate",
-     "Zortea",
-     "Pobega",
-     "Ferguson",
-     "Miranda",
-     "Orsolini",
-     "Odgaard",
-     "Cambiaghi"
-    ],
-    "absent": [
-     {
-      "name": "Holm",
-      "status": "out",
-      "reason": "injury (expected back 29/01)"
-     },
-     {
-      "name": "Happonen",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Vitik",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Enem",
-      "status": "out",
-      "reason": "injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Guida",
-    "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "games": 5,
-    "cardsPerGame": 2.6,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.fantamaster.it/probabili-formazioni-como-bologna-seriea-2026-2027-notizie-fantacalcio/",
-    "https://www.fantamaster.it/probabili-formazioni-15-giornata-seriea-titolari-ballottaggi-ultime-dai-campi-2/",
-    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/probabili-formazioni/15-giornata",
-    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-15-giornata-serie-a-2026-27",
-    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "https://statz.ai/referee/marco-guida"
-   ]
-  },
-  "SP1|2026-12-12|Betis|Santander": {
-   "home": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Álvaro Valles",
-     "Ángel Ortiz",
-     "Bartra",
-     "Valentín Gómez",
-     "Fran García",
-     "Marc Roca",
-     "Deossa",
-     "Ruibal",
-     "Isco",
-     "Abde",
-     "Cucho Hernández"
-    ],
-    "absent": [
-     {
-      "name": "Antony",
-      "status": "out",
-      "reason": "Muscle problem, diagnosis pending; expected to miss match"
-     },
-     {
-      "name": "Natan",
-      "status": "out",
-      "reason": "Muscle problem, diagnosis pending; expected to miss match"
-     },
-     {
-      "name": "Dani Ceballos",
-      "status": "out",
-      "reason": "Muscle problem, diagnosis pending; expected to miss match"
-     },
-     {
-      "name": "Lo Celso",
-      "status": "out",
-      "reason": "Knee ligament sprain"
-     },
-     {
-      "name": "Fornals",
-      "status": "out",
-      "reason": "Physical problem, not in squad"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "xi": [
-     "Agirrezabala",
-     "Jorge Salinas",
-     "Pedro Felipe",
-     "Belocian",
-     "Aarón Martín",
-     "Iván Martín",
-     "Prati",
-     "Iker Luque",
-     "Canales",
-     "Íñigo Vicente",
-     "Zabiri"
-    ],
-    "absent": [
-     {
-      "name": "Pablo Ramón",
-      "status": "out",
-      "reason": "Right hamstring tear; also suspended (yellow-card accumulation)"
-     },
-     {
-      "name": "Mantilla",
-      "status": "out",
-      "reason": "Torn right ACL"
-     },
-     {
-      "name": "Maguette Gueye",
-      "status": "out",
-      "reason": "Hamstring tear"
-     },
-     {
-      "name": "Pablo García",
-      "status": "out",
-      "reason": "Left hamstring tear"
-     },
-     {
-      "name": "Andrés Martín",
-      "status": "out",
-      "reason": "Left hamstring tear"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Miguel Ángel Ortiz Arias",
-    "source": "https://mundobetis.com/2026/12/11/ortiz-arias-betis-racing-precedentes-arbitro/ ; also futbolfantasy preview",
-    "games": 7,
-    "cardsPerGame": 3.57,
-    "season": "2026/27"
-   },
-   "sources": [
-    "https://www.futbolfantasy.com/laliga/noticias/156975-posibles-alineaciones-y-previa-fantasy-del-betis-racing",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/partido/26/7/16/betis-racing",
-    "https://mundobetis.com/2026/12/11/ortiz-arias-betis-racing-precedentes-arbitro/",
-    "https://www.futbolfantasy.com/laliga/noticias/157125-bellerin-vuelve-a-la-convocatoria-del-betis-para-recibir-al-racing",
-    "https://www.comuniate.com/noticias/39672/pellegrini-confirma-cinco-bajas-ante-el-racing-recupera-a-bellerin-y-despeja-las-dudas-sobre-isco-y-abde",
-    "https://www.fichajes.com/espana/primera-division/arbitros"
-   ]
-  },
   "I1|2026-12-13|Lazio|Roma": {
    "home": {
     "formation": "4-3-3",
@@ -2511,10 +188,10 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Isidro Díaz de Mera Escuderos",
+    "source": "Inferred, not confirmed: first-listed official on the laliga.com match page (no RFEF designaciones or \"árbitro designado\" report found). https://www.laliga.com/en-EG/match/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16;https://valuestats.com/it/arbitro/13963-i-diaz-de-mera-escuderos",
+    "games": 8,
+    "cardsPerGame": 5.63,
     "season": "2026/27"
    },
    "sources": [
@@ -3207,10 +884,10 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Carlos Muñiz Muñoz",
+    "source": "Inferred, not confirmed: first-listed official on the laliga.com match page (no RFEF designaciones or \"árbitro designado\" report found). https://www.laliga.com/en-IN/match/temporada-2026-2027-laliga-ea-sports-rc-deportivo-athletic-club-16;https://valuestats.com/pt/arbitro/43049-carlos-muniz-munoz",
+    "games": 7,
+    "cardsPerGame": 4.0,
     "season": "2026/27"
    },
    "sources": [
@@ -3745,10 +1422,10 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Lluís Bestard Servera",
+    "source": "Inferred, not confirmed: first-listed official on the laliga.com match page (no RFEF designaciones or \"árbitro designado\" report found). https://www.laliga.com/en-NG/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-getafe-cf-16;https://valuestats.com/en/referee/50676-lluis-bestard-servera",
+    "games": 7,
+    "cardsPerGame": 5.14,
     "season": "2026/27"
    },
    "sources": [
@@ -4352,16 +2029,433 @@
     ]
    },
    "referee": {
-    "name": null,
-    "source": "Not found: no public appointment located in searches; RFEF designaciones page could not be fetched",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Alejandro Quintero González",
+    "source": "Inferred, not confirmed: first-listed official on the laliga.com match page (no RFEF designaciones or \"árbitro designado\" report found). https://www.laliga.com/en-MA/match/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16;https://valuestats.com/pt/arbitro/50680-alejandro-quintero-gonzalez",
+    "games": 7,
+    "cardsPerGame": 5.71,
     "season": "2026/27"
    },
    "sources": [
     "https://www.futbolfantasy.com/laliga/noticias/156979-posibles-alineaciones-y-previa-fantasy-del-real-madrid-osasuna",
     "https://www.comuniate.com/noticias/39589/real-madrid-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
     "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
+   ]
+  },
+  "I1|2026-12-14|Atalanta|Genoa": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Sportiello",
+     "Bellanova",
+     "Scalvini",
+     "Kristensen",
+     "Zappacosta",
+     "Kessie",
+     "Ederson",
+     "Elmas",
+     "De Ketelaere",
+     "Rowe",
+     "Krstovic"
+    ],
+    "absent": [
+     {
+      "name": "Carnesecchi",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Raspadori",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Zalewski",
+      "status": "doubt",
+      "reason": "listed as suspended by bet365 preview (11 Dec); Tuttomercatoweb (12 Dec) has him in a ballottaggio with Rowe"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Bijlow",
+     "Ehizibue",
+     "Marcandalli",
+     "Vasquez",
+     "Ellertsson",
+     "Sow",
+     "Frendrup",
+     "El Shaarawy",
+     "Messias",
+     "Traore",
+     "Osmajic"
+    ],
+    "absent": [
+     {
+      "name": "Ostigard",
+      "status": "out",
+      "reason": "unavailable (reason not stated)"
+     },
+     {
+      "name": "Colombo",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Otoa",
+      "status": "doubt",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Luca Pairetto",
+    "source": "Tuttosport / Tuttomercatoweb / fantacalcio.it quoting AIA designazione (VAR Volpi); stats from betmines (6 Serie A games, 19 Y, 0 R; footmercato shows 7 games, 19 Y)",
+    "games": 6,
+    "cardsPerGame": 3.17,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.tuttosport.com/news/calcio/serie-a/2026/12/12-153235144/atalanta-genoa_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
+    "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-genoa-probabili-formazioni-recuperato-kessie-traore-vitinha-spalle-osmajic-2302731",
+    "https://news.bet365.it/it-it/article/atalanta-genoa-data-orario-probabili-formazioni-statistiche-precedenti-dove-vederla-tv-streaming/2026121108505467570",
+    "https://www.fantacalcio.it/serie-a/calendario/15/2026-27/atalanta-genoa/18095",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384",
+    "https://betmines.com/football-referee-statistics/luca-pairetto_17312?seasonId=25533",
+    "https://www.footmercato.net/arbitre/luca-pairetto"
+   ]
+  },
+  "I1|2026-12-14|Juventus|Monza": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Vicario",
+     "Kalulu",
+     "Bremer",
+     "Kelly",
+     "Celik",
+     "Koopmeiners",
+     "McKennie",
+     "Cambiaso",
+     "Conceicao",
+     "Alajbegovic",
+     "Woltemade"
+    ],
+    "absent": [
+     {
+      "name": "Kolo Muani",
+      "status": "out",
+      "reason": "suspension"
+     },
+     {
+      "name": "Thuram",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Locatelli",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Yildiz",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Cabal",
+      "status": "out",
+      "reason": "injury (surgery)"
+     },
+     {
+      "name": "Grabara",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Pinsoglio",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Thiam",
+     "Kouadio",
+     "Ziolkowski",
+     "Lucchesi",
+     "Toure",
+     "Pessina",
+     "Colombo",
+     "Mangas",
+     "Mota",
+     "Robinson",
+     "Varela"
+    ],
+    "absent": [
+     {
+      "name": "Ngonge",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Birindelli",
+      "status": "doubt",
+      "reason": "fitness/injury (Virgilio lists injured; TMW says fitness check)"
+     },
+     {
+      "name": "Varela",
+      "status": "doubt",
+      "reason": "physical problem in training; expected to start"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Matteo Marchetti",
+    "source": "Virgilio Sport / Tuttomercatoweb quoting AIA designazione (VAR Cosso); stats from valuestats (2 Serie A games, 5 Y, 0 R; betmines also 2 games)",
+    "games": 2,
+    "cardsPerGame": 2.5,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.virgilio.it/sport/juventus-monza-probabili-formazioni-spalletti-con-tre-dubbi-tra-difesa-e-attacco-juric-alle-prese-con-l-incognita-varela-983900",
+    "https://www.tuttomercatoweb.com/probabili-formazioni/juventus-monza-probabili-formazioni-conceicao-alajbegovic-woltemade-2302732",
+    "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/11-153223783/probabili_formazioni_juve-monza_woltemade_certezza_novit_a_centrocampo_e_dubbio_trequarti",
+    "https://valuestats.com/arbitro/14021-matteo-marchetti",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384"
+   ]
+  },
+  "E0|2026-12-14|Hull|Tottenham": {
+   "home": {
+    "formation": "5-4-1",
+    "xi": [
+     "Tzolakis",
+     "Norton-Cuffy",
+     "Egan",
+     "Mendy",
+     "Ajayi",
+     "Giles",
+     "Belloumi",
+     "Slater",
+     "Gourna-Douath",
+     "Thomas",
+     "McBurnie"
+    ],
+    "absent": [
+     {
+      "name": "Iroegbunam",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Targett",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Matazo",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Morita",
+      "status": "out",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Stroud",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Gelhardt",
+      "status": "doubt",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Gyabi",
+      "status": "doubt",
+      "reason": "thigh injury (75% per FPL)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Kinsky",
+     "Porro",
+     "Van Hecke",
+     "Van de Ven",
+     "Robertson",
+     "Tonali",
+     "Bentancur",
+     "Kudus",
+     "Maddison",
+     "Williams-Barnett",
+     "Solanke"
+    ],
+    "absent": [
+     {
+      "name": "Savio",
+      "status": "out",
+      "reason": "muscle/hamstring injury"
+     },
+     {
+      "name": "Mudryk",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Odobert",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Simons",
+      "status": "out",
+      "reason": "knee injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Tony Harrington",
+    "source": "Premier League appointment reported by Spurs Web, via dongqiudi (10 Dec 2026); stats from playerstats.football (6 PL games, 25 Y + 1 R)",
+    "games": 6,
+    "cardsPerGame": 4.33,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html",
+    "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/",
+    "https://www.footballdream.in/blog/hull-city-vs-tottenham-hotspur-gw15-premier-league-2026-27",
+    "https://m.dongqiudi.com/en/news/382072",
+    "https://playerstats.football/referee/353",
+    "https://betmines.com/football-referee-statistics/tony-harrington_14807?seasonId=28083"
+   ]
+  },
+  "SP1|2026-12-14|Espanol|Celta": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Fortuno",
+     "Riedel",
+     "Cabrera",
+     "Hartman",
+     "Santiago",
+     "Hernandez",
+     "Lozano",
+     "Exposito",
+     "Dolan",
+     "Puado",
+     "Milla"
+    ],
+    "absent": [
+     {
+      "name": "El Hilali",
+      "status": "out",
+      "reason": "suspension (straight red card v Alaves)"
+     },
+     {
+      "name": "Moscardo",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Calatrava",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Kike Garcia",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Gonzalez de Zarate",
+      "status": "doubt",
+      "reason": "muscle problem/knock"
+     },
+     {
+      "name": "Hinojo",
+      "status": "doubt",
+      "reason": "groin injury"
+     },
+     {
+      "name": "Roberto Fernandez",
+      "status": "doubt",
+      "reason": "knee injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "xi": [
+     "Radu",
+     "Rodriguez",
+     "Lago",
+     "Alonso",
+     "Rueda",
+     "Febas",
+     "Moriba",
+     "Alvarez",
+     "Swedberg",
+     "Duran",
+     "Jutgla"
+    ],
+    "absent": [
+     {
+      "name": "Aspas",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Alvaro Nunez",
+      "status": "out",
+      "reason": "appendicitis surgery"
+     },
+     {
+      "name": "Caceres",
+      "status": "out",
+      "reason": "hamstring/thigh injury"
+     },
+     {
+      "name": "Miguel Roman",
+      "status": "doubt",
+      "reason": "knee surgery; sources conflict (Futbolfantasy says cleared, Sports Mole/Comuniate list out)"
+     },
+     {
+      "name": "Somuah",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Joel Lopez",
+      "status": "doubt",
+      "reason": "shoulder discomfort"
+     },
+     {
+      "name": "Hugo Gonzalez",
+      "status": "doubt",
+      "reason": "thigh injury, recently cleared"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": "No RFEF/CTA designation found as of 13 Dec (Monday match designations not yet seen; previews say not assigned)",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
+    "https://www.futbolfantasy.com/laliga/noticias/157069-posibles-alineaciones-y-previa-fantasy-del-espanyol-celta",
+    "https://www.futbolfantasy.com/partidos/22603-espanyol-celta",
+    "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+    "https://www.comuniate.com/partido/26/4/16/espanyol-celta",
+    "https://www.squawka.com/en/news/previews/espanyol-vs-celta-vigo-predictions-betting-tips-14-12-26/"
    ]
   }
  }
