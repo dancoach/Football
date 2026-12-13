@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:14:04Z",
+ "updated": "2026-12-13T07:14:12Z",
  "teams": {
   "Valencia": {
    "sources": [
@@ -2105,10 +2105,11 @@
   "Rennes": {
    "sources": [
     "https://www.espn.com/soccer/team/squad/_/id/169",
-    "NOTE: ESPN stored copy 2026-12-04, French Ligue 1 marked",
-    "minutes for 24 players carried over from the previous squad_stats snapshot (Dec 3 or earlier) where this run found none"
+    "minutes for 24 players carried over from the previous squad_stats snapshot where this run found none",
+    "NOTE: ESPN squad page (cached copy retrieved 2026-12-08, ~13 matches); competition filter not shown on page (default likely Ligue 1); minutes not shown."
    ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:12Z",
    "players": [
     {
      "name": "Nicolas Lemaitre",
@@ -2143,8 +2144,8 @@
      "minutes": 990,
      "yellow": 2,
      "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 10
+     "fouls": 11,
+     "fouls_drawn": 11
     },
     {
      "name": "Gonçalo Oliveira",
@@ -2170,8 +2171,8 @@
      "minutes": 681,
      "yellow": 2,
      "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 14
+     "fouls": 15,
+     "fouls_drawn": 16
     },
     {
      "name": "Anthony Rouault",
@@ -2180,7 +2181,7 @@
      "yellow": 3,
      "red": 0,
      "fouls": 7,
-     "fouls_drawn": 2
+     "fouls_drawn": 3
     },
     {
      "name": "Quentin Merlin",
@@ -2206,7 +2207,7 @@
      "minutes": 199,
      "yellow": 2,
      "red": 0,
-     "fouls": 6,
+     "fouls": 7,
      "fouls_drawn": 5
     },
     {
@@ -2215,7 +2216,7 @@
      "minutes": 561,
      "yellow": 1,
      "red": 0,
-     "fouls": 5,
+     "fouls": 6,
      "fouls_drawn": 7
     },
     {
@@ -2225,16 +2226,16 @@
      "yellow": 1,
      "red": 0,
      "fouls": 15,
-     "fouls_drawn": 8
+     "fouls_drawn": 10
     },
     {
      "name": "Adrien Thomasson",
      "pos": "M",
      "minutes": 650,
-     "yellow": 3,
+     "yellow": 4,
      "red": 1,
-     "fouls": 15,
-     "fouls_drawn": 15
+     "fouls": 19,
+     "fouls_drawn": 17
     },
     {
      "name": "Mahdi Camara",
@@ -2249,9 +2250,9 @@
      "name": "Przemyslaw Frankowski",
      "pos": "M",
      "minutes": 592,
-     "yellow": 2,
+     "yellow": 3,
      "red": 0,
-     "fouls": 15,
+     "fouls": 16,
      "fouls_drawn": 6
     },
     {
@@ -2260,7 +2261,7 @@
      "minutes": 561,
      "yellow": 2,
      "red": 0,
-     "fouls": 3,
+     "fouls": 4,
      "fouls_drawn": 5
     },
     {
@@ -2335,109 +2336,28 @@
      "fouls": 6,
      "fouls_drawn": 9
     }
-   ],
-   "updated": "2026-12-06T07:29:21Z"
+   ]
   },
   "Hoffenheim": {
    "sources": [
-    "https://www.fotmob.com/leagues/54/stats/season/1000001451/players/mins_played/team/8226/hoffenheim",
-    "https://www.fotmob.com/teams/8226/stats/players",
-    "https://africa.espn.com/football/team/squad/_/id/7911/sort/saves"
+    "https://www.espn.com.au/football/team/squad/_/id/7911",
+    "minutes for 26 players carried over from the previous squad_stats snapshot where this run found none",
+    "NOTE: ESPN squad page (~12 matches); competition filter not shown on page (default likely Bundesliga); minutes not shown."
    ],
    "season": "2026/27",
+   "updated": "2026-12-13T07:14:12Z",
    "players": [
     {
-     "name": "Baumann",
+     "name": "Oliver Baumann",
      "pos": "G",
      "minutes": 900,
      "yellow": 0,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Philipp",
-     "pos": "G",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Petersson",
-     "pos": "G",
-     "minutes": 0,
-     "yellow": null,
-     "red": null,
-     "fouls": null,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Coufal",
-     "pos": "D",
-     "minutes": 789,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 9
-    },
-    {
-     "name": "Bernardo",
-     "pos": "D",
-     "minutes": 202,
-     "yellow": 0,
-     "red": 1,
-     "fouls": 3,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Machida",
-     "pos": "D",
-     "minutes": 635,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 8,
      "fouls_drawn": 2
     },
     {
-     "name": "Kabak",
-     "pos": "D",
-     "minutes": 811,
-     "yellow": 2,
-     "red": 1,
-     "fouls": 17,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "Gendrey",
-     "pos": "D",
-     "minutes": 24,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Hajdari",
-     "pos": "D",
-     "minutes": 312,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 3
-    },
-    {
-     "name": "Prass",
-     "pos": "D",
-     "minutes": 366,
-     "yellow": 1,
-     "red": 1,
-     "fouls": 2,
-     "fouls_drawn": 3
-    },
-    {
-     "name": "Hranáč",
+     "name": "Robin Hranác",
      "pos": "D",
      "minutes": 160,
      "yellow": 0,
@@ -2446,16 +2366,61 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Rots",
+     "name": "Ozan Kabak",
      "pos": "D",
-     "minutes": 572,
+     "minutes": 811,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 22,
+     "fouls_drawn": 5
+    },
+    {
+     "name": "Bernardo",
+     "pos": "D",
+     "minutes": 202,
      "yellow": 0,
-     "red": 0,
+     "red": 1,
      "fouls": 7,
      "fouls_drawn": 2
     },
     {
-     "name": "Abraha",
+     "name": "Valentin Gendrey",
+     "pos": "D",
+     "minutes": 24,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Albian Hajdari",
+     "pos": "D",
+     "minutes": 312,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Alexander Prass",
+     "pos": "D",
+     "minutes": 366,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 7,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Koki Machida",
+     "pos": "D",
+     "minutes": 635,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 2
+    },
+    {
+     "name": "Natnael Abraha",
      "pos": "D",
      "minutes": 90,
      "yellow": 0,
@@ -2464,7 +2429,25 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Lässig",
+     "name": "Vladimír Coufal",
+     "pos": "D",
+     "minutes": 789,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Mats Rots",
+     "pos": "D",
+     "minutes": 572,
+     "yellow": 0,
+     "red": 1,
+     "fouls": 8,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Valentin Lässig",
      "pos": "D",
      "minutes": 1,
      "yellow": 0,
@@ -2473,61 +2456,25 @@
      "fouls_drawn": 1
     },
     {
-     "name": "Dulic",
-     "pos": "D",
-     "minutes": 0,
-     "yellow": null,
-     "red": null,
-     "fouls": null,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Gjasula",
-     "pos": "M",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Burger",
-     "pos": "M",
-     "minutes": 781,
-     "yellow": 4,
-     "red": 0,
-     "fouls": 6,
-     "fouls_drawn": 6
-    },
-    {
-     "name": "Wimmer",
-     "pos": "M",
-     "minutes": 207,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 3,
-     "fouls_drawn": 4
-    },
-    {
-     "name": "Conté",
-     "pos": "M",
-     "minutes": 465,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 13
-    },
-    {
-     "name": "Avdullahu",
+     "name": "Leon Avdullahu",
      "pos": "M",
      "minutes": 887,
      "yellow": 3,
      "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 6
+     "fouls": 10,
+     "fouls_drawn": 8
     },
     {
-     "name": "De Cat",
+     "name": "Patrick Wimmer",
+     "pos": "M",
+     "minutes": 207,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 5,
+     "fouls_drawn": 5
+    },
+    {
+     "name": "Nathan De Cat",
      "pos": "M",
      "minutes": 30,
      "yellow": 0,
@@ -2536,7 +2483,25 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Lenz",
+     "name": "Wouter Burger",
+     "pos": "M",
+     "minutes": 781,
+     "yellow": 4,
+     "red": 0,
+     "fouls": 9,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Bambasé Conté",
+     "pos": "M",
+     "minutes": 465,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 6,
+     "fouls_drawn": 14
+    },
+    {
+     "name": "Cajetan Lenz",
      "pos": "M",
      "minutes": 3,
      "yellow": 0,
@@ -2545,70 +2510,7 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Hencke",
-     "pos": "M",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Engelns",
-     "pos": "M",
-     "minutes": 0,
-     "yellow": null,
-     "red": null,
-     "fouls": null,
-     "fouls_drawn": null
-    },
-    {
-     "name": "Kramarić",
-     "pos": "F",
-     "minutes": 320,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 1,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "Hložek",
-     "pos": "F",
-     "minutes": 549,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 5
-    },
-    {
-     "name": "Lemperle",
-     "pos": "F",
-     "minutes": 515,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Asllani",
-     "pos": "F",
-     "minutes": 471,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 8
-    },
-    {
-     "name": "Daghim",
-     "pos": "F",
-     "minutes": 657,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 8,
-     "fouls_drawn": 4
-    },
-    {
-     "name": "Moerstedt",
+     "name": "Max Moerstedt",
      "pos": "F",
      "minutes": 122,
      "yellow": 1,
@@ -2617,7 +2519,52 @@
      "fouls_drawn": 2
     },
     {
-     "name": "Fields",
+     "name": "Adam Hlozek",
+     "pos": "F",
+     "minutes": 549,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Fisnik Asllani",
+     "pos": "F",
+     "minutes": 471,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 9,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Adam Daghim",
+     "pos": "F",
+     "minutes": 657,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 10,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Tim Lemperle",
+     "pos": "F",
+     "minutes": 515,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Andrej Kramaric",
+     "pos": "F",
+     "minutes": 320,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 1,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Jykese Fields",
      "pos": "F",
      "minutes": 3,
      "yellow": 0,
@@ -2626,22 +2573,13 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Zor",
+     "name": "Muhammed Yasin Batuhan Zor",
      "pos": "F",
      "minutes": 3,
      "yellow": 0,
      "red": 0,
      "fouls": 0,
      "fouls_drawn": 0
-    },
-    {
-     "name": "Wagenbach",
-     "pos": "F",
-     "minutes": 0,
-     "yellow": null,
-     "red": null,
-     "fouls": null,
-     "fouls_drawn": null
     }
    ]
   },
@@ -12823,7 +12761,7 @@
    "players": [
     {
      "name": "Amad Diallo",
-     "pos": null,
+     "pos": "F",
      "minutes": 471,
      "yellow": 0,
      "red": 0,
@@ -12832,7 +12770,7 @@
     },
     {
      "name": "Bruno Fernandes",
-     "pos": null,
+     "pos": "M",
      "minutes": 1080,
      "yellow": 3,
      "red": 0,
@@ -12841,7 +12779,7 @@
     },
     {
      "name": "Bryan Mbeumo",
-     "pos": null,
+     "pos": "F",
      "minutes": 1003,
      "yellow": 2,
      "red": 0,
@@ -12850,7 +12788,7 @@
     },
     {
      "name": "Diogo Dalot",
-     "pos": null,
+     "pos": "D",
      "minutes": 910,
      "yellow": 2,
      "red": 0,
@@ -12859,7 +12797,7 @@
     },
     {
      "name": "Harry Maguire",
-     "pos": null,
+     "pos": "D",
      "minutes": 1014,
      "yellow": 5,
      "red": 0,
@@ -12868,7 +12806,7 @@
     },
     {
      "name": "Luke Shaw",
-     "pos": null,
+     "pos": "M",
      "minutes": 558,
      "yellow": 2,
      "red": 0,
@@ -12877,7 +12815,7 @@
     },
     {
      "name": "Marcus Rashford",
-     "pos": null,
+     "pos": "F",
      "minutes": 352,
      "yellow": 0,
      "red": 0,
@@ -12886,7 +12824,7 @@
     },
     {
      "name": "Mason Mount",
-     "pos": null,
+     "pos": "M",
      "minutes": 202,
      "yellow": 0,
      "red": 0,
@@ -12895,7 +12833,7 @@
     },
     {
      "name": "Youri Tielemans",
-     "pos": null,
+     "pos": "M",
      "minutes": 873,
      "yellow": 1,
      "red": 0,
@@ -12904,7 +12842,7 @@
     },
     {
      "name": "Carlos Baleba",
-     "pos": null,
+     "pos": "M",
      "minutes": 233,
      "yellow": 0,
      "red": 0,
@@ -12913,7 +12851,7 @@
     },
     {
      "name": "Lisandro Martínez",
-     "pos": null,
+     "pos": "D",
      "minutes": 792,
      "yellow": 4,
      "red": 1,
@@ -12922,7 +12860,7 @@
     },
     {
      "name": "Andrey Santos",
-     "pos": null,
+     "pos": "M",
      "minutes": 349,
      "yellow": 3,
      "red": 0,
@@ -12931,7 +12869,7 @@
     },
     {
      "name": "Matheus Cunha",
-     "pos": null,
+     "pos": "F",
      "minutes": 806,
      "yellow": 0,
      "red": 0,
@@ -12940,7 +12878,7 @@
     },
     {
      "name": "Kobbie Mainoo",
-     "pos": null,
+     "pos": "M",
      "minutes": 834,
      "yellow": 1,
      "red": 0,
@@ -12949,7 +12887,7 @@
     },
     {
      "name": "Ayden Heaven",
-     "pos": null,
+     "pos": "D",
      "minutes": 235,
      "yellow": 2,
      "red": 0,
@@ -12958,7 +12896,7 @@
     },
     {
      "name": "Joshua Zirkzee",
-     "pos": null,
+     "pos": "F",
      "minutes": 292,
      "yellow": 1,
      "red": 0,
@@ -12967,7 +12905,7 @@
     },
     {
      "name": "Leny Yoro",
-     "pos": null,
+     "pos": "D",
      "minutes": 629,
      "yellow": 1,
      "red": 1,
@@ -12976,7 +12914,7 @@
     },
     {
      "name": "Noussair Mazraoui",
-     "pos": null,
+     "pos": "D",
      "minutes": 259,
      "yellow": 0,
      "red": 0,
@@ -12994,7 +12932,7 @@
     },
     {
      "name": "Benjamin Šeško",
-     "pos": null,
+     "pos": "F",
      "minutes": 80,
      "yellow": 0,
      "red": 0,
@@ -13003,7 +12941,7 @@
     },
     {
      "name": "Patrick Dorgu",
-     "pos": null,
+     "pos": "D",
      "minutes": 377,
      "yellow": 1,
      "red": 0,
@@ -13012,7 +12950,7 @@
     },
     {
      "name": "Senne Lammens",
-     "pos": null,
+     "pos": "G",
      "minutes": 1170,
      "yellow": 0,
      "red": 0,
@@ -13021,7 +12959,7 @@
     },
     {
      "name": "Shea Lacey",
-     "pos": null,
+     "pos": "F",
      "minutes": 70,
      "yellow": 0,
      "red": 0,
@@ -13264,154 +13202,154 @@
    "players": [
     {
      "name": "Bobby Thomas",
-     "pos": null,
+     "pos": "D",
      "minutes": 946,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 10,
      "fouls_drawn": 12
     },
     {
      "name": "Ellis Simms",
-     "pos": null,
+     "pos": "F",
      "minutes": 147,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 2,
      "fouls_drawn": 1
     },
     {
      "name": "Ethan Pinnock",
-     "pos": null,
+     "pos": "D",
      "minutes": 1003,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 2,
      "fouls_drawn": 3
     },
     {
      "name": "Frank Onyeka",
-     "pos": null,
+     "pos": "M",
      "minutes": 478,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 9,
      "fouls_drawn": 12
     },
     {
      "name": "Matt Grimes",
-     "pos": null,
+     "pos": "M",
      "minutes": 900,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 10,
      "fouls_drawn": 6
     },
     {
      "name": "Taiwo Awoniyi",
-     "pos": null,
+     "pos": "F",
      "minutes": 490,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 1,
      "fouls": 5,
      "fouls_drawn": 4
     },
     {
      "name": "Gustavo Hamer",
-     "pos": null,
+     "pos": "M",
      "minutes": 160,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 6,
      "fouls_drawn": 2
     },
     {
      "name": "Kaine Kessler-Hayden",
-     "pos": null,
+     "pos": "D",
      "minutes": 4,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 0,
      "fouls_drawn": 1
     },
     {
      "name": "Carl Rushworth",
-     "pos": null,
+     "pos": "G",
      "minutes": 1170,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 0,
      "fouls_drawn": 2
     },
     {
      "name": "Aurèle Amenda",
-     "pos": null,
+     "pos": "D",
      "minutes": 360,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 6,
      "fouls_drawn": 0
     },
     {
      "name": "Loum Tchaouna",
-     "pos": null,
+     "pos": "F",
      "minutes": 216,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 1,
      "fouls_drawn": 3
     },
     {
      "name": "Yann Gboho",
-     "pos": null,
+     "pos": "F",
      "minutes": 316,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 4,
      "fouls_drawn": 8
     },
     {
      "name": "Sidiki Cherif",
-     "pos": null,
+     "pos": "F",
      "minutes": 364,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 1,
      "fouls_drawn": 7
     },
     {
      "name": "Victor Torp",
-     "pos": null,
+     "pos": "M",
      "minutes": 391,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 4,
      "fouls_drawn": 8
     },
     {
      "name": "Stephen Mfuni",
-     "pos": null,
+     "pos": "D",
      "minutes": 579,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 8,
      "fouls_drawn": 3
     },
     {
      "name": "Milan van Ewijk",
-     "pos": null,
+     "pos": "D",
      "minutes": 1080,
-     "yellow": null,
-     "red": null,
+     "yellow": 2,
+     "red": 0,
      "fouls": 6,
      "fouls_drawn": 8
     },
     {
      "name": "Joel Latibeaudiere",
-     "pos": null,
+     "pos": "D",
      "minutes": 1,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 0,
      "fouls_drawn": 0
     },
@@ -13426,46 +13364,46 @@
     },
     {
      "name": "Brandon Thomas-Asante",
-     "pos": null,
+     "pos": "F",
      "minutes": 638,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 2,
      "fouls_drawn": 21
     },
     {
      "name": "Jack Rudoni",
-     "pos": null,
+     "pos": "M",
      "minutes": 972,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 14,
      "fouls_drawn": 15
     },
     {
      "name": "Tatsuhiro Sakamoto",
-     "pos": null,
+     "pos": "M",
      "minutes": 643,
-     "yellow": null,
-     "red": null,
+     "yellow": 1,
+     "red": 0,
      "fouls": 14,
      "fouls_drawn": 7
     },
     {
      "name": "Ephron Mason-Clark",
-     "pos": null,
+     "pos": "M",
      "minutes": 342,
-     "yellow": null,
-     "red": null,
+     "yellow": 0,
+     "red": 0,
      "fouls": 9,
      "fouls_drawn": 6
     },
     {
      "name": "Caleb Yirenkyi",
-     "pos": null,
+     "pos": "M",
      "minutes": 648,
-     "yellow": null,
-     "red": null,
+     "yellow": 3,
+     "red": 0,
      "fouls": 19,
      "fouls_drawn": 11
     }
