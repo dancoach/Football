@@ -1134,15 +1134,15 @@
     }
   ],
   "Ath Bilbao": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
-      "Simón",
-      "Rincón",
+      "Unai Simón",
+      "Areso",
       "Paredes",
       "Laporte",
-      "Berchiche",
-      "Gerenabarrena",
-      "Canales",
+      "Yuri",
+      "Prados",
+      "Ruiz de Galarreta",
       "Berenguer",
       "Sancet",
       "Nico Williams",
@@ -1649,6 +1649,22 @@
       "Höler",
       "Beste",
       "Matanović"
+    ]
+  },
+  "La Coruna": {
+    "date": "2026-12-13",
+    "xi": [
+      "Leo Román",
+      "Altimira",
+      "José Giménez",
+      "Loureiro",
+      "Quagliata",
+      "Mella",
+      "Amatucci",
+      "Casadó",
+      "Mario Soriano",
+      "Nsongo",
+      "Aubameyang"
     ]
   }
 }

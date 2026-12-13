@@ -480,5 +480,62 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-13|La Coruna|Ath Bilbao": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T14:36:18Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39704/alineaciones-confirmadas-del-deportivo-athletic-club-de-la-jornada-16",
+      "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-rc-deportivo-athletic-laliga-ea-sports/20261213151735164534.html",
+      "https://www.eldesmarque.com/futbol/liga-1a-division/20261213/alineaciones-confirmadas-deportivo-athletic-laliga-ea-sports_18_020954091.html"
+    ],
+    "home": {
+      "formation": null,
+      "xi": [
+        "Leo Román",
+        "Altimira",
+        "José Giménez",
+        "Loureiro",
+        "Quagliata",
+        "Mella",
+        "Amatucci",
+        "Casadó",
+        "Mario Soriano",
+        "Nsongo",
+        "Aubameyang"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": null,
+      "xi": [
+        "Unai Simón",
+        "Areso",
+        "Paredes",
+        "Laporte",
+        "Yuri",
+        "Prados",
+        "Ruiz de Galarreta",
+        "Berenguer",
+        "Sancet",
+        "Nico Williams",
+        "Iñaki Williams"
+      ],
+      "changes": {
+        "out": [
+          "Hugo Rincón",
+          "Peio Canales"
+        ],
+        "in": [
+          "Areso",
+          "Prados"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
