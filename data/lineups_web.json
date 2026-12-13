@@ -116,5 +116,313 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-13|Arsenal|Bournemouth": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T13:37:27Z",
+    "sources": [
+      "https://www.whoscored.com/news/uWTv93FNLkWAPmfZxU61GQ/show/arsenal-vs-bournemouth-confirmed-lineups",
+      "https://www.sportsmole.co.uk/football/arsenal/news/saliba-starts-gyokeres-dropped-arsenal-vs-bournemouth-team-news-confirmed_611131.html",
+      "https://arseblog.news/2026/12/saliba-starts-havertz-up-front-arsenal-v-bournemouth-team-news/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Raya",
+        "White",
+        "Saliba",
+        "Gabriel",
+        "Calafiori",
+        "Rice",
+        "Guimaraes",
+        "Madueke",
+        "Odegaard",
+        "Tzolis",
+        "Havertz"
+      ],
+      "changes": {
+        "out": [
+          "Timber",
+          "Konsa",
+          "Eze"
+        ],
+        "in": [
+          "White",
+          "Saliba",
+          "Tzolis"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Petrovic",
+        "Smith",
+        "Hill",
+        "Silva",
+        "Truffert",
+        "Scott",
+        "Adams",
+        "Tavernier",
+        "Kluivert",
+        "Rayan",
+        "Evanilson"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-13|Brighton|Everton": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T13:37:27Z",
+    "sources": [
+      "https://www.whoscored.com/news/UMkeiJInRkukRo9LnZyZYg/show/brighton-vs-everton-confirmed-lineups",
+      "https://dave.sport/news/brighton-v-everton-line-ups/",
+      "https://www.toffeeweb.com/season/26-27/news/brighton-vs-everton-confirmed-team-lineups/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Verbruggen",
+        "Wieffer",
+        "Struijk",
+        "Vuskovic",
+        "Boscagli",
+        "Gross",
+        "Kadioglu",
+        "De Cuyper",
+        "Hinshelwood",
+        "Gomez",
+        "Kostoulas"
+      ],
+      "changes": {
+        "out": [
+          "Costinha",
+          "Ayari",
+          "Rutter"
+        ],
+        "in": [
+          "Wieffer",
+          "Boscagli",
+          "Kostoulas"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Pickford",
+        "Rohl",
+        "Tarkowski",
+        "Branthwaite",
+        "Mykolenko",
+        "Garner",
+        "Hackney",
+        "Dewsbury-Hall",
+        "Dibling",
+        "Grealish",
+        "Barry"
+      ],
+      "changes": {
+        "out": [
+          "Keane"
+        ],
+        "in": [
+          "Tarkowski"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-13|Sunderland|Nott'm Forest": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T13:37:27Z",
+    "sources": [
+      "https://www.whoscored.com/news/5Q2CpUk1uEqrv-_ZSkzLUA/show/sunderland-vs-nottingham-forest-confirmed-lineups",
+      "https://dave.sport/news/sunderland-v-nottingham-forest-line-ups-brobbey-back/"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Roefs",
+        "Mukiele",
+        "Danso",
+        "O'Nien",
+        "Reinildo",
+        "Ahoka",
+        "Rigg",
+        "Hume",
+        "Angulo",
+        "Talbi",
+        "Isidor"
+      ],
+      "changes": {
+        "out": [
+          "Sadiki"
+        ],
+        "in": [
+          "Angulo"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Sels",
+        "Cunha",
+        "Diomande",
+        "Murillo",
+        "Munoz",
+        "Schlager",
+        "Yates",
+        "Williams",
+        "Ndoye",
+        "Gibbs-White",
+        "Delap"
+      ],
+      "changes": {
+        "out": [
+          "Igor Jesus"
+        ],
+        "in": [
+          "Delap"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "I1|2026-12-13|Inter|Torino": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T13:37:27Z",
+    "sources": [
+      "https://www.fantamaster.it/formazioni-ufficiali-inter-torino-seriea-2026-2027/",
+      "https://www.toro.it/toro/partite/inter-torino-formazioni-ufficiali-26-27/1451738/"
+    ],
+    "home": {
+      "formation": "3-5-2",
+      "xi": [
+        "Josep Martinez",
+        "Pavard",
+        "Stones",
+        "Akanji",
+        "Diouf",
+        "Barella",
+        "Stankovic",
+        "Sucic",
+        "Dimarco",
+        "Esposito",
+        "Lautaro Martinez"
+      ],
+      "changes": {
+        "out": [
+          "Provedel",
+          "Bisseck",
+          "Spence",
+          "Jones"
+        ],
+        "in": [
+          "Josep Martinez",
+          "Stones",
+          "Diouf",
+          "Stankovic"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-5-2",
+      "xi": [
+        "Perri",
+        "Coco",
+        "Ismajli",
+        "Comuzzo",
+        "Patterson",
+        "Braganca",
+        "Mandragora",
+        "Casadei",
+        "Gineitis",
+        "Zapata",
+        "Adams"
+      ],
+      "changes": {
+        "out": [
+          "Fortini",
+          "Vlasic",
+          "Simeone"
+        ],
+        "in": [
+          "Ismajli",
+          "Braganca",
+          "Zapata"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "F1|2026-12-13|Lorient|Lille": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T13:37:27Z",
+    "sources": [
+      "https://www.whoscored.com/news/mtYdbPHsOE-FkarQhsmtNw/show/lorient-vs-lille-confirmed-lineups",
+      "https://www.ysscores.com/en/lineup/5803022/FC-Lorient-vs-LOSC-Lille"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Mvogo",
+        "Kuzmic",
+        "Talbi",
+        "Toure",
+        "Sylla",
+        "Le Bris",
+        "Avom",
+        "Cadiou",
+        "Faye",
+        "Makengo",
+        "Kone"
+      ],
+      "changes": {
+        "out": [
+          "Jensen"
+        ],
+        "in": [
+          "Faye"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-1-4-1",
+      "xi": [
+        "Ozer",
+        "Alexsandro",
+        "Ngoy",
+        "Cossier",
+        "Verdonk",
+        "Bentaleb",
+        "Diaoune",
+        "Mukau",
+        "Andre",
+        "Haraldsson",
+        "Ueda"
+      ],
+      "changes": {
+        "out": [
+          "Goffi",
+          "Perrin"
+        ],
+        "in": [
+          "Alexsandro",
+          "Diaoune"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }

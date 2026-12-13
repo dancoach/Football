@@ -1,16 +1,16 @@
 {
   "Everton": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Pickford",
       "Rohl",
-      "Keane",
+      "Tarkowski",
       "Branthwaite",
       "Mykolenko",
       "Garner",
       "Hackney",
-      "Dibling",
       "Dewsbury-Hall",
+      "Dibling",
       "Grealish",
       "Barry"
     ]
@@ -420,23 +420,23 @@
     ]
   },
   "Nott'm Forest": {
-    "date": "2026-12-02",
+    "date": "2026-12-13",
     "xi": [
       "Sels",
       "Cunha",
       "Diomande",
       "Murillo",
       "Munoz",
-      "McAtee",
       "Schlager",
+      "Yates",
       "Williams",
-      "Jesus",
+      "Ndoye",
       "Gibbs-White",
       "Delap"
     ]
   },
   "Sunderland": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Roefs",
       "Mukiele",
@@ -444,9 +444,9 @@
       "O'Nien",
       "Reinildo",
       "Ahoka",
-      "Sadiki",
-      "Hume",
       "Rigg",
+      "Hume",
+      "Angulo",
       "Talbi",
       "Isidor"
     ]
@@ -500,34 +500,34 @@
     ]
   },
   "Bournemouth": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
       "Petrovic",
       "Smith",
       "Hill",
       "Silva",
       "Truffert",
-      "Adams",
       "Scott",
-      "Rayan",
-      "Kluivert",
+      "Adams",
       "Tavernier",
+      "Kluivert",
+      "Rayan",
       "Evanilson"
     ]
   },
   "Brighton": {
-    "date": "2026-12-02",
+    "date": "2026-12-13",
     "xi": [
       "Verbruggen",
-      "Costinha",
-      "Vuskovic",
+      "Wieffer",
       "Struijk",
-      "Kadioglu",
-      "Hinshelwood",
-      "Chema",
-      "Gomez",
-      "De Cuyper",
+      "Vuskovic",
+      "Boscagli",
       "Gross",
+      "Kadioglu",
+      "De Cuyper",
+      "Hinshelwood",
+      "Gomez",
       "Kostoulas"
     ]
   },
@@ -548,18 +548,18 @@
     ]
   },
   "Arsenal": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Raya",
-      "Timber",
-      "Konsa",
+      "White",
+      "Saliba",
       "Gabriel",
       "Calafiori",
-      "Guimaraes",
       "Rice",
+      "Guimaraes",
       "Madueke",
       "Odegaard",
-      "Eze",
+      "Tzolis",
       "Havertz"
     ]
   },
@@ -739,6 +739,22 @@
         "Ueda",
         "Haraldsson"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "xi": [
+        "Ozer",
+        "Alexsandro",
+        "Ngoy",
+        "Cossier",
+        "Verdonk",
+        "Bentaleb",
+        "Diaoune",
+        "Mukau",
+        "Andre",
+        "Haraldsson",
+        "Ueda"
+      ]
     }
   ],
   "Auxerre": [
@@ -792,19 +808,19 @@
     ]
   },
   "Inter": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
-      "Provedel",
-      "Akanji",
+      "Josep Martinez",
+      "Pavard",
       "Stones",
-      "Carlos Augusto",
-      "Spence",
+      "Akanji",
+      "Diouf",
       "Barella",
+      "Stankovic",
       "Sucic",
-      "Zielinski",
       "Dimarco",
-      "Thuram",
-      "Lautaro Martínez"
+      "Esposito",
+      "Lautaro Martinez"
     ]
   },
   "Ein Frankfurt": {
@@ -936,18 +952,18 @@
     ]
   },
   "Lorient": {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "xi": [
       "Mvogo",
       "Kuzmic",
       "Talbi",
       "Toure",
       "Sylla",
-      "Cadiou",
-      "Avom",
       "Le Bris",
-      "Makengo",
+      "Avom",
+      "Cadiou",
       "Faye",
+      "Makengo",
       "Kone"
     ]
   },
@@ -984,19 +1000,19 @@
     ]
   },
   "Torino": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Perri",
-      "Patterson",
-      "Comuzzo",
       "Coco",
-      "Gineitis",
-      "Vlasic",
+      "Ismajli",
+      "Comuzzo",
+      "Patterson",
+      "Braganca",
       "Mandragora",
       "Casadei",
-      "Fortini",
-      "Adams",
-      "Simeone"
+      "Gineitis",
+      "Zapata",
+      "Adams"
     ]
   },
   "Osasuna": [
