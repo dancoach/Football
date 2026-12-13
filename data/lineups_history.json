@@ -372,19 +372,19 @@
     ]
   },
   "Real Madrid": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "xi": [
       "Courtois",
       "Valverde",
       "Rüdiger",
       "Huijsen",
-      "Cucurella",
-      "Tchouaméni",
+      "Carreras",
       "Camavinga",
-      "Güler",
+      "Bernardo Silva",
+      "Arda Güler",
       "Bellingham",
-      "Diomande",
-      "Vinícius"
+      "Vinícius",
+      "Mbappé"
     ]
   },
   "Chelsea": {
@@ -1049,24 +1049,22 @@
       "Adams"
     ]
   },
-  "Osasuna": [
-    {
-      "date": "2026-12-06",
-      "xi": [
-        "Herrera",
-        "Rosier",
-        "Catena",
-        "Boyomo",
-        "Rico",
-        "Torró",
-        "Moncayola",
-        "Oroz",
-        "Rubén García",
-        "Moro",
-        "Budimir"
-      ]
-    }
-  ],
+  "Osasuna": {
+    "date": "2026-12-13",
+    "xi": [
+      "Sergio Herrera",
+      "Rosier",
+      "Boyomo",
+      "Catena",
+      "Herrando",
+      "Diego Rico",
+      "Torró",
+      "Moncayola",
+      "Aimar Oroz",
+      "Raúl Moro",
+      "Budimir"
+    ]
+  },
   "Elche": [
     {
       "date": "2026-12-06",

@@ -1083,5 +1083,62 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-13|Real Madrid|Osasuna": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T19:36:38Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39713/alineaciones-confirmadas-del-real-madrid-osasuna-de-la-jornada-16",
+      "https://www.whoscored.com/news/nBkEOS-BxUOiIzbkRXhVlA/show/cng112-20261213-real-madrid-vs-osasuna-confirmed-lineup-1797188484",
+      "https://www.eldesmarque.com/futbol/liga-1a-division/20261213/alineaciones-confirmadas-real-madrid-osasuna-laliga-ea-sports_18_020954891.html"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Courtois",
+        "Valverde",
+        "Rüdiger",
+        "Huijsen",
+        "Carreras",
+        "Camavinga",
+        "Bernardo Silva",
+        "Arda Güler",
+        "Bellingham",
+        "Vinícius",
+        "Mbappé"
+      ],
+      "changes": {
+        "out": [
+          "Konaté",
+          "Cucurella"
+        ],
+        "in": [
+          "Rüdiger",
+          "Carreras"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "5-4-1",
+      "xi": [
+        "Sergio Herrera",
+        "Rosier",
+        "Boyomo",
+        "Catena",
+        "Herrando",
+        "Diego Rico",
+        "Torró",
+        "Moncayola",
+        "Aimar Oroz",
+        "Raúl Moro",
+        "Budimir"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    }
   }
 }
