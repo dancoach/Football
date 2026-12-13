@@ -537,5 +537,71 @@
         "from": "expected XI"
       }
     }
+  },
+  "F1|2026-12-13|Rennes|Monaco": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T15:36:11Z",
+    "sources": [
+      "https://www.footmercato.net/a4652798433167131386-rennes-as-monaco-les-compositions-officielles",
+      "https://www.ysscores.com/fr/lineup/5803025/Stade-Rennais-FC-vs-AS-Monaco"
+    ],
+    "home": {
+      "formation": "4-3-3",
+      "xi": [
+        "Belazzoug",
+        "Frankowski",
+        "Gonçalo Oliveira",
+        "Rouault",
+        "Nagida",
+        "Szymanski",
+        "Rongier",
+        "Thomasson",
+        "Mayenda",
+        "Lepaul",
+        "Dia"
+      ],
+      "changes": {
+        "out": [
+          "Cresswell",
+          "Ait Boudlal",
+          "Blas"
+        ],
+        "in": [
+          "Gonçalo Oliveira",
+          "Rouault",
+          "Mayenda"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-4-2",
+      "xi": [
+        "Hradecky",
+        "Teze",
+        "Sane",
+        "Dier",
+        "Mawissa",
+        "Minamino",
+        "Zakaria",
+        "Camara",
+        "Diop",
+        "Balogun",
+        "Abline"
+      ],
+      "changes": {
+        "out": [
+          "Salisu",
+          "Vanderson",
+          "Nazinho"
+        ],
+        "in": [
+          "Sane",
+          "Dier",
+          "Diop"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
