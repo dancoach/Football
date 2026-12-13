@@ -1391,11 +1391,6 @@
     ],
     "absent": [
      {
-      "name": "Terrats",
-      "status": "out",
-      "reason": "Suspended (5th yellow)"
-     },
-     {
       "name": "Boselli",
       "status": "out",
       "reason": "Suspended (red card)"

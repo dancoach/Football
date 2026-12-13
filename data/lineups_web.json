@@ -791,5 +791,70 @@
         "from": "expected XI"
       }
     }
+  },
+  "SP1|2026-12-13|Sociedad|Getafe": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T17:06:30Z",
+    "sources": [
+      "https://www.comuniate.com/noticias/39706/alineaciones-confirmadas-del-real-sociedad-getafe-de-la-jornada-16",
+      "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-real-sociedad-getafe-laliga-ea-sports/20261213172008164538.html",
+      "https://www.eldesmarque.com/futbol/liga-1a-division/20261213/alineaciones-real-sociedad-getafe-jornada-16-laliga_18_020954427.html"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Remiro",
+        "Aramburu",
+        "Jon Martín",
+        "Mamadou Sarr",
+        "Aihen Muñoz",
+        "Gorrotxategi",
+        "Carlos Soler",
+        "Kubo",
+        "Oyarzabal",
+        "Ochieng",
+        "Óskarsson"
+      ],
+      "changes": {
+        "out": [
+          "Sergio Gómez",
+          "Guedes",
+          "Sucic"
+        ],
+        "in": [
+          "Aihen Muñoz",
+          "Kubo",
+          "Ochieng"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-3-3",
+      "xi": [
+        "David Soria",
+        "Andrés García",
+        "Gudelj",
+        "Zaid Romero",
+        "Mojica",
+        "Terrats",
+        "Francho Serrano",
+        "Mario Martín",
+        "Iván Azón",
+        "Enes Ünal",
+        "Satriano"
+      ],
+      "changes": {
+        "out": [
+          "Sazonov",
+          "Mangala"
+        ],
+        "in": [
+          "Terrats",
+          "Iván Azón"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
