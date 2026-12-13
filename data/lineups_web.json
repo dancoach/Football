@@ -911,5 +911,61 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-13|Crystal Palace|Man United": {
+    "status": "confirmed",
+    "fetched": "2026-12-13T18:36:33Z",
+    "sources": [
+      "https://www.cpfc.co.uk/news/first-team/team-news-confirmed-line-up-for-manchester-united/",
+      "https://www.whoscored.com/news/vOQncnIE70iZr3jvF9QWVQ/show/crystal-palace-vs-manchester-united-confirmed-lineups"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Henderson",
+        "Disasi",
+        "Richards",
+        "Canvot",
+        "Mingueza",
+        "Wharton",
+        "Kamada",
+        "Chilwell",
+        "Osorio",
+        "Pino",
+        "Mateta"
+      ],
+      "changes": {
+        "out": [],
+        "in": [],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Lammens",
+        "Dalot",
+        "Maguire",
+        "Heaven",
+        "Shaw",
+        "Andrey Santos",
+        "Tielemans",
+        "Mbeumo",
+        "Fernandes",
+        "Mount",
+        "Zirkzee"
+      ],
+      "changes": {
+        "out": [
+          "de Ligt",
+          "Cunha"
+        ],
+        "in": [
+          "Andrey Santos",
+          "Zirkzee"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
