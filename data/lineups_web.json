@@ -1140,5 +1140,65 @@
         "from": "expected XI"
       }
     }
+  },
+  "I1|2026-12-14|Atalanta|Genoa": {
+    "status": "confirmed",
+    "fetched": "2026-12-14T17:06:41Z",
+    "sources": [
+      "https://www.fantamaster.it/formazioni-ufficiali-atalanta-genoa-seriea-2026-2027/",
+      "https://www.bergamonews.it/2026/12/14/atalanta-genoa-formazioni-ufficiali-giornata-15-serie-a-2026-27/944275"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Sportiello",
+        "Bellanova",
+        "Scalvini",
+        "Kristensen",
+        "Zappacosta",
+        "Pasalic",
+        "Kessie",
+        "Elmas",
+        "De Ketelaere",
+        "Zalewski",
+        "Krstovic"
+      ],
+      "changes": {
+        "out": [
+          "Ederson",
+          "Rowe"
+        ],
+        "in": [
+          "Pasalic",
+          "Zalewski"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Bijlow",
+        "Ehizibue",
+        "Marcandalli",
+        "Vasquez",
+        "Ellertsson",
+        "Sow",
+        "Frendrup",
+        "Mitaj",
+        "Messias",
+        "Traore",
+        "Osmajic"
+      ],
+      "changes": {
+        "out": [
+          "El Shaarawy"
+        ],
+        "in": [
+          "Mitaj"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
