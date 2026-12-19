@@ -115,5 +115,59 @@
     "from": "last recorded XI (2026-12-12)"
    }
   }
+ },
+ "I1|2026-12-19|Sassuolo|Parma": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T13:37:03Z",
+  "sources": [
+   "https://www.fantamaster.it/formazioni-ufficiali-sassuolo-parma-16-giornata-seriea-2026-2027/",
+   "https://www.napolimagazine.com/calcio/articolo/serie-a-sassuolo-parma-le-formazioni-ufficiali-19-12-2026"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Muric",
+    "Van der Brempt",
+    "Idzes",
+    "Caleta-Car",
+    "Obrador",
+    "Thorstvedt",
+    "Matic",
+    "Sulemana",
+    "Berardi",
+    "Esposito",
+    "Laurienté"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Daffara",
+    "Delprato",
+    "Troilo",
+    "Ndiaye",
+    "Almqvist",
+    "Keita",
+    "Nicolussi Caviglia",
+    "Bernabé",
+    "Valeri",
+    "Lontani",
+    "Elphege"
+   ],
+   "changes": {
+    "out": [
+     "Frigan"
+    ],
+    "in": [
+     "Lontani"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  }
  }
 }

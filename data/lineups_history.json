@@ -1277,6 +1277,22 @@
     "Elphege",
     "Almqvist"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Daffara",
+    "Delprato",
+    "Troilo",
+    "Ndiaye",
+    "Almqvist",
+    "Keita",
+    "Nicolussi Caviglia",
+    "Bernabé",
+    "Valeri",
+    "Lontani",
+    "Elphege"
+   ]
   }
  ],
  "Marseille": {
@@ -1361,22 +1377,40 @@
    "Adams"
   ]
  },
- "Sassuolo": {
-  "date": "2026-12-12",
-  "xi": [
-   "Muric",
-   "Van der Brempt",
-   "Idzes",
-   "Caleta-Car",
-   "Obrador",
-   "Thorstvedt",
-   "Matic",
-   "Sulemana",
-   "Berardi",
-   "Esposito",
-   "Laurienté"
-  ]
- },
+ "Sassuolo": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Muric",
+    "Van der Brempt",
+    "Idzes",
+    "Caleta-Car",
+    "Obrador",
+    "Thorstvedt",
+    "Matic",
+    "Sulemana",
+    "Berardi",
+    "Esposito",
+    "Laurienté"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Muric",
+    "Van der Brempt",
+    "Idzes",
+    "Caleta-Car",
+    "Obrador",
+    "Thorstvedt",
+    "Matic",
+    "Sulemana",
+    "Berardi",
+    "Esposito",
+    "Laurienté"
+   ]
+  }
+ ],
  "Fiorentina": {
   "date": "2026-12-13",
   "xi": [

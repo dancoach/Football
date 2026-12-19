@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:36:30Z",
+ "updated": "2026-12-19T13:37:03Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -71,6 +71,26 @@
    "sources": [
     "https://orgullobiri.com/arbitro-confirmado-para-el-sevilla-racing-soto-grado-y-del-cerro-grande-en-el-var-con-un-balance-que-preocupa/",
     "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17"
+   ]
+  },
+  "I1|2026-12-19|Sassuolo|Parma": {
+   "home": {
+    "absent": []
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Abisso",
+    "source": "https://www.virgilio.it/sport/dirette/live/serie-a/19-12-2026/sassuolo-parma/2638279/",
+    "games": 4,
+    "cardsPerGame": 2.5,
+    "season": "2026/27",
+    "note": "Serie A only: 10 yellows, 0 reds in 4 games (footmercato; column labels inferred)"
+   },
+   "sources": [
+    "https://www.virgilio.it/sport/dirette/live/serie-a/19-12-2026/sassuolo-parma/2638279/",
+    "https://www.footmercato.net/arbitre/rosario-abisso"
    ]
   }
  }
