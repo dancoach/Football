@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:13:10Z",
+ "updated": "2026-12-19T19:07:23Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -726,6 +726,43 @@
     "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html",
     "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
     "https://betmines.com/football-referee-statistics/spain/la-liga-564"
+   ]
+  },
+  "I1|2026-12-19|Roma|Juventus": {
+   "home": {
+    "absent": [
+     {
+      "name": "Wesley",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Molina",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Yildiz",
+      "status": "out",
+      "reason": "fever"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Colombo",
+    "source": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/serie-a-ce-colombo-per-roma-juventus-marinelli-arbitrera-milan-como_0a298988-4572-47e0-be1a-bc6047aa150f.html",
+    "games": 5,
+    "cardsPerGame": 4.4,
+    "season": "2026/27",
+    "note": "yellow cards per game, Serie A only: 22 in 5 (valuestats.com); all comps 80 in 18"
+   },
+   "sources": [
+    "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/roma-juventus/risultato-gol",
+    "https://valuestats.com/en/referee/14031-andrea-colombo"
    ]
   }
  }

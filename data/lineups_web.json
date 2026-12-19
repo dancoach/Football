@@ -905,5 +905,67 @@
     "from": "last recorded XI (2026-12-12)"
    }
   }
+ },
+ "I1|2026-12-19|Roma|Juventus": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T19:07:23Z",
+  "sources": [
+   "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/roma-juventus/risultato-gol",
+   "https://www.tifojuventus.it/2026/12/19/roma-juventus-formazioni-ufficiali-spalletti-sceglie-kolo-muani-e-woltemade-dal-1/"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Svilar",
+    "Balerdi",
+    "Ndicka",
+    "Hermoso",
+    "Lulli",
+    "Cristante",
+    "De Roon",
+    "Rensch",
+    "Dybala",
+    "Soule",
+    "Malen"
+   ],
+   "changes": {
+    "out": [
+     "Kone",
+     "Molina"
+    ],
+    "in": [
+     "De Roon",
+     "Rensch"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Vicario",
+    "Kalulu",
+    "Bremer",
+    "Lucumi",
+    "Celik",
+    "Koopmeiners",
+    "McKennie",
+    "Cambiaso",
+    "Nico Gonzalez",
+    "Kolo Muani",
+    "Woltemade"
+   ],
+   "changes": {
+    "out": [
+     "Conceicao",
+     "Alajbegovic"
+    ],
+    "in": [
+     "Nico Gonzalez",
+     "Kolo Muani"
+    ],
+    "from": "last recorded XI (2026-12-14)"
+   }
+  }
  }
 }
