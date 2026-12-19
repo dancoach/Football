@@ -1,253 +1,57 @@
 {
-  "I1|2026-12-14|Atalanta|Genoa": {
-    "status": "confirmed",
-    "fetched": "2026-12-14T17:06:41Z",
-    "sources": [
-      "https://www.fantamaster.it/formazioni-ufficiali-atalanta-genoa-seriea-2026-2027/",
-      "https://www.bergamonews.it/2026/12/14/atalanta-genoa-formazioni-ufficiali-giornata-15-serie-a-2026-27/944275"
+ "E0|2026-12-19|Brentford|Newcastle": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T12:07:07Z",
+  "sources": [
+   "https://www.whoscored.com/news/sHK-SOAwJU2QGZvKpykGaA/show/cng112-20261219-brentford-vs-newcastle-confirmed-lineup-1797679543",
+   "https://dave.sport/news/brentford-v-newcastle-line-ups-december-2026/",
+   "https://insidefutbol.com/2026/12/19/yoane-wissa-on-bench-newcastle-united-team-vs-brentford-confirmed/735830/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Kelleher",
+    "Kayode",
+    "Ajer",
+    "van den Berg",
+    "Lewis-Potter",
+    "Janelt",
+    "Sangare",
+    "Ouattara",
+    "Damsgaard",
+    "Anthony",
+    "Thiago"
+   ],
+   "changes": {
+    "out": [
+     "Yarmoliuk"
     ],
-    "home": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Sportiello",
-        "Bellanova",
-        "Scalvini",
-        "Kristensen",
-        "Zappacosta",
-        "Pasalic",
-        "Kessie",
-        "Elmas",
-        "De Ketelaere",
-        "Zalewski",
-        "Krstovic"
-      ],
-      "changes": {
-        "out": [
-          "Ederson",
-          "Rowe"
-        ],
-        "in": [
-          "Pasalic",
-          "Zalewski"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Bijlow",
-        "Ehizibue",
-        "Marcandalli",
-        "Vasquez",
-        "Ellertsson",
-        "Sow",
-        "Frendrup",
-        "Mitaj",
-        "Messias",
-        "Traore",
-        "Osmajic"
-      ],
-      "changes": {
-        "out": [
-          "El Shaarawy"
-        ],
-        "in": [
-          "Mitaj"
-        ],
-        "from": "expected XI"
-      }
-    }
+    "in": [
+     "Ajer"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
   },
-  "I1|2026-12-14|Juventus|Monza": {
-    "status": "confirmed",
-    "fetched": "2026-12-14T19:06:14Z",
-    "sources": [
-      "https://www.tuttomercatoweb.com/serie-a/juventus-monza-formazioni-ufficiali-conceicao-alajbegovic-woltemade-varela-2303836",
-      "https://www.fantacalcio.it/news/calcio-italia/14_12_2026/juventus-monza-formazioni-ufficiali-502031",
-      "https://www.napolimagazine.com/calcio/articolo/serie-a-juventus-monza-le-formazioni-ufficiali-14-12-2026"
-    ],
-    "home": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Vicario",
-        "Kalulu",
-        "Bremer",
-        "Lucumi",
-        "Celik",
-        "Koopmeiners",
-        "McKennie",
-        "Cambiaso",
-        "Conceicao",
-        "Alajbegovic",
-        "Woltemade"
-      ],
-      "changes": {
-        "out": [
-          "Kelly"
-        ],
-        "in": [
-          "Lucumi"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Thiam",
-        "Kouadio",
-        "Ziolkowski",
-        "Carboni",
-        "Toure",
-        "Pessina",
-        "Colombo",
-        "Mangas",
-        "Mota",
-        "Robinson",
-        "Varela"
-      ],
-      "changes": {
-        "out": [
-          "Lucchesi"
-        ],
-        "in": [
-          "Carboni"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-14|Hull|Tottenham": {
-    "status": "confirmed",
-    "fetched": "2026-12-14T19:36:30Z",
-    "sources": [
-      "https://www.tottenhamhotspur.com/news/1271126/confirmed-line-ups-hull-vs-spurs-premier-league-december-2026",
-      "https://www.whoscored.com/news/nxog99SJrUKoDic5y-6HjQ/show/hull-vs-tottenham-confirmed-lineups",
-      "https://insidefutbol.com/2026/12/14/mathys-tel-on-bench-tottenham-hotspur-team-vs-hull-city-confirmed/735372/"
-    ],
-    "home": {
-      "formation": "5-3-2",
-      "xi": [
-        "Tzolakis",
-        "Coyle",
-        "Egan",
-        "Ajayi",
-        "Mendy",
-        "Giles",
-        "Crooks",
-        "Slater",
-        "Gourna-Douath",
-        "McBurnie",
-        "Thomas"
-      ],
-      "changes": {
-        "out": [
-          "Norton-Cuffy",
-          "Belloumi"
-        ],
-        "in": [
-          "Coyle",
-          "Crooks"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Kinsky",
-        "Porro",
-        "Tosin",
-        "Van de Ven",
-        "Robertson",
-        "Gray",
-        "Bentancur",
-        "Williams-Barnett",
-        "Maddison",
-        "Kudus",
-        "Solanke"
-      ],
-      "changes": {
-        "out": [
-          "Van Hecke",
-          "Tonali"
-        ],
-        "in": [
-          "Tosin",
-          "Gray"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "SP1|2026-12-14|Espanol|Celta": {
-    "status": "confirmed",
-    "fetched": "2026-12-14T19:36:30Z",
-    "sources": [
-      "https://www.comuniate.com/noticias/39724/alineaciones-confirmadas-del-espanyol-celta-de-la-jornada-16",
-      "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-espanyol-celta-vigo-laliga-easports/20261214194812164599.html"
-    ],
-    "note": "Sources agree 10/11 for Espanol: Comuniate lists Hartman, SportAragon lists Quilindschy; Celta 11/11. Formations not stated.",
-    "home": {
-      "formation": null,
-      "xi": [
-        "Fortuno",
-        "Riedel",
-        "Drkusic",
-        "Hartman",
-        "Santiago",
-        "Hernandez",
-        "Exposito",
-        "Bryan Zaragoza",
-        "Hinojo",
-        "Roberto Fernandez",
-        "Marcos Fernandez"
-      ],
-      "changes": {
-        "out": [
-          "Cabrera",
-          "Lozano",
-          "Dolan",
-          "Puado",
-          "Milla"
-        ],
-        "in": [
-          "Drkusic",
-          "Bryan Zaragoza",
-          "Hinojo",
-          "Roberto Fernandez",
-          "Marcos Fernandez"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": null,
-      "xi": [
-        "Radu",
-        "Rodriguez",
-        "Lago",
-        "Alonso",
-        "Rueda",
-        "Burcio",
-        "Febas",
-        "Galan",
-        "Jutgla",
-        "Duran",
-        "Alvarez"
-      ],
-      "changes": {
-        "out": [
-          "Moriba",
-          "Swedberg"
-        ],
-        "in": [
-          "Burcio",
-          "Galan"
-        ],
-        "from": "expected XI"
-      }
-    }
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Hornicek",
+    "Miley",
+    "Thiaw",
+    "Burn",
+    "Hall",
+    "Gonzalez",
+    "Joelinton",
+    "Murphy",
+    "Ramsey",
+    "Barnes",
+    "Fernandez-Pardo"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "last recorded XI (2026-12-12)"
+   }
   }
+ }
 }

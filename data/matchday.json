@@ -1,4 +1,63 @@
 {
- "updated": "2026-12-16T07:04:56Z",
- "fixtures": {}
+ "updated": "2026-12-19T12:07:07Z",
+ "fixtures": {
+  "E0|2026-12-19|Brentford|Newcastle": {
+   "home": {
+    "absent": [
+     {
+      "name": "Hickey",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Schuster",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Collins",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Henry",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Wilson",
+      "status": "out",
+      "reason": "foot injury"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Jaouen",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Livramento",
+      "status": "out",
+      "reason": "hamstring injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Bramall",
+    "source": "https://www.fotmob.com/matches/brentford-vs-newcastle-united/3dgf4m",
+    "games": 9,
+    "cardsPerGame": 3.67,
+    "season": "2026/27",
+    "note": "yellow cards per game, all competitions (statz.ai)"
+   },
+   "sources": [
+    "https://www.fotmob.com/matches/brentford-vs-newcastle-united/3dgf4m",
+    "https://statz.ai/referee/thomas-bramall",
+    "https://dave.sport/news/brentford-v-newcastle-line-ups-december-2026/"
+   ]
+  }
+ }
 }
