@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:07:07Z",
+ "updated": "2026-12-19T12:36:30Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -57,6 +57,20 @@
     "https://www.fotmob.com/matches/brentford-vs-newcastle-united/3dgf4m",
     "https://statz.ai/referee/thomas-bramall",
     "https://dave.sport/news/brentford-v-newcastle-line-ups-december-2026/"
+   ]
+  },
+  "SP1|2026-12-19|Sevilla|Santander": {
+   "referee": {
+    "name": "Soto Grado",
+    "source": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
+    "games": 6,
+    "cardsPerGame": 5.5,
+    "season": "2026/27",
+    "note": "yellow cards per game, LaLiga (orgullobiri.com)"
+   },
+   "sources": [
+    "https://orgullobiri.com/arbitro-confirmado-para-el-sevilla-racing-soto-grado-y-del-cerro-grande-en-el-var-con-un-balance-que-preocupa/",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17"
    ]
   }
  }

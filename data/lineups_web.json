@@ -53,5 +53,67 @@
     "from": "last recorded XI (2026-12-12)"
    }
   }
+ },
+ "SP1|2026-12-19|Sevilla|Santander": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T12:36:30Z",
+  "sources": [
+   "https://www.whoscored.com/news/l432S6LxJ0GFinJrauRrHg/show/sevilla-vs-racing-santander-confirmed-lineups",
+   "https://www.comuniate.com/noticias/39833/alineaciones-confirmadas-del-sevilla-racing-de-la-jornada-17"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Vlachodimos",
+    "Juan Iglesias",
+    "Castrín",
+    "Kike Salas",
+    "Suazo",
+    "Rubén Vargas",
+    "Félix Correia",
+    "Fofana",
+    "Agoumé",
+    "Guridi",
+    "Robbie Ure"
+   ],
+   "changes": {
+    "out": [
+     "Kochorashvili",
+     "Stassin"
+    ],
+    "in": [
+     "Guridi",
+     "Robbie Ure"
+    ],
+    "from": "last recorded XI (2026-12-11)"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Agirrezabala",
+    "Jorge Salinas",
+    "Facu González",
+    "Pedro Felipe",
+    "Belocian",
+    "Iván Martín",
+    "André Almeida",
+    "Íñigo Vicente",
+    "Iker Luque",
+    "Canales",
+    "Zabiri"
+   ],
+   "changes": {
+    "out": [
+     "Aarón Martín",
+     "Prati"
+    ],
+    "in": [
+     "Belocian",
+     "Iván Martín"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  }
  }
 }
