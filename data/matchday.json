@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:07:23Z",
+ "updated": "2026-12-19T19:36:44Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -763,6 +763,43 @@
    "sources": [
     "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/roma-juventus/risultato-gol",
     "https://valuestats.com/en/referee/14031-andrea-colombo"
+   ]
+  },
+  "SP1|2026-12-19|Barcelona|Sociedad": {
+   "home": {
+    "absent": [
+     {
+      "name": "Lamine Yamal",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Frenkie de Jong",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Bardghji",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Hernández Maeso",
+    "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
+    "games": 9,
+    "cardsPerGame": 4.56,
+    "season": "2026/27",
+    "note": "yellow cards per game, LaLiga (valuestats.com)"
+   },
+   "sources": [
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
+    "https://valuestats.com/arbitro/13604-f-hernandez-maeso",
+    "https://www.365scores.com/es/news/barcelona-real-sociedad-xi-titular/"
    ]
   }
  }

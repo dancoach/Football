@@ -967,5 +967,68 @@
     "from": "last recorded XI (2026-12-14)"
    }
   }
+ },
+ "SP1|2026-12-19|Barcelona|Sociedad": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T19:36:44Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39840/alineaciones-confirmadas-del-barcelona-real-sociedad-de-la-jornada-17",
+   "https://www.ysscores.com/en/lineup/5868175/FC-Barcelona-vs-Real-Sociedad",
+   "https://www.365scores.com/es/news/barcelona-real-sociedad-xi-titular/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Joan García",
+    "Koundé",
+    "Cubarsí",
+    "Eric García",
+    "Gerard Martín",
+    "Fermín",
+    "Rodri Hernández",
+    "Olmo",
+    "Adeyemi",
+    "Raphinha",
+    "Gordon"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": "4-4-2",
+   "xi": [
+    "Remiro",
+    "Héctor Fort",
+    "Jon Martín",
+    "Mamadou Sarr",
+    "Sergio Gómez",
+    "Sucic",
+    "Turrientes",
+    "Gorrotxategi",
+    "Guedes",
+    "Kubo",
+    "Oyarzabal"
+   ],
+   "changes": {
+    "out": [
+     "Aramburu",
+     "Aihen Muñoz",
+     "Carlos Soler",
+     "Ochieng",
+     "Óskarsson"
+    ],
+    "in": [
+     "Héctor Fort",
+     "Sergio Gómez",
+     "Sucic",
+     "Turrientes",
+     "Guedes"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  }
  }
 }
