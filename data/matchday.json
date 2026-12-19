@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:38:26Z",
+ "updated": "2026-12-19T16:36:52Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -464,6 +464,74 @@
    },
    "sources": [
     "https://www.dazn.com/es-ES/news/futbol/quien-es-ricardo-de-burgos-bengoetxea-arbitro-valencia-espanyol-jornada-17-laliga/ne79iv0e9vbd1u51k5smsenah"
+   ]
+  },
+  "I1|2026-12-19|Milan|Como": {
+   "home": {
+    "absent": [
+     {
+      "name": "Terracciano",
+      "status": "out",
+      "reason": "shoulder injury"
+     },
+     {
+      "name": "Gabbia",
+      "status": "out",
+      "reason": "tendon injury"
+     },
+     {
+      "name": "Rabiot",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Saelemaekers",
+      "status": "out",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Estupiñán",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Chukwueze",
+      "status": "out",
+      "reason": "thigh injury"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Addai",
+      "status": "doubtful",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Jesús Rodríguez",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Kean",
+      "status": "out",
+      "reason": "thigh injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Marinelli",
+    "source": "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla",
+    "games": 4,
+    "cardsPerGame": 4.0,
+    "season": "2026/27",
+    "note": "yellow cards per game, Serie A only: 16 in 4 (valuestats.com); all comps 41 in 9"
+   },
+   "sources": [
+    "https://www.fotmob.com/en-GB/matches/ac-milan-vs-como/2whyl8",
+    "https://valuestats.com/en/referee/13644-livio-marinelli",
+    "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla"
    ]
   }
  }

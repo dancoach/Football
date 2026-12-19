@@ -649,5 +649,71 @@
     "from": "last recorded XI (2026-12-14)"
    }
   }
+ },
+ "I1|2026-12-19|Milan|Como": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T16:36:52Z",
+  "sources": [
+   "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla",
+   "https://www.radiorossonera.it/news/371648269830/milan-como-formazioni-ufficiali-serie-a-news"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Maignan",
+    "Gila",
+    "De Winter",
+    "Pavlovic",
+    "Moreira",
+    "Musah",
+    "Modric",
+    "Bartesaghi",
+    "Pulisic",
+    "Cisse",
+    "Ramos"
+   ],
+   "changes": {
+    "out": [
+     "Tomori",
+     "Hutchinson"
+    ],
+    "in": [
+     "Bartesaghi",
+     "Cisse"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Butez",
+    "Chalobah",
+    "Ramon",
+    "Kempf",
+    "Valle",
+    "Perrone",
+    "Da Cunha",
+    "Nico Paz",
+    "Caqueret",
+    "Diao",
+    "Douvikas"
+   ],
+   "changes": {
+    "out": [
+     "Kaiki",
+     "Ricci",
+     "Addai",
+     "Baturina"
+    ],
+    "in": [
+     "Valle",
+     "Perrone",
+     "Caqueret",
+     "Diao"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  }
  }
 }
