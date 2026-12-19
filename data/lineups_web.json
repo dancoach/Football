@@ -715,5 +715,195 @@
     "from": "last recorded XI (2026-12-12)"
    }
   }
+ },
+ "E0|2026-12-19|Liverpool|Tottenham": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T17:13:10Z",
+  "sources": [
+   "https://www.sportsmole.co.uk/football/liverpool/news/szoboszlai-van-dijk-nyoni-decisions-liverpool-vs-spurs-team-news-confirmed_611536.html",
+   "https://thefalse9.com/2026/12/liverpool-vs-tottenham-confirmed-lineups-19-december.html",
+   "https://www.101greatgoals.com/football/premier-league/liverpool-v-tottenham-confirmed-team-news-line-ups-from-anfield/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Alisson",
+    "Szoboszlai",
+    "Araujo",
+    "Jacquet",
+    "Kerkez",
+    "Nyoni",
+    "Mac Allister",
+    "Barcola",
+    "Wirtz",
+    "Gakpo",
+    "Isak"
+   ],
+   "changes": {
+    "out": [
+     "Gomez",
+     "Munoz"
+    ],
+    "in": [
+     "Mac Allister",
+     "Barcola"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Kinsky",
+    "Porro",
+    "Van Hecke",
+    "Van de Ven",
+    "Robertson",
+    "Tonali",
+    "Fernandes",
+    "Kudus",
+    "Maddison",
+    "Tel",
+    "Solanke"
+   ],
+   "changes": {
+    "out": [
+     "Tosin",
+     "Gray",
+     "Bentancur",
+     "Williams-Barnett"
+    ],
+    "in": [
+     "Van Hecke",
+     "Tonali",
+     "Fernandes",
+     "Tel"
+    ],
+    "from": "last recorded XI (2026-12-14)"
+   }
+  }
+ },
+ "D1|2026-12-19|RB Leipzig|Dortmund": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T17:13:10Z",
+  "sources": [
+   "https://www.sport1.de/news/fussball/bundesliga/2026/12/bundesliga-hier-lauft-bvb-in-leipzig-heute-live-im-tv-stream-ticker",
+   "https://www.whoscored.com/news/VMbqPWuJAUOLkUYwG9MIFw/show/rb-leipzig-vs-borussia-dortmund-confirmed-lineups",
+   "https://www.kicker.de/leipzig-gegen-dortmund-2026-bundesliga-5226927/ticker"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Vandevoordt",
+    "Henrichs",
+    "Orbán",
+    "Lukeba",
+    "Raum",
+    "Banzuzi",
+    "El Aynaoui",
+    "Baumgartner",
+    "Gruda",
+    "Nkunku",
+    "Nusa"
+   ],
+   "changes": {
+    "out": [
+     "Baku",
+     "Koné",
+     "Rômulo"
+    ],
+    "in": [
+     "Henrichs",
+     "Lukeba",
+     "Nkunku"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Meyer",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Ryerson",
+    "Bellingham",
+    "Veerman",
+    "Chukwuemeka",
+    "Beier",
+    "Silva",
+    "Guirassy"
+   ],
+   "changes": {
+    "out": [
+     "Nmecha"
+    ],
+    "in": [
+     "Chukwuemeka"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  }
+ },
+ "SP1|2026-12-19|Osasuna|Villarreal": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T17:13:10Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39838/alineaciones-confirmadas-del-osasuna-villarreal-de-la-jornada-17",
+   "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Sergio Herrera",
+    "Rosier",
+    "Boyomo",
+    "Catena",
+    "Diego Rico",
+    "Moncayola",
+    "Aimar Oroz",
+    "Moi Gómez",
+    "Rubén García",
+    "Budimir",
+    "Raúl Moro"
+   ],
+   "changes": {
+    "out": [
+     "Herrando",
+     "Torró"
+    ],
+    "in": [
+     "Moi Gómez",
+     "Rubén García"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Luiz Júnior",
+    "Freeman",
+    "Mouriño",
+    "Logan Costa",
+    "Sergi Cardona",
+    "Pépé",
+    "Comesaña",
+    "Gueye",
+    "Carlos Romero",
+    "Moleiro",
+    "Mikautadze"
+   ],
+   "changes": {
+    "out": [
+     "Macià"
+    ],
+    "in": [
+     "Gueye"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  }
  }
 }

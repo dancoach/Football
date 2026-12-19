@@ -16,16 +16,16 @@
   ]
  },
  "Liverpool": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "xi": [
    "Alisson",
+   "Szoboszlai",
    "Araujo",
-   "Gomez",
    "Jacquet",
    "Kerkez",
    "Nyoni",
-   "Szoboszlai",
-   "Munoz",
+   "Mac Allister",
+   "Barcola",
    "Wirtz",
    "Gakpo",
    "Isak"
@@ -80,7 +80,7 @@
   ]
  },
  "Villarreal": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "xi": [
    "Luiz Júnior",
    "Freeman",
@@ -88,8 +88,8 @@
    "Logan Costa",
    "Sergi Cardona",
    "Pépé",
-   "Macià",
    "Comesaña",
+   "Gueye",
    "Carlos Romero",
    "Moleiro",
    "Mikautadze"
@@ -140,6 +140,22 @@
     "Bellingham",
     "Beier",
     "Nmecha",
+    "Silva",
+    "Guirassy"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Meyer",
+    "Gadou",
+    "Anton",
+    "Schlotterbeck",
+    "Ryerson",
+    "Bellingham",
+    "Veerman",
+    "Chukwuemeka",
+    "Beier",
     "Silva",
     "Guirassy"
    ]
@@ -660,18 +676,18 @@
   ]
  },
  "Tottenham": {
-  "date": "2026-12-14",
+  "date": "2026-12-19",
   "xi": [
    "Kinsky",
    "Porro",
-   "Tosin",
+   "Van Hecke",
    "Van de Ven",
    "Robertson",
-   "Gray",
-   "Bentancur",
-   "Williams-Barnett",
-   "Maddison",
+   "Tonali",
+   "Fernandes",
    "Kudus",
+   "Maddison",
+   "Tel",
    "Solanke"
   ]
  },
@@ -1084,19 +1100,19 @@
   ]
  },
  "Osasuna": {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "xi": [
    "Sergio Herrera",
    "Rosier",
    "Boyomo",
    "Catena",
-   "Herrando",
    "Diego Rico",
-   "Torró",
    "Moncayola",
    "Aimar Oroz",
-   "Raúl Moro",
-   "Budimir"
+   "Moi Gómez",
+   "Rubén García",
+   "Budimir",
+   "Raúl Moro"
   ]
  },
  "Elche": [
@@ -1680,6 +1696,22 @@
     "Baumgartner",
     "Nusa",
     "Rômulo"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Vandevoordt",
+    "Henrichs",
+    "Orbán",
+    "Lukeba",
+    "Raum",
+    "Banzuzi",
+    "El Aynaoui",
+    "Baumgartner",
+    "Gruda",
+    "Nkunku",
+    "Nusa"
    ]
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:36:52Z",
+ "updated": "2026-12-19T17:13:10Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -532,6 +532,200 @@
     "https://www.fotmob.com/en-GB/matches/ac-milan-vs-como/2whyl8",
     "https://valuestats.com/en/referee/13644-livio-marinelli",
     "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla"
+   ]
+  },
+  "E0|2026-12-19|Liverpool|Tottenham": {
+   "home": {
+    "absent": [
+     {
+      "name": "Van Dijk",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Gravenberch",
+      "status": "out",
+      "reason": "not training"
+     },
+     {
+      "name": "Leoni",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Bradley",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Endo",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Ekitike",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Adarabioyo",
+      "status": "out",
+      "reason": "leg injury"
+     },
+     {
+      "name": "Williams-Barnett",
+      "status": "out",
+      "reason": "fatigue"
+     },
+     {
+      "name": "Mudryk",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Savio",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Odobert",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Simons",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Kavanagh",
+    "source": "https://thefalse9.com/2026/12/liverpool-vs-tottenham-confirmed-lineups-19-december.html",
+    "games": 11,
+    "cardsPerGame": 4.27,
+    "season": "2026/27",
+    "note": "yellow cards per game, Premier League (statz.ai)"
+   },
+   "sources": [
+    "https://thefalse9.com/2026/12/liverpool-vs-tottenham-confirmed-lineups-19-december.html",
+    "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
+    "https://statz.ai/referee/chris-kavanagh"
+   ]
+  },
+  "D1|2026-12-19|RB Leipzig|Dortmund": {
+   "home": {
+    "absent": [
+     {
+      "name": "Baku",
+      "status": "out",
+      "reason": "infection"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Nmecha",
+      "status": "out",
+      "reason": "suspended (5th yellow card)"
+     },
+     {
+      "name": "Can",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     },
+     {
+      "name": "Inacio",
+      "status": "out",
+      "reason": "meniscus injury"
+     },
+     {
+      "name": "Konstantelias",
+      "status": "out",
+      "reason": "cruciate ligament tear"
+     },
+     {
+      "name": "Kobel",
+      "status": "out",
+      "reason": "knee arthroscopy"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Schröder",
+    "source": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
+    "games": 5,
+    "cardsPerGame": 3.0,
+    "season": "2026/27",
+    "note": "yellow cards per game, Bundesliga (statz.ai)"
+   },
+   "sources": [
+    "https://www.kicker.de/leipzig-gegen-dortmund-2026-bundesliga-5226927/ticker",
+    "https://www.sport1.de/news/fussball/bundesliga/2026/12/bundesliga-hier-lauft-bvb-in-leipzig-heute-live-im-tv-stream-ticker",
+    "https://statz.ai/referee/robert-schroder"
+   ]
+  },
+  "SP1|2026-12-19|Osasuna|Villarreal": {
+   "home": {
+    "absent": [
+     {
+      "name": "Aitor Fernández",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Bretones",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Bonel",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Renato Veiga",
+      "status": "out",
+      "reason": "knee sprain"
+     },
+     {
+      "name": "Buchanan",
+      "status": "out",
+      "reason": "biceps femoris injury"
+     },
+     {
+      "name": "Saliba",
+      "status": "out",
+      "reason": "ankle surgery"
+     },
+     {
+      "name": "Diatta",
+      "status": "out",
+      "reason": "muscle injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Orellana Cid",
+    "source": "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html",
+    "games": 8,
+    "cardsPerGame": 5.13,
+    "season": "2026/27",
+    "note": "yellow cards per game, La Liga (betmines)"
+   },
+   "sources": [
+    "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html",
+    "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
+    "https://betmines.com/football-referee-statistics/spain/la-liga-564"
    ]
   }
  }
