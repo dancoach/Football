@@ -177,6 +177,22 @@
     "Moreira",
     "Kofane"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Flekken",
+    "Quansah",
+    "Tapsoba",
+    "Medina",
+    "Gutiérrez",
+    "Fernández",
+    "García",
+    "Maza",
+    "Diaby",
+    "Moreira",
+    "Schick"
+   ]
   }
  ],
  "Lyon": {
@@ -839,22 +855,40 @@
    "Lautaro Martinez"
   ]
  },
- "Ein Frankfurt": {
-  "date": "2026-12-12",
-  "xi": [
-   "Atubolu",
-   "Knauff",
-   "Maluze",
-   "Brassier",
-   "Baum",
-   "Onyedika",
-   "Aséko",
-   "Chaïbi",
-   "Uzun",
-   "Ebnoutalib",
-   "Burkardt"
-  ]
- },
+ "Ein Frankfurt": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Atubolu",
+    "Knauff",
+    "Maluze",
+    "Brassier",
+    "Baum",
+    "Onyedika",
+    "Aséko",
+    "Chaïbi",
+    "Uzun",
+    "Ebnoutalib",
+    "Burkardt"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Santos",
+    "Knauff",
+    "Brassier",
+    "Maluze",
+    "Baum",
+    "Aséko",
+    "Onyedika",
+    "Doan",
+    "Uzun",
+    "Chaïbi",
+    "Burkardt"
+   ]
+  }
+ ],
  "Werder Bremen": [
   {
    "date": "2026-12-05",
@@ -1461,22 +1495,40 @@
    ]
   }
  ],
- "Hamburg": {
-  "date": "2026-12-11",
-  "xi": [
-   "Heuer Fernandes",
-   "Bornauw",
-   "Vušković",
-   "Capaldo",
-   "El Ouahdi",
-   "Adeline",
-   "Grønbæk",
-   "Møller Wolfe",
-   "Røssing-Lelesiit",
-   "Fábio Vieira",
-   "Stange"
-  ]
- },
+ "Hamburg": [
+  {
+   "date": "2026-12-11",
+   "xi": [
+    "Heuer Fernandes",
+    "Bornauw",
+    "Vušković",
+    "Capaldo",
+    "El Ouahdi",
+    "Adeline",
+    "Grønbæk",
+    "Møller Wolfe",
+    "Røssing-Lelesiit",
+    "Fábio Vieira",
+    "Stange"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Tangvik",
+    "El Ouahdi",
+    "Bornauw",
+    "Vušković",
+    "Torunarigha",
+    "Møller Wolfe",
+    "Capaldo",
+    "Adeline",
+    "Røssing-Lelesiit",
+    "Grønbæk",
+    "Daka"
+   ]
+  }
+ ],
  "Toulouse": {
   "date": "2026-12-11",
   "xi": [
@@ -1524,6 +1576,22 @@
     "Kade",
     "Kömür",
     "Ribeiro"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Dahmen",
+    "Brackelmann",
+    "Bah",
+    "Keitel",
+    "Wolf",
+    "Massengo",
+    "Rieder",
+    "Behrens",
+    "Claude-Maurice",
+    "Kade",
+    "Gregoritsch"
    ]
   }
  ],
@@ -1579,6 +1647,22 @@
     "Moore",
     "El Mala"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Zieler",
+    "Sebulonsen",
+    "Krauß",
+    "Simpson-Pusey",
+    "Lochoshvili",
+    "Sosa",
+    "Okon-Engstler",
+    "Jóhannesson",
+    "Moore",
+    "El Mala",
+    "Ache"
+   ]
   }
  ],
  "RB Leipzig": [
@@ -1612,6 +1696,22 @@
     "Castañeda",
     "Müller",
     "Lippmann",
+    "Marino",
+    "Tigges"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Noll",
+    "Götze",
+    "Scheller",
+    "Sticker",
+    "ter Horst",
+    "Castañeda",
+    "Black",
+    "Obermair",
+    "Zeitler",
     "Marino",
     "Tigges"
    ]
@@ -1699,22 +1799,40 @@
    "Zabiri"
   ]
  },
- "Mainz": {
-  "date": "2026-12-13",
-  "xi": [
-   "Zentner",
-   "da Costa",
-   "Gruber",
-   "Posch",
-   "Widmer",
-   "Amiri",
-   "Martel",
-   "Sano",
-   "Caci",
-   "Tietz",
-   "Königsdörffer"
-  ]
- },
+ "Mainz": [
+  {
+   "date": "2026-12-13",
+   "xi": [
+    "Zentner",
+    "da Costa",
+    "Gruber",
+    "Posch",
+    "Widmer",
+    "Amiri",
+    "Martel",
+    "Sano",
+    "Caci",
+    "Tietz",
+    "Königsdörffer"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "xi": [
+    "Zentner",
+    "da Costa",
+    "Gruber",
+    "Posch",
+    "Widmer",
+    "Martel",
+    "Amiri",
+    "Mwene",
+    "Lee",
+    "Becker",
+    "Tietz"
+   ]
+  }
+ ],
  "Freiburg": {
   "date": "2026-12-13",
   "xi": [

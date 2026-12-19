@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:37:03Z",
+ "updated": "2026-12-19T14:08:35Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -91,6 +91,195 @@
    "sources": [
     "https://www.virgilio.it/sport/dirette/live/serie-a/19-12-2026/sassuolo-parma/2638279/",
     "https://www.footmercato.net/arbitre/rosario-abisso"
+   ]
+  },
+  "D1|2026-12-19|Augsburg|Paderborn": {
+   "home": {
+    "absent": []
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Osmers",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59404/augsburg-paderborn-bundesliga-im-liveticker.html",
+    "games": 5,
+    "cardsPerGame": 3.6,
+    "season": "2026/27",
+    "note": "yellow cards per game, Bundesliga (valuestats.com)"
+   },
+   "sources": [
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59404/augsburg-paderborn-bundesliga-im-liveticker.html",
+    "https://valuestats.com/en/referee/15402-harm-osmers"
+   ]
+  },
+  "D1|2026-12-19|Elversberg|Hamburg": {
+   "home": {
+    "absent": []
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Schlager",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59409/elversberg-hsv-bundesliga-im-liveticker.html",
+    "games": 5,
+    "cardsPerGame": 3.0,
+    "season": "2026/27",
+    "note": "yellow cards per game, Bundesliga (valuestats.com)"
+   },
+   "sources": [
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59409/elversberg-hsv-bundesliga-im-liveticker.html",
+    "https://valuestats.com/en/referee/15730-daniel-schlager"
+   ]
+  },
+  "D1|2026-12-19|Leverkusen|Ein Frankfurt": {
+   "home": {
+    "absent": [
+     {
+      "name": "Eichhorn",
+      "status": "out",
+      "reason": "illness"
+     },
+     {
+      "name": "Andrich",
+      "status": "out",
+      "reason": "calf injury"
+     },
+     {
+      "name": "Terrier",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Schick",
+      "status": "doubtful",
+      "reason": "hamstring injury"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Koch",
+      "status": "out",
+      "reason": "muscle injury"
+     },
+     {
+      "name": "Højlund",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Dōan",
+      "status": "doubtful",
+      "reason": "ankle injury"
+     },
+     {
+      "name": "Chaïbi",
+      "status": "doubtful",
+      "reason": "muscle injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Siebert",
+    "source": "https://starting11.com/fixtures/bayer-leverkusen-vs-eintracht-frankfurt",
+    "games": 6,
+    "cardsPerGame": 3.5,
+    "season": "2026/27",
+    "note": "yellow cards per game, Bundesliga (valuestats.com)"
+   },
+   "sources": [
+    "https://starting11.com/fixtures/bayer-leverkusen-vs-eintracht-frankfurt",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59403/bundesliga-live-leverkusen-frankfurt-im-liveticker.html",
+    "https://valuestats.com/en/referee/80234-d-siebert"
+   ]
+  },
+  "D1|2026-12-19|Mainz|FC Koln": {
+   "home": {
+    "absent": [
+     {
+      "name": "Mvumpa",
+      "status": "out",
+      "reason": "broken shinbone"
+     },
+     {
+      "name": "Potulski",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Sano",
+      "status": "out",
+      "reason": "eye injury"
+     },
+     {
+      "name": "Kohr",
+      "status": "out",
+      "reason": "illness"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Schwäbe",
+      "status": "out",
+      "reason": "back"
+     },
+     {
+      "name": "van den Berg",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Schmied",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Rondić",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Castro-Montes",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Hubers",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Dallinga",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Skhiri",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Sosa",
+      "status": "doubtful",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Burda",
+    "source": "https://starting11.com/fixtures/fsv-mainz-05-vs-fc-koln",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "note": "cards-per-game not found"
+   },
+   "sources": [
+    "https://starting11.com/fixtures/fsv-mainz-05-vs-fc-koln"
    ]
   }
  }
