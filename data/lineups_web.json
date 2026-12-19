@@ -406,5 +406,248 @@
     "from": "last recorded XI (2026-12-12)"
    }
   }
+ },
+ "E0|2026-12-19|Bournemouth|Coventry": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T14:38:26Z",
+  "sources": [
+   "https://www.whoscored.com/news/vutl-5XuUUKBQjwG15HpOA/show/cng112-20261219-bournemouth-vs-coventry-confirmed-lineup-1797688578",
+   "https://www.oddschecker.com/insight/football/cng102-20261219-bournemouth-vs-coventry-confirmed-lineups-match-prediction",
+   "https://www.ysscores.com/en/lineup/5795565/AFC-Bournemouth-vs-Coventry-City"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Petrovic",
+    "Smith",
+    "Hill",
+    "Silva",
+    "Truffert",
+    "Scott",
+    "Adams",
+    "Adli",
+    "Kluivert",
+    "Tavernier",
+    "Evanilson"
+   ],
+   "changes": {
+    "out": [
+     "Rayan"
+    ],
+    "in": [
+     "Adli"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Rushworth",
+    "Amenda",
+    "Pinnock",
+    "Thomas",
+    "van Ewijk",
+    "Yirenkyi",
+    "Torp",
+    "Mfuni",
+    "Hamer",
+    "Rudoni",
+    "Thomas-Asante"
+   ],
+   "changes": {
+    "out": [
+     "Sakamoto",
+     "Dasilva"
+    ],
+    "in": [
+     "Amenda",
+     "Yirenkyi"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  }
+ },
+ "E0|2026-12-19|Leeds|Fulham": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T14:38:26Z",
+  "sources": [
+   "https://www.whoscored.com/news/bojUrYR2HU6Fa3ZA1Fy0gQ/show/cng112-20261219-leeds-vs-fulham-confirmed-lineup-1797688380",
+   "https://insidefutbol.com/2026/12/19/anton-stach-on-bench-leeds-united-team-vs-fulham-confirmed/735840/",
+   "https://www.ysscores.com/en/lineup/5795570/Leeds-United-vs-Fulham-FC"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Trafford",
+    "Justin",
+    "Elvedi",
+    "Muharemovic",
+    "Bogle",
+    "Ampadu",
+    "Tanaka",
+    "Gudmundsson",
+    "Wilson",
+    "Longstaff",
+    "Calvert-Lewin"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Leno",
+    "Tete",
+    "Affengruber",
+    "Bassey",
+    "Robinson",
+    "Berge",
+    "Charles",
+    "Castagne",
+    "Cairney",
+    "Iwobi",
+    "Muniz"
+   ],
+   "changes": {
+    "out": [
+     "Cuenca",
+     "Kevin",
+     "Palacios"
+    ],
+    "in": [
+     "Bassey",
+     "Castagne",
+     "Cairney"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  }
+ },
+ "E0|2026-12-19|Man City|Hull": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T14:38:26Z",
+  "sources": [
+   "https://www.whoscored.com/news/P84SPDGfnU6pSOw3GlxZCg/show/cng112-20261219-manchester-city-vs-hull-confirmed-lineup-1797688285",
+   "https://cityxtra.co.uk/match-coverage/confirmed-line-ups-manchester-city-vs-hull-city-premier-league"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Donnarumma",
+    "Khusanov",
+    "Dias",
+    "Guéhi",
+    "Gvardiol",
+    "Anderson",
+    "Fernández",
+    "Ndiaye",
+    "Cherki",
+    "Doku",
+    "Haaland"
+   ],
+   "changes": {
+    "out": [
+     "Bouaddi",
+     "Semenyo"
+    ],
+    "in": [
+     "Ndiaye",
+     "Cherki"
+    ],
+    "from": "last recorded XI (2026-12-12)"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Tzolakis",
+    "Norton-Cuffy",
+    "Ajayi",
+    "Egan",
+    "Mendy",
+    "Coyle",
+    "Gourna-Douath",
+    "Slater",
+    "Crooks",
+    "Belloumi",
+    "Thomas"
+   ],
+   "changes": {
+    "out": [
+     "Giles",
+     "McBurnie"
+    ],
+    "in": [
+     "Norton-Cuffy",
+     "Belloumi"
+    ],
+    "from": "last recorded XI (2026-12-14)"
+   }
+  }
+ },
+ "SP1|2026-12-19|Valencia|Espanol": {
+  "status": "confirmed",
+  "fetched": "2026-12-19T14:38:26Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39837/alineaciones-confirmadas-del-valencia-espanyol-de-la-jornada-17",
+   "https://www.ysscores.com/en/lineup/5868180/Valencia-CF-vs-RCD-Espanyol-Barcelona",
+   "https://lagrada.org/once-espanyol-valencia-eder-sarabia-el-hilali-pol-lozano-jornada-17/"
+  ],
+  "home": {
+   "formation": "4-4-2",
+   "xi": [
+    "Dimitrievski",
+    "Maffeo",
+    "Tárrega",
+    "Copete",
+    "Gayà",
+    "Rioja",
+    "Guido Rodríguez",
+    "Ugrinic",
+    "Danjuma",
+    "Javi Guerra",
+    "Umar Sadiq"
+   ],
+   "changes": {
+    "out": [
+     "Arnau Martínez"
+    ],
+    "in": [
+     "Maffeo"
+    ],
+    "from": "last recorded XI (2026-12-13)"
+   }
+  },
+  "away": {
+   "formation": "3-4-3",
+   "xi": [
+    "Fortuno",
+    "Riedel",
+    "Drkusic",
+    "Hartman",
+    "Hernandez",
+    "Exposito",
+    "Pol Lozano",
+    "Hinojo",
+    "El Hilali",
+    "Roberto Fernandez",
+    "Bryan Zaragoza"
+   ],
+   "changes": {
+    "out": [
+     "Santiago",
+     "Marcos Fernandez"
+    ],
+    "in": [
+     "Pol Lozano",
+     "El Hilali"
+    ],
+    "from": "last recorded XI (2026-12-14)"
+   }
+  }
  }
 }

@@ -356,19 +356,19 @@
   ]
  },
  "Espanol": {
-  "date": "2026-12-14",
+  "date": "2026-12-19",
   "xi": [
    "Fortuno",
    "Riedel",
    "Drkusic",
    "Hartman",
-   "Santiago",
    "Hernandez",
    "Exposito",
-   "Bryan Zaragoza",
+   "Pol Lozano",
    "Hinojo",
+   "El Hilali",
    "Roberto Fernandez",
-   "Marcos Fernandez"
+   "Bryan Zaragoza"
   ]
  },
  "Getafe": {
@@ -436,18 +436,18 @@
   ]
  },
  "Hull": {
-  "date": "2026-12-14",
+  "date": "2026-12-19",
   "xi": [
    "Tzolakis",
-   "Coyle",
-   "Egan",
+   "Norton-Cuffy",
    "Ajayi",
+   "Egan",
    "Mendy",
-   "Giles",
-   "Crooks",
-   "Slater",
+   "Coyle",
    "Gourna-Douath",
-   "McBurnie",
+   "Slater",
+   "Crooks",
+   "Belloumi",
    "Thomas"
   ]
  },
@@ -484,23 +484,23 @@
   ]
  },
  "Man City": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "xi": [
    "Donnarumma",
    "Khusanov",
    "Dias",
    "Guéhi",
    "Gvardiol",
-   "Bouaddi",
    "Anderson",
    "Fernández",
-   "Semenyo",
+   "Ndiaye",
+   "Cherki",
    "Doku",
    "Haaland"
   ]
  },
  "Leeds": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "xi": [
    "Trafford",
    "Justin",
@@ -510,8 +510,8 @@
    "Ampadu",
    "Tanaka",
    "Gudmundsson",
-   "Longstaff",
    "Wilson",
+   "Longstaff",
    "Calvert-Lewin"
   ]
  },
@@ -532,7 +532,7 @@
   ]
  },
  "Bournemouth": {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "xi": [
    "Petrovic",
    "Smith",
@@ -541,9 +541,9 @@
    "Truffert",
    "Scott",
    "Adams",
-   "Tavernier",
+   "Adli",
    "Kluivert",
-   "Rayan",
+   "Tavernier",
    "Evanilson"
   ]
  },
@@ -676,34 +676,34 @@
   ]
  },
  "Fulham": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "xi": [
    "Leno",
    "Tete",
    "Affengruber",
-   "Cuenca",
+   "Bassey",
    "Robinson",
    "Berge",
    "Charles",
-   "Kevin",
-   "Palacios",
+   "Castagne",
+   "Cairney",
    "Iwobi",
    "Muniz"
   ]
  },
  "Coventry": {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "xi": [
    "Rushworth",
-   "van Ewijk",
-   "Thomas",
+   "Amenda",
    "Pinnock",
+   "Thomas",
+   "van Ewijk",
+   "Yirenkyi",
+   "Torp",
    "Mfuni",
    "Hamer",
-   "Torp",
-   "Sakamoto",
    "Rudoni",
-   "Dasilva",
    "Thomas-Asante"
   ]
  },
@@ -1264,16 +1264,16 @@
   ]
  },
  "Valencia": {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "xi": [
    "Dimitrievski",
-   "Arnau Martínez",
+   "Maffeo",
    "Tárrega",
    "Copete",
    "Gayà",
    "Rioja",
-   "Ugrinic",
    "Guido Rodríguez",
+   "Ugrinic",
    "Danjuma",
    "Javi Guerra",
    "Umar Sadiq"

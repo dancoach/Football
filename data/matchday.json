@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:08:35Z",
+ "updated": "2026-12-19T14:38:26Z",
  "fixtures": {
   "E0|2026-12-19|Brentford|Newcastle": {
    "home": {
@@ -280,6 +280,190 @@
    },
    "sources": [
     "https://starting11.com/fixtures/fsv-mainz-05-vs-fc-koln"
+   ]
+  },
+  "E0|2026-12-19|Bournemouth|Coventry": {
+   "home": {
+    "absent": [
+     {
+      "name": "Juanlu Sanchez",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Toth",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Araujo",
+      "status": "out",
+      "reason": "thigh"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Awoniyi",
+      "status": "out",
+      "reason": "tendon"
+     },
+     {
+      "name": "Wright",
+      "status": "doubtful",
+      "reason": "short of match fitness"
+     },
+     {
+      "name": "Eccles",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Woolfenden",
+      "status": "out",
+      "reason": "knee"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Pawson",
+    "games": 28,
+    "cardsPerGame": 3.0,
+    "source": "https://statz.ai/referees/premier-league",
+    "season": "2025/26-2026/27",
+    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
+   },
+   "sources": [
+    "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
+    "https://statz.ai/referees/premier-league"
+   ]
+  },
+  "E0|2026-12-19|Leeds|Fulham": {
+   "home": {
+    "absent": [
+     {
+      "name": "Joseph",
+      "status": "out",
+      "reason": "ACL"
+     },
+     {
+      "name": "Aaronson",
+      "status": "out",
+      "reason": "foot"
+     },
+     {
+      "name": "Okafor",
+      "status": "out",
+      "reason": "adductor"
+     }
+    ]
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "Bankes",
+    "games": 31,
+    "cardsPerGame": 4.29,
+    "source": "https://statz.ai/referees/premier-league",
+    "season": "2025/26-2026/27",
+    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/wilson-reunion-nmecha-recall-predicted-leeds-lineup-vs-fulham_611336.html",
+    "https://statz.ai/referees/premier-league"
+   ]
+  },
+  "E0|2026-12-19|Man City|Hull": {
+   "home": {
+    "absent": [
+     {
+      "name": "Kovacic",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "absent": [
+     {
+      "name": "Hughes",
+      "status": "out",
+      "reason": "groin"
+     },
+     {
+      "name": "Matazo",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "McBurnie",
+      "status": "out",
+      "reason": "leg"
+     },
+     {
+      "name": "Targett",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Stroud",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Iroegbunam",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Morita",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Giles",
+      "status": "out",
+      "reason": "calf"
+     },
+     {
+      "name": "Gelhardt",
+      "status": "out",
+      "reason": "muscle"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Hooper",
+    "games": 20,
+    "cardsPerGame": 4.35,
+    "source": "https://statz.ai/referees/premier-league",
+    "season": "2025/26-2026/27",
+    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
+   },
+   "sources": [
+    "https://starting11.com/fixtures/manchester-city-vs-hull-city",
+    "https://statz.ai/referees/premier-league"
+   ]
+  },
+  "SP1|2026-12-19|Valencia|Espanol": {
+   "home": {
+    "absent": []
+   },
+   "away": {
+    "absent": []
+   },
+   "referee": {
+    "name": "De Burgos Bengoetxea",
+    "source": "https://www.dazn.com/es-ES/news/futbol/quien-es-ricardo-de-burgos-bengoetxea-arbitro-valencia-espanyol-jornada-17-laliga/ne79iv0e9vbd1u51k5smsenah",
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "note": "no 2026/27 figure found; source gives career Primera totals 221 games, 997 yellows"
+   },
+   "sources": [
+    "https://www.dazn.com/es-ES/news/futbol/quien-es-ricardo-de-burgos-bengoetxea-arbitro-valencia-espanyol-jornada-17-laliga/ne79iv0e9vbd1u51k5smsenah"
    ]
   }
  }
