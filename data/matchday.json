@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:12:47Z",
+ "updated": "2026-12-20T07:12:49Z",
  "fixtures": {
   "I1|2026-12-20|Fiorentina|Bologna": {
    "home": {
@@ -1537,6 +1537,433 @@
     "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/schalke-gladbach-bundesliga-im-liveticker.html",
     "https://statz.ai/referee/benjamin-brand",
     "https://valuestats.com/en/referee/11687-benjamin-brand"
+   ]
+  },
+  "I1|2026-12-20|Atalanta|Napoli": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Sportiello",
+     "Bellanova",
+     "Scalvini",
+     "Kristensen",
+     "Zappacosta",
+     "Pasalic",
+     "Ederson",
+     "Elmas",
+     "De Ketelaere",
+     "Zalewski",
+     "Krstovic"
+    ],
+    "absent": [
+     {
+      "name": "Carnesecchi",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Hien",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Raspadori",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Kessie",
+      "status": "out",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Milinkovic-Savic",
+     "Di Lorenzo",
+     "Olivera",
+     "Badiashile",
+     "Spinazzola",
+     "Gilmour",
+     "Lobotka",
+     "McTominay",
+     "Politano",
+     "Hojlund",
+     "Lang"
+    ],
+    "absent": [
+     {
+      "name": "Vergara",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Meret",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Buongiorno",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Beukema",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Neres",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Nascimento",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Anguissa",
+      "status": "doubt",
+      "reason": "listed injured (voetbalwedden); fantamaster says bench"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Maurizio Mariani",
+    "source": "https://www.voetbalwedden.net/wedstrijden/atalanta-ssc-napels/opstellingen",
+    "games": 5,
+    "cardsPerGame": 4.4,
+    "season": "2026/27",
+    "note": "betmines Serie A 2026/27: 21 yellows + 1 red in 5 games. Referee from betting preview page, not official AIA release. XI from fantamaster (Zappacosta/Bernasconi and Zalewski/Rowe, Lang/Alisson Santos ballots: first named used); voetbalwedden's listed XI differs for Napoli (De Bruyne, Rrahmani, Lucca)."
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-atalanta-napoli-16-giornata-seriea-2026-2027/",
+    "https://www.voetbalwedden.net/wedstrijden/atalanta-ssc-napels/opstellingen",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384"
+   ]
+  },
+  "SP1|2026-12-20|La Coruna|Real Madrid": {
+   "home": {
+    "formation": "4-4-2",
+    "xi": [
+     "Román",
+     "Altimira",
+     "Loureiro",
+     "Noubi",
+     "Quagliata",
+     "Soriano",
+     "Amatucci",
+     "Casadó",
+     "Mella",
+     "Nsongo",
+     "Aubameyang"
+    ],
+    "absent": [
+     {
+      "name": "Giménez",
+      "status": "out",
+      "reason": "suspended (yellow card accumulation)"
+     },
+     {
+      "name": "Ede",
+      "status": "out",
+      "reason": "right hamstring (biceps femoris) muscle injury"
+     },
+     {
+      "name": "Noé Carrillo",
+      "status": "out",
+      "reason": "soleus muscle injury"
+     },
+     {
+      "name": "Yeremay",
+      "status": "doubt",
+      "reason": "diagnosis pending"
+     },
+     {
+      "name": "Zakaria",
+      "status": "doubt",
+      "reason": "muscular discomfort"
+     },
+     {
+      "name": "Eddahchouri",
+      "status": "doubt",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Peke",
+      "status": "doubt",
+      "reason": "knock"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Courtois",
+     "Valverde",
+     "Konaté",
+     "Rüdiger",
+     "Cucurella",
+     "Camavinga",
+     "Silva",
+     "Bellingham",
+     "Güler",
+     "Diomande",
+     "Mbappé"
+    ],
+    "absent": [
+     {
+      "name": "Huijsen",
+      "status": "out",
+      "reason": "right knee lateral ligament sprain"
+     },
+     {
+      "name": "Asencio",
+      "status": "out",
+      "reason": "stress fracture right tibia"
+     },
+     {
+      "name": "Rodrygo",
+      "status": "out",
+      "reason": "ACL and lateral meniscus tear, right knee"
+     },
+     {
+      "name": "Valverde",
+      "status": "doubt",
+      "reason": "Achilles tendon (per starting11; still in its predicted XI)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Javier Alberola Rojas",
+    "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
+    "games": 9,
+    "cardsPerGame": 5.11,
+    "season": "2026/27",
+    "note": "laliga.com lists officials unlabeled; Alberola Rojas listed first (normally the referee). betmines La Liga 2026/27: 4.89 yellows + 0.11 direct reds + 0.11 second yellows per game (~44Y, 2R in 9); 5.0 if second yellows already in yellow count. Depor XI from comuniate jornada-17 probables (listed attack->defence, each line left->right; reversed here; formation 4-4-2 inferred from 2 strikers, page states none; Aubameyang 50%). Real Madrid XI from starting11 (4-2-3-1); comuniate instead has Tchouaméni for Bernardo Silva in a 4-4-2-like shape (Camavinga 60%)."
+   },
+   "sources": [
+    "https://starting11.com/fixtures/deportivo-la-coruna-vs-real-madrid",
+    "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid",
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-deportivo-vs-real-madrid/",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rc-deportivo-real-madrid-17",
+    "https://betmines.com/football-referee-statistics/spain/la-liga-564",
+    "https://www.comuniate.com/noticias/39729/alineaciones-probables-de-la-jornada-17-de-laliga"
+   ]
+  },
+  "E0|2026-12-21|Chelsea|Aston Villa": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Martinez",
+     "Palestra",
+     "Acheampong",
+     "Colwill",
+     "Chavarria",
+     "Lavia",
+     "Caicedo",
+     "Palmer",
+     "Rogers",
+     "Neto",
+     "Emegha"
+    ],
+    "absent": [
+     {
+      "name": "Emegha",
+      "status": "out",
+      "reason": "hamstring, 'a few weeks' (Alonso)"
+     },
+     {
+      "name": "Anselmino",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "James",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Hato",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Joao Pedro",
+      "status": "doubt",
+      "reason": "thigh/muscle injury, back in training, to be assessed"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Suzuki",
+     "Harwood-Bellis",
+     "Lindelof",
+     "Mings",
+     "Maatsen",
+     "Kamara",
+     "Goretzka",
+     "Mbaye",
+     "McGinn",
+     "Manzambi",
+     "Jackson"
+    ],
+    "absent": [
+     {
+      "name": "Goretzka",
+      "status": "out",
+      "reason": "hamstring, likely out a number of games"
+     },
+     {
+      "name": "Lindelof",
+      "status": "doubt",
+      "reason": "hamstring, tests pending (Emery: may not be serious)"
+     },
+     {
+      "name": "Onana",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Ruggeri",
+      "status": "doubt",
+      "reason": "doubtful"
+     },
+     {
+      "name": "Mings",
+      "status": "doubt",
+      "reason": "fatigue (Emery: not injured)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "John Brooks",
+    "source": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html?m=1",
+    "games": 9,
+    "cardsPerGame": 5.78,
+    "season": "2026/27",
+    "note": "playerstats.football PL 2026/27: 51 yellows + 1 red in 9 games. betmines last-10 (all comps) suggests more reds in PL games (e.g. Brentford-Liverpool, Newcastle-Everton) so cpg may be slightly higher. XI only from Squawka (auto-style preview, reordered right-to-left from its left-to-right list); it still includes Emegha and Goretzka, reported out, and Lindelof/Mings doubts - treat as stale. Caicedo confirmed fit by Alonso."
+   },
+   "sources": [
+    "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/",
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-delivers-triple-chelsea-injury-update-ahead-of-aston-villa-showdown_611374.html",
+    "https://www.irishnews.com/sport/soccer/joao-pedro-expected-to-return-from-injury-when-chelsea-take-on-aston-villa-52XJS4LX7ZPQDI7ZHEV3GXPPLI/",
+    "https://readastonvilla.com/2026/12/16/aston-villa-injury-update-goretzka-lindelof-mings/index.md",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html?m=1",
+    "https://playerstats.football/referee/227"
+   ]
+  },
+  "SP1|2026-12-21|Ath Bilbao|Betis": {
+   "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "Simón",
+     "Areso",
+     "Paredes",
+     "Laporte",
+     "Yuri",
+     "Sancet",
+     "Ruiz de Galarreta",
+     "Gerenabarrena",
+     "Berenguer",
+     "I. Williams",
+     "N. Williams"
+    ],
+    "absent": [
+     {
+      "name": "Egiluz",
+      "status": "out",
+      "reason": "torn right ACL (graft)"
+     },
+     {
+      "name": "Yeray",
+      "status": "doubt",
+      "reason": "left soleus/calf injury"
+     },
+     {
+      "name": "Hierro",
+      "status": "out",
+      "reason": "partial tear left PCL"
+     },
+     {
+      "name": "Guruzeta",
+      "status": "out",
+      "reason": "torn left ACL"
+     },
+     {
+      "name": "Yuri",
+      "status": "doubt",
+      "reason": "muscle discomfort (still in probable XI)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Valles",
+     "Bellerín",
+     "Bartra",
+     "Natan",
+     "Fran García",
+     "Deossa",
+     "Isco",
+     "Roca",
+     "Riquelme",
+     "Cucho Hernández",
+     "Abde"
+    ],
+    "absent": [
+     {
+      "name": "Firpo",
+      "status": "doubt",
+      "reason": "gastroenteritis"
+     },
+     {
+      "name": "Valentín Gómez",
+      "status": "out",
+      "reason": "deep back cut (hotel accident)"
+     },
+     {
+      "name": "Antony",
+      "status": "out",
+      "reason": "right hamstring"
+     },
+     {
+      "name": "Ceballos",
+      "status": "out",
+      "reason": "muscle discomfort"
+     },
+     {
+      "name": "Fornals",
+      "status": "doubt",
+      "reason": "muscle contracture"
+     },
+     {
+      "name": "Lo Celso",
+      "status": "out",
+      "reason": "knee ligament sprain"
+     }
+    ]
+   },
+   "referee": {
+    "name": null,
+    "source": null,
+    "games": null,
+    "cardsPerGame": null,
+    "season": "2026/27",
+    "note": "No referee listed on laliga.com match page (checked 19-20 Dec) or in previews found. XIs: Athletic per futboltotal and comuniate (agree on personnel; midfield order per futboltotal, front three per comuniate, reversed to right->left). Betis personnel = majority of futboltotal/asesoriasfantasy (Bellerín, Natan, Riquelme); comuniate has Ángel Ortiz, Ruibal instead; asesorias has Llorente for Natan. Formation 4-3-3 inferred from line grouping, not stated."
+   },
+   "sources": [
+    "https://futboltotal.futbol/partido/athletic-club-vs-real-betis-la-liga-2026-12-20",
+    "https://www.comuniate.com/noticias/39729/alineaciones-probables-de-la-jornada-17-de-laliga",
+    "https://www.comuniate.com/partido/26/1/17/athletic-club-betis",
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-athletic-club-vs-real-betis/",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
    ]
   }
  }
