@@ -939,5 +939,66 @@
     "from": "expected XI"
    }
   }
+ },
+ "I1|2026-12-20|Atalanta|Napoli": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T19:06:14Z",
+  "sources": [
+   "https://www.bergamonews.it/2026/12/20/atalanta-napoli-live-diretta-risultato-cronaca-tabellino-formazioni/946016",
+   "https://www.fantamaster.it/formazioni-ufficiali-atalanta-napoli-16-giornata-seriea-2026-2027/"
+  ],
+  "note": "Both sources list the same 11 for each team. Order as listed by BergamoNews; right-to-left order within lines not verified (fantamaster lists Pasalic before Kessie). Kessie starts despite being listed injured in the expected-XI data.",
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Sportiello",
+    "Bellanova",
+    "Scalvini",
+    "Kristensen",
+    "Zappacosta",
+    "Kessie",
+    "Pasalic",
+    "Elmas",
+    "De Ketelaere",
+    "Zalewski",
+    "Krstovic"
+   ],
+   "changes": {
+    "out": [
+     "Ederson"
+    ],
+    "in": [
+     "Kessie"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-3",
+   "xi": [
+    "Milinkovic-Savic",
+    "Di Lorenzo",
+    "Marin",
+    "Badiashile",
+    "Favasuli",
+    "Gilmour",
+    "McTominay",
+    "Olivera",
+    "Politano",
+    "Hojlund",
+    "Lang"
+   ],
+   "changes": {
+    "out": [
+     "Spinazzola",
+     "Lobotka"
+    ],
+    "in": [
+     "Marin",
+     "Favasuli"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
