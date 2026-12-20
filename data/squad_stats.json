@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:12:57Z",
+ "updated": "2026-12-20T07:13:00Z",
  "teams": {
   "Valencia": {
    "sources": [
@@ -12426,38 +12426,19 @@
   },
   "Man United": {
    "sources": [
-    "https://www.statmuse.com/fc/ask/manchester-united-players-fouls-drawn-this-season",
-    "https://www.statmuse.com/fc/ask/manchester-united-players-fouls-committed-this-season",
-    "https://www.statmuse.com/fc/ask/manchester-united-players-yellow-cards-red-cards-this-season"
+    "https://www.espn.com/soccer/team/squad/_/id/360/manchester-united",
+    "minutes for 23 players carried over from previous entry (None); may lag"
    ],
    "season": "2026/27",
    "players": [
     {
-     "name": "Amad Diallo",
-     "pos": "F",
-     "minutes": 471,
+     "name": "Senne Lammens",
+     "pos": "G",
+     "minutes": 1170,
      "yellow": 0,
      "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 6
-    },
-    {
-     "name": "Bruno Fernandes",
-     "pos": "M",
-     "minutes": 1080,
-     "yellow": 3,
-     "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 12
-    },
-    {
-     "name": "Bryan Mbeumo",
-     "pos": "F",
-     "minutes": 1003,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 8,
-     "fouls_drawn": 14
+     "fouls": 0,
+     "fouls_drawn": 2
     },
     {
      "name": "Diogo Dalot",
@@ -12465,124 +12446,7 @@
      "minutes": 910,
      "yellow": 2,
      "red": 0,
-     "fouls": 13,
-     "fouls_drawn": 3
-    },
-    {
-     "name": "Harry Maguire",
-     "pos": "D",
-     "minutes": 1014,
-     "yellow": 5,
-     "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 9
-    },
-    {
-     "name": "Luke Shaw",
-     "pos": "M",
-     "minutes": 558,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 1
-    },
-    {
-     "name": "Marcus Rashford",
-     "pos": "F",
-     "minutes": 352,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 2,
-     "fouls_drawn": 8
-    },
-    {
-     "name": "Mason Mount",
-     "pos": "M",
-     "minutes": 202,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 3,
-     "fouls_drawn": 7
-    },
-    {
-     "name": "Youri Tielemans",
-     "pos": "M",
-     "minutes": 873,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 6,
-     "fouls_drawn": 25
-    },
-    {
-     "name": "Carlos Baleba",
-     "pos": "M",
-     "minutes": 233,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 3
-    },
-    {
-     "name": "Lisandro Martínez",
-     "pos": "D",
-     "minutes": 792,
-     "yellow": 4,
-     "red": 1,
-     "fouls": 10,
-     "fouls_drawn": 1
-    },
-    {
-     "name": "Andrey Santos",
-     "pos": "M",
-     "minutes": 349,
-     "yellow": 3,
-     "red": 0,
-     "fouls": 7,
-     "fouls_drawn": 8
-    },
-    {
-     "name": "Matheus Cunha",
-     "pos": "F",
-     "minutes": 806,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 11,
-     "fouls_drawn": 21
-    },
-    {
-     "name": "Kobbie Mainoo",
-     "pos": "M",
-     "minutes": 834,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 8,
-     "fouls_drawn": 9
-    },
-    {
-     "name": "Ayden Heaven",
-     "pos": "D",
-     "minutes": 235,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 3,
-     "fouls_drawn": 6
-    },
-    {
-     "name": "Joshua Zirkzee",
-     "pos": "F",
-     "minutes": 292,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 7
-    },
-    {
-     "name": "Leny Yoro",
-     "pos": "D",
-     "minutes": 629,
-     "yellow": 1,
-     "red": 1,
-     "fouls": 9,
+     "fouls": 14,
      "fouls_drawn": 4
     },
     {
@@ -12596,7 +12460,7 @@
     },
     {
      "name": "Matthijs de Ligt",
-     "pos": null,
+     "pos": "D",
      "minutes": 170,
      "yellow": 1,
      "red": 0,
@@ -12604,31 +12468,166 @@
      "fouls_drawn": 1
     },
     {
-     "name": "Benjamin Šeško",
+     "name": "Harry Maguire",
+     "pos": "D",
+     "minutes": 1014,
+     "yellow": 5,
+     "red": 0,
+     "fouls": 11,
+     "fouls_drawn": 10
+    },
+    {
+     "name": "Lisandro Martínez",
+     "pos": "D",
+     "minutes": 792,
+     "yellow": 2,
+     "red": 1,
+     "fouls": 10,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Patrick Dorgu",
+     "pos": "D",
+     "minutes": 377,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 10,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Leny Yoro",
+     "pos": "D",
+     "minutes": 629,
+     "yellow": 1,
+     "red": 1,
+     "fouls": 9,
+     "fouls_drawn": 4
+    },
+    {
+     "name": "Luke Shaw",
+     "pos": "D",
+     "minutes": 558,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 5,
+     "fouls_drawn": 1
+    },
+    {
+     "name": "Ayden Heaven",
+     "pos": "D",
+     "minutes": 235,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 3,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Mason Mount",
+     "pos": "M",
+     "minutes": 202,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 6,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Bruno Fernandes",
+     "pos": "M",
+     "minutes": 1080,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 13,
+     "fouls_drawn": 12
+    },
+    {
+     "name": "Andrey Santos",
+     "pos": "M",
+     "minutes": 349,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 8,
+     "fouls_drawn": 11
+    },
+    {
+     "name": "Youri Tielemans",
+     "pos": "M",
+     "minutes": 873,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 8,
+     "fouls_drawn": 25
+    },
+    {
+     "name": "Carlos Baleba",
+     "pos": "M",
+     "minutes": 233,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 5,
+     "fouls_drawn": 3
+    },
+    {
+     "name": "Kobbie Mainoo",
+     "pos": "M",
+     "minutes": 834,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 8,
+     "fouls_drawn": 9
+    },
+    {
+     "name": "Marcus Rashford",
+     "pos": "F",
+     "minutes": 352,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 2,
+     "fouls_drawn": 8
+    },
+    {
+     "name": "Matheus Cunha",
+     "pos": "F",
+     "minutes": 806,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 12,
+     "fouls_drawn": 22
+    },
+    {
+     "name": "Joshua Zirkzee",
+     "pos": "F",
+     "minutes": 292,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 11,
+     "fouls_drawn": 7
+    },
+    {
+     "name": "Amad Diallo",
+     "pos": "F",
+     "minutes": 471,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 4,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Bryan Mbeumo",
+     "pos": "F",
+     "minutes": 1003,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 9,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Benjamin Sesko",
      "pos": "F",
      "minutes": 80,
      "yellow": 0,
      "red": 0,
      "fouls": 1,
      "fouls_drawn": 0
-    },
-    {
-     "name": "Patrick Dorgu",
-     "pos": "D",
-     "minutes": 377,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 9,
-     "fouls_drawn": 7
-    },
-    {
-     "name": "Senne Lammens",
-     "pos": "G",
-     "minutes": 1170,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 1
     },
     {
      "name": "Shea Lacey",
@@ -12639,7 +12638,8 @@
      "fouls": 2,
      "fouls_drawn": 1
     }
-   ]
+   ],
+   "updated": "2026-12-20T07:13:00Z"
   },
   "Ipswich": {
    "sources": [
@@ -17122,7 +17122,6 @@
     "https://www.espn.com/soccer/team/squad/_/id/3263/genoa"
    ],
    "season": "2026/27",
-   "updated": "2026-12-13T07:14:14Z",
    "players": [
     {
      "name": "Justin Bijlow",
@@ -17152,7 +17151,7 @@
      "fouls_drawn": 9
     },
     {
-     "name": "Leo Østigård",
+     "name": "Leo Østigard",
      "pos": "D",
      "minutes": null,
      "yellow": 4,
@@ -17305,7 +17304,7 @@
      "fouls_drawn": 0
     },
     {
-     "name": "Milutin Osmajić",
+     "name": "Milutin Osmajic",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
@@ -17349,7 +17348,8 @@
      "fouls": 3,
      "fouls_drawn": 4
     }
-   ]
+   ],
+   "updated": "2026-12-20T07:13:00Z"
   },
   "Torino": {
    "sources": [
@@ -17806,8 +17806,8 @@
   },
   "Udinese": {
    "sources": [
-    "https://www.espn.com/soccer/team/squad/_/id/118",
-    "https://www.statmuse.com/fc/ask/fouls-udinese-players"
+    "https://africa.espn.com/football/team/squad/_/id/118/ita.udinese",
+    "minutes for 25 players carried over from previous entry (None); may lag"
    ],
    "season": "2026/27",
    "players": [
@@ -18045,7 +18045,8 @@
      "fouls": 1,
      "fouls_drawn": 0
     }
-   ]
+   ],
+   "updated": "2026-12-20T07:13:00Z"
   },
   "Parma": {
    "sources": [
