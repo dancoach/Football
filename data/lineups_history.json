@@ -1461,22 +1461,40 @@
    ]
   }
  ],
- "Fiorentina": {
-  "date": "2026-12-13",
-  "xi": [
-   "De Gea",
-   "Jimenez",
-   "Dragusin",
-   "Ranieri",
-   "Joao Mario",
-   "Ndour",
-   "Oulai",
-   "Brescianini",
-   "Mastantuono",
-   "Atta",
-   "Pellegrino"
-  ]
- },
+ "Fiorentina": [
+  {
+   "date": "2026-12-13",
+   "xi": [
+    "De Gea",
+    "Jimenez",
+    "Dragusin",
+    "Ranieri",
+    "Joao Mario",
+    "Ndour",
+    "Oulai",
+    "Brescianini",
+    "Mastantuono",
+    "Atta",
+    "Pellegrino"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "De Gea",
+    "Dodo",
+    "Dragusin",
+    "Viery",
+    "Jimenez",
+    "Atta",
+    "Oulai",
+    "Brescianini",
+    "Gnonto",
+    "Goncalves",
+    "Pellegrino"
+   ]
+  }
+ ],
  "Malaga": [
   {
    "date": "2026-12-07",
@@ -1799,22 +1817,40 @@
    "Machino"
   ]
  },
- "Bologna": {
-  "date": "2026-12-12",
-  "xi": [
-   "Skorupski",
-   "Darmian",
-   "Casale",
-   "Theate",
-   "Zortea",
-   "Ferguson",
-   "Pobega",
-   "Miranda",
-   "Orsolini",
-   "Odgaard",
-   "Cambiaghi"
-  ]
- },
+ "Bologna": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Skorupski",
+    "Darmian",
+    "Casale",
+    "Theate",
+    "Zortea",
+    "Ferguson",
+    "Pobega",
+    "Miranda",
+    "Orsolini",
+    "Odgaard",
+    "Cambiaghi"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Skorupski",
+    "Darmian",
+    "Casale",
+    "Theate",
+    "Zortea",
+    "El Azzouzi",
+    "Moro",
+    "Miranda",
+    "Mbangula",
+    "Odgaard",
+    "Cambiaghi"
+   ]
+  }
+ ],
  "Santander": {
   "date": "2026-12-19",
   "xi": [
