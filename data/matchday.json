@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:12:45Z",
+ "updated": "2026-12-20T07:12:47Z",
  "fixtures": {
   "I1|2026-12-20|Fiorentina|Bologna": {
    "home": {
@@ -1066,6 +1066,477 @@
     "https://www.buli-tipphilfe.de/sportwetten-tipps/union-hoffenheim-wett-tipp-prognose-bundesliga-2026-27",
     "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59401/union-hoffenheim-bundesliga-im-liveticker.html",
     "https://statz.ai/referee/florian-exner"
+   ]
+  },
+  "E0|2026-12-20|Arsenal|Man United": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Raya",
+     "White",
+     "Saliba",
+     "Gabriel",
+     "Calafiori",
+     "Rice",
+     "Guimaraes",
+     "Madueke",
+     "Odegaard",
+     "Tzolis",
+     "Havertz"
+    ],
+    "absent": [
+     {
+      "name": "Saka",
+      "status": "out",
+      "reason": "quad/thigh injury"
+     },
+     {
+      "name": "Zubimendi",
+      "status": "doubt",
+      "reason": "hamstring injury (minor doubt)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Lammens",
+     "Dalot",
+     "Maguire",
+     "Heaven",
+     "Shaw",
+     "Tielemans",
+     "Santos",
+     "Mbeumo",
+     "Fernandes",
+     "Mount",
+     "Zirkzee"
+    ],
+    "absent": []
+   },
+   "referee": {
+    "name": "Jarred Gillett",
+    "source": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "games": 10,
+    "cardsPerGame": 4.8,
+    "season": "2026/27",
+    "note": "statz.ai as of 13 Dec 2026: 10 PL games, 48 yellows, 0 reds. readmanutd (citing Who's the Ref) says 8 games, 5.3 yellows/game. Squawka listed XI left-to-right; reordered right-to-left (wide-player and double-pivot sides inferred from the reversed listing)."
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-manchester-united-20-12-26-premier-league/",
+    "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/zubimendi-chances-saka-latest-arsenal-injury-suspension-list-vs-man-utd_611330.html",
+    "https://dailycannon.com/2026/12/arsenal-injuries-manchester-united-2",
+    "https://readmanutd.com/2026/12/15/jarred-gillett-to-take-charge-of-manchester-uniteds-visit-to-arsenal-on-sunday/",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "https://statz.ai/referee/jarred-gillett"
+   ]
+  },
+  "I1|2026-12-20|Genoa|Udinese": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Bijlow",
+     "Ehizibue",
+     "Marcandalli",
+     "Vasquez",
+     "Ellertsson",
+     "Sow",
+     "Frendrup",
+     "Mitaj",
+     "Messias",
+     "Traore",
+     "Osmajic"
+    ],
+    "absent": [
+     {
+      "name": "Nuredini",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Colombo",
+      "status": "out",
+      "reason": "knee injury (ACL)"
+     },
+     {
+      "name": "Ostigard",
+      "status": "out",
+      "reason": "illness"
+     },
+     {
+      "name": "Otoa",
+      "status": "doubt",
+      "reason": "ankle injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Okoye",
+     "Abankwah",
+     "Alaba",
+     "Solet",
+     "Vojvoda",
+     "Lovric",
+     "Karlstrom",
+     "Kamara",
+     "Zaniolo",
+     "Ekkelenkamp",
+     "Bayo"
+    ],
+    "absent": [
+     {
+      "name": "Davis",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Zanoli",
+      "status": "out",
+      "reason": "thigh injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Daniele Doveri",
+    "source": "https://starting11.com/es/fixtures/genoa-vs-udinese",
+    "games": 6,
+    "cardsPerGame": 3.67,
+    "season": "2026/27",
+    "note": "Not confirmed from an official AIA page; starting11 and valuestats both list Doveri for Genoa v Udinese. valuestats Serie A 2026/27: 6 games, 21Y + 1R = 22 cards (3.50 Y/g, 0.17 R/g). Fantamaster XI has open choices: Sow/Baldanzi and Mitaj/El Shaarawy (first option used). Kick-off listed as 18:00 Italian time, i.e. 17:00 UK."
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-genoa-udinese-16-giornata-seriea-2026-2027/",
+    "https://starting11.com/es/fixtures/genoa-vs-udinese",
+    "https://valuestats.com/it/arbitro/14345-daniele-doveri"
+   ]
+  },
+  "SP1|2026-12-20|Alaves|Elche": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Adrian Rodriguez",
+     "Tenaglia",
+     "Koski",
+     "Jonny",
+     "Angel Perez",
+     "Ibanez",
+     "Denis Suarez",
+     "Blanco",
+     "Rebbach",
+     "Toni Martinez",
+     "Mariano"
+    ],
+    "absent": [
+     {
+      "name": "Sivera",
+      "status": "out",
+      "reason": "suspended (red card)"
+     },
+     {
+      "name": "Guevara",
+      "status": "out",
+      "reason": "fractured cheekbone"
+     },
+     {
+      "name": "Novoa",
+      "status": "out",
+      "reason": "knee ligament injury"
+     },
+     {
+      "name": "Garces",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Mikel Rodriguez",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Boye",
+      "status": "doubt",
+      "reason": "thigh/adductor problem"
+     },
+     {
+      "name": "Valentini",
+      "status": "doubt",
+      "reason": "not fully fit"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Dituro",
+     "Sangare",
+     "Chust",
+     "Bigas",
+     "Revivo",
+     "Villar",
+     "Neto",
+     "Aguado",
+     "Morente",
+     "Nino",
+     "Valera"
+    ],
+    "absent": [
+     {
+      "name": "Redondo",
+      "status": "out",
+      "reason": "suspended (yellow-card accumulation)"
+     },
+     {
+      "name": "Buonanotte",
+      "status": "out",
+      "reason": "suspended (red card, 3-match ban)"
+     },
+     {
+      "name": "Lemar",
+      "status": "out",
+      "reason": "hamstring (biceps femoris) strain"
+     },
+     {
+      "name": "Boayar",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Yago Santiago",
+      "status": "doubt",
+      "reason": "injury/discomfort"
+     },
+     {
+      "name": "Ruben Sanchez",
+      "status": "doubt",
+      "reason": "adductor injury"
+     },
+     {
+      "name": "Bigas",
+      "status": "doubt",
+      "reason": "discomfort"
+     },
+     {
+      "name": "Villar",
+      "status": "doubt",
+      "reason": "muscular discomfort"
+     }
+    ]
+   },
+   "referee": {
+    "name": "José María Sánchez Martínez",
+    "source": "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico",
+    "games": 9,
+    "cardsPerGame": 5.89,
+    "season": "2026/27",
+    "note": "iusport reports the CTA appointments (VAR Pizarro Gómez). Stats from valuestats, LaLiga 2026/27: 9 games, 53Y, 0R. XI is comuniate's probable lineup (Mariano 70%, Rebbach 70%, Jonny 70%, Bigas 50%). The page shows it as photo captions without formation, so formation and sides were inferred (Alaves 3-5-2 with Angel Perez/Rebbach as wing-backs). futboltotal estimate differs slightly (Alena for Ibanez). Treat the left/right order as low confidence."
+   },
+   "sources": [
+    "https://www.comuniate.com/noticias/39752/alaves-elche-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "https://www.comuniate.com/partido/26/3/17/alaves-elche",
+    "https://www.futbolfantasy.com/partidos/22612-alaves-elche",
+    "https://futboltotal.futbol/partido/alaves-vs-elche-la-liga-2026-12-20",
+    "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico",
+    "https://valuestats.com/en/referee/18771-jose-maria-sanchez-martinez"
+   ]
+  },
+  "SP1|2026-12-20|Getafe|Levante": {
+   "home": {
+    "formation": "5-3-2",
+    "xi": [
+     "Soria",
+     "Femenia",
+     "Zaid Romero",
+     "Djene",
+     "Gudelj",
+     "Mojica",
+     "Francho",
+     "Mario Martin",
+     "Andres Garcia",
+     "Unal",
+     "Satriano"
+    ],
+    "absent": [
+     {
+      "name": "Davinchi",
+      "status": "out",
+      "reason": "suspended (straight red card)"
+     },
+     {
+      "name": "Uche",
+      "status": "out",
+      "reason": "cruciate ligament and meniscus tear"
+     },
+     {
+      "name": "Juanmi",
+      "status": "out",
+      "reason": "knee injury (patellar tendon surgery)"
+     },
+     {
+      "name": "Mangala",
+      "status": "out",
+      "reason": "left leg muscle injury"
+     },
+     {
+      "name": "Terrats",
+      "status": "doubt",
+      "reason": "muscle discomfort/injury"
+     },
+     {
+      "name": "Carvajal",
+      "status": "doubt",
+      "reason": "left leg muscle injury"
+     },
+     {
+      "name": "Djene",
+      "status": "doubt",
+      "reason": "left leg muscle injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-3",
+    "xi": [
+     "Ryan",
+     "Nacho Perez",
+     "De la Fuente",
+     "Mandi",
+     "Marc Santos",
+     "Olasagasti",
+     "Sotelo",
+     "Bardeli",
+     "Ratkov",
+     "Etta Eyong",
+     "Brugue"
+    ],
+    "absent": [
+     {
+      "name": "Requena",
+      "status": "out",
+      "reason": "suspended (yellow-card accumulation)"
+     },
+     {
+      "name": "Manu Sanchez",
+      "status": "out",
+      "reason": "ACL and meniscus tear"
+     },
+     {
+      "name": "Toljan",
+      "status": "out",
+      "reason": "hamstring injury"
+     },
+     {
+      "name": "Oriol Rey",
+      "status": "out",
+      "reason": "thigh muscle injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "José Luis Munuera Montero",
+    "source": "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico",
+    "games": 9,
+    "cardsPerGame": 3.11,
+    "season": "2026/27",
+    "note": "Appointment reported by iusport (VAR Muñiz Ruiz) and madridactual. Stats from valuestats, LaLiga 2026/27: 9 games, 28Y, 0R. XI is from asesoriasfantasy, which gives names only. Formation and left/right order were inferred: both sources list Mojica first, so lines were read as listed left-to-right and reversed. Low confidence on Getafe's shape (Azon is the alternative to Unal) and on Levante's front three. futboltotal has Ivan Romero instead of Etta Eyong. Comuniate lists Djene and Carvajal as out; asesorias lists them as doubts, and Djene is in its XI. The comuniate preview article could not be fetched (permission request timed out)."
+   },
+   "sources": [
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-getafe-vs-levante/",
+    "https://www.comuniate.com/partido/26/6/17/getafe-levante",
+    "https://futboltotal.futbol/partido/getafe-vs-levante-la-liga-2026-12-20",
+    "https://www.madridactual.es/deportes/futbol/futbol-de-madrid/getafe-recibe-levante-duelo-permanencia-20261219-8134984.html",
+    "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico",
+    "https://valuestats.com/en/referee/17340-jose-luis-munuera-montero"
+   ]
+  },
+  "D1|2026-12-20|Schalke 04|M'gladbach": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Karius",
+     "Kurucay",
+     "Ayhan",
+     "Katic",
+     "Becker",
+     "El-Faouzi",
+     "Ljubicic",
+     "Gosens",
+     "Karaman",
+     "Hwang",
+     "Sylla"
+    ],
+    "absent": [
+     {
+      "name": "Wober",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Dina Ebimbe",
+      "status": "doubt",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Lasme",
+      "status": "doubt",
+      "reason": "thigh injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Batz",
+     "Diks",
+     "Chiarodia",
+     "Itakura",
+     "Scally",
+     "Neuhaus",
+     "Uno",
+     "Castrop",
+     "Honorat",
+     "Mohya",
+     "Kleindienst"
+    ],
+    "absent": [
+     {
+      "name": "Hashioka",
+      "status": "out",
+      "reason": "not given"
+     },
+     {
+      "name": "Ullrich",
+      "status": "out",
+      "reason": "shoulder injury"
+     },
+     {
+      "name": "Leopold",
+      "status": "out",
+      "reason": "ACL injury (rehab)"
+     },
+     {
+      "name": "Sander",
+      "status": "doubt",
+      "reason": "illness"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Benjamin Brand",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/schalke-gladbach-bundesliga-im-liveticker.html",
+    "games": 4,
+    "cardsPerGame": 4.25,
+    "season": "2026/27",
+    "note": "Not confirmed on a DFB page; t-online, statz.ai and valuestats all list Brand for this match. statz.ai Bundesliga 2026/27: 4 games, 17Y, 0R (itemised by match, as of 31 Oct). valuestats has 4 games, 19Y, 0R (4.75/g). XI is Sports Mole's (right-to-left), and bundesliga.com predicts the same 22 players in 3-4-2-1. Kleindienst is returning from a long injury."
+   },
+   "sources": [
+    "https://www.sportsmole.co.uk/football/schalke-04/preview/schalke-vs-borussia-mbach-prediction-team-news-lineups_611504.html",
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/fc-schalke-04-vs-borussia-moenchengladbach/lineup",
+    "https://www.volksstimme.de/panorama/schalke-und-gladbach-gehen-mit-hoffnung-ins-kellerduell-4373211",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/schalke-gladbach-bundesliga-im-liveticker.html",
+    "https://statz.ai/referee/benjamin-brand",
+    "https://valuestats.com/en/referee/11687-benjamin-brand"
    ]
   }
  }
