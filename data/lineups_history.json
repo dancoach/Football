@@ -1283,6 +1283,22 @@
     "Hwang Hee-Chan",
     "Sylla"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Gantenbein",
+    "El-Faouzi",
+    "Tanaka",
+    "Ljubicic",
+    "Hwang",
+    "Sylla",
+    "Karaman"
+   ]
   }
  ],
  "Ath Bilbao": {
@@ -1919,22 +1935,40 @@
    "Godts"
   ]
  },
- "M'gladbach": {
-  "date": "2026-12-12",
-  "xi": [
-   "Batz",
-   "Diks",
-   "Sander",
-   "Chiarodia",
-   "Scally",
-   "Uno",
-   "Neuhaus",
-   "Castrop",
-   "Honorat",
-   "Mohya",
-   "Machino"
-  ]
- },
+ "M'gladbach": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Batz",
+    "Diks",
+    "Sander",
+    "Chiarodia",
+    "Scally",
+    "Uno",
+    "Neuhaus",
+    "Castrop",
+    "Honorat",
+    "Mohya",
+    "Machino"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Batz",
+    "Diks",
+    "Itakura",
+    "Chiarodia",
+    "Scally",
+    "Uno",
+    "Neuhaus",
+    "Castrop",
+    "Honorat",
+    "Kleindienst",
+    "Mohya"
+   ]
+  }
+ ],
  "Bologna": [
   {
    "date": "2026-12-12",

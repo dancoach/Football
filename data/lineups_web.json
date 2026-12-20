@@ -881,5 +881,63 @@
     "from": "expected XI"
    }
   }
+ },
+ "D1|2026-12-20|Schalke 04|M'gladbach": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T18:11:18Z",
+  "sources": [
+   "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/bundesliga-live-schalke-gladbach-im-ticker.html",
+   "https://www.gladbachtotal.de/schalke-vs-gladbach-aufstellung-das-sind-die-startelfaufstellungen-im-kellerduell/",
+   "https://bmg-news.de/schalke-gladbach-aufstellung-bundesliga-2026/"
+  ],
+  "note": "t-online ticker and gladbachtotal list the same 11 for each team (bmg-news matches Gladbach's 11); t-online gives 3-4-2-1 for both. Order as listed by t-online; right-to-left order within lines not verified.",
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Karius",
+    "Ayhan",
+    "Katic",
+    "Kurucay",
+    "Gantenbein",
+    "El-Faouzi",
+    "Tanaka",
+    "Ljubicic",
+    "Hwang",
+    "Sylla",
+    "Karaman"
+   ],
+   "changes": {
+    "out": [
+     "Becker",
+     "Gosens"
+    ],
+    "in": [
+     "Gantenbein",
+     "Tanaka"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Batz",
+    "Diks",
+    "Itakura",
+    "Chiarodia",
+    "Scally",
+    "Uno",
+    "Neuhaus",
+    "Castrop",
+    "Honorat",
+    "Kleindienst",
+    "Mohya"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
  }
 }
