@@ -702,5 +702,62 @@
     "from": "expected XI"
    }
   }
+ },
+ "I1|2026-12-20|Genoa|Udinese": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T16:36:23Z",
+  "sources": [
+   "https://www.tuttomercatoweb.com/serie-a/genoa-udinese-formazioni-ufficiali-2305715",
+   "https://www.fantamaster.it/formazioni-ufficiali-genoa-udinese-16-giornata-seriea-2026-2027/"
+  ],
+  "note": "TuttoMercatoWeb and Fantamaster list the same 11 for each team. Order per TuttoMercatoWeb; Fantamaster orders Genoa's back three Ehizibue, Vasquez, Marcandalli.",
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Bijlow",
+    "Ehizibue",
+    "Marcandalli",
+    "Vasquez",
+    "Ellertsson",
+    "Frendrup",
+    "Sow",
+    "Mitaj",
+    "Messias",
+    "Traore",
+    "Osmajic"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Okoye",
+    "Palma",
+    "Kabasele",
+    "Solet",
+    "Abankwah",
+    "Lovric",
+    "Karlstrom",
+    "Ekkelenkamp",
+    "Kamara",
+    "Zaniolo",
+    "Bayo"
+   ],
+   "changes": {
+    "out": [
+     "Alaba",
+     "Vojvoda"
+    ],
+    "in": [
+     "Palma",
+     "Kabasele"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
