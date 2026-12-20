@@ -513,5 +513,68 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-20|Celta|Ath Madrid": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T14:36:24Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39846/alineaciones-confirmadas-del-celta-atletico-de-la-jornada-17",
+   "https://www.whoscored.com/news/8MkOhqZCZUOofdqstBdC6A/show/celta-vigo-vs-atletico-madrid-confirmed-lineups"
+  ],
+  "note": "Comuniate and WhoScored list the same 11 for each team. Formations from WhoScored (3-4-3 / 4-4-2). Order as listed by Comuniate.",
+  "home": {
+   "formation": "3-4-3",
+   "xi": [
+    "Radu",
+    "Javi Rodríguez",
+    "Starfelt",
+    "Lago",
+    "Rueda",
+    "Burcio",
+    "Moriba",
+    "Carreira",
+    "Hugo Álvarez",
+    "Durán",
+    "Arcos"
+   ],
+   "changes": {
+    "out": [
+     "Alonso",
+     "Galan",
+     "Jutgla"
+    ],
+    "in": [
+     "Starfelt",
+     "Rueda",
+     "Arcos"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-4-2",
+   "xi": [
+    "Oblak",
+    "Llorente",
+    "Cristian Romero",
+    "Hancko",
+    "Grimaldo",
+    "Giuliano Simeone",
+    "Johnny Cardoso",
+    "Koke",
+    "Barrios",
+    "Arnau Ortiz",
+    "Kang-In Lee"
+   ],
+   "changes": {
+    "out": [
+     "David"
+    ],
+    "in": [
+     "Kang-In Lee"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }

@@ -63,22 +63,40 @@
    "Varela"
   ]
  },
- "Celta": {
-  "date": "2026-12-14",
-  "xi": [
-   "Radu",
-   "Rodriguez",
-   "Lago",
-   "Alonso",
-   "Rueda",
-   "Burcio",
-   "Febas",
-   "Galan",
-   "Jutgla",
-   "Duran",
-   "Alvarez"
-  ]
- },
+ "Celta": [
+  {
+   "date": "2026-12-14",
+   "xi": [
+    "Radu",
+    "Rodriguez",
+    "Lago",
+    "Alonso",
+    "Rueda",
+    "Burcio",
+    "Febas",
+    "Galan",
+    "Jutgla",
+    "Duran",
+    "Alvarez"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Radu",
+    "Javi Rodríguez",
+    "Starfelt",
+    "Lago",
+    "Rueda",
+    "Burcio",
+    "Moriba",
+    "Carreira",
+    "Hugo Álvarez",
+    "Durán",
+    "Arcos"
+   ]
+  }
+ ],
  "Villarreal": {
   "date": "2026-12-19",
   "xi": [
@@ -659,22 +677,40 @@
    "Gordon"
   ]
  },
- "Ath Madrid": {
-  "date": "2026-12-13",
-  "xi": [
-   "Oblak",
-   "Llorente",
-   "Cristian Romero",
-   "Hancko",
-   "Grimaldo",
-   "Johnny Cardoso",
-   "Koke",
-   "Giuliano Simeone",
-   "Barrios",
-   "Kang-In Lee",
-   "Jonathan David"
-  ]
- },
+ "Ath Madrid": [
+  {
+   "date": "2026-12-13",
+   "xi": [
+    "Oblak",
+    "Llorente",
+    "Cristian Romero",
+    "Hancko",
+    "Grimaldo",
+    "Johnny Cardoso",
+    "Koke",
+    "Giuliano Simeone",
+    "Barrios",
+    "Kang-In Lee",
+    "Jonathan David"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Oblak",
+    "Llorente",
+    "Cristian Romero",
+    "Hancko",
+    "Grimaldo",
+    "Giuliano Simeone",
+    "Johnny Cardoso",
+    "Koke",
+    "Barrios",
+    "Arnau Ortiz",
+    "Kang-In Lee"
+   ]
+  }
+ ],
  "Tottenham": {
   "date": "2026-12-19",
   "xi": [
