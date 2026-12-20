@@ -614,17 +614,17 @@
   ]
  },
  "Arsenal": {
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "xi": [
    "Raya",
    "White",
-   "Saliba",
+   "Konsa",
    "Gabriel",
-   "Calafiori",
+   "Hincapié",
+   "Guimarães",
    "Rice",
-   "Guimaraes",
    "Madueke",
-   "Odegaard",
+   "Ødegaard",
    "Tzolis",
    "Havertz"
   ]
@@ -646,19 +646,19 @@
   ]
  },
  "Man United": {
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "xi": [
    "Lammens",
-   "Dalot",
+   "Mazraoui",
    "Maguire",
-   "Heaven",
    "Shaw",
-   "Andrey Santos",
-   "Tielemans",
+   "Dalot",
+   "Santos",
+   "Mainoo",
    "Mbeumo",
    "Fernandes",
    "Mount",
-   "Zirkzee"
+   "Rashford"
   ]
  },
  "Barcelona": {
@@ -1749,6 +1749,22 @@
     "Ilić",
     "Latte Lath"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Rønnow",
+    "Friedrich",
+    "Querfeld",
+    "van den Bosch",
+    "Trimmel",
+    "Jeong",
+    "Aebischer",
+    "Kemlein",
+    "Rothe",
+    "Latte Lath",
+    "Ilić"
+   ]
   }
  ],
  "FC Koln": [
@@ -2038,7 +2054,7 @@
   ]
  },
  "Hoffenheim": {
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "xi": [
    "Baumann",
    "Coufal",
@@ -2046,9 +2062,9 @@
    "Machida",
    "Rots",
    "Avdullahu",
-   "Daghim",
-   "Prass",
+   "Wimmer",
    "Conté",
+   "Daghim",
    "Asllani",
    "Hložek"
   ]
