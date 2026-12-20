@@ -450,5 +450,68 @@
     "from": "expected XI"
    }
   }
+ },
+ "D1|2026-12-20|Freiburg|Stuttgart": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T14:11:27Z",
+  "sources": [
+   "https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/freiburg-vs-vfb-stuttgart-confirmed-lineups",
+   "https://bulinews.com/confirmed-lineups-freiburg-vfb-stuttgart-1"
+  ],
+  "note": "WhoScored (published 20 Dec, 4-2-3-1 both) and Bulinews list the same 11 for each team. Order as listed by Bulinews.",
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Backhaus",
+    "Kübler",
+    "Ginter",
+    "Lienhart",
+    "Treu",
+    "Eggestein",
+    "Engelhardt",
+    "Beste",
+    "Suzuki",
+    "Grifo",
+    "Höler"
+   ],
+   "changes": {
+    "out": [
+     "Makengo",
+     "Matanovic"
+    ],
+    "in": [
+     "Kübler",
+     "Höler"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Seimen",
+    "Assignon",
+    "Jeltsch",
+    "Jaquez",
+    "Mittelstädt",
+    "Karazor",
+    "Stiller",
+    "Tiago Tomás",
+    "El Khannouss",
+    "Führich",
+    "Demirović"
+   ],
+   "changes": {
+    "out": [
+     "Zagadou",
+     "Nartey"
+    ],
+    "in": [
+     "Jaquez",
+     "Karazor"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }

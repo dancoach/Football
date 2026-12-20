@@ -1679,6 +1679,22 @@
     "Tomás",
     "Pejčinović"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Seimen",
+    "Assignon",
+    "Jeltsch",
+    "Jaquez",
+    "Mittelstädt",
+    "Karazor",
+    "Stiller",
+    "Tiago Tomás",
+    "El Khannouss",
+    "Führich",
+    "Demirović"
+   ]
   }
  ],
  "Union Berlin": [
@@ -1935,22 +1951,40 @@
    ]
   }
  ],
- "Freiburg": {
-  "date": "2026-12-13",
-  "xi": [
-   "Backhaus",
-   "Kübler",
-   "Ginter",
-   "Lienhart",
-   "Treu",
-   "Eggestein",
-   "Engelhardt",
-   "Suzuki",
-   "Höler",
-   "Beste",
-   "Matanović"
-  ]
- },
+ "Freiburg": [
+  {
+   "date": "2026-12-13",
+   "xi": [
+    "Backhaus",
+    "Kübler",
+    "Ginter",
+    "Lienhart",
+    "Treu",
+    "Eggestein",
+    "Engelhardt",
+    "Suzuki",
+    "Höler",
+    "Beste",
+    "Matanović"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Backhaus",
+    "Kübler",
+    "Ginter",
+    "Lienhart",
+    "Treu",
+    "Eggestein",
+    "Engelhardt",
+    "Beste",
+    "Suzuki",
+    "Grifo",
+    "Höler"
+   ]
+  }
+ ],
  "La Coruna": {
   "date": "2026-12-13",
   "xi": [
