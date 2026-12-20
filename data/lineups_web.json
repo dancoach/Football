@@ -759,5 +759,127 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-20|Alaves|Elche": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T17:06:21Z",
+  "sources": [
+   "https://www.comuniate.com/noticias/39847/alineaciones-confirmadas-del-alaves-elche-de-la-jornada-17",
+   "https://www.ysscores.com/en/lineup/5868171/Deportivo-Alav%C3%A9s-vs-Elche-CF"
+  ],
+  "note": "Comuniate and YSScores list the same 11 for each team. Formations from YSScores (Alaves 4-4-2, Elche 4-3-3); YSScores lists each line left to right, reversed here to right-to-left. Low confidence on Alaves wide roles (Rebbach/Angel Perez).",
+  "home": {
+   "formation": "4-4-2",
+   "xi": [
+    "Adrián Rodríguez",
+    "Jonny",
+    "Tenaglia",
+    "Koski",
+    "Rebbach",
+    "Ángel Pérez",
+    "Ibáñez",
+    "Antonio Blanco",
+    "Denis Suárez",
+    "Toni Martínez",
+    "Boyé"
+   ],
+   "changes": {
+    "out": [
+     "Mariano"
+    ],
+    "in": [
+     "Boyé"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Dituro",
+    "Sangaré",
+    "Chust",
+    "Bigas",
+    "Revivo",
+    "Morcillo",
+    "Aguado",
+    "Martim Neto",
+    "Tete Morente",
+    "Fer Niño",
+    "Valera"
+   ],
+   "changes": {
+    "out": [
+     "Villar"
+    ],
+    "in": [
+     "Morcillo"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "SP1|2026-12-20|Getafe|Levante": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T17:06:21Z",
+  "sources": [
+   "https://www.whoscored.com/news/DFdZA0QZaUik0TrknSonXg/show/getafe-vs-levante-confirmed-lineups",
+   "https://www.ysscores.com/en/lineup/5868176/Getafe-CF-vs-Levante-UD"
+  ],
+  "note": "WhoScored and YSScores list the same 11 for each team; formations 5-4-1 / 4-4-2 agree. Order as listed by WhoScored.",
+  "home": {
+   "formation": "5-4-1",
+   "xi": [
+    "David Soria",
+    "Carvajal",
+    "Djené",
+    "Boselli",
+    "Zaid Romero",
+    "Mojica",
+    "Gudelj",
+    "Satriano",
+    "Andrés García",
+    "Mario Martín",
+    "Iván Azón"
+   ],
+   "changes": {
+    "out": [
+     "Femenia",
+     "Francho",
+     "Unal"
+    ],
+    "in": [
+     "Carvajal",
+     "Boselli",
+     "Iván Azón"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-4-2",
+   "xi": [
+    "Ryan",
+    "Marc Santos",
+    "Mandi",
+    "De la Fuente",
+    "Nacho Pérez",
+    "Bardeli",
+    "Brugué",
+    "Sotelo",
+    "Olasagasti",
+    "Ratkov",
+    "Iván Romero"
+   ],
+   "changes": {
+    "out": [
+     "Etta Eyong"
+    ],
+    "in": [
+     "Iván Romero"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
