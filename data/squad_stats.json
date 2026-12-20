@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:12:53Z",
+ "updated": "2026-12-20T07:12:55Z",
  "teams": {
   "Valencia": {
    "sources": [
@@ -8293,29 +8293,11 @@
   },
   "Freiburg": {
    "sources": [
-    "https://africa.espn.com/football/team/squad/_/id/126/sort/appearances",
-    "note: cards/fouls/fouls_drawn from ESPN stored copy retrieved 2026-11-04 (8 league apps max); minutes carried over from previous entry (fotmob/bet-builder, ~10 matches) - snapshots differ"
+    "https://www.espn.com/soccer/team/squad/_/id/126/sc-freiburg",
+    "minutes for 20 players carried over from previous entry (2026-12-12T07:32:01Z); may lag"
    ],
    "season": "2026/27",
    "players": [
-    {
-     "name": "Florian Müller",
-     "pos": "G",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Jannik Huth",
-     "pos": "G",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
     {
      "name": "Mio Backhaus",
      "pos": "G",
@@ -8323,34 +8305,25 @@
      "yellow": 1,
      "red": 0,
      "fouls": 0,
-     "fouls_drawn": 0
+     "fouls_drawn": 1
     },
     {
-     "name": "Anthony Jung",
+     "name": "Philipp Lienhart",
      "pos": "D",
-     "minutes": 0,
-     "yellow": 0,
+     "minutes": 866,
+     "yellow": 4,
      "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
+     "fouls": 9,
+     "fouls_drawn": 11
     },
     {
-     "name": "Christian Günter",
+     "name": "Lukas Kübler",
      "pos": "D",
-     "minutes": 0,
+     "minutes": 232,
      "yellow": 0,
      "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Ifechukwu Ogbus",
-     "pos": "D",
-     "minutes": 0,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
+     "fouls": 8,
+     "fouls_drawn": 6
     },
     {
      "name": "Berkay Yilmaz",
@@ -8358,16 +8331,43 @@
      "minutes": 8,
      "yellow": 0,
      "red": 0,
-     "fouls": 0,
+     "fouls": 1,
      "fouls_drawn": 1
     },
     {
-     "name": "Rihito Yamamoto",
-     "pos": "M",
-     "minutes": 32,
+     "name": "Matthias Ginter",
+     "pos": "D",
+     "minutes": 900,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 4,
+     "fouls_drawn": 17
+    },
+    {
+     "name": "Philipp Treu",
+     "pos": "D",
+     "minutes": 695,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 5,
+     "fouls_drawn": 21
+    },
+    {
+     "name": "Jordy Makengo",
+     "pos": "D",
+     "minutes": 900,
      "yellow": 0,
      "red": 0,
-     "fouls": 2,
+     "fouls": 7,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Max Rosenfelder",
+     "pos": "D",
+     "minutes": 48,
+     "yellow": 0,
+     "red": 0,
+     "fouls": 0,
      "fouls_drawn": 0
     },
     {
@@ -8380,49 +8380,13 @@
      "fouls_drawn": 1
     },
     {
-     "name": "Max Rosenfelder",
-     "pos": "D",
-     "minutes": 48,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Cyriaque Irié",
-     "pos": "F",
-     "minutes": 139,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 0
-    },
-    {
-     "name": "Lukas Kübler",
-     "pos": "D",
-     "minutes": 232,
-     "yellow": 0,
+     "name": "Maximilian Eggestein",
+     "pos": "M",
+     "minutes": 900,
+     "yellow": 2,
      "red": 0,
      "fouls": 5,
-     "fouls_drawn": 5
-    },
-    {
-     "name": "Philipp Treu",
-     "pos": "D",
-     "minutes": 695,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 4,
      "fouls_drawn": 7
-    },
-    {
-     "name": "Vincenzo Grifo",
-     "pos": "M",
-     "minutes": 144,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 0,
-     "fouls_drawn": 1
     },
     {
      "name": "Yuito Suzuki",
@@ -8430,89 +8394,44 @@
      "minutes": 643,
      "yellow": 1,
      "red": 1,
-     "fouls": 6,
-     "fouls_drawn": 4
+     "fouls": 12,
+     "fouls_drawn": 8
     },
     {
      "name": "Yannick Engelhardt",
      "pos": "M",
      "minutes": 753,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 8,
-     "fouls_drawn": 8
-    },
-    {
-     "name": "Lucas Höler",
-     "pos": "F",
-     "minutes": 267,
      "yellow": 2,
      "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "Keisuke Goto",
-     "pos": "F",
-     "minutes": 184,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 2
-    },
-    {
-     "name": "Matthias Ginter",
-     "pos": "D",
-     "minutes": 900,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 11
-    },
-    {
-     "name": "Philipp Lienhart",
-     "pos": "D",
-     "minutes": 866,
-     "yellow": 1,
-     "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 7
-    },
-    {
-     "name": "Jordy Makengo",
-     "pos": "D",
-     "minutes": 900,
-     "yellow": 0,
-     "red": 0,
-     "fouls": 6,
-     "fouls_drawn": 15
-    },
-    {
-     "name": "Maximilian Eggestein",
-     "pos": "M",
-     "minutes": 900,
-     "yellow": 2,
-     "red": 0,
-     "fouls": 4,
-     "fouls_drawn": 5
+     "fouls": 12,
+     "fouls_drawn": 14
     },
     {
      "name": "Niklas Beste",
      "pos": "M",
      "minutes": 726,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 3,
+     "fouls_drawn": 15
+    },
+    {
+     "name": "Rihito Yamamoto",
+     "pos": "M",
+     "minutes": 32,
      "yellow": 1,
      "red": 0,
      "fouls": 3,
-     "fouls_drawn": 10
+     "fouls_drawn": 1
     },
     {
-     "name": "Igor Matanovic",
-     "pos": "F",
-     "minutes": 706,
-     "yellow": 0,
+     "name": "Vincenzo Grifo",
+     "pos": "M",
+     "minutes": 144,
+     "yellow": 1,
      "red": 0,
-     "fouls": 5,
-     "fouls_drawn": 12
+     "fouls": 1,
+     "fouls_drawn": 2
     },
     {
      "name": "Derry Scherhant",
@@ -8520,11 +8439,47 @@
      "minutes": 762,
      "yellow": 0,
      "red": 0,
-     "fouls": 12,
-     "fouls_drawn": 8
+     "fouls": 18,
+     "fouls_drawn": 12
+    },
+    {
+     "name": "Lucas Höler",
+     "pos": "F",
+     "minutes": 267,
+     "yellow": 2,
+     "red": 0,
+     "fouls": 8,
+     "fouls_drawn": 6
+    },
+    {
+     "name": "Cyriaque Irié",
+     "pos": "F",
+     "minutes": 139,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 7,
+     "fouls_drawn": 0
+    },
+    {
+     "name": "Igor Matanovic",
+     "pos": "F",
+     "minutes": 706,
+     "yellow": 3,
+     "red": 0,
+     "fouls": 11,
+     "fouls_drawn": 21
+    },
+    {
+     "name": "Keisuke Goto",
+     "pos": "F",
+     "minutes": 184,
+     "yellow": 1,
+     "red": 0,
+     "fouls": 5,
+     "fouls_drawn": 6
     }
    ],
-   "updated": "2026-12-12T07:32:01Z"
+   "updated": "2026-12-20T07:12:55Z"
   },
   "RB Leipzig": {
    "sources": [
@@ -17531,12 +17486,10 @@
   },
   "Torino": {
    "sources": [
-    "https://www.espn.com/soccer/team/squad/_/id/239",
-    "https://www.espn.co.uk/football/team/stats/_/id/239",
-    "https://www.fotmob.com/teams/9804/stats/torino/players"
+    "https://www.espn.com/soccer/team/squad/_/id/239/torino",
+    "minutes for 3 players carried over from previous entry (2026-12-13T07:14:17Z); may lag"
    ],
    "season": "2026/27",
-   "updated": "2026-12-13T07:14:17Z",
    "players": [
     {
      "name": "Lucas Perri",
@@ -17611,7 +17564,7 @@
      "fouls_drawn": 5
     },
     {
-     "name": "Ardian Ismajli",
+     "name": "Adrian Ismajli",
      "pos": "D",
      "minutes": null,
      "yellow": 2,
@@ -17629,7 +17582,7 @@
      "fouls_drawn": 1
     },
     {
-     "name": "Emirhan İlkhan",
+     "name": "Emirhan Ilkhan",
      "pos": "M",
      "minutes": null,
      "yellow": 0,
@@ -17647,7 +17600,7 @@
      "fouls_drawn": 12
     },
     {
-     "name": "Nikola Vlašić",
+     "name": "Nikola Vlasic",
      "pos": "M",
      "minutes": 992,
      "yellow": 0,
@@ -17728,7 +17681,7 @@
      "fouls_drawn": 1
     },
     {
-     "name": "Sandro Kulenović",
+     "name": "Sandro Kulenovic",
      "pos": "F",
      "minutes": null,
      "yellow": 0,
@@ -17763,7 +17716,8 @@
      "fouls": 3,
      "fouls_drawn": 4
     }
-   ]
+   ],
+   "updated": "2026-12-20T07:12:55Z"
   },
   "Lazio": {
    "sources": [
