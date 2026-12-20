@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:12:42Z",
+ "updated": "2026-12-20T07:12:45Z",
  "fixtures": {
   "I1|2026-12-20|Fiorentina|Bologna": {
    "home": {
@@ -616,6 +616,456 @@
     "https://www.footballdream.in/blog/sunderland-vs-crystal-palace-gw16-premier-league-2026-27",
     "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
     "https://valuestats.com/en/league/premier-league/referees/"
+   ]
+  },
+  "I1|2026-12-20|Torino|Cagliari": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Perri",
+     "Coco",
+     "Ismajli",
+     "Comert",
+     "Patterson",
+     "Vlasic",
+     "Mandragora",
+     "Casadei",
+     "Gineitis",
+     "Adams",
+     "Simeone"
+    ],
+    "absent": [
+     {
+      "name": "Comuzzo",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Perri",
+      "status": "doubt",
+      "reason": "condition to be assessed (Mascardi if out)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-3-2-1",
+    "xi": [
+     "Caprile",
+     "Ze Pedro",
+     "Deiola",
+     "Rodriguez",
+     "Obert",
+     "Romano",
+     "Winks",
+     "Adopo",
+     "Grandu",
+     "Maldini",
+     "Nzola"
+    ],
+    "absent": [
+     {
+      "name": "Mendy",
+      "status": "out",
+      "reason": "suspended"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Davide Di Marco",
+    "source": "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361",
+    "games": 2,
+    "cardsPerGame": 4.0,
+    "season": "2026/27",
+    "note": "betmines: yellows+reds per Serie A match 2026/27 (4.0 Y, 0 R)"
+   },
+   "sources": [
+    "https://www.pazzidifanta.com/news/torino-cagliari-probabili-formazioni-16a-giornata-serie-a-2026-2027-461527",
+    "https://www.fantamaster.it/probabili-formazioni-torino-cagliari-16-giornata-seriea-2026-2027/",
+    "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361",
+    "https://www.cagliarinews24.com/arbitro-torino-cagliari-di-marco-sedicesima-giornata/",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384"
+   ]
+  },
+  "I1|2026-12-20|Venezia|Monza": {
+   "home": {
+    "formation": "3-5-2",
+    "xi": [
+     "Stankovic",
+     "Halhal",
+     "Bella-Kotchap",
+     "Juan Jesus",
+     "Hainaut",
+     "Kike Perez",
+     "Sohm",
+     "Busio",
+     "Mazzocchi",
+     "Yeboah",
+     "Akor Adams"
+    ],
+    "absent": []
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Thiam",
+     "Kouadio",
+     "Ziolkowski",
+     "Carboni",
+     "Toure",
+     "Pessina",
+     "Colombo",
+     "Mangas",
+     "Mota",
+     "Zeballos",
+     "Varela"
+    ],
+    "absent": []
+   },
+   "referee": {
+    "name": "Michael Fabbri",
+    "source": "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361",
+    "games": 2,
+    "cardsPerGame": 4.5,
+    "season": "2026/27",
+    "note": "betmines: yellows+reds per Serie A match 2026/27 (4.0 Y, 0.5 R)"
+   },
+   "sources": [
+    "https://www.fantamaster.it/probabili-formazioni-venezia-monza-16-giornata-seriea-2026-2027/",
+    "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384"
+   ]
+  },
+  "D1|2026-12-20|Freiburg|Stuttgart": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Backhaus",
+     "Treu",
+     "Ginter",
+     "Lienhart",
+     "Makengo",
+     "Eggestein",
+     "Engelhardt",
+     "Beste",
+     "Suzuki",
+     "Grifo",
+     "Matanovic"
+    ],
+    "absent": [
+     {
+      "name": "Muslija",
+      "status": "out",
+      "reason": "rehab after cruciate ligament tear"
+     },
+     {
+      "name": "Scherhant",
+      "status": "out",
+      "reason": "toe injury"
+     },
+     {
+      "name": "Matanovic",
+      "status": "doubt",
+      "reason": "foot injury (in predicted XI)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Seimen",
+     "Assignon",
+     "Jeltsch",
+     "Zagadou",
+     "Mittelstadt",
+     "Nartey",
+     "Stiller",
+     "Tiago Tomas",
+     "El Khannouss",
+     "Fuhrich",
+     "Demirovic"
+    ],
+    "absent": [
+     {
+      "name": "Chabot",
+      "status": "out",
+      "reason": "thigh injury"
+     },
+     {
+      "name": "Hendriks",
+      "status": "out",
+      "reason": "foot injury"
+     },
+     {
+      "name": "Spalt",
+      "status": "out",
+      "reason": "hip injury"
+     },
+     {
+      "name": "Seimen",
+      "status": "doubt",
+      "reason": "thigh/muscle problem, expected to play"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Sven Jablonski",
+    "source": "https://www.fussballnationalmannschaft.net/spiel/sc-freiburg-vfb-stuttgart-2026-12-20",
+    "games": 6,
+    "cardsPerGame": 2.67,
+    "season": "2026/27",
+    "note": "statz.ai 2026/27: 15 yellows + 1 red in 6 games (Aug 29-Dec 6); referee also named by t-online ticker"
+   },
+   "sources": [
+    "https://www.kicker.de/freiburg-gegen-stuttgart-2026-bundesliga-5226929/aufstellung",
+    "https://www.fussballnationalmannschaft.net/spiel/sc-freiburg-vfb-stuttgart-2026-12-20",
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/lineup",
+    "https://www.squawka.com/en/news/previews/freiburg-vs-stuttgart-predictions-betting-tips-20-12-26/",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59408/freiburg-stuttgart-bundesliga-im-liveticker.html",
+    "https://statz.ai/referee/sven-jablonski"
+   ]
+  },
+  "SP1|2026-12-20|Celta|Ath Madrid": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "Radu",
+     "Javi Rodriguez",
+     "Lago",
+     "Alonso",
+     "Carreira",
+     "Burcio",
+     "Moriba",
+     "Galan",
+     "Duran",
+     "Jutgla",
+     "Alvarez"
+    ],
+    "absent": [
+     {
+      "name": "Febas",
+      "status": "out",
+      "reason": "suspended (red card v Espanyol)"
+     },
+     {
+      "name": "Iglesias",
+      "status": "out",
+      "reason": "calf discomfort, not fit in time"
+     },
+     {
+      "name": "Aspas",
+      "status": "doubt",
+      "reason": "right hamstring injury (comuniate: out ~4 weeks from 9 Dec)"
+     },
+     {
+      "name": "Caceres",
+      "status": "doubt",
+      "reason": "right hamstring injury (comuniate: return early January)"
+     },
+     {
+      "name": "Nunez",
+      "status": "out",
+      "reason": "appendicitis surgery"
+     },
+     {
+      "name": "Somuah",
+      "status": "out",
+      "reason": "ankle injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "Oblak",
+     "Llorente",
+     "Romero",
+     "Hancko",
+     "Grimaldo",
+     "Cardoso",
+     "Koke",
+     "Barrios",
+     "Giuliano",
+     "David",
+     "Arnau Ortiz"
+    ],
+    "absent": [
+     {
+      "name": "Alvarez",
+      "status": "out",
+      "reason": "foot pain/trauma"
+     },
+     {
+      "name": "Hjulmand",
+      "status": "out",
+      "reason": "left thigh muscle injury"
+     },
+     {
+      "name": "Baena",
+      "status": "out",
+      "reason": "left thigh muscle injury"
+     },
+     {
+      "name": "Lookman",
+      "status": "out",
+      "reason": "knee sprain"
+     },
+     {
+      "name": "Sorloth",
+      "status": "doubt",
+      "reason": "right leg muscle injury, training alone"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Juan Martinez Munuera",
+    "source": "https://www.futbolfantasy.com/laliga/noticias/157725-posibles-alineaciones-y-previa-fantasy-del-celta-atletico",
+    "games": 8,
+    "cardsPerGame": 3.88,
+    "season": "2026/27",
+    "note": "betmines LaLiga 2026/27: 3.88 Y + 0 R per match. XI line order inferred from comuniate listing (Arnau Ortiz 60% v Kang-In Lee; Burcio 50% v Miguel Roman; H. Alvarez 50% v Swedberg)"
+   },
+   "sources": [
+    "https://www.futbolfantasy.com/laliga/noticias/157725-posibles-alineaciones-y-previa-fantasy-del-celta-atletico",
+    "https://www.comuniate.com/noticias/39729/alineaciones-probables-de-la-jornada-17-de-laliga",
+    "https://www.comuniate.com/partido/26/2/17/celta-atletico",
+    "https://betmines.com/football-referee-statistics/spain/la-liga-564"
+   ]
+  },
+  "D1|2026-12-20|Union Berlin|Hoffenheim": {
+   "home": {
+    "formation": "3-3-2-2",
+    "xi": [
+     "Ronnow",
+     "Friedrich",
+     "Querfeld",
+     "van den Bosch",
+     "Haberer",
+     "Aebischer",
+     "Rothe",
+     "Jeong",
+     "Schafer",
+     "Ilic",
+     "Latte Lath"
+    ],
+    "absent": [
+     {
+      "name": "Kohn",
+      "status": "out",
+      "reason": "suspended (yellow-red card at Stuttgart)"
+     },
+     {
+      "name": "Markgraf",
+      "status": "out",
+      "reason": "knee injury"
+     },
+     {
+      "name": "Khedira",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Skov",
+      "status": "out",
+      "reason": "injured"
+     },
+     {
+      "name": "Juranovic",
+      "status": "out",
+      "reason": "ill"
+     },
+     {
+      "name": "Uduokhai",
+      "status": "doubt",
+      "reason": "only partially training"
+     },
+     {
+      "name": "Nsoki",
+      "status": "doubt",
+      "reason": "only partially training"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Baumann",
+     "Coufal",
+     "Hranac",
+     "Machida",
+     "Rots",
+     "Avdullahu",
+     "Prass",
+     "Conte",
+     "Asllani",
+     "Daghim",
+     "Hlozek"
+    ],
+    "absent": [
+     {
+      "name": "Burger",
+      "status": "out",
+      "reason": "suspended (fifth yellow card)"
+     },
+     {
+      "name": "Kabak",
+      "status": "out",
+      "reason": "suspended (last game of red-card ban)"
+     },
+     {
+      "name": "Hajdari",
+      "status": "out",
+      "reason": "meniscus"
+     },
+     {
+      "name": "De Cat",
+      "status": "out",
+      "reason": "meniscus"
+     },
+     {
+      "name": "Bernardo",
+      "status": "out",
+      "reason": "adductor"
+     },
+     {
+      "name": "Gendrey",
+      "status": "out",
+      "reason": "fractured fibula"
+     },
+     {
+      "name": "Prass",
+      "status": "doubt",
+      "reason": "minor knock"
+     },
+     {
+      "name": "Conte",
+      "status": "doubt",
+      "reason": "minor knock"
+     },
+     {
+      "name": "Coufal",
+      "status": "doubt",
+      "reason": "minor knock"
+     },
+     {
+      "name": "Machida",
+      "status": "doubt",
+      "reason": "minor knock"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Florian Exner",
+    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59401/union-hoffenheim-bundesliga-im-liveticker.html",
+    "games": 4,
+    "cardsPerGame": 4.5,
+    "season": "2026/27",
+    "note": "statz.ai 2026/27: 18 yellows + 0 reds in 4 games. XIs from bundesliga.com predicted lineup (listed left-to-right, reversed here); buli-tipphilfe has Union 3-5-2 with Skarke(?) and Hoffenheim 4-1-3-2 with same 11"
+   },
+   "sources": [
+    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/1-fc-union-berlin-vs-tsg-hoffenheim/lineup",
+    "https://www.buli-tipphilfe.de/sportwetten-tipps/union-hoffenheim-wett-tipp-prognose-bundesliga-2026-27",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59401/union-hoffenheim-bundesliga-im-liveticker.html",
+    "https://statz.ai/referee/florian-exner"
    ]
   }
  }
