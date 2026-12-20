@@ -739,22 +739,40 @@
    "Emersonn"
   ]
  },
- "Vallecano": {
-  "date": "2026-12-12",
-  "xi": [
-   "Audero",
-   "Ratiu",
-   "Lejeune",
-   "Pathé Ciss",
-   "Vertrouwd",
-   "Pedro Díaz",
-   "Isi Palazón",
-   "Óscar Valentín",
-   "Tsitaishvili",
-   "Camello",
-   "Álvaro García"
-  ]
- },
+ "Vallecano": [
+  {
+   "date": "2026-12-12",
+   "xi": [
+    "Audero",
+    "Ratiu",
+    "Lejeune",
+    "Pathé Ciss",
+    "Vertrouwd",
+    "Pedro Díaz",
+    "Isi Palazón",
+    "Óscar Valentín",
+    "Tsitaishvili",
+    "Camello",
+    "Álvaro García"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Audero",
+    "Ratiu",
+    "Pathé Ciss",
+    "Sadick",
+    "Pedrosa",
+    "Isi Palazón",
+    "Óscar Valentín",
+    "Unai López",
+    "Jorge de Frutos",
+    "Camello",
+    "Álvaro García"
+   ]
+  }
+ ],
  "Levante": {
   "date": "2026-12-12",
   "xi": [
@@ -1526,6 +1544,22 @@
     "Pablo Martínez",
     "Chupe",
     "Adrián Niño"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "xi": [
+    "Herrero",
+    "Murillo",
+    "Calero",
+    "Recio",
+    "Óscar González",
+    "Larrubia",
+    "Rafa Rodríguez",
+    "Pablo Martínez",
+    "Joaquín Muñoz",
+    "Adrián Niño",
+    "Chupe"
    ]
   }
  ],

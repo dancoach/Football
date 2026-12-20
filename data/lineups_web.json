@@ -64,5 +64,67 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-20|Vallecano|Malaga": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T12:36:18Z",
+  "sources": [
+   "https://www.whoscored.com/news/VQN_IXVY8EWvnxJjYCA2jA/show/rayo-vallecano-vs-malaga-confirmed-lineups",
+   "https://www.comuniate.com/noticias/39845/alineaciones-confirmadas-del-rayo-vallecano-malaga-de-la-jornada-17"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Audero",
+    "Ratiu",
+    "Pathé Ciss",
+    "Sadick",
+    "Pedrosa",
+    "Isi Palazón",
+    "Óscar Valentín",
+    "Unai López",
+    "Jorge de Frutos",
+    "Camello",
+    "Álvaro García"
+   ],
+   "changes": {
+    "out": [
+     "Kumbulla"
+    ],
+    "in": [
+     "Sadick"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-4-2",
+   "xi": [
+    "Herrero",
+    "Murillo",
+    "Calero",
+    "Recio",
+    "Óscar González",
+    "Larrubia",
+    "Rafa Rodríguez",
+    "Pablo Martínez",
+    "Joaquín Muñoz",
+    "Adrián Niño",
+    "Chupe"
+   ],
+   "changes": {
+    "out": [
+     "Berrocal",
+     "Pastor",
+     "Juan Cruz"
+    ],
+    "in": [
+     "Murillo",
+     "Calero",
+     "Joaquín Muñoz"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
