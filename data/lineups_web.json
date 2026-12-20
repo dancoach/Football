@@ -1000,5 +1000,64 @@
     "from": "expected XI"
    }
   }
+ },
+ "SP1|2026-12-20|La Coruna|Real Madrid": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T19:36:21Z",
+  "sources": [
+   "https://okdiario.com/diariomadridista/real-madrid/deportivo-real-madrid-directo-sigue-vivo-online-gratis-ultima-hora-alineaciones-goles-del-partido-liga-hoy-21438058",
+   "https://www.comuniate.com/noticias/39856/alineaciones-confirmadas-del-deportivo-real-madrid-de-la-jornada-17"
+  ],
+  "note": "Both sources list the same 11 for each team. Order and line grouping from okdiario; formations inferred from okdiario's line grouping (neither source states one). Right-to-left order within lines not verified.",
+  "home": {
+   "formation": "4-4-2",
+   "xi": [
+    "Román",
+    "Altimira",
+    "Loureiro",
+    "Noubi",
+    "Quagliata",
+    "Mella",
+    "Amatucci",
+    "Villares",
+    "Soriano",
+    "Nsongo",
+    "Aubameyang"
+   ],
+   "changes": {
+    "out": [
+     "Casadó"
+    ],
+    "in": [
+     "Villares"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Courtois",
+    "Valverde",
+    "Konaté",
+    "Rüdiger",
+    "Cucurella",
+    "Tchouaméni",
+    "Camavinga",
+    "Bellingham",
+    "Güler",
+    "Diomande",
+    "Mbappé"
+   ],
+   "changes": {
+    "out": [
+     "Silva"
+    ],
+    "in": [
+     "Tchouaméni"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
