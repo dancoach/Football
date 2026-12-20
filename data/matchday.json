@@ -1,805 +1,621 @@
 {
- "updated": "2026-12-19T19:36:44Z",
+ "updated": "2026-12-20T07:12:42Z",
  "fixtures": {
-  "E0|2026-12-19|Brentford|Newcastle": {
+  "I1|2026-12-20|Fiorentina|Bologna": {
    "home": {
+    "formation": "4-3-3",
+    "xi": [
+     "De Gea",
+     "Jimenez",
+     "Dragusin",
+     "Ranieri",
+     "Joao Mario",
+     "Ndour",
+     "Oulai",
+     "Brescianini",
+     "Mastantuono",
+     "Pellegrino",
+     "Atta"
+    ],
     "absent": [
      {
-      "name": "Hickey",
-      "status": "out",
-      "reason": "hamstring injury"
-     },
-     {
-      "name": "Schuster",
-      "status": "out",
-      "reason": "ankle injury"
-     },
-     {
-      "name": "Collins",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Henry",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Wilson",
-      "status": "out",
-      "reason": "foot injury"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Jaouen",
-      "status": "out",
-      "reason": "hamstring injury"
-     },
-     {
-      "name": "Livramento",
-      "status": "out",
-      "reason": "hamstring injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Bramall",
-    "source": "https://www.fotmob.com/matches/brentford-vs-newcastle-united/3dgf4m",
-    "games": 9,
-    "cardsPerGame": 3.67,
-    "season": "2026/27",
-    "note": "yellow cards per game, all competitions (statz.ai)"
-   },
-   "sources": [
-    "https://www.fotmob.com/matches/brentford-vs-newcastle-united/3dgf4m",
-    "https://statz.ai/referee/thomas-bramall",
-    "https://dave.sport/news/brentford-v-newcastle-line-ups-december-2026/"
-   ]
-  },
-  "SP1|2026-12-19|Sevilla|Santander": {
-   "referee": {
-    "name": "Soto Grado",
-    "source": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
-    "games": 6,
-    "cardsPerGame": 5.5,
-    "season": "2026/27",
-    "note": "yellow cards per game, LaLiga (orgullobiri.com)"
-   },
-   "sources": [
-    "https://orgullobiri.com/arbitro-confirmado-para-el-sevilla-racing-soto-grado-y-del-cerro-grande-en-el-var-con-un-balance-que-preocupa/",
-    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17"
-   ]
-  },
-  "I1|2026-12-19|Sassuolo|Parma": {
-   "home": {
-    "absent": []
-   },
-   "away": {
-    "absent": []
-   },
-   "referee": {
-    "name": "Abisso",
-    "source": "https://www.virgilio.it/sport/dirette/live/serie-a/19-12-2026/sassuolo-parma/2638279/",
-    "games": 4,
-    "cardsPerGame": 2.5,
-    "season": "2026/27",
-    "note": "Serie A only: 10 yellows, 0 reds in 4 games (footmercato; column labels inferred)"
-   },
-   "sources": [
-    "https://www.virgilio.it/sport/dirette/live/serie-a/19-12-2026/sassuolo-parma/2638279/",
-    "https://www.footmercato.net/arbitre/rosario-abisso"
-   ]
-  },
-  "D1|2026-12-19|Augsburg|Paderborn": {
-   "home": {
-    "absent": []
-   },
-   "away": {
-    "absent": []
-   },
-   "referee": {
-    "name": "Osmers",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59404/augsburg-paderborn-bundesliga-im-liveticker.html",
-    "games": 5,
-    "cardsPerGame": 3.6,
-    "season": "2026/27",
-    "note": "yellow cards per game, Bundesliga (valuestats.com)"
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59404/augsburg-paderborn-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/15402-harm-osmers"
-   ]
-  },
-  "D1|2026-12-19|Elversberg|Hamburg": {
-   "home": {
-    "absent": []
-   },
-   "away": {
-    "absent": []
-   },
-   "referee": {
-    "name": "Schlager",
-    "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59409/elversberg-hsv-bundesliga-im-liveticker.html",
-    "games": 5,
-    "cardsPerGame": 3.0,
-    "season": "2026/27",
-    "note": "yellow cards per game, Bundesliga (valuestats.com)"
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59409/elversberg-hsv-bundesliga-im-liveticker.html",
-    "https://valuestats.com/en/referee/15730-daniel-schlager"
-   ]
-  },
-  "D1|2026-12-19|Leverkusen|Ein Frankfurt": {
-   "home": {
-    "absent": [
-     {
-      "name": "Eichhorn",
-      "status": "out",
-      "reason": "illness"
-     },
-     {
-      "name": "Andrich",
-      "status": "out",
-      "reason": "calf injury"
-     },
-     {
-      "name": "Terrier",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Schick",
-      "status": "doubtful",
-      "reason": "hamstring injury"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Koch",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Højlund",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Dōan",
-      "status": "doubtful",
-      "reason": "ankle injury"
-     },
-     {
-      "name": "Chaïbi",
-      "status": "doubtful",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Siebert",
-    "source": "https://starting11.com/fixtures/bayer-leverkusen-vs-eintracht-frankfurt",
-    "games": 6,
-    "cardsPerGame": 3.5,
-    "season": "2026/27",
-    "note": "yellow cards per game, Bundesliga (valuestats.com)"
-   },
-   "sources": [
-    "https://starting11.com/fixtures/bayer-leverkusen-vs-eintracht-frankfurt",
-    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59403/bundesliga-live-leverkusen-frankfurt-im-liveticker.html",
-    "https://valuestats.com/en/referee/80234-d-siebert"
-   ]
-  },
-  "D1|2026-12-19|Mainz|FC Koln": {
-   "home": {
-    "absent": [
-     {
-      "name": "Mvumpa",
-      "status": "out",
-      "reason": "broken shinbone"
-     },
-     {
-      "name": "Potulski",
-      "status": "out",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Sano",
-      "status": "out",
-      "reason": "eye injury"
-     },
-     {
-      "name": "Kohr",
-      "status": "out",
-      "reason": "illness"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Schwäbe",
+      "name": "Sottil",
       "status": "out",
       "reason": "back"
      },
      {
-      "name": "van den Berg",
+      "name": "Pongracic",
       "status": "out",
       "reason": "muscle"
      },
      {
-      "name": "Schmied",
+      "name": "Parisi",
+      "status": "out",
+      "reason": "ACL injury"
+     },
+     {
+      "name": "Valdepenas",
       "status": "out",
       "reason": "muscle"
      },
      {
-      "name": "Rondić",
+      "name": "Viery",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Njie",
+      "status": "doubt",
+      "reason": "groin"
+     },
+     {
+      "name": "Fagioli",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Pote",
+      "status": "doubt",
+      "reason": "to be assessed"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Skorupski",
+     "Darmian",
+     "Casale",
+     "Theate",
+     "Zortea",
+     "Moro",
+     "Amondarain",
+     "Miranda",
+     "Bernardeschi",
+     "Cambiaghi",
+     "Odgaard"
+    ],
+    "absent": [
+     {
+      "name": "Pobega",
+      "status": "out",
+      "reason": "suspended (yellow cards)"
+     },
+     {
+      "name": "Dovbyk",
       "status": "out",
       "reason": "muscle"
      },
      {
-      "name": "Castro-Montes",
+      "name": "Orsolini",
       "status": "out",
-      "reason": "calf"
+      "reason": "chest"
      },
      {
-      "name": "Hubers",
+      "name": "Enem",
       "status": "out",
-      "reason": "knee"
+      "reason": "Achilles"
      },
      {
-      "name": "Dallinga",
+      "name": "Holm",
       "status": "out",
-      "reason": "knee"
+      "reason": "thigh"
      },
      {
-      "name": "Skhiri",
+      "name": "Ferguson",
       "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Vitik",
+      "status": "doubt",
+      "reason": "to be assessed"
+     },
+     {
+      "name": "Bernardeschi",
+      "status": "doubt",
       "reason": "ankle"
-     },
-     {
-      "name": "Sosa",
-      "status": "doubtful",
-      "reason": "injury"
      }
     ]
    },
    "referee": {
-    "name": "Burda",
-    "source": "https://starting11.com/fixtures/fsv-mainz-05-vs-fc-koln",
-    "games": null,
-    "cardsPerGame": null,
+    "name": "Daniele Chiffi",
+    "source": "https://starting11.com/fixtures/fiorentina-vs-bologna",
+    "games": 6,
+    "cardsPerGame": 2.5,
     "season": "2026/27",
-    "note": "cards-per-game not found"
+    "note": "Referee per starting11 (official AIA designation not fetched). cpg = yellows 2.33 + direct reds 0.17 per Serie A game (betmines 2026/27); second yellows 0. XI per sisal.it/pazzidifanta (sources' listing order kept; Bologna 3-4-3 per sisal, 3-4-2-1 per pazzidifanta)."
    },
    "sources": [
-    "https://starting11.com/fixtures/fsv-mainz-05-vs-fc-koln"
+    "https://www.sisal.it/scommesse-matchpoint/blog/fuori-campo/fantacalcio-probabili-formazioni-16-giornata-serie-a-2026-27",
+    "https://www.pazzidifanta.com/news/fiorentina-bologna-probabili-formazioni-16a-giornata-serie-a-2026-2027-461525",
+    "https://www.fantamaster.it/probabili-formazioni-fiorentina-bologna-16-giornata-seriea-2026-2027/",
+    "https://starting11.com/fixtures/fiorentina-vs-bologna",
+    "https://betmines.com/football-referee-statistics/italy/serie-a-384"
    ]
   },
-  "E0|2026-12-19|Bournemouth|Coventry": {
+  "SP1|2026-12-20|Vallecano|Malaga": {
    "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Audero",
+     "Ratiu",
+     "Kumbulla",
+     "Ciss",
+     "Pedrosa",
+     "Lopez",
+     "Valentin",
+     "de Frutos",
+     "Palazon",
+     "Garcia",
+     "Camello"
+    ],
     "absent": [
      {
-      "name": "Juanlu Sanchez",
+      "name": "Batalla",
+      "status": "out",
+      "reason": "fractured tibia"
+     },
+     {
+      "name": "Luiz Felipe",
+      "status": "out",
+      "reason": "ACL rupture, right knee"
+     },
+     {
+      "name": "Pedro Diaz",
+      "status": "out",
+      "reason": "suspended (red card / double yellow)"
+     },
+     {
+      "name": "Lejeune",
+      "status": "doubt",
+      "reason": "left thigh discomfort"
+     },
+     {
+      "name": "Vertrouwd",
+      "status": "doubt",
+      "reason": "muscular discomfort"
+     },
+     {
+      "name": "Alemao",
+      "status": "doubt",
+      "reason": "injured (questionable)"
+     },
+     {
+      "name": "Tsitaishvili",
+      "status": "doubt",
+      "reason": "eye problem"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-4-2",
+    "xi": [
+     "Herrero",
+     "Oscar Gonzalez",
+     "Berrocal",
+     "Recio",
+     "Pastor",
+     "Juan Cruz",
+     "Pablo Martinez",
+     "Rafa Rodriguez",
+     "Larrubia",
+     "Chupe",
+     "Nino"
+    ],
+    "absent": [
+     {
+      "name": "Puga",
+      "status": "out",
+      "reason": "suspended (yellow card accumulation)"
+     },
+     {
+      "name": "Dotor",
+      "status": "out",
+      "reason": "hamstring (biceps femoris)"
+     },
+     {
+      "name": "Lorenzo",
+      "status": "out",
+      "reason": "calf (soleus)"
+     },
+     {
+      "name": "Salinas",
+      "status": "out",
+      "reason": "broken nose"
+     },
+     {
+      "name": "Rafita",
+      "status": "out",
+      "reason": "hamstring tendon"
+     },
+     {
+      "name": "Ochoa",
+      "status": "out",
+      "reason": "knee meniscus"
+     },
+     {
+      "name": "Lobete",
+      "status": "out",
+      "reason": "ACL and MCL, left knee"
+     },
+     {
+      "name": "Murillo",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Galilea",
+      "status": "doubt",
+      "reason": "hamstring tendon (fichajes.com)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Adrian Cordero Vega",
+    "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
+    "games": 6,
+    "cardsPerGame": 4.83,
+    "season": "2026/27",
+    "note": "laliga.com match page lists officials without roles; Cordero Vega listed first (referee position) - not independently confirmed. Stats from valuestats: 29 yellows, 0 reds in 6 LaLiga games (8 games/39 yellows incl. Copa). XI: Rayo per thestatszone; Malaga per statz.ai (same 11 names as comuniate). Note fichajes.com lists Pastor (ACL) and Juan Cruz (hamstring) among unavailable, conflicting with previews; Squawka claims Palazon suspended 6 games but three other previews have him starting. Formation for Malaga uncertain (comuniate: back five/3-4-3 recently, 4-4-2 possible)."
+   },
+   "sources": [
+    "https://www.thestatszone.com/rayo-vallecano-vs-malaga-preview-team-news-prediction-251548",
+    "https://statz.ai/h2h/rayo-vs-mlaga/19732575",
+    "https://www.comuniate.com/noticias/39771/rayo-vallecano-malaga-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-rayo-vallecano-vs-malaga/",
+    "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-betting-tips-20-12-26/",
+    "https://www.fichajes.com/directo/7558280179445024474-rayo-vallecano-vs-malaga",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
+    "https://valuestats.com/en/referee/14051-adrian-cordero-vega"
+   ]
+  },
+  "E0|2026-12-20|Brighton|Ipswich": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Verbruggen",
+     "Kadioglu",
+     "Vuskovic",
+     "Struijk",
+     "Boscagli",
+     "Wieffer",
+     "Gross",
+     "Gomez",
+     "Hinshelwood",
+     "De Cuyper",
+     "Kostoulas"
+    ],
+    "absent": [
+     {
+      "name": "Yalcouye",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Ferguson",
       "status": "out",
       "reason": "ankle"
      },
      {
-      "name": "Toth",
+      "name": "Mitoma",
+      "status": "out",
+      "reason": "thigh/hamstring"
+     },
+     {
+      "name": "Yohanna",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Dunk",
+      "status": "out",
+      "reason": "groin/hip (sources differ)"
+     },
+     {
+      "name": "Struijk",
+      "status": "doubt",
+      "reason": "injury, 75% chance"
+     },
+     {
+      "name": "Tzimas",
+      "status": "doubt",
+      "reason": "lack of match fitness"
+     },
+     {
+      "name": "Andres",
+      "status": "doubt",
+      "reason": "Squawka lists suspended; footballdream says returns from suspension"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Walton",
+     "O'Shea",
+     "Diop",
+     "Greaves",
+     "Ouattara",
+     "Lukic",
+     "Florentino",
+     "Davis",
+     "Fatawu",
+     "Enciso",
+     "Emersonn"
+    ],
+    "absent": [
+     {
+      "name": "Palacios",
       "status": "out",
       "reason": "hamstring"
      },
      {
-      "name": "Araujo",
-      "status": "out",
-      "reason": "thigh"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Awoniyi",
-      "status": "out",
-      "reason": "tendon"
-     },
-     {
-      "name": "Wright",
-      "status": "doubtful",
-      "reason": "short of match fitness"
-     },
-     {
-      "name": "Eccles",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Woolfenden",
+      "name": "Furlong",
       "status": "out",
       "reason": "knee"
      }
     ]
    },
    "referee": {
-    "name": "Pawson",
-    "games": 28,
-    "cardsPerGame": 3.0,
-    "source": "https://statz.ai/referees/premier-league",
-    "season": "2025/26-2026/27",
-    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
+    "name": "Adam Herczeg",
+    "source": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "games": 3,
+    "cardsPerGame": 3.67,
+    "season": "2026/27",
+    "note": "Appointment per soccergraph MW16 list (official premierleague.com MW16 2026/27 page not found). First name is Adam (soccergraph, valuestats), not Anthony as in the fixture list. cpg = 11 yellows + 0 reds in 3 PL games (valuestats). XI per Squawka, which lists each line left-to-right (checked via known full-backs/wingers e.g. Mykolenko first, Davis first); lines reversed here to right-to-left. Other predictions (footballdream/onsidearena) show 5-4-1."
    },
    "sources": [
-    "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
-    "https://statz.ai/referees/premier-league"
+    "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/",
+    "https://www.footballdream.in/blog/brighton-vs-ipswich-town-gw16-premier-league-2026-27",
+    "https://onsidearena.com/match/brighton-vs-ipswich-town-gw16-154",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "https://valuestats.com/en/referee/36740-adam-herczeg",
+    "https://valuestats.com/en/league/premier-league/referees/"
    ]
   },
-  "E0|2026-12-19|Leeds|Fulham": {
+  "E0|2026-12-20|Nott'm Forest|Everton": {
    "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Sels",
+     "Cunha",
+     "Diomande",
+     "Milenkovic",
+     "Munoz",
+     "Yates",
+     "Schlager",
+     "Williams",
+     "Ndoye",
+     "Gibbs-White",
+     "Delap"
+    ],
     "absent": [
      {
-      "name": "Joseph",
+      "name": "Murillo",
       "status": "out",
-      "reason": "ACL"
+      "reason": "suspended (fifth yellow card)"
      },
      {
-      "name": "Aaronson",
+      "name": "Savona",
       "status": "out",
-      "reason": "foot"
+      "reason": "knee"
      },
      {
-      "name": "Okafor",
+      "name": "Dominguez",
       "status": "out",
-      "reason": "adductor"
+      "reason": "hamstring/muscular"
+     },
+     {
+      "name": "McAtee",
+      "status": "out",
+      "reason": "hamstring/muscular"
+     },
+     {
+      "name": "Wood",
+      "status": "out",
+      "reason": "hamstring/muscular"
+     },
+     {
+      "name": "Igor Jesus",
+      "status": "doubt",
+      "reason": "illness"
      }
     ]
    },
    "away": {
-    "absent": []
+    "formation": "4-2-3-1",
+    "xi": [
+     "Pickford",
+     "Rohl",
+     "Tarkowski",
+     "Branthwaite",
+     "Mykolenko",
+     "Hackney",
+     "Garner",
+     "Dibling",
+     "Dewsbury-Hall",
+     "Grealish",
+     "Barry"
+    ],
+    "absent": [
+     {
+      "name": "Norgaard",
+      "status": "out",
+      "reason": "Achilles"
+     },
+     {
+      "name": "Hackney",
+      "status": "doubt",
+      "reason": "fitness concern, 75% per FPL"
+     }
+    ]
    },
    "referee": {
-    "name": "Bankes",
-    "games": 31,
-    "cardsPerGame": 4.29,
-    "source": "https://statz.ai/referees/premier-league",
-    "season": "2025/26-2026/27",
-    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
+    "name": "Sam Barrott",
+    "source": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "games": 11,
+    "cardsPerGame": 3.36,
+    "season": "2026/27",
+    "note": "cpg = 3.27 yellows + 0.09 reds per PL game (valuestats). XI per Squawka, reversed from its left-to-right listing to right-to-left."
    },
    "sources": [
-    "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/wilson-reunion-nmecha-recall-predicted-leeds-lineup-vs-fulham_611336.html",
-    "https://statz.ai/referees/premier-league"
+    "https://www.squawka.com/ca/news/premier-league/match-preview-nottingham-forest-vs-everton-20-12-26-premier-league/",
+    "https://www.footballdream.in/blog/nottingham-forest-vs-everton-gw16-premier-league-2026-27",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "https://valuestats.com/en/league/premier-league/referees/"
    ]
   },
-  "E0|2026-12-19|Man City|Hull": {
+  "E0|2026-12-20|Sunderland|Crystal Palace": {
    "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Roefs",
+     "Mukiele",
+     "Danso",
+     "O'Nien",
+     "Hume",
+     "Ahoka",
+     "Rigg",
+     "Reinildo",
+     "Angulo",
+     "Talbi",
+     "Isidor"
+    ],
     "absent": [
      {
-      "name": "Kovacic",
+      "name": "Mundle",
       "status": "out",
-      "reason": "injury"
+      "reason": "knee"
+     },
+     {
+      "name": "Ballard",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Meunier",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Browne",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Le Fee",
+      "status": "doubt",
+      "reason": "knee, 50%"
+     },
+     {
+      "name": "Xhaka",
+      "status": "doubt",
+      "reason": "calf"
+     },
+     {
+      "name": "Sadiki",
+      "status": "doubt",
+      "reason": "calf, 75%"
+     },
+     {
+      "name": "Brobbey",
+      "status": "doubt",
+      "reason": "not stated"
+     },
+     {
+      "name": "Isidor",
+      "status": "doubt",
+      "reason": "hamstring, 75%"
+     },
+     {
+      "name": "Rigg",
+      "status": "doubt",
+      "reason": "knock, 75%"
+     },
+     {
+      "name": "Alderete",
+      "status": "doubt",
+      "reason": "illness, 75%"
+     },
+     {
+      "name": "Talbi",
+      "status": "doubt",
+      "reason": "hamstring (footballdream: expected back 16 Jan; Squawka has him starting)"
      }
     ]
    },
    "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Henderson",
+     "Richards",
+     "Disasi",
+     "Canvot",
+     "Mingueza",
+     "Wharton",
+     "Kamada",
+     "Chilwell",
+     "Osorio",
+     "Pino",
+     "Mateta"
+    ],
     "absent": [
      {
-      "name": "Hughes",
+      "name": "Riad",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Mitchell",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Sarr",
       "status": "out",
       "reason": "groin"
      },
      {
-      "name": "Matazo",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "McBurnie",
-      "status": "out",
-      "reason": "leg"
-     },
-     {
-      "name": "Targett",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Stroud",
-      "status": "out",
-      "reason": "calf"
-     },
-     {
-      "name": "Iroegbunam",
+      "name": "Ahanor",
       "status": "out",
       "reason": "hamstring"
      },
      {
-      "name": "Morita",
+      "name": "Timber",
       "status": "out",
-      "reason": "muscle"
+      "reason": "ankle"
      },
      {
-      "name": "Giles",
-      "status": "out",
-      "reason": "calf"
+      "name": "Chilwell",
+      "status": "doubt",
+      "reason": "being assessed"
      },
      {
-      "name": "Gelhardt",
-      "status": "out",
-      "reason": "muscle"
+      "name": "Strand Larsen",
+      "status": "doubt",
+      "reason": "being assessed"
+     },
+     {
+      "name": "Doucoure",
+      "status": "doubt",
+      "reason": "75%, unspecified"
      }
     ]
    },
    "referee": {
-    "name": "Hooper",
-    "games": 20,
-    "cardsPerGame": 4.35,
-    "source": "https://statz.ai/referees/premier-league",
-    "season": "2025/26-2026/27",
-    "note": "yellow cards per game, statz.ai (page covers 2025/26 and 2026/27)"
-   },
-   "sources": [
-    "https://starting11.com/fixtures/manchester-city-vs-hull-city",
-    "https://statz.ai/referees/premier-league"
-   ]
-  },
-  "SP1|2026-12-19|Valencia|Espanol": {
-   "home": {
-    "absent": []
-   },
-   "away": {
-    "absent": []
-   },
-   "referee": {
-    "name": "De Burgos Bengoetxea",
-    "source": "https://www.dazn.com/es-ES/news/futbol/quien-es-ricardo-de-burgos-bengoetxea-arbitro-valencia-espanyol-jornada-17-laliga/ne79iv0e9vbd1u51k5smsenah",
-    "games": null,
-    "cardsPerGame": null,
-    "season": "2026/27",
-    "note": "no 2026/27 figure found; source gives career Primera totals 221 games, 997 yellows"
-   },
-   "sources": [
-    "https://www.dazn.com/es-ES/news/futbol/quien-es-ricardo-de-burgos-bengoetxea-arbitro-valencia-espanyol-jornada-17-laliga/ne79iv0e9vbd1u51k5smsenah"
-   ]
-  },
-  "I1|2026-12-19|Milan|Como": {
-   "home": {
-    "absent": [
-     {
-      "name": "Terracciano",
-      "status": "out",
-      "reason": "shoulder injury"
-     },
-     {
-      "name": "Gabbia",
-      "status": "out",
-      "reason": "tendon injury"
-     },
-     {
-      "name": "Rabiot",
-      "status": "out",
-      "reason": "hamstring injury"
-     },
-     {
-      "name": "Saelemaekers",
-      "status": "out",
-      "reason": "ankle injury"
-     },
-     {
-      "name": "Estupiñán",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Chukwueze",
-      "status": "out",
-      "reason": "thigh injury"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Addai",
-      "status": "doubtful",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Jesús Rodríguez",
-      "status": "out",
-      "reason": "muscle injury"
-     },
-     {
-      "name": "Kean",
-      "status": "out",
-      "reason": "thigh injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Marinelli",
-    "source": "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla",
-    "games": 4,
-    "cardsPerGame": 4.0,
-    "season": "2026/27",
-    "note": "yellow cards per game, Serie A only: 16 in 4 (valuestats.com); all comps 41 in 9"
-   },
-   "sources": [
-    "https://www.fotmob.com/en-GB/matches/ac-milan-vs-como/2whyl8",
-    "https://valuestats.com/en/referee/13644-livio-marinelli",
-    "https://pianetamilan.it/partite/formazioni-ufficiali/milan-como-formazioni-ufficiali-scelte-amorim-e-fabregas-arbitro-e-dove-vederla"
-   ]
-  },
-  "E0|2026-12-19|Liverpool|Tottenham": {
-   "home": {
-    "absent": [
-     {
-      "name": "Van Dijk",
-      "status": "out",
-      "reason": "knee injury"
-     },
-     {
-      "name": "Gravenberch",
-      "status": "out",
-      "reason": "not training"
-     },
-     {
-      "name": "Leoni",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Bradley",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Endo",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Ekitike",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Adarabioyo",
-      "status": "out",
-      "reason": "leg injury"
-     },
-     {
-      "name": "Williams-Barnett",
-      "status": "out",
-      "reason": "fatigue"
-     },
-     {
-      "name": "Mudryk",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Savio",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Odobert",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Simons",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Kavanagh",
-    "source": "https://thefalse9.com/2026/12/liverpool-vs-tottenham-confirmed-lineups-19-december.html",
-    "games": 11,
-    "cardsPerGame": 4.27,
-    "season": "2026/27",
-    "note": "yellow cards per game, Premier League (statz.ai)"
-   },
-   "sources": [
-    "https://thefalse9.com/2026/12/liverpool-vs-tottenham-confirmed-lineups-19-december.html",
-    "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
-    "https://statz.ai/referee/chris-kavanagh"
-   ]
-  },
-  "D1|2026-12-19|RB Leipzig|Dortmund": {
-   "home": {
-    "absent": [
-     {
-      "name": "Baku",
-      "status": "out",
-      "reason": "infection"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Nmecha",
-      "status": "out",
-      "reason": "suspended (5th yellow card)"
-     },
-     {
-      "name": "Can",
-      "status": "out",
-      "reason": "cruciate ligament tear"
-     },
-     {
-      "name": "Inacio",
-      "status": "out",
-      "reason": "meniscus injury"
-     },
-     {
-      "name": "Konstantelias",
-      "status": "out",
-      "reason": "cruciate ligament tear"
-     },
-     {
-      "name": "Kobel",
-      "status": "out",
-      "reason": "knee arthroscopy"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Schröder",
-    "source": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info",
-    "games": 5,
-    "cardsPerGame": 3.0,
-    "season": "2026/27",
-    "note": "yellow cards per game, Bundesliga (statz.ai)"
-   },
-   "sources": [
-    "https://www.kicker.de/leipzig-gegen-dortmund-2026-bundesliga-5226927/ticker",
-    "https://www.sport1.de/news/fussball/bundesliga/2026/12/bundesliga-hier-lauft-bvb-in-leipzig-heute-live-im-tv-stream-ticker",
-    "https://statz.ai/referee/robert-schroder"
-   ]
-  },
-  "SP1|2026-12-19|Osasuna|Villarreal": {
-   "home": {
-    "absent": [
-     {
-      "name": "Aitor Fernández",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Bretones",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Bonel",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Renato Veiga",
-      "status": "out",
-      "reason": "knee sprain"
-     },
-     {
-      "name": "Buchanan",
-      "status": "out",
-      "reason": "biceps femoris injury"
-     },
-     {
-      "name": "Saliba",
-      "status": "out",
-      "reason": "ankle surgery"
-     },
-     {
-      "name": "Diatta",
-      "status": "out",
-      "reason": "muscle injury"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Orellana Cid",
-    "source": "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html",
-    "games": 8,
-    "cardsPerGame": 5.13,
-    "season": "2026/27",
-    "note": "yellow cards per game, La Liga (betmines)"
-   },
-   "sources": [
-    "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-osasuna-villarreal-estadio-sadar/20261219171508671660.html",
-    "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
-    "https://betmines.com/football-referee-statistics/spain/la-liga-564"
-   ]
-  },
-  "I1|2026-12-19|Roma|Juventus": {
-   "home": {
-    "absent": [
-     {
-      "name": "Wesley",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Molina",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "away": {
-    "absent": [
-     {
-      "name": "Yildiz",
-      "status": "out",
-      "reason": "fever"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Colombo",
-    "source": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/serie-a-ce-colombo-per-roma-juventus-marinelli-arbitrera-milan-como_0a298988-4572-47e0-be1a-bc6047aa150f.html",
-    "games": 5,
-    "cardsPerGame": 4.4,
-    "season": "2026/27",
-    "note": "yellow cards per game, Serie A only: 22 in 5 (valuestats.com); all comps 80 in 18"
-   },
-   "sources": [
-    "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/roma-juventus/risultato-gol",
-    "https://valuestats.com/en/referee/14031-andrea-colombo"
-   ]
-  },
-  "SP1|2026-12-19|Barcelona|Sociedad": {
-   "home": {
-    "absent": [
-     {
-      "name": "Lamine Yamal",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Frenkie de Jong",
-      "status": "out",
-      "reason": "not stated"
-     },
-     {
-      "name": "Bardghji",
-      "status": "out",
-      "reason": "not stated"
-     }
-    ]
-   },
-   "away": {
-    "absent": []
-   },
-   "referee": {
-    "name": "Hernández Maeso",
-    "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
+    "name": "Andy Madley",
+    "source": "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
     "games": 9,
-    "cardsPerGame": 4.56,
+    "cardsPerGame": 4.11,
     "season": "2026/27",
-    "note": "yellow cards per game, LaLiga (valuestats.com)"
+    "note": "cpg = 4.11 yellows + 0.00 reds per PL game (valuestats). XI per Squawka (lines reversed from its left-to-right listing). Squawka groups Sunderland oddly; interpreted as Mukiele-Danso-O'Nien back three with Hume/Reinildo wing-backs."
    },
    "sources": [
-    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-fc-barcelona-real-sociedad-17",
-    "https://valuestats.com/arbitro/13604-f-hernandez-maeso",
-    "https://www.365scores.com/es/news/barcelona-real-sociedad-xi-titular/"
+    "https://www.squawka.com/us/news/premier-league/match-preview-sunderland-vs-crystal-palace-20-12-26-premier-league/",
+    "https://www.footballdream.in/blog/sunderland-vs-crystal-palace-gw16-premier-league-2026-27",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
+    "https://valuestats.com/en/league/premier-league/referees/"
    ]
   }
  }
