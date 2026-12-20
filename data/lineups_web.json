@@ -126,5 +126,329 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-20|Brighton|Ipswich": {
+  "status": "single-source",
+  "fetched": "2026-12-20T13:38:06Z",
+  "sources": [
+   "https://dave.sport/news/brighton-v-ipswich-line-ups-20-december-2026/"
+  ],
+  "note": "Only dave.sport calls these confirmed (13:11 UTC). Fotmob shows the identical XIs but labels them predicted, so not counted as a second confirmation. Order as listed by dave.sport; formations inferred from its line groupings.",
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Verbruggen",
+    "Kadioglu",
+    "Vuskovic",
+    "Struijk",
+    "Boscagli",
+    "Gross",
+    "Chema",
+    "Gomez",
+    "Hinshelwood",
+    "De Cuyper",
+    "Kostoulas"
+   ],
+   "changes": {
+    "out": [
+     "Wieffer"
+    ],
+    "in": [
+     "Chema"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Walton",
+    "O'Shea",
+    "Diop",
+    "Greaves",
+    "Ouattara",
+    "Florentino",
+    "Matusiwa",
+    "Davis",
+    "Maeda",
+    "Enciso",
+    "Flemming"
+   ],
+   "changes": {
+    "out": [
+     "Lukic",
+     "Fatawu",
+     "Emersonn"
+    ],
+    "in": [
+     "Matusiwa",
+     "Maeda",
+     "Flemming"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-20|Nott'm Forest|Everton": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T13:38:06Z",
+  "sources": [
+   "https://dave.sport/news/forest-v-everton-line-ups-20-december-2026/",
+   "https://creativezone.whoscored.com/news/Ap9td2A2yEeNA5UrvbqU_Q/show/nottingham-forest-vs-everton-confirmed-lineups",
+   "https://www.toffeeweb.com/season/26-27/news/nottingham-forest-vs-everton-confirmed-team-lineups/",
+   "https://insidefutbol.com/2026/12/20/jack-grealish-on-bench-everton-team-vs-nottingham-forest-confirmed-2/735886/"
+  ],
+  "note": "All sources agree 11/11 on names. Line order per dave.sport (right-to-left, Munoz RWB/Netz LWB, Rohl RB/Mykolenko LB); WhoScored gives formations 3-4-2-1 and 4-2-3-1.",
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Sels",
+    "Cunha",
+    "Milenkovic",
+    "Diomande",
+    "Munoz",
+    "Schlager",
+    "Sangare",
+    "Netz",
+    "Gibbs-White",
+    "Ndoye",
+    "Delap"
+   ],
+   "changes": {
+    "out": [
+     "Yates",
+     "Williams"
+    ],
+    "in": [
+     "Sangare",
+     "Netz"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Pickford",
+    "Rohl",
+    "Tarkowski",
+    "Branthwaite",
+    "Mykolenko",
+    "Garner",
+    "Hackney",
+    "Dibling",
+    "Dewsbury-Hall",
+    "George",
+    "Barry"
+   ],
+   "changes": {
+    "out": [
+     "Grealish"
+    ],
+    "in": [
+     "George"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-20|Sunderland|Crystal Palace": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T13:38:06Z",
+  "sources": [
+   "https://dave.sport/news/sunderland-v-palace-line-ups-20-december-2026/",
+   "https://creativezone.whoscored.com/news/h6Wo6-VH0Ei9ha3SoCOYmQ/show/sunderland-vs-crystal-palace-confirmed-lineups",
+   "https://www.cpfc.co.uk/match/2645354/men/premier-league/2026-27/sunderland-vs-crystal-palace-2026-12-20/"
+  ],
+  "note": "dave.sport and WhoScored agree 11/11 for both; cpfc.co.uk matches the Palace XI. Order per dave.sport (Meunier RWB, Reinildo (Mandava) LWB). Meunier starts although matchday.json listed him suspended.",
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Roefs",
+    "Mukiele",
+    "Danso",
+    "O'Nien",
+    "Meunier",
+    "Diarra",
+    "Ahoka",
+    "Reinildo",
+    "Hume",
+    "Angulo",
+    "Tutierov"
+   ],
+   "changes": {
+    "out": [
+     "Rigg",
+     "Talbi",
+     "Isidor"
+    ],
+    "in": [
+     "Meunier",
+     "Diarra",
+     "Tutierov"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Henderson",
+    "Lerma",
+    "Disasi",
+    "Richards",
+    "Mingueza",
+    "Wharton",
+    "Kamada",
+    "Chilwell",
+    "Osorio",
+    "Pino",
+    "Mateta"
+   ],
+   "changes": {
+    "out": [
+     "Canvot"
+    ],
+    "in": [
+     "Lerma"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "I1|2026-12-20|Torino|Cagliari": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T13:38:06Z",
+  "sources": [
+   "https://www.pazzidifanta.com/news/torino-cagliari-formazioni-ufficiali-16a-giornata-seriea-2026-2027-461581",
+   "https://www.tuttomercatoweb.com/serie-a/torino-cagliari-formazioni-ufficiali-simeone-guida-attacco-granata-pisacane-ritrova-mina-2305659"
+  ],
+  "note": "Both sources agree 11/11. Torino back-three order differs (TMW: Patterson, Ismajli, Coco); pazzidifanta order kept.",
+  "home": {
+   "formation": "3-5-2",
+   "xi": [
+    "Perri",
+    "Coco",
+    "Ismajli",
+    "Patterson",
+    "Oristanio",
+    "Braganca",
+    "Mandragora",
+    "Casadei",
+    "Gineitis",
+    "Adams",
+    "Simeone"
+   ],
+   "changes": {
+    "out": [
+     "Comert",
+     "Vlasic"
+    ],
+    "in": [
+     "Oristanio",
+     "Braganca"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-5-2",
+   "xi": [
+    "Caprile",
+    "Ze Pedro",
+    "Mina",
+    "Rodriguez",
+    "Sugawara",
+    "Adopo",
+    "Winks",
+    "Deiola",
+    "Obert",
+    "Maldini",
+    "Nzola"
+   ],
+   "changes": {
+    "out": [
+     "Romano",
+     "Grandu"
+    ],
+    "in": [
+     "Mina",
+     "Sugawara"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "I1|2026-12-20|Venezia|Monza": {
+  "status": "confirmed",
+  "fetched": "2026-12-20T13:38:06Z",
+  "sources": [
+   "https://www.pazzidifanta.com/news/venezia-monza-formazioni-ufficiali-16a-giornata-seriea-2026-2027-461588",
+   "https://www.tuttoveneziasport.it/notizie/venezia-monza-formazioni-ufficiali-27118",
+   "https://www.gianlucadimarzio.com/news-calcio/venezia-monza-formazioni-ufficiali-500959"
+  ],
+  "note": "Venezia: pazzidifanta and TuttoVeneziaSport agree 11/11 (TVS gives 3-5-2). Monza: pazzidifanta and Di Marzio agree 11/11; TVS lists 10 (omits Akinsanmiro). Sources name the Venezia striker only as 'Adams'; the expected XI had 'Akor Adams' (possibly the same player, not verified).",
+  "home": {
+   "formation": "3-5-1-1",
+   "xi": [
+    "Stankovic",
+    "Halhal",
+    "Moreno",
+    "Juan Jesus",
+    "Hainaut",
+    "Basic",
+    "Busio",
+    "Dagasso",
+    "Haps",
+    "Fernandez",
+    "Adams"
+   ],
+   "changes": {
+    "out": [
+     "Bella-Kotchap",
+     "Kike Perez",
+     "Sohm",
+     "Mazzocchi",
+     "Yeboah",
+     "Akor Adams"
+    ],
+    "in": [
+     "Moreno",
+     "Basic",
+     "Dagasso",
+     "Haps",
+     "Fernandez",
+     "Adams"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Thiam",
+    "Kouadio",
+    "Ziolkowski",
+    "Carboni",
+    "Toure",
+    "Pessina",
+    "Colombo",
+    "Mangas",
+    "Akinsanmiro",
+    "Robinson",
+    "Varela"
+   ],
+   "changes": {
+    "out": [
+     "Mota",
+     "Zeballos"
+    ],
+    "in": [
+     "Akinsanmiro",
+     "Robinson"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
