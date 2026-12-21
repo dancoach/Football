@@ -1,227 +1,34 @@
 {
- "I1|2026-12-20|Fiorentina|Bologna": {
+ "E0|2026-12-21|Chelsea|Aston Villa": {
   "status": "confirmed",
-  "fetched": "2026-12-20T11:06:20Z",
+  "fetched": "2026-12-21T19:36:21Z",
   "sources": [
-   "https://www.violanews.com/partite/formazioni-ufficiali/fiorentina-bologna-formazioni-ufficiali-vanoli-rilancia-goncalves-e-conferma-gnonto/",
-   "https://www.gianlucadimarzio.com/news-calcio/fiorentina-bologna-formazioni-ufficiali-500956"
+   "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
+   "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-aston-villa-starting-lineups-confirmed-does-alonso-take-pedro-risk_611610.html"
   ],
-  "home": {
-   "formation": "4-3-2-1",
-   "xi": [
-    "De Gea",
-    "Dodo",
-    "Dragusin",
-    "Viery",
-    "Jimenez",
-    "Atta",
-    "Oulai",
-    "Brescianini",
-    "Gnonto",
-    "Goncalves",
-    "Pellegrino"
-   ],
-   "changes": {
-    "out": [
-     "Ranieri",
-     "Joao Mario",
-     "Ndour",
-     "Mastantuono"
-    ],
-    "in": [
-     "Dodo",
-     "Viery",
-     "Gnonto",
-     "Goncalves"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-3",
-   "xi": [
-    "Skorupski",
-    "Darmian",
-    "Casale",
-    "Theate",
-    "Zortea",
-    "El Azzouzi",
-    "Moro",
-    "Miranda",
-    "Mbangula",
-    "Odgaard",
-    "Cambiaghi"
-   ],
-   "changes": {
-    "out": [
-     "Amondarain",
-     "Bernardeschi"
-    ],
-    "in": [
-     "El Azzouzi",
-     "Mbangula"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "SP1|2026-12-20|Vallecano|Malaga": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T12:36:18Z",
-  "sources": [
-   "https://www.whoscored.com/news/VQN_IXVY8EWvnxJjYCA2jA/show/rayo-vallecano-vs-malaga-confirmed-lineups",
-   "https://www.comuniate.com/noticias/39845/alineaciones-confirmadas-del-rayo-vallecano-malaga-de-la-jornada-17"
-  ],
-  "home": {
-   "formation": "4-3-3",
-   "xi": [
-    "Audero",
-    "Ratiu",
-    "Pathé Ciss",
-    "Sadick",
-    "Pedrosa",
-    "Isi Palazón",
-    "Óscar Valentín",
-    "Unai López",
-    "Jorge de Frutos",
-    "Camello",
-    "Álvaro García"
-   ],
-   "changes": {
-    "out": [
-     "Kumbulla"
-    ],
-    "in": [
-     "Sadick"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-4-2",
-   "xi": [
-    "Herrero",
-    "Murillo",
-    "Calero",
-    "Recio",
-    "Óscar González",
-    "Larrubia",
-    "Rafa Rodríguez",
-    "Pablo Martínez",
-    "Joaquín Muñoz",
-    "Adrián Niño",
-    "Chupe"
-   ],
-   "changes": {
-    "out": [
-     "Berrocal",
-     "Pastor",
-     "Juan Cruz"
-    ],
-    "in": [
-     "Murillo",
-     "Calero",
-     "Joaquín Muñoz"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "E0|2026-12-20|Brighton|Ipswich": {
-  "status": "single-source",
-  "fetched": "2026-12-20T13:38:06Z",
-  "sources": [
-   "https://dave.sport/news/brighton-v-ipswich-line-ups-20-december-2026/"
-  ],
-  "note": "Only dave.sport calls these confirmed (13:11 UTC). Fotmob shows the identical XIs but labels them predicted, so not counted as a second confirmation. Order as listed by dave.sport; formations inferred from its line groupings.",
   "home": {
    "formation": "4-2-3-1",
    "xi": [
-    "Verbruggen",
-    "Kadioglu",
-    "Vuskovic",
-    "Struijk",
-    "Boscagli",
-    "Gross",
-    "Chema",
-    "Gomez",
-    "Hinshelwood",
-    "De Cuyper",
-    "Kostoulas"
+    "Martinez",
+    "Gusto",
+    "Acheampong",
+    "Colwill",
+    "Chavarria",
+    "Lavia",
+    "Caicedo",
+    "Estevao",
+    "Rogers",
+    "Neto",
+    "Welbeck"
    ],
    "changes": {
     "out": [
-     "Wieffer"
+     "Palestra",
+     "Palmer"
     ],
     "in": [
-     "Chema"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Walton",
-    "O'Shea",
-    "Diop",
-    "Greaves",
-    "Ouattara",
-    "Florentino",
-    "Matusiwa",
-    "Davis",
-    "Maeda",
-    "Enciso",
-    "Flemming"
-   ],
-   "changes": {
-    "out": [
-     "Lukic",
-     "Fatawu",
-     "Emersonn"
-    ],
-    "in": [
-     "Matusiwa",
-     "Maeda",
-     "Flemming"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "E0|2026-12-20|Nott'm Forest|Everton": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T13:38:06Z",
-  "sources": [
-   "https://dave.sport/news/forest-v-everton-line-ups-20-december-2026/",
-   "https://creativezone.whoscored.com/news/Ap9td2A2yEeNA5UrvbqU_Q/show/nottingham-forest-vs-everton-confirmed-lineups",
-   "https://www.toffeeweb.com/season/26-27/news/nottingham-forest-vs-everton-confirmed-team-lineups/",
-   "https://insidefutbol.com/2026/12/20/jack-grealish-on-bench-everton-team-vs-nottingham-forest-confirmed-2/735886/"
-  ],
-  "note": "All sources agree 11/11 on names. Line order per dave.sport (right-to-left, Munoz RWB/Netz LWB, Rohl RB/Mykolenko LB); WhoScored gives formations 3-4-2-1 and 4-2-3-1.",
-  "home": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Sels",
-    "Cunha",
-    "Milenkovic",
-    "Diomande",
-    "Munoz",
-    "Schlager",
-    "Sangare",
-    "Netz",
-    "Gibbs-White",
-    "Ndoye",
-    "Delap"
-   ],
-   "changes": {
-    "out": [
-     "Yates",
-     "Williams"
-    ],
-    "in": [
-     "Sangare",
-     "Netz"
+     "Gusto",
+     "Estevao"
     ],
     "from": "expected XI"
    }
@@ -229,807 +36,61 @@
   "away": {
    "formation": "4-2-3-1",
    "xi": [
-    "Pickford",
-    "Rohl",
-    "Tarkowski",
-    "Branthwaite",
-    "Mykolenko",
-    "Garner",
-    "Hackney",
-    "Dibling",
-    "Dewsbury-Hall",
-    "George",
-    "Barry"
-   ],
-   "changes": {
-    "out": [
-     "Grealish"
-    ],
-    "in": [
-     "George"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "E0|2026-12-20|Sunderland|Crystal Palace": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T13:38:06Z",
-  "sources": [
-   "https://dave.sport/news/sunderland-v-palace-line-ups-20-december-2026/",
-   "https://creativezone.whoscored.com/news/h6Wo6-VH0Ei9ha3SoCOYmQ/show/sunderland-vs-crystal-palace-confirmed-lineups",
-   "https://www.cpfc.co.uk/match/2645354/men/premier-league/2026-27/sunderland-vs-crystal-palace-2026-12-20/"
-  ],
-  "note": "dave.sport and WhoScored agree 11/11 for both; cpfc.co.uk matches the Palace XI. Order per dave.sport (Meunier RWB, Reinildo (Mandava) LWB). Meunier starts although matchday.json listed him suspended.",
-  "home": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Roefs",
-    "Mukiele",
-    "Danso",
-    "O'Nien",
-    "Meunier",
-    "Diarra",
-    "Ahoka",
-    "Reinildo",
-    "Hume",
-    "Angulo",
-    "Tutierov"
-   ],
-   "changes": {
-    "out": [
-     "Rigg",
-     "Talbi",
-     "Isidor"
-    ],
-    "in": [
-     "Meunier",
-     "Diarra",
-     "Tutierov"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Henderson",
-    "Lerma",
-    "Disasi",
-    "Richards",
-    "Mingueza",
-    "Wharton",
-    "Kamada",
-    "Chilwell",
-    "Osorio",
-    "Pino",
-    "Mateta"
-   ],
-   "changes": {
-    "out": [
-     "Canvot"
-    ],
-    "in": [
-     "Lerma"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "I1|2026-12-20|Torino|Cagliari": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T13:38:06Z",
-  "sources": [
-   "https://www.pazzidifanta.com/news/torino-cagliari-formazioni-ufficiali-16a-giornata-seriea-2026-2027-461581",
-   "https://www.tuttomercatoweb.com/serie-a/torino-cagliari-formazioni-ufficiali-simeone-guida-attacco-granata-pisacane-ritrova-mina-2305659"
-  ],
-  "note": "Both sources agree 11/11. Torino back-three order differs (TMW: Patterson, Ismajli, Coco); pazzidifanta order kept.",
-  "home": {
-   "formation": "3-5-2",
-   "xi": [
-    "Perri",
-    "Coco",
-    "Ismajli",
-    "Patterson",
-    "Oristanio",
-    "Braganca",
-    "Mandragora",
-    "Casadei",
-    "Gineitis",
-    "Adams",
-    "Simeone"
-   ],
-   "changes": {
-    "out": [
-     "Comert",
-     "Vlasic"
-    ],
-    "in": [
-     "Oristanio",
-     "Braganca"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-5-2",
-   "xi": [
-    "Caprile",
-    "Ze Pedro",
-    "Mina",
-    "Rodriguez",
-    "Sugawara",
-    "Adopo",
-    "Winks",
-    "Deiola",
-    "Obert",
-    "Maldini",
-    "Nzola"
-   ],
-   "changes": {
-    "out": [
-     "Romano",
-     "Grandu"
-    ],
-    "in": [
-     "Mina",
-     "Sugawara"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "I1|2026-12-20|Venezia|Monza": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T13:38:06Z",
-  "sources": [
-   "https://www.pazzidifanta.com/news/venezia-monza-formazioni-ufficiali-16a-giornata-seriea-2026-2027-461588",
-   "https://www.tuttoveneziasport.it/notizie/venezia-monza-formazioni-ufficiali-27118",
-   "https://www.gianlucadimarzio.com/news-calcio/venezia-monza-formazioni-ufficiali-500959"
-  ],
-  "note": "Venezia: pazzidifanta and TuttoVeneziaSport agree 11/11 (TVS gives 3-5-2). Monza: pazzidifanta and Di Marzio agree 11/11; TVS lists 10 (omits Akinsanmiro). Sources name the Venezia striker only as 'Adams'; the expected XI had 'Akor Adams' (possibly the same player, not verified).",
-  "home": {
-   "formation": "3-5-1-1",
-   "xi": [
-    "Stankovic",
-    "Halhal",
-    "Moreno",
-    "Juan Jesus",
-    "Hainaut",
-    "Basic",
-    "Busio",
-    "Dagasso",
-    "Haps",
-    "Fernandez",
-    "Adams"
-   ],
-   "changes": {
-    "out": [
-     "Bella-Kotchap",
-     "Kike Perez",
-     "Sohm",
-     "Mazzocchi",
-     "Yeboah",
-     "Akor Adams"
-    ],
-    "in": [
-     "Moreno",
-     "Basic",
-     "Dagasso",
-     "Haps",
-     "Fernandez",
-     "Adams"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Thiam",
-    "Kouadio",
-    "Ziolkowski",
-    "Carboni",
-    "Toure",
-    "Pessina",
-    "Colombo",
-    "Mangas",
-    "Akinsanmiro",
-    "Robinson",
-    "Varela"
-   ],
-   "changes": {
-    "out": [
-     "Mota",
-     "Zeballos"
-    ],
-    "in": [
-     "Akinsanmiro",
-     "Robinson"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "D1|2026-12-20|Freiburg|Stuttgart": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T14:11:27Z",
-  "sources": [
-   "https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/freiburg-vs-vfb-stuttgart-confirmed-lineups",
-   "https://bulinews.com/confirmed-lineups-freiburg-vfb-stuttgart-1"
-  ],
-  "note": "WhoScored (published 20 Dec, 4-2-3-1 both) and Bulinews list the same 11 for each team. Order as listed by Bulinews.",
-  "home": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Backhaus",
-    "Kübler",
-    "Ginter",
-    "Lienhart",
-    "Treu",
-    "Eggestein",
-    "Engelhardt",
-    "Beste",
     "Suzuki",
-    "Grifo",
-    "Höler"
-   ],
-   "changes": {
-    "out": [
-     "Makengo",
-     "Matanovic"
-    ],
-    "in": [
-     "Kübler",
-     "Höler"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Seimen",
-    "Assignon",
-    "Jeltsch",
-    "Jaquez",
-    "Mittelstädt",
-    "Karazor",
-    "Stiller",
-    "Tiago Tomás",
-    "El Khannouss",
-    "Führich",
-    "Demirović"
-   ],
-   "changes": {
-    "out": [
-     "Zagadou",
-     "Nartey"
-    ],
-    "in": [
-     "Jaquez",
-     "Karazor"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "SP1|2026-12-20|Celta|Ath Madrid": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T14:36:24Z",
-  "sources": [
-   "https://www.comuniate.com/noticias/39846/alineaciones-confirmadas-del-celta-atletico-de-la-jornada-17",
-   "https://www.whoscored.com/news/8MkOhqZCZUOofdqstBdC6A/show/celta-vigo-vs-atletico-madrid-confirmed-lineups"
-  ],
-  "note": "Comuniate and WhoScored list the same 11 for each team. Formations from WhoScored (3-4-3 / 4-4-2). Order as listed by Comuniate.",
-  "home": {
-   "formation": "3-4-3",
-   "xi": [
-    "Radu",
-    "Javi Rodríguez",
-    "Starfelt",
-    "Lago",
-    "Rueda",
-    "Burcio",
-    "Moriba",
-    "Carreira",
-    "Hugo Álvarez",
-    "Durán",
-    "Arcos"
-   ],
-   "changes": {
-    "out": [
-     "Alonso",
-     "Galan",
-     "Jutgla"
-    ],
-    "in": [
-     "Starfelt",
-     "Rueda",
-     "Arcos"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-4-2",
-   "xi": [
-    "Oblak",
-    "Llorente",
-    "Cristian Romero",
-    "Hancko",
-    "Grimaldo",
-    "Giuliano Simeone",
-    "Johnny Cardoso",
-    "Koke",
-    "Barrios",
-    "Arnau Ortiz",
-    "Kang-In Lee"
-   ],
-   "changes": {
-    "out": [
-     "David"
-    ],
-    "in": [
-     "Kang-In Lee"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "E0|2026-12-20|Arsenal|Man United": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T16:07:09Z",
-  "sources": [
-   "https://www.sportsmole.co.uk/football/arsenal/news/rashford-starts-saliba-dropped-arsenal-vs-man-utd-lineups-confirmed_611571.html",
-   "https://www.whoscored.com/news/7CldbIhJoUO6WJcWnUrHPA/show/cng112-20261220-arsenal-vs-manchester-united-confirmed-lineup-1797780386"
-  ],
-  "note": "Sports Mole and WhoScored list the same 11 for each team (WhoScored: 4-2-3-1 both). Order per Sports Mole; WhoScored orders the back fours White, Gabriel, Konsa, Hincapie and Dalot, Mazraoui, Maguire, Shaw.",
-  "home": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Raya",
-    "White",
-    "Konsa",
-    "Gabriel",
-    "Hincapié",
-    "Guimarães",
-    "Rice",
-    "Madueke",
-    "Ødegaard",
-    "Tzolis",
-    "Havertz"
-   ],
-   "changes": {
-    "out": [
-     "Saliba",
-     "Calafiori"
-    ],
-    "in": [
-     "Konsa",
-     "Hincapié"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Lammens",
-    "Mazraoui",
-    "Maguire",
-    "Shaw",
-    "Dalot",
-    "Santos",
-    "Mainoo",
-    "Mbeumo",
-    "Fernandes",
-    "Mount",
-    "Rashford"
-   ],
-   "changes": {
-    "out": [
-     "Heaven",
-     "Tielemans",
-     "Zirkzee"
-    ],
-    "in": [
-     "Mazraoui",
-     "Mainoo",
-     "Rashford"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "D1|2026-12-20|Union Berlin|Hoffenheim": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T16:07:09Z",
-  "sources": [
-   "https://bulinews.com/confirmed-lineups-1-union-berlin-tsg-hoffenheim",
-   "https://www.whoscored.com/news/BO2o7gCniEu3zJKzlFNwXw/show/union-berlin-vs-hoffenheim-confirmed-lineups"
-  ],
-  "note": "Bulinews and WhoScored (dated 20 Dec) list the same 11 for each team. Order per Bulinews. Formations: Union 3-5-2 (both); Hoffenheim 4-1-3-2 per WhoScored (Bulinews labels 4-3-1-2 with same grouping).",
-  "home": {
-   "formation": "3-5-2",
-   "xi": [
-    "Rønnow",
-    "Friedrich",
-    "Querfeld",
-    "van den Bosch",
-    "Trimmel",
-    "Jeong",
-    "Aebischer",
-    "Kemlein",
-    "Rothe",
-    "Latte Lath",
-    "Ilić"
-   ],
-   "changes": {
-    "out": [
-     "Haberer",
-     "Schäfer"
-    ],
-    "in": [
-     "Trimmel",
-     "Kemlein"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-1-3-2",
-   "xi": [
-    "Baumann",
-    "Coufal",
-    "Hranáč",
-    "Machida",
-    "Rots",
-    "Avdullahu",
-    "Wimmer",
-    "Conté",
-    "Daghim",
-    "Asllani",
-    "Hložek"
-   ],
-   "changes": {
-    "out": [
-     "Prass"
-    ],
-    "in": [
-     "Wimmer"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "I1|2026-12-20|Genoa|Udinese": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T16:36:23Z",
-  "sources": [
-   "https://www.tuttomercatoweb.com/serie-a/genoa-udinese-formazioni-ufficiali-2305715",
-   "https://www.fantamaster.it/formazioni-ufficiali-genoa-udinese-16-giornata-seriea-2026-2027/"
-  ],
-  "note": "TuttoMercatoWeb and Fantamaster list the same 11 for each team. Order per TuttoMercatoWeb; Fantamaster orders Genoa's back three Ehizibue, Vasquez, Marcandalli.",
-  "home": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Bijlow",
-    "Ehizibue",
-    "Marcandalli",
-    "Vasquez",
-    "Ellertsson",
-    "Frendrup",
-    "Sow",
-    "Mitaj",
-    "Messias",
-    "Traore",
-    "Osmajic"
-   ],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-5-2",
-   "xi": [
-    "Okoye",
-    "Palma",
-    "Kabasele",
-    "Solet",
-    "Abankwah",
-    "Lovric",
-    "Karlstrom",
-    "Ekkelenkamp",
+    "Cash",
+    "Harwood-Bellis",
+    "Torres",
+    "Maatsen",
     "Kamara",
-    "Zaniolo",
-    "Bayo"
+    "Gomes",
+    "Alysson",
+    "McGinn",
+    "Manzambi",
+    "Jackson"
    ],
    "changes": {
     "out": [
-     "Alaba",
-     "Vojvoda"
+     "Mbaye"
     ],
     "in": [
-     "Palma",
-     "Kabasele"
+     "Alysson"
     ],
     "from": "expected XI"
    }
   }
  },
- "SP1|2026-12-20|Alaves|Elche": {
+ "SP1|2026-12-21|Ath Bilbao|Betis": {
   "status": "confirmed",
-  "fetched": "2026-12-20T17:06:21Z",
+  "fetched": "2026-12-21T19:36:21Z",
   "sources": [
-   "https://www.comuniate.com/noticias/39847/alineaciones-confirmadas-del-alaves-elche-de-la-jornada-17",
-   "https://www.ysscores.com/en/lineup/5868171/Deportivo-Alav%C3%A9s-vs-Elche-CF"
+   "https://www.whoscored.com/news/lzv32QJir0OWG2iqdsJ33g/show/athletic-club-vs-real-betis-confirmed-lineups",
+   "https://www.comuniate.com/noticias/39871/alineaciones-confirmadas-del-athletic-club-betis-de-la-jornada-17"
   ],
-  "note": "Comuniate and YSScores list the same 11 for each team. Formations from YSScores (Alaves 4-4-2, Elche 4-3-3); YSScores lists each line left to right, reversed here to right-to-left. Low confidence on Alaves wide roles (Rebbach/Angel Perez).",
-  "home": {
-   "formation": "4-4-2",
-   "xi": [
-    "Adrián Rodríguez",
-    "Jonny",
-    "Tenaglia",
-    "Koski",
-    "Rebbach",
-    "Ángel Pérez",
-    "Ibáñez",
-    "Antonio Blanco",
-    "Denis Suárez",
-    "Toni Martínez",
-    "Boyé"
-   ],
-   "changes": {
-    "out": [
-     "Mariano"
-    ],
-    "in": [
-     "Boyé"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-3-3",
-   "xi": [
-    "Dituro",
-    "Sangaré",
-    "Chust",
-    "Bigas",
-    "Revivo",
-    "Morcillo",
-    "Aguado",
-    "Martim Neto",
-    "Tete Morente",
-    "Fer Niño",
-    "Valera"
-   ],
-   "changes": {
-    "out": [
-     "Villar"
-    ],
-    "in": [
-     "Morcillo"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "SP1|2026-12-20|Getafe|Levante": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T17:06:21Z",
-  "sources": [
-   "https://www.whoscored.com/news/DFdZA0QZaUik0TrknSonXg/show/getafe-vs-levante-confirmed-lineups",
-   "https://www.ysscores.com/en/lineup/5868176/Getafe-CF-vs-Levante-UD"
-  ],
-  "note": "WhoScored and YSScores list the same 11 for each team; formations 5-4-1 / 4-4-2 agree. Order as listed by WhoScored.",
-  "home": {
-   "formation": "5-4-1",
-   "xi": [
-    "David Soria",
-    "Carvajal",
-    "Djené",
-    "Boselli",
-    "Zaid Romero",
-    "Mojica",
-    "Gudelj",
-    "Satriano",
-    "Andrés García",
-    "Mario Martín",
-    "Iván Azón"
-   ],
-   "changes": {
-    "out": [
-     "Femenia",
-     "Francho",
-     "Unal"
-    ],
-    "in": [
-     "Carvajal",
-     "Boselli",
-     "Iván Azón"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "4-4-2",
-   "xi": [
-    "Ryan",
-    "Marc Santos",
-    "Mandi",
-    "De la Fuente",
-    "Nacho Pérez",
-    "Bardeli",
-    "Brugué",
-    "Sotelo",
-    "Olasagasti",
-    "Ratkov",
-    "Iván Romero"
-   ],
-   "changes": {
-    "out": [
-     "Etta Eyong"
-    ],
-    "in": [
-     "Iván Romero"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "D1|2026-12-20|Schalke 04|M'gladbach": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T18:11:18Z",
-  "sources": [
-   "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/bundesliga-live-schalke-gladbach-im-ticker.html",
-   "https://www.gladbachtotal.de/schalke-vs-gladbach-aufstellung-das-sind-die-startelfaufstellungen-im-kellerduell/",
-   "https://bmg-news.de/schalke-gladbach-aufstellung-bundesliga-2026/"
-  ],
-  "note": "t-online ticker and gladbachtotal list the same 11 for each team (bmg-news matches Gladbach's 11); t-online gives 3-4-2-1 for both. Order as listed by t-online; right-to-left order within lines not verified.",
-  "home": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Karius",
-    "Ayhan",
-    "Katic",
-    "Kurucay",
-    "Gantenbein",
-    "El-Faouzi",
-    "Tanaka",
-    "Ljubicic",
-    "Hwang",
-    "Sylla",
-    "Karaman"
-   ],
-   "changes": {
-    "out": [
-     "Becker",
-     "Gosens"
-    ],
-    "in": [
-     "Gantenbein",
-     "Tanaka"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-2-1",
-   "xi": [
-    "Batz",
-    "Diks",
-    "Itakura",
-    "Chiarodia",
-    "Scally",
-    "Uno",
-    "Neuhaus",
-    "Castrop",
-    "Honorat",
-    "Kleindienst",
-    "Mohya"
-   ],
-   "changes": {
-    "out": [],
-    "in": [],
-    "from": "expected XI"
-   }
-  }
- },
- "I1|2026-12-20|Atalanta|Napoli": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T19:06:14Z",
-  "sources": [
-   "https://www.bergamonews.it/2026/12/20/atalanta-napoli-live-diretta-risultato-cronaca-tabellino-formazioni/946016",
-   "https://www.fantamaster.it/formazioni-ufficiali-atalanta-napoli-16-giornata-seriea-2026-2027/"
-  ],
-  "note": "Both sources list the same 11 for each team. Order as listed by BergamoNews; right-to-left order within lines not verified (fantamaster lists Pasalic before Kessie). Kessie starts despite being listed injured in the expected-XI data.",
   "home": {
    "formation": "4-2-3-1",
    "xi": [
-    "Sportiello",
-    "Bellanova",
-    "Scalvini",
-    "Kristensen",
-    "Zappacosta",
-    "Kessie",
-    "Pasalic",
-    "Elmas",
-    "De Ketelaere",
-    "Zalewski",
-    "Krstovic"
+    "Simón",
+    "Rincón",
+    "Vivian",
+    "Laporte",
+    "Yuri",
+    "Ruiz de Galarreta",
+    "Gerenabarrena",
+    "Navarro",
+    "Sancet",
+    "N. Williams",
+    "I. Williams"
    ],
    "changes": {
     "out": [
-     "Ederson"
+     "Areso",
+     "Paredes",
+     "Berenguer"
     ],
     "in": [
-     "Kessie"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
-   "formation": "3-4-3",
-   "xi": [
-    "Milinkovic-Savic",
-    "Di Lorenzo",
-    "Marin",
-    "Badiashile",
-    "Favasuli",
-    "Gilmour",
-    "McTominay",
-    "Olivera",
-    "Politano",
-    "Hojlund",
-    "Lang"
-   ],
-   "changes": {
-    "out": [
-     "Spinazzola",
-     "Lobotka"
-    ],
-    "in": [
-     "Marin",
-     "Favasuli"
-    ],
-    "from": "expected XI"
-   }
-  }
- },
- "SP1|2026-12-20|La Coruna|Real Madrid": {
-  "status": "confirmed",
-  "fetched": "2026-12-20T19:36:21Z",
-  "sources": [
-   "https://okdiario.com/diariomadridista/real-madrid/deportivo-real-madrid-directo-sigue-vivo-online-gratis-ultima-hora-alineaciones-goles-del-partido-liga-hoy-21438058",
-   "https://www.comuniate.com/noticias/39856/alineaciones-confirmadas-del-deportivo-real-madrid-de-la-jornada-17"
-  ],
-  "note": "Both sources list the same 11 for each team. Order and line grouping from okdiario; formations inferred from okdiario's line grouping (neither source states one). Right-to-left order within lines not verified.",
-  "home": {
-   "formation": "4-4-2",
-   "xi": [
-    "Román",
-    "Altimira",
-    "Loureiro",
-    "Noubi",
-    "Quagliata",
-    "Mella",
-    "Amatucci",
-    "Villares",
-    "Soriano",
-    "Nsongo",
-    "Aubameyang"
-   ],
-   "changes": {
-    "out": [
-     "Casadó"
-    ],
-    "in": [
-     "Villares"
+     "Rincón",
+     "Vivian",
+     "Navarro"
     ],
     "from": "expected XI"
    }
@@ -1037,24 +98,26 @@
   "away": {
    "formation": "4-3-3",
    "xi": [
-    "Courtois",
-    "Valverde",
-    "Konaté",
-    "Rüdiger",
-    "Cucurella",
-    "Tchouaméni",
-    "Camavinga",
-    "Bellingham",
-    "Güler",
-    "Diomande",
-    "Mbappé"
+    "Valles",
+    "Bellerín",
+    "Natan",
+    "Bartra",
+    "Firpo",
+    "Roca",
+    "Deossa",
+    "Isco",
+    "Ruibal",
+    "Cucho Hernández",
+    "Abde"
    ],
    "changes": {
     "out": [
-     "Silva"
+     "Fran García",
+     "Riquelme"
     ],
     "in": [
-     "Tchouaméni"
+     "Firpo",
+     "Ruibal"
     ],
     "from": "expected XI"
    }
