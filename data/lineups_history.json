@@ -1,17 +1,17 @@
 {
  "Everton": {
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "xi": [
    "Pickford",
    "Rohl",
    "Tarkowski",
    "Branthwaite",
    "Mykolenko",
-   "Garner",
+   "Armstrong",
    "Hackney",
    "Dibling",
    "Dewsbury-Hall",
-   "George",
+   "Grealish",
    "Barry"
   ]
  },
@@ -502,17 +502,17 @@
   ]
  },
  "Sunderland": {
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "xi": [
    "Roefs",
+   "Hume",
    "Mukiele",
    "Danso",
    "O'Nien",
-   "Meunier",
-   "Diarra",
-   "Ahoka",
    "Reinildo",
-   "Hume",
+   "Sadiki",
+   "Ahoka",
+   "Diarra",
    "Angulo",
    "Tutierov"
   ]
@@ -566,23 +566,23 @@
   ]
  },
  "Bournemouth": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
    "Petrovic",
-   "Smith",
-   "Hill",
-   "Silva",
    "Truffert",
+   "Hill",
    "Scott",
    "Adams",
-   "Adli",
-   "Kluivert",
+   "Silva",
+   "Smith",
    "Tavernier",
-   "Evanilson"
+   "Kluivert",
+   "Kroupi",
+   "Rayan"
   ]
  },
  "Brighton": {
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "xi": [
    "Verbruggen",
    "Kadioglu",
@@ -590,7 +590,7 @@
    "Struijk",
    "Boscagli",
    "Gross",
-   "Chema",
+   "Andres",
    "Gomez",
    "Hinshelwood",
    "De Cuyper",
@@ -598,19 +598,19 @@
   ]
  },
  "Brentford": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
-   "Kelleher",
+   "Balcombe",
    "Kayode",
    "Ajer",
-   "van den Berg",
+   "Van den Berg",
    "Lewis-Potter",
    "Janelt",
-   "Sangare",
-   "Ouattara",
+   "Yarmoliuk",
    "Damsgaard",
-   "Anthony",
-   "Thiago"
+   "Ouattara",
+   "Thiago",
+   "Anthony"
   ]
  },
  "Arsenal": {
@@ -712,33 +712,33 @@
   }
  ],
  "Tottenham": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
    "Kinsky",
    "Porro",
    "Van Hecke",
    "Van de Ven",
-   "Robertson",
+   "Udogie",
    "Tonali",
    "Fernandes",
-   "Kudus",
    "Maddison",
-   "Tel",
+   "Williams-Barnett",
+   "Kudus",
    "Solanke"
   ]
  },
  "Fulham": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
    "Leno",
    "Tete",
    "Affengruber",
    "Bassey",
-   "Robinson",
-   "Berge",
-   "Charles",
    "Castagne",
-   "Cairney",
+   "Reed",
+   "Berge",
+   "Zepa",
+   "Angel",
    "Iwobi",
    "Muniz"
   ]
@@ -760,18 +760,18 @@
   ]
  },
  "Ipswich": {
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "xi": [
    "Walton",
-   "O'Shea",
-   "Diop",
-   "Greaves",
    "Ouattara",
-   "Florentino",
-   "Matusiwa",
+   "Diop",
+   "O'Shea",
    "Davis",
-   "Maeda",
-   "Enciso",
+   "Matusiwa",
+   "Florentino",
+   "Lukic",
+   "Fatawu",
+   "Clarke",
    "Flemming"
   ]
  },

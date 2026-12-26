@@ -58,5 +58,241 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-26|Everton|Sunderland": {
+  "status": "single-source",
+  "fetched": "2026-12-26T14:42:51Z",
+  "sources": [
+   "https://www.101greatgoals.com/football/premier-league/everton-vs-sunderland-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
+   "https://www.premierleague.com/en/news/4804648/moyes-names-two-changes-for-boxing-day-clash",
+   "https://insidefutbol.com/2026/12/26/harrison-armstrong-starts-everton-team-vs-sunderland-confirmed/736470/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Pickford",
+    "Rohl",
+    "Tarkowski",
+    "Branthwaite",
+    "Mykolenko",
+    "Armstrong",
+    "Hackney",
+    "Dibling",
+    "Dewsbury-Hall",
+    "Grealish",
+    "Barry"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Roefs",
+    "Hume",
+    "Mukiele",
+    "Danso",
+    "O'Nien",
+    "Reinildo",
+    "Sadiki",
+    "Ahoka",
+    "Diarra",
+    "Angulo",
+    "Tutierov"
+   ],
+   "changes": {
+    "out": [
+     "Meunier"
+    ],
+    "in": [
+     "Hume"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-26|Fulham|Brighton": {
+  "status": "confirmed",
+  "fetched": "2026-12-26T14:42:51Z",
+  "sources": [
+   "https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
+   "https://news.bet365.com/en-gb/article/fulham-v-brighton-confirmed-lineups-and-team-news/2026122613202582833"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Leno",
+    "Tete",
+    "Affengruber",
+    "Bassey",
+    "Castagne",
+    "Reed",
+    "Berge",
+    "Zepa",
+    "Angel",
+    "Iwobi",
+    "Muniz"
+   ],
+   "changes": {
+    "out": [
+     "Andersen",
+     "Garcia"
+    ],
+    "in": [
+     "Reed",
+     "Zepa"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Verbruggen",
+    "Kadioglu",
+    "Vuskovic",
+    "Struijk",
+    "Boscagli",
+    "Gross",
+    "Andres",
+    "Gomez",
+    "Hinshelwood",
+    "De Cuyper",
+    "Kostoulas"
+   ],
+   "changes": {
+    "out": [],
+    "in": [],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-26|Ipswich|Brentford": {
+  "status": "confirmed",
+  "fetched": "2026-12-26T14:42:51Z",
+  "sources": [
+   "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
+   "https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/"
+  ],
+  "home": {
+   "formation": "4-3-3",
+   "xi": [
+    "Walton",
+    "Ouattara",
+    "Diop",
+    "O'Shea",
+    "Davis",
+    "Matusiwa",
+    "Florentino",
+    "Lukic",
+    "Fatawu",
+    "Clarke",
+    "Flemming"
+   ],
+   "changes": {
+    "out": [
+     "Greaves",
+     "Maeda",
+     "Enciso"
+    ],
+    "in": [
+     "Matusiwa",
+     "Fatawu",
+     "Clarke"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Balcombe",
+    "Kayode",
+    "Ajer",
+    "Van den Berg",
+    "Lewis-Potter",
+    "Janelt",
+    "Yarmoliuk",
+    "Damsgaard",
+    "Ouattara",
+    "Thiago",
+    "Anthony"
+   ],
+   "changes": {
+    "out": [
+     "Valdimarsson",
+     "Sangare"
+    ],
+    "in": [
+     "Balcombe",
+     "Yarmoliuk"
+    ],
+    "from": "expected XI"
+   }
+  }
+ },
+ "E0|2026-12-26|Tottenham|Bournemouth": {
+  "status": "confirmed",
+  "fetched": "2026-12-26T14:42:51Z",
+  "sources": [
+   "https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026",
+   "https://www.101greatgoals.com/football/premier-league/tottenham-vs-bournemouth-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
+   "https://insidefutbol.com/2026/12/26/mathys-tel-on-bench-tottenham-hotspur-team-vs-bournemouth-confirmed/736472/"
+  ],
+  "home": {
+   "formation": null,
+   "xi": [
+    "Kinsky",
+    "Porro",
+    "Van Hecke",
+    "Van de Ven",
+    "Udogie",
+    "Tonali",
+    "Fernandes",
+    "Maddison",
+    "Williams-Barnett",
+    "Kudus",
+    "Solanke"
+   ],
+   "changes": {
+    "out": [
+     "Bentancur",
+     "Marmoush"
+    ],
+    "in": [
+     "Fernandes",
+     "Solanke"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": null,
+   "xi": [
+    "Petrovic",
+    "Truffert",
+    "Hill",
+    "Scott",
+    "Adams",
+    "Silva",
+    "Smith",
+    "Tavernier",
+    "Kluivert",
+    "Kroupi",
+    "Rayan"
+   ],
+   "changes": {
+    "out": [
+     "Evanilson"
+    ],
+    "in": [
+     "Kluivert"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
