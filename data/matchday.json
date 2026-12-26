@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:12:31Z",
+ "updated": "2026-12-26T07:12:33Z",
  "fixtures": {
   "E0|2026-12-26|Aston Villa|Leeds": {
    "home": {
@@ -562,6 +562,567 @@
     "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
     "https://valuestats.com/en/referee/39573-samuel-barrott",
     "https://betmines.com/football-referee-statistics/samuel-barrott_39573?seasonId=28083"
+   ]
+  },
+  "E0|2026-12-26|Hull|Liverpool": {
+   "home": {
+    "formation": "5-3-2",
+    "xi": [
+     "Tzolakis",
+     "Norton-Cuffy",
+     "Ajayi",
+     "Egan",
+     "Mendy",
+     "Giles",
+     "Crooks",
+     "Gourna-Douath",
+     "Slater",
+     "Belloumi",
+     "Ansah"
+    ],
+    "absent": [
+     {
+      "name": "Oli McBurnie",
+      "status": "out",
+      "reason": "injury (3-4 weeks)"
+     },
+     {
+      "name": "Matt Targett",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Timothy Iroegbunam",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Elliot Stroud",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Eliot Matazo",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Hidemasa Morita",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Coyle",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Ryan Giles",
+      "status": "doubt",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Alisson",
+     "Szoboszlai",
+     "Gomez",
+     "Jacquet",
+     "Kerkez",
+     "Mac Allister",
+     "Nyoni",
+     "Barcola",
+     "Wirtz",
+     "Gakpo",
+     "Isak"
+    ],
+    "absent": [
+     {
+      "name": "Ronald Araujo",
+      "status": "out",
+      "reason": "suspended"
+     },
+     {
+      "name": "Conor Bradley",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Wataru Endo",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Hugo Ekitike",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Ryan Gravenberch",
+      "status": "out",
+      "reason": "injury"
+     },
+     {
+      "name": "Virgil van Dijk",
+      "status": "doubt",
+      "reason": "injury (not trained)"
+     },
+     {
+      "name": "Munoz",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Dominik Szoboszlai",
+      "status": "doubt",
+      "reason": "injury"
+     },
+     {
+      "name": "Bradley Barcola",
+      "status": "doubt",
+      "reason": "injury"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Darren England",
+    "source": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch/",
+    "games": 9,
+    "cardsPerGame": 4.22,
+    "season": "2026/27"
+   },
+   "sources": [
+    "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392",
+    "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch/",
+    "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
+    "https://valuestats.com/en/referee/14812-darren-england",
+    "https://betmines.com/football-referee-statistics/darren-england_14812?seasonId=28083"
+   ]
+  },
+  "E0|2026-12-26|Newcastle|Man City": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Hornicek",
+     "Miley",
+     "Thiaw",
+     "Botman",
+     "Hall",
+     "Gonzalez",
+     "Ramsey",
+     "Murphy",
+     "Joelinton",
+     "Barnes",
+     "Fernandez-Pardo"
+    ],
+    "absent": [
+     {
+      "name": "Yoane Wissa",
+      "status": "out",
+      "reason": "suspended (5 yellow cards)"
+     },
+     {
+      "name": "Tino Livramento",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Ewen Jaouen",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Dan Burn",
+      "status": "doubt",
+      "reason": "ankle"
+     },
+     {
+      "name": "Amar Dedic",
+      "status": "doubt",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Sven Botman",
+      "status": "doubt",
+      "reason": "back/knock (reported passed fit)"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Donnarumma",
+     "Nunes",
+     "Dias",
+     "Guehi",
+     "Gvardiol",
+     "Anderson",
+     "E Fernandez",
+     "Semenyo",
+     "Cherki",
+     "Doku",
+     "Haaland"
+    ],
+    "absent": [
+     {
+      "name": "Mateo Kovacic",
+      "status": "doubt",
+      "reason": "unspecified (missed last two games)"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Stuart Attwell",
+    "source": "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash",
+    "games": 9,
+    "cardsPerGame": 5.22,
+    "season": "2026/27",
+    "statsSource": "https://valuestats.com/en/referee/15835-stuart-attwell"
+   },
+   "sources": [
+    "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
+    "https://www.rotowire.com/soccer/article/newcastle-vs-man-city-prediction-predicted-lineups-team-news-153021",
+    "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash",
+    "https://valuestats.com/en/referee/15835-stuart-attwell",
+    "https://betmines.com/football-referee-statistics/stuart-attwell_15835?seasonId=28083"
+   ]
+  },
+  "E0|2026-12-27|Coventry|Chelsea": {
+   "home": {
+    "formation": "3-4-3",
+    "xi": [
+     "Rushworth",
+     "Amenda",
+     "Thomas",
+     "Pinnock",
+     "van Ewijk",
+     "Torp",
+     "Hamer",
+     "Mfuni",
+     "Sakamoto",
+     "Thomas-Asante",
+     "Rudoni"
+    ],
+    "absent": [
+     {
+      "name": "Taiwo Awoniyi",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Josh Eccles",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Haji Wright",
+      "status": "doubt",
+      "reason": "thigh"
+     },
+     {
+      "name": "Jack Rudoni",
+      "status": "doubt",
+      "reason": "calf"
+     },
+     {
+      "name": "Woolfenden",
+      "status": "doubt",
+      "reason": "injury"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Martinez",
+     "Palestra",
+     "Acheampong",
+     "Lacroix",
+     "Chavarria",
+     "Lavia",
+     "Caicedo",
+     "Palmer",
+     "Rogers",
+     "Neto",
+     "Joao Pedro"
+    ],
+    "absent": [
+     {
+      "name": "Levi Colwill",
+      "status": "out",
+      "reason": "suspended (5 yellow cards)"
+     },
+     {
+      "name": "Reece James",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Jorrel Hato",
+      "status": "out",
+      "reason": "back"
+     },
+     {
+      "name": "Aaron Anselmino",
+      "status": "out",
+      "reason": "thigh"
+     },
+     {
+      "name": "Emmanuel Emegha",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Jamie Gittens",
+      "status": "doubt",
+      "reason": "ankle"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Farai Hallam",
+    "source": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153631/coventry-city_chelsea-fc/info",
+    "games": 4,
+    "cardsPerGame": 4.5,
+    "season": "2026/27",
+    "statsSource": "https://valuestats.com/en/referee/71181-farai-hallam"
+   },
+   "sources": [
+    "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
+    "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+    "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153631/coventry-city_chelsea-fc/info",
+    "https://valuestats.com/en/referee/71181-farai-hallam",
+    "https://betmines.com/football-referee-statistics/farai-hallam_71181"
+   ]
+  },
+  "E0|2026-12-27|Man United|Nott'm Forest": {
+   "home": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Lammens",
+     "Mazraoui",
+     "Maguire",
+     "Shaw",
+     "Dalot",
+     "Mainoo",
+     "Tielemans",
+     "Mbeumo",
+     "Fernandes",
+     "Rashford",
+     "Cunha"
+    ],
+    "absent": [
+     {
+      "name": "Matthijs de Ligt",
+      "status": "doubt",
+      "reason": "not stated (missed Arsenal game)"
+     },
+     {
+      "name": "Lisandro Martinez",
+      "status": "doubt",
+      "reason": "not stated (missed Arsenal game)"
+     },
+     {
+      "name": "Leny Yoro",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Carlos Baleba",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Manuel Ugarte",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Benjamin Sesko",
+      "status": "out",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Sels",
+     "Cunha",
+     "Milenkovic",
+     "Diomande",
+     "Munoz",
+     "Schlager",
+     "Sangare",
+     "Netz",
+     "Ndoye",
+     "Gibbs-White",
+     "Delap"
+    ],
+    "absent": [
+     {
+      "name": "Chris Wood",
+      "status": "out",
+      "reason": "hamstring/thigh"
+     },
+     {
+      "name": "James McAtee",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Nicolo Savona",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Murillo",
+      "status": "out",
+      "reason": "suspended (per Squawka; Rotowire still projected him)"
+     },
+     {
+      "name": "Nicolas Dominguez",
+      "status": "doubt",
+      "reason": "muscular/thigh"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Andy Madley",
+    "source": "https://valuestats.com/en/league/premier-league/referees/",
+    "games": 10,
+    "cardsPerGame": 4.1,
+    "season": "2026/27",
+    "appointmentConfirmed": false,
+    "note": "Name from fixtures file; no public MW17 appointment page found. Stats per valuestats (4.10 Y, 0.00 R per game)."
+   },
+   "sources": [
+    "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
+    "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "https://valuestats.com/en/league/premier-league/referees/",
+    "https://betmines.com/football-referee-statistics/andy-madley_74959?seasonId=28083"
+   ]
+  },
+  "E0|2026-12-27|Crystal Palace|Arsenal": {
+   "home": {
+    "formation": "3-4-2-1",
+    "xi": [
+     "Henderson",
+     "Richards",
+     "Disasi",
+     "Lerma",
+     "Mingueza",
+     "Wharton",
+     "Kamada",
+     "Chilwell",
+     "Osorio",
+     "Pino",
+     "Mateta"
+    ],
+    "absent": [
+     {
+      "name": "Ismaila Sarr",
+      "status": "out",
+      "reason": "groin"
+     },
+     {
+      "name": "Quinten Timber",
+      "status": "out",
+      "reason": "ankle"
+     },
+     {
+      "name": "Honest Ahanor",
+      "status": "out",
+      "reason": "hamstring"
+     },
+     {
+      "name": "Chadi Riad",
+      "status": "out",
+      "reason": "knee"
+     },
+     {
+      "name": "Cheick Doucoure",
+      "status": "out",
+      "reason": "not stated"
+     },
+     {
+      "name": "Jean-Philippe Mateta",
+      "status": "doubt",
+      "reason": "thigh"
+     },
+     {
+      "name": "Ben Chilwell",
+      "status": "doubt",
+      "reason": "hamstring/leg"
+     },
+     {
+      "name": "Jaydee Canvot",
+      "status": "doubt",
+      "reason": "illness"
+     },
+     {
+      "name": "Tyrick Mitchell",
+      "status": "doubt",
+      "reason": "knee"
+     },
+     {
+      "name": "Walter Benitez",
+      "status": "doubt",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "xi": [
+     "Raya",
+     "White",
+     "Konsa",
+     "Gabriel",
+     "Hincapie",
+     "Rice",
+     "Guimaraes",
+     "Madueke",
+     "Odegaard",
+     "Tzolis",
+     "Havertz"
+    ],
+    "absent": [
+     {
+      "name": "Bukayo Saka",
+      "status": "doubt",
+      "reason": "thigh"
+     },
+     {
+      "name": "Martin Zubimendi",
+      "status": "out",
+      "reason": "muscle"
+     },
+     {
+      "name": "Porter",
+      "status": "doubt",
+      "reason": "not stated"
+     }
+    ]
+   },
+   "referee": {
+    "name": "Paul Tierney",
+    "source": "https://valuestats.com/en/league/premier-league/referees/",
+    "games": 8,
+    "cardsPerGame": 4.0,
+    "season": "2026/27",
+    "appointmentConfirmed": false,
+    "note": "Name from fixtures file; no public MW17 appointment page found. Stats per valuestats (4.00 Y, 0.00 R per game)."
+   },
+   "sources": [
+    "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
+    "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
+    "https://starting11.com/fixtures/crystal-palace-vs-arsenal",
+    "https://valuestats.com/en/league/premier-league/referees/",
+    "https://betmines.com/football-referee-statistics/paul-tierney_15294?seasonId=28083"
    ]
   }
  }
