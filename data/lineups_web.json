@@ -1,123 +1,59 @@
 {
- "E0|2026-12-21|Chelsea|Aston Villa": {
+ "E0|2026-12-26|Aston Villa|Leeds": {
   "status": "confirmed",
-  "fetched": "2026-12-21T19:36:21Z",
+  "fetched": "2026-12-26T12:06:18Z",
   "sources": [
-   "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
-   "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-aston-villa-starting-lineups-confirmed-does-alonso-take-pedro-risk_611610.html"
+   "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
+   "https://www.fantasyfootballscout.co.uk/2026/12/26/aston-villa-v-leeds-team-news-no-alysson-or-gudmundsson"
   ],
   "home": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Martinez",
-    "Gusto",
-    "Acheampong",
-    "Colwill",
-    "Chavarria",
-    "Lavia",
-    "Caicedo",
-    "Estevao",
-    "Rogers",
-    "Neto",
-    "Welbeck"
-   ],
-   "changes": {
-    "out": [
-     "Palestra",
-     "Palmer"
-    ],
-    "in": [
-     "Gusto",
-     "Estevao"
-    ],
-    "from": "expected XI"
-   }
-  },
-  "away": {
    "formation": "4-2-3-1",
    "xi": [
     "Suzuki",
     "Cash",
     "Harwood-Bellis",
-    "Torres",
+    "Mings",
     "Maatsen",
     "Kamara",
-    "Gomes",
-    "Alysson",
+    "Barkley",
     "McGinn",
+    "Buendia",
     "Manzambi",
     "Jackson"
    ],
    "changes": {
     "out": [
-     "Mbaye"
-    ],
-    "in": [
+     "Torres",
      "Alysson"
     ],
-    "from": "expected XI"
-   }
-  }
- },
- "SP1|2026-12-21|Ath Bilbao|Betis": {
-  "status": "confirmed",
-  "fetched": "2026-12-21T19:36:21Z",
-  "sources": [
-   "https://www.whoscored.com/news/lzv32QJir0OWG2iqdsJ33g/show/athletic-club-vs-real-betis-confirmed-lineups",
-   "https://www.comuniate.com/noticias/39871/alineaciones-confirmadas-del-athletic-club-betis-de-la-jornada-17"
-  ],
-  "home": {
-   "formation": "4-2-3-1",
-   "xi": [
-    "Simón",
-    "Rincón",
-    "Vivian",
-    "Laporte",
-    "Yuri",
-    "Ruiz de Galarreta",
-    "Gerenabarrena",
-    "Navarro",
-    "Sancet",
-    "N. Williams",
-    "I. Williams"
-   ],
-   "changes": {
-    "out": [
-     "Areso",
-     "Paredes",
-     "Berenguer"
-    ],
     "in": [
-     "Rincón",
-     "Vivian",
-     "Navarro"
+     "Mings",
+     "Buendia"
     ],
     "from": "expected XI"
    }
   },
   "away": {
-   "formation": "4-3-3",
+   "formation": "3-4-2-1",
    "xi": [
-    "Valles",
-    "Bellerín",
-    "Natan",
-    "Bartra",
-    "Firpo",
-    "Roca",
-    "Deossa",
-    "Isco",
-    "Ruibal",
-    "Cucho Hernández",
-    "Abde"
+    "Trafford",
+    "Justin",
+    "Elvedi",
+    "Muharemovic",
+    "Bogle",
+    "Gruev",
+    "Longstaff",
+    "Bard",
+    "Tanaka",
+    "Wilson",
+    "Calvert-Lewin"
    ],
    "changes": {
     "out": [
-     "Fran García",
-     "Riquelme"
+     "James"
     ],
     "in": [
-     "Firpo",
-     "Ruibal"
+     "Gruev"
     ],
     "from": "expected XI"
    }
