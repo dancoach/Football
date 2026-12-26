@@ -294,5 +294,68 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-26|Hull|Liverpool": {
+  "status": "confirmed",
+  "fetched": "2026-12-26T17:06:35Z",
+  "sources": [
+   "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+   "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
+   "https://dave.sport/news/hull-vs-liverpool-line-ups/"
+  ],
+  "home": {
+   "formation": "5-3-2",
+   "xi": [
+    "Tzolakis",
+    "Norton-Cuffy",
+    "Ajayi",
+    "Egan",
+    "Mendy",
+    "Thomas",
+    "Gourna-Douath",
+    "Crooks",
+    "Slater",
+    "Belloumi",
+    "Ansah"
+   ],
+   "changes": {
+    "out": [
+     "Giles"
+    ],
+    "in": [
+     "Thomas"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Alisson",
+    "Frimpong",
+    "Gomez",
+    "Jacquet",
+    "Kerkez",
+    "Nyoni",
+    "Mac Allister",
+    "Munoz",
+    "Szoboszlai",
+    "Ngumoha",
+    "Isak"
+   ],
+   "changes": {
+    "out": [
+     "Barcola",
+     "Wirtz",
+     "Gakpo"
+    ],
+    "in": [
+     "Frimpong",
+     "Munoz",
+     "Ngumoha"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
