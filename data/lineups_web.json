@@ -357,5 +357,65 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2026-12-26|Newcastle|Man City": {
+  "status": "confirmed",
+  "fetched": "2026-12-26T19:36:12Z",
+  "sources": [
+   "https://thefalse9.com/2026/12/newcastle-vs-man-city-confirmed-lineups-26-december.html",
+   "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Hornicek",
+    "Miley",
+    "Thiaw",
+    "Burn",
+    "Hall",
+    "Gonzalez",
+    "Ramsey",
+    "Murphy",
+    "Joelinton",
+    "Barnes",
+    "Fernandez-Pardo"
+   ],
+   "changes": {
+    "out": [
+     "Botman"
+    ],
+    "in": [
+     "Burn"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-3-3",
+   "xi": [
+    "Donnarumma",
+    "Khusanov",
+    "Dias",
+    "Guehi",
+    "Gvardiol",
+    "Bouaddi",
+    "Anderson",
+    "E Fernandez",
+    "Semenyo",
+    "Haaland",
+    "Doku"
+   ],
+   "changes": {
+    "out": [
+     "Nunes",
+     "Cherki"
+    ],
+    "in": [
+     "Khusanov",
+     "Bouaddi"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }

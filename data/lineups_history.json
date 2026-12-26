@@ -518,19 +518,19 @@
   ]
  },
  "Man City": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
    "Donnarumma",
    "Khusanov",
    "Dias",
-   "Guéhi",
+   "Guehi",
    "Gvardiol",
+   "Bouaddi",
    "Anderson",
-   "Fernández",
-   "Ndiaye",
-   "Cherki",
-   "Doku",
-   "Haaland"
+   "E Fernandez",
+   "Semenyo",
+   "Haaland",
+   "Doku"
   ]
  },
  "Leeds": {
@@ -630,7 +630,7 @@
   ]
  },
  "Newcastle": {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "xi": [
    "Hornicek",
    "Miley",
@@ -638,9 +638,9 @@
    "Burn",
    "Hall",
    "Gonzalez",
-   "Joelinton",
-   "Murphy",
    "Ramsey",
+   "Murphy",
+   "Joelinton",
    "Barnes",
    "Fernandez-Pardo"
   ]
