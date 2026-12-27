@@ -60,5 +60,65 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-27|Man United|Nott'm Forest": {
+    "status": "confirmed",
+    "fetched": "2026-12-27T16:06:44Z",
+    "sources": [
+      "https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html",
+      "https://www.whoscored.com/news/1OlQRmx_xkO6jKaLgyWkVw/show/cng112-20261227-manchester-united-vs-nottingham-forest-confirmed-lineup-1798385197"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Lammens",
+        "Mazraoui",
+        "Maguire",
+        "Shaw",
+        "Dorgu",
+        "Tielemans",
+        "Mainoo",
+        "Mount",
+        "Fernandes",
+        "Rashford",
+        "Mbeumo"
+      ],
+      "changes": {
+        "out": [
+          "Dalot",
+          "Cunha"
+        ],
+        "in": [
+          "Mount",
+          "Mbeumo"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Sels",
+        "J Cunha",
+        "Diomande",
+        "Murillo",
+        "Munoz",
+        "Schlager",
+        "Sangare",
+        "Netz",
+        "Ndoye",
+        "Gibbs-White",
+        "Delap"
+      ],
+      "changes": {
+        "out": [
+          "Milenkovic"
+        ],
+        "in": [
+          "Diomande"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
