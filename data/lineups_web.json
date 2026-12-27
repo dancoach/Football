@@ -120,5 +120,70 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-27|Crystal Palace|Arsenal": {
+    "status": "confirmed",
+    "fetched": "2026-12-27T18:36:48Z",
+    "sources": [
+      "https://www.whoscored.com/news/Q_fRTiWzWE-W-YzQcxADmg/show/cng112-20261227-crystal-palace-vs-arsenal-confirmed-lineup-1798394167",
+      "https://news.bet365.com/en-gb/article/crystal-palace-v-arsenal-confirmed-lineups-and-team-news/2026122717155424122",
+      "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Henderson",
+        "Canvot",
+        "Disasi",
+        "Richards",
+        "Khalaili",
+        "Kamada",
+        "Wharton",
+        "Mitchell",
+        "Pino",
+        "Osorio",
+        "Nketiah"
+      ],
+      "changes": {
+        "out": [
+          "Lerma",
+          "Mingueza"
+        ],
+        "in": [
+          "Canvot",
+          "Mitchell"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Raya",
+        "White",
+        "Saliba",
+        "Gabriel",
+        "Calafiori",
+        "Rice",
+        "Merino",
+        "Dowman",
+        "Odegaard",
+        "Tzolis",
+        "Havertz"
+      ],
+      "changes": {
+        "out": [
+          "Hincapie",
+          "Guimaraes",
+          "Madueke"
+        ],
+        "in": [
+          "Calafiori",
+          "Merino",
+          "Dowman"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
