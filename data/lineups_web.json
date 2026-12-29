@@ -1,188 +1,138 @@
 {
-  "E0|2026-12-27|Coventry|Chelsea": {
+  "E0|2026-12-29|Hull|Leeds": {
     "status": "confirmed",
-    "fetched": "2026-12-27T13:36:26Z",
+    "fetched": "2026-12-29T19:08:35Z",
     "sources": [
-      "https://sports.yahoo.com/soccer/articles/coventry-vs-chelsea-confirmed-starting-124738068.html",
-      "https://www.whoscored.com/news/0BrrAt4S0UiUOL_v0SJ_9g/show/cng112-20261227-coventry-vs-chelsea-confirmed-lineup-1798376176"
+      "https://www.whoscored.com/news/9enchVih20KPaEC4V7h_4A/show/hull-vs-leeds-confirmed-lineups",
+      "https://dave.sport/news/hull-vs-leeds-confirmed-line-ups/",
+      "https://www.vavel.com/en-us/soccer/2026/12/29/1285356-hull-city-vs-leeds-united-live-score-premier-league.html",
+      "https://www.leedsunited.com/en/news/captain-defender-and-attacker-all-return-to-daniel-farkes-side-for-hull-visit"
     ],
     "home": {
-      "formation": "3-4-2-1",
+      "formation": "4-2-3-1",
       "xi": [
-        "Rushworth",
-        "Pinnock",
+        "Tzolakis",
+        "McNair",
+        "Ajayi",
+        "Egan",
+        "Giles",
+        "Crooks",
+        "Slater",
         "Thomas",
-        "Sakamoto",
-        "Mfuni",
-        "Amenda",
-        "van Ewijk",
-        "Torp",
-        "Gboho",
-        "Hamer",
-        "Cherif"
+        "Gelhardt",
+        "Belloumi",
+        "Ansah"
       ],
       "changes": {
         "out": [
-          "Thomas-Asante",
-          "Rudoni"
+          "Norton-Cuffy",
+          "Mendy",
+          "Gourna-Douath"
         ],
         "in": [
-          "Gboho",
-          "Cherif"
+          "McNair",
+          "Giles",
+          "Gelhardt"
         ],
-        "from": "expected XI"
+        "from": "last recorded XI (2026-12-26)"
       }
     },
     "away": {
-      "formation": "4-2-3-1",
+      "formation": "3-4-2-1",
       "xi": [
-        "Martinez",
-        "Gusto",
-        "Acheampong",
-        "Lacroix",
-        "Chavarria",
-        "Henderson",
-        "Caicedo",
-        "Neto",
-        "Palmer",
-        "Rogers",
-        "Joao Pedro"
+        "Trafford",
+        "Rodon",
+        "Elvedi",
+        "Muharemovic",
+        "Bogle",
+        "Ampadu",
+        "Tanaka",
+        "Justin",
+        "Longstaff",
+        "Okafor",
+        "Calvert-Lewin"
       ],
       "changes": {
         "out": [
-          "Palestra",
-          "Lavia"
+          "Gruev",
+          "Bard",
+          "Wilson"
         ],
         "in": [
-          "Gusto",
-          "Henderson"
+          "Rodon",
+          "Ampadu",
+          "Okafor"
         ],
-        "from": "expected XI"
+        "from": "last recorded XI (2026-12-26)"
       }
     }
   },
-  "E0|2026-12-27|Man United|Nott'm Forest": {
+  "E0|2026-12-29|Tottenham|Brighton": {
     "status": "confirmed",
-    "fetched": "2026-12-27T16:06:44Z",
+    "fetched": "2026-12-29T19:08:35Z",
     "sources": [
-      "https://www.sportsmole.co.uk/football/man-utd/news/no-cunha-dalot-dropped-man-utd-forest-team-news-confirmed_611897.html",
-      "https://www.whoscored.com/news/1OlQRmx_xkO6jKaLgyWkVw/show/cng112-20261227-manchester-united-vs-nottingham-forest-confirmed-lineup-1798385197"
+      "https://dave.sport/news/tottenham-vs-brighton-confirmed-line-ups/",
+      "https://www.whoscored.com/news/u5Y2uou4YEq0wV7EsrBf_g/show/cng112-20261229-tottenham-vs-brighton-confirmed-lineup-1798568585",
+      "https://www.101greatgoals.com/football/premier-league/tottenham-v-brighton-confirmed-team-news-stream-line-ups/"
     ],
     "home": {
       "formation": "4-2-3-1",
       "xi": [
-        "Lammens",
-        "Mazraoui",
-        "Maguire",
-        "Shaw",
-        "Dorgu",
-        "Tielemans",
-        "Mainoo",
-        "Mount",
+        "Kinsky",
+        "Porro",
+        "Van Hecke",
+        "Van de Ven",
+        "Robertson",
         "Fernandes",
-        "Rashford",
-        "Mbeumo"
+        "Gallagher",
+        "Tel",
+        "Bergvall",
+        "Gray",
+        "Marmoush"
       ],
       "changes": {
         "out": [
-          "Dalot",
-          "Cunha"
+          "Udogie",
+          "Tonali",
+          "Maddison",
+          "Williams-Barnett",
+          "Kudus",
+          "Solanke"
         ],
         "in": [
-          "Mount",
-          "Mbeumo"
+          "Robertson",
+          "Gallagher",
+          "Tel",
+          "Bergvall",
+          "Gray",
+          "Marmoush"
         ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Sels",
-        "J Cunha",
-        "Diomande",
-        "Murillo",
-        "Munoz",
-        "Schlager",
-        "Sangare",
-        "Netz",
-        "Ndoye",
-        "Gibbs-White",
-        "Delap"
-      ],
-      "changes": {
-        "out": [
-          "Milenkovic"
-        ],
-        "in": [
-          "Diomande"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-27|Crystal Palace|Arsenal": {
-    "status": "confirmed",
-    "fetched": "2026-12-27T18:36:48Z",
-    "sources": [
-      "https://www.whoscored.com/news/Q_fRTiWzWE-W-YzQcxADmg/show/cng112-20261227-crystal-palace-vs-arsenal-confirmed-lineup-1798394167",
-      "https://news.bet365.com/en-gb/article/crystal-palace-v-arsenal-confirmed-lineups-and-team-news/2026122717155424122",
-      "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27"
-    ],
-    "home": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Henderson",
-        "Canvot",
-        "Disasi",
-        "Richards",
-        "Khalaili",
-        "Kamada",
-        "Wharton",
-        "Mitchell",
-        "Pino",
-        "Osorio",
-        "Nketiah"
-      ],
-      "changes": {
-        "out": [
-          "Lerma",
-          "Mingueza"
-        ],
-        "in": [
-          "Canvot",
-          "Mitchell"
-        ],
-        "from": "expected XI"
+        "from": "last recorded XI (2026-12-26)"
       }
     },
     "away": {
       "formation": "4-2-3-1",
       "xi": [
-        "Raya",
-        "White",
-        "Saliba",
-        "Gabriel",
-        "Calafiori",
-        "Rice",
-        "Merino",
-        "Dowman",
-        "Odegaard",
-        "Tzolis",
-        "Havertz"
+        "Verbruggen",
+        "Kadioglu",
+        "Vuskovic",
+        "Struijk",
+        "Hadjam",
+        "Gross",
+        "Andres",
+        "Gomez",
+        "Hinshelwood",
+        "De Cuyper",
+        "Kostoulas"
       ],
       "changes": {
         "out": [
-          "Hincapie",
-          "Guimaraes",
-          "Madueke"
+          "Boscagli"
         ],
         "in": [
-          "Calafiori",
-          "Merino",
-          "Dowman"
+          "Hadjam"
         ],
-        "from": "expected XI"
+        "from": "last recorded XI (2026-12-26)"
       }
     }
   }
