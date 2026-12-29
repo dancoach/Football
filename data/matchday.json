@@ -1,188 +1,228 @@
 {
- "updated": "2026-12-28T07:00:51Z",
- "fixtures": {
-  "E0|2026-12-29|Hull|Leeds": {
-   "home": {
-    "formation": "4-2-3-1",
-    "absent": [
-     {
-      "name": "Nobel Mendy",
-      "status": "out",
-      "reason": "hamstring"
-     },
-     {
-      "name": "Lucas Gourna-Douath",
-      "status": "out",
-      "reason": "suspended"
-     },
-     {
-      "name": "Brooke Norton-Cuffy",
-      "status": "out",
-      "reason": "suspended"
-     },
-     {
-      "name": "Lewie Coyle",
-      "status": "out",
-      "reason": "concussion"
-     },
-     {
-      "name": "Matt Targett",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Elliot Stroud",
-      "status": "out",
-      "reason": "calf"
-     },
-     {
-      "name": "Hidemasa Morita",
-      "status": "out",
-      "reason": "calf"
-     },
-     {
-      "name": "Oli McBurnie",
-      "status": "out",
-      "reason": "thigh"
-     },
-     {
-      "name": "Eliot Matazo",
-      "status": "out",
-      "reason": "knee"
-     },
-     {
-      "name": "Timothy Iroegbunam",
-      "status": "out",
-      "reason": "thigh"
-     }
-    ]
-   },
-   "away": {
-    "formation": "3-4-2-1",
-    "absent": [
-     {
-      "name": "Anton Stach",
-      "status": "doubt",
-      "reason": "rib"
-     },
-     {
-      "name": "Gabriel Gudmundsson",
-      "status": "doubt",
-      "reason": "adductor"
-     },
-     {
-      "name": "Brenden Aaronson",
-      "status": "out",
-      "reason": "ankle"
-     },
-     {
-      "name": "Mateo Joseph",
-      "status": "out",
-      "reason": "knee"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Tom Bramall",
-    "source": "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/leeds-united/593093",
-    "games": 8,
-    "cardsPerGame": 3.5,
-    "season": "2026/27",
-    "statsSource": "https://valuestats.com/en/league/premier-league/referees/"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/leeds-united/593093",
-    "https://starting11.com/fixtures/hull-city-vs-leeds",
-    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
-    "https://valuestats.com/en/league/premier-league/referees/"
-   ]
-  },
-  "E0|2026-12-29|Tottenham|Brighton": {
-   "home": {
-    "formation": "4-2-3-1",
-    "absent": [
-     {
-      "name": "Xavi Simons",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Wilson Odobert",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Savio",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Tosin Adarabioyo",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Martin Dubravka",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Mykhailo Mudryk",
-      "status": "out",
-      "reason": "injury"
-     }
-    ]
-   },
-   "away": {
-    "formation": "4-2-3-1",
-    "absent": [
-     {
-      "name": "Malick Yalcouye",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Lewis Dunk",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Evan Ferguson",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Kaoru Mitoma",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Zadok Yohanna",
-      "status": "out",
-      "reason": "injury"
-     },
-     {
-      "name": "Stefanos Tzimas",
-      "status": "doubt",
-      "reason": "fitness"
-     }
-    ]
-   },
-   "referee": {
-    "name": "Jarred Gillett",
-    "source": "https://sportscafe.in/football/live/england/premier-league/tot-vs-bri-7066024/match-details",
-    "games": 11,
-    "cardsPerGame": 4.91,
-    "season": "2026/27",
-    "statsSource": "https://valuestats.com/en/league/premier-league/referees/"
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
-    "https://sportscafe.in/football/live/england/premier-league/tot-vs-bri-7066024/match-details",
-    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
-    "https://valuestats.com/en/league/premier-league/referees/"
-   ]
+  "updated": "2026-12-29T19:42:54Z",
+  "fixtures": {
+    "E0|2026-12-29|Hull|Leeds": {
+      "home": {
+        "formation": "4-2-3-1",
+        "absent": [
+          {
+            "name": "Nobel Mendy",
+            "status": "out",
+            "reason": "hamstring"
+          },
+          {
+            "name": "Lucas Gourna-Douath",
+            "status": "out",
+            "reason": "suspended"
+          },
+          {
+            "name": "Brooke Norton-Cuffy",
+            "status": "out",
+            "reason": "suspended"
+          },
+          {
+            "name": "Lewie Coyle",
+            "status": "out",
+            "reason": "concussion"
+          },
+          {
+            "name": "Matt Targett",
+            "status": "out",
+            "reason": "ankle"
+          },
+          {
+            "name": "Elliot Stroud",
+            "status": "out",
+            "reason": "calf"
+          },
+          {
+            "name": "Hidemasa Morita",
+            "status": "out",
+            "reason": "calf"
+          },
+          {
+            "name": "Oli McBurnie",
+            "status": "out",
+            "reason": "thigh"
+          },
+          {
+            "name": "Eliot Matazo",
+            "status": "out",
+            "reason": "knee"
+          },
+          {
+            "name": "Timothy Iroegbunam",
+            "status": "out",
+            "reason": "thigh"
+          }
+        ]
+      },
+      "away": {
+        "formation": "3-4-2-1",
+        "absent": [
+          {
+            "name": "Anton Stach",
+            "status": "doubt",
+            "reason": "rib"
+          },
+          {
+            "name": "Gabriel Gudmundsson",
+            "status": "doubt",
+            "reason": "adductor"
+          },
+          {
+            "name": "Brenden Aaronson",
+            "status": "out",
+            "reason": "ankle"
+          },
+          {
+            "name": "Mateo Joseph",
+            "status": "out",
+            "reason": "knee"
+          }
+        ]
+      },
+      "referee": {
+        "name": "Tom Bramall",
+        "source": "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/leeds-united/593093",
+        "games": 8,
+        "cardsPerGame": 3.5,
+        "season": "2026/27",
+        "statsSource": "https://valuestats.com/en/league/premier-league/referees/"
+      },
+      "sources": [
+        "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+        "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/leeds-united/593093",
+        "https://starting11.com/fixtures/hull-city-vs-leeds",
+        "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+        "https://valuestats.com/en/league/premier-league/referees/"
+      ]
+    },
+    "E0|2026-12-29|Tottenham|Brighton": {
+      "home": {
+        "formation": "4-2-3-1",
+        "absent": [
+          {
+            "name": "Xavi Simons",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Wilson Odobert",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Savio",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Tosin Adarabioyo",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Martin Dubravka",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Mykhailo Mudryk",
+            "status": "out",
+            "reason": "injury"
+          }
+        ]
+      },
+      "away": {
+        "formation": "4-2-3-1",
+        "absent": [
+          {
+            "name": "Malick Yalcouye",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Lewis Dunk",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Evan Ferguson",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Kaoru Mitoma",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Zadok Yohanna",
+            "status": "out",
+            "reason": "injury"
+          },
+          {
+            "name": "Stefanos Tzimas",
+            "status": "doubt",
+            "reason": "fitness"
+          }
+        ]
+      },
+      "referee": {
+        "name": "Jarred Gillett",
+        "source": "https://sportscafe.in/football/live/england/premier-league/tot-vs-bri-7066024/match-details",
+        "games": 11,
+        "cardsPerGame": 4.91,
+        "season": "2026/27",
+        "statsSource": "https://valuestats.com/en/league/premier-league/referees/"
+      },
+      "sources": [
+        "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
+        "https://sportscafe.in/football/live/england/premier-league/tot-vs-bri-7066024/match-details",
+        "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+        "https://valuestats.com/en/league/premier-league/referees/"
+      ]
+    },
+    "E0|2026-12-29|Everton|Man City": {
+      "home": {
+        "formation": "4-2-3-1",
+        "absent": [
+          {
+            "name": "Christian Nørgaard",
+            "status": "doubtful",
+            "reason": "Achilles tendon injury"
+          },
+          {
+            "name": "Jack Grealish",
+            "status": "out",
+            "reason": "ineligible against parent club"
+          }
+        ]
+      },
+      "away": {
+        "formation": "4-2-3-1",
+        "absent": [
+          {
+            "name": "Mateo Kovačić",
+            "status": "doubtful",
+            "reason": "muscle problem"
+          }
+        ]
+      },
+      "referee": {
+        "name": "Chris Kavanagh",
+        "source": "https://valuestats.com/en/referee/14808-chris-kavanagh",
+        "games": 12,
+        "cardsPerGame": 4.58,
+        "season": "2026/27",
+        "statsSource": "https://valuestats.com/en/referee/14808-chris-kavanagh"
+      },
+      "sources": [
+        "https://www.whoscored.com/articles/or09jOhFbkGrzUahh7JFiw/show/cng111-20261229-everton-vs-man-city-prediction-1798547370",
+        "https://www.whoscored.com/news/MmyamTGqoka24ng1Zzvc7g/show/everton-vs-manchester-city-confirmed-lineups",
+        "https://news.bet365.com/en-gb/article/everton-v-manchester-city-confirmed-lineups-and-team-news/2026122916335782819"
+      ]
+    }
   }
- }
 }
