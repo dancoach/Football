@@ -454,19 +454,19 @@
     ]
   },
   "Crystal Palace": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Henderson",
       "Canvot",
       "Disasi",
       "Richards",
       "Khalaili",
-      "Kamada",
       "Wharton",
-      "Mitchell",
-      "Pino",
+      "Kamada",
+      "McNeil",
       "Osorio",
-      "Nketiah"
+      "Pino",
+      "Larsen"
     ]
   },
   "Hull": {
@@ -486,14 +486,14 @@
     ]
   },
   "Nott'm Forest": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Sels",
-      "J Cunha",
-      "Diomande",
+      "Milenkovic",
+      "Cunha",
       "Murillo",
-      "Munoz",
-      "Schlager",
+      "Williams",
+      "McAtee",
       "Sangare",
       "Netz",
       "Ndoye",
@@ -502,19 +502,19 @@
     ]
   },
   "Sunderland": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Roefs",
-      "Hume",
+      "O'Nien",
       "Mukiele",
       "Danso",
-      "O'Nien",
-      "Reinildo",
-      "Sadiki",
       "Ahoka",
-      "Diarra",
-      "Angulo",
-      "Tutierov"
+      "Mandava",
+      "Sadiki",
+      "Hume",
+      "Ta Bi",
+      "Tutierov",
+      "Isidor"
     ]
   },
   "Man City": {
@@ -566,19 +566,19 @@
     ]
   },
   "Bournemouth": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Petrovic",
-      "Truffert",
+      "Cook",
       "Hill",
-      "Scott",
-      "Adams",
       "Silva",
-      "Smith",
-      "Tavernier",
+      "Soler",
+      "Christie",
+      "Adams",
       "Kluivert",
       "Kroupi",
-      "Rayan"
+      "Rayan",
+      "Evanilson"
     ]
   },
   "Brighton": {
@@ -598,39 +598,39 @@
     ]
   },
   "Brentford": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
-      "Balcombe",
+      "Kelleher",
       "Kayode",
       "Ajer",
       "Van den Berg",
       "Lewis-Potter",
       "Janelt",
       "Yarmoliuk",
+      "Anthony",
       "Damsgaard",
-      "Ouattara",
-      "Thiago",
-      "Anthony"
+      "Schade",
+      "Thiago"
     ]
   },
   "Arsenal": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Raya",
-      "White",
+      "Timber",
       "Saliba",
       "Gabriel",
-      "Calafiori",
+      "Hincapie",
       "Rice",
-      "Merino",
-      "Dowman",
+      "Guimaraes",
+      "Madueke",
       "Odegaard",
       "Tzolis",
       "Havertz"
     ]
   },
   "Newcastle": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Hornicek",
       "Miley",
@@ -640,13 +640,13 @@
       "Gonzalez",
       "Ramsey",
       "Murphy",
-      "Joelinton",
+      "Willock",
       "Barnes",
       "Fernandez-Pardo"
     ]
   },
   "Man United": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Lammens",
       "Mazraoui",
@@ -654,11 +654,11 @@
       "Shaw",
       "Dorgu",
       "Tielemans",
-      "Mainoo",
-      "Mount",
+      "Santos",
+      "Mbeumo",
       "Fernandes",
-      "Rashford",
-      "Mbeumo"
+      "Mainoo",
+      "Rashford"
     ]
   },
   "Barcelona": {
@@ -728,35 +728,35 @@
     ]
   },
   "Fulham": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Leno",
       "Tete",
       "Affengruber",
       "Bassey",
-      "Castagne",
-      "Reed",
+      "Robinson",
       "Berge",
-      "Zepa",
-      "Angel",
+      "Charles",
+      "Castagne",
+      "Cairney",
       "Iwobi",
       "Muniz"
     ]
   },
   "Coventry": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Rushworth",
+      "Van Ewijk",
       "Pinnock",
       "Thomas",
-      "Sakamoto",
       "Mfuni",
-      "Amenda",
-      "van Ewijk",
-      "Torp",
+      "Grimes",
+      "Rudoni",
+      "Onyeka",
       "Gboho",
-      "Hamer",
-      "Cherif"
+      "Sakamoto",
+      "Thomas-Asante"
     ]
   },
   "Ipswich": {
