@@ -16,18 +16,18 @@
     ]
   },
   "Liverpool": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Alisson",
       "Frimpong",
-      "Gomez",
+      "Araujo",
       "Jacquet",
-      "Kerkez",
+      "Tsimikas",
       "Nyoni",
       "Mac Allister",
-      "Munoz",
       "Szoboszlai",
-      "Ngumoha",
+      "Wirtz",
+      "Barcola",
       "Isak"
     ]
   },
@@ -438,19 +438,19 @@
     ]
   },
   "Chelsea": {
-    "date": "2026-12-27",
+    "date": "2026-12-30",
     "xi": [
       "Martinez",
       "Gusto",
-      "Acheampong",
       "Lacroix",
+      "Colwill",
       "Chavarria",
-      "Henderson",
       "Caicedo",
-      "Neto",
+      "Lavia",
+      "Pedro Neto",
       "Palmer",
       "Rogers",
-      "Joao Pedro"
+      "Ezenwata"
     ]
   },
   "Crystal Palace": {
@@ -550,17 +550,17 @@
     ]
   },
   "Aston Villa": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Suzuki",
-      "Cash",
-      "Harwood-Bellis",
       "Mings",
-      "Maatsen",
-      "Kamara",
-      "Barkley",
+      "Torres",
+      "Harwood-Bellis",
+      "Cash",
       "McGinn",
-      "Buendia",
+      "Kamara",
+      "Maatsen",
+      "Mbaye",
       "Manzambi",
       "Jackson"
     ]
@@ -760,7 +760,7 @@
     ]
   },
   "Ipswich": {
-    "date": "2026-12-26",
+    "date": "2026-12-30",
     "xi": [
       "Walton",
       "Ouattara",
@@ -768,11 +768,11 @@
       "O'Shea",
       "Davis",
       "Matusiwa",
-      "Florentino",
       "Lukic",
-      "Fatawu",
+      "Maeda",
+      "Enciso",
       "Clarke",
-      "Flemming"
+      "Akpom"
     ]
   },
   "Vallecano": [

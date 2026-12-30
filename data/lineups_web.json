@@ -306,5 +306,132 @@
         "from": "expected XI"
       }
     }
+  },
+  "E0|2026-12-30|Aston Villa|Liverpool": {
+    "status": "confirmed",
+    "fetched": "2026-12-30T19:36:22Z",
+    "sources": [
+      "https://www.whoscored.com/news/FSt3LpAsmUWYrHSQaaeb0A/show/cng112-20261230-aston-villa-vs-liverpool-confirmed-lineup-1798657892",
+      "https://football-talk.co.uk/241504/teams-aston-villa-versus-liverpool-confirmed-line-ups-from-villa-park",
+      "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+    ],
+    "home": {
+      "formation": "3-4-2-1",
+      "xi": [
+        "Suzuki",
+        "Mings",
+        "Torres",
+        "Harwood-Bellis",
+        "Cash",
+        "McGinn",
+        "Kamara",
+        "Maatsen",
+        "Mbaye",
+        "Manzambi",
+        "Jackson"
+      ],
+      "changes": {
+        "out": [
+          "Barkley",
+          "Buendia"
+        ],
+        "in": [
+          "Torres",
+          "Mbaye"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Alisson",
+        "Frimpong",
+        "Araujo",
+        "Jacquet",
+        "Tsimikas",
+        "Nyoni",
+        "Mac Allister",
+        "Szoboszlai",
+        "Wirtz",
+        "Barcola",
+        "Isak"
+      ],
+      "changes": {
+        "out": [
+          "Ngumoha",
+          "Munoz"
+        ],
+        "in": [
+          "Wirtz",
+          "Barcola"
+        ],
+        "from": "expected XI"
+      }
+    }
+  },
+  "E0|2026-12-30|Ipswich|Chelsea": {
+    "status": "confirmed",
+    "fetched": "2026-12-30T19:36:22Z",
+    "sources": [
+      "https://www.whoscored.com/news/OcGJixqI5UiD51cq-1ro1A/show/ipswich-vs-chelsea-confirmed-lineups",
+      "https://www.sportsmole.co.uk/football/chelsea/news/ipswich-chelsea-starting-lineups-confirmed-alonso-hands-shock-start-to-blues-teenager_612125.html"
+    ],
+    "home": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Walton",
+        "Ouattara",
+        "Diop",
+        "O'Shea",
+        "Davis",
+        "Matusiwa",
+        "Lukic",
+        "Maeda",
+        "Enciso",
+        "Clarke",
+        "Akpom"
+      ],
+      "changes": {
+        "out": [
+          "Fatawu",
+          "Luis",
+          "Flemming"
+        ],
+        "in": [
+          "Maeda",
+          "Enciso",
+          "Akpom"
+        ],
+        "from": "expected XI"
+      }
+    },
+    "away": {
+      "formation": "4-2-3-1",
+      "xi": [
+        "Martinez",
+        "Gusto",
+        "Lacroix",
+        "Colwill",
+        "Chavarria",
+        "Caicedo",
+        "Lavia",
+        "Pedro Neto",
+        "Palmer",
+        "Rogers",
+        "Ezenwata"
+      ],
+      "changes": {
+        "out": [
+          "Acheampong",
+          "Welbeck"
+        ],
+        "in": [
+          "Lacroix",
+          "Ezenwata"
+        ],
+        "from": "expected XI"
+      }
+    }
   }
 }
