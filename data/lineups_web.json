@@ -1,437 +1,60 @@
 {
-  "E0|2026-12-30|Coventry|Brentford": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:07:10Z",
-    "sources": [
-      "https://www.whoscored.com/news/ZNyts3osvEik0g7wxBWmeQ/show/coventry-vs-brentford-confirmed-lineups",
-      "https://www.westlondonsport.com/brentford/coventry-v-brentford-line-ups-schade-starts",
-      "https://www.premierleague.com/en/news/4811391/coventry-v-brentford-confirmed-team-news-kelleher-and-schade-start-at-cbs-arena"
+ "E0|2027-01-01|Leeds|Everton": {
+  "status": "confirmed",
+  "fetched": "2027-01-01T19:36:43Z",
+  "sources": [
+   "https://www.toffeeweb.com/season/26-27/news/leeds-utd-vs-everton-confirmed-team-lineups/",
+   "https://www.whoscored.com/news/TGrSbmdqY0iTGV0tIrv9Ug/show/cng112-20270101-leeds-vs-everton-confirmed-lineup-1798829796"
+  ],
+  "home": {
+   "formation": "3-4-2-1",
+   "xi": [
+    "Trafford",
+    "Muharemovic",
+    "Elvedi",
+    "Gudmundsson",
+    "Bogle",
+    "Ampadu",
+    "Tanaka",
+    "Justin",
+    "Longstaff",
+    "Okafor",
+    "Calvert-Lewin"
+   ],
+   "changes": {
+    "out": [
+     "Rodon"
     ],
-    "home": {
-      "formation": "4-3-3",
-      "xi": [
-        "Rushworth",
-        "Van Ewijk",
-        "Pinnock",
-        "Thomas",
-        "Mfuni",
-        "Grimes",
-        "Rudoni",
-        "Onyeka",
-        "Gboho",
-        "Sakamoto",
-        "Thomas-Asante"
-      ],
-      "changes": {
-        "out": [
-          "Amenda",
-          "Torp",
-          "Hamer"
-        ],
-        "in": [
-          "Grimes",
-          "Rudoni",
-          "Onyeka"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Kelleher",
-        "Kayode",
-        "Ajer",
-        "Van den Berg",
-        "Lewis-Potter",
-        "Janelt",
-        "Yarmoliuk",
-        "Anthony",
-        "Damsgaard",
-        "Schade",
-        "Thiago"
-      ],
-      "changes": {
-        "out": [
-          "Sangare",
-          "Ouattara"
-        ],
-        "in": [
-          "Yarmoliuk",
-          "Schade"
-        ],
-        "from": "expected XI"
-      }
-    }
+    "in": [
+     "Gudmundsson"
+    ],
+    "from": "last recorded XI (2026-12-29)"
+   }
   },
-  "E0|2026-12-30|Crystal Palace|Bournemouth": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:07:10Z",
-    "sources": [
-      "https://www.cpfc.co.uk/news/first-team/team-news-your-palace-xi-to-face-bournemouth/",
-      "https://www.whoscored.com/news/L1x_qadiME2m5XCNzhjWPw/show/crystal-palace-vs-bournemouth-confirmed-lineups"
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Pickford",
+    "O'Brien",
+    "Tarkowski",
+    "Branthwaite",
+    "Mykolenko",
+    "Garner",
+    "Armstrong",
+    "Dewsbury-Hall",
+    "Röhl",
+    "Alcaraz",
+    "Johnson"
+   ],
+   "changes": {
+    "out": [
+     "George"
     ],
-    "home": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Henderson",
-        "Canvot",
-        "Disasi",
-        "Richards",
-        "Khalaili",
-        "Wharton",
-        "Kamada",
-        "McNeil",
-        "Osorio",
-        "Pino",
-        "Larsen"
-      ],
-      "changes": {
-        "out": [
-          "Mingueza",
-          "Mitchell"
-        ],
-        "in": [
-          "Khalaili",
-          "McNeil"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Petrovic",
-        "Cook",
-        "Hill",
-        "Silva",
-        "Soler",
-        "Christie",
-        "Adams",
-        "Kluivert",
-        "Kroupi",
-        "Rayan",
-        "Evanilson"
-      ],
-      "changes": {
-        "out": [
-          "Smith",
-          "Scott",
-          "Tavernier"
-        ],
-        "in": [
-          "Cook",
-          "Christie",
-          "Kroupi"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-30|Fulham|Arsenal": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:07:10Z",
-    "sources": [
-      "https://football-talk.co.uk/241496/teams-fulham-vs-arsenal-confirmed-line-ups-as-arteta-makes-4-changes",
-      "https://thesportscast.net/2026/12/30/fulham-arsenal-confirmed-lineups-december-30-2026/"
+    "in": [
+     "Röhl"
     ],
-    "home": {
-      "formation": null,
-      "xi": [
-        "Leno",
-        "Tete",
-        "Affengruber",
-        "Bassey",
-        "Robinson",
-        "Berge",
-        "Charles",
-        "Castagne",
-        "Cairney",
-        "Iwobi",
-        "Muniz"
-      ],
-      "changes": {
-        "out": [
-          "Palacios"
-        ],
-        "in": [
-          "Castagne"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Raya",
-        "Timber",
-        "Saliba",
-        "Gabriel",
-        "Hincapie",
-        "Rice",
-        "Guimaraes",
-        "Madueke",
-        "Odegaard",
-        "Tzolis",
-        "Havertz"
-      ],
-      "changes": {
-        "out": [],
-        "in": [],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-30|Man United|Sunderland": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:07:10Z",
-    "sources": [
-      "https://www.whoscored.com/news/pgvOm8LGIkao9giug05w2A/show/cng112-20261230-manchester-united-vs-sunderland-confirmed-lineup-1798655295",
-      "https://thesportscast.net/2026/12/30/manchester-united-sunderland-confirmed-lineups-december-30-2026/"
-    ],
-    "home": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Lammens",
-        "Mazraoui",
-        "Maguire",
-        "Shaw",
-        "Dorgu",
-        "Tielemans",
-        "Santos",
-        "Mbeumo",
-        "Fernandes",
-        "Mainoo",
-        "Rashford"
-      ],
-      "changes": {
-        "out": [
-          "Dalot",
-          "Mount"
-        ],
-        "in": [
-          "Dorgu",
-          "Mainoo"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Roefs",
-        "O'Nien",
-        "Mukiele",
-        "Danso",
-        "Ahoka",
-        "Mandava",
-        "Sadiki",
-        "Hume",
-        "Ta Bi",
-        "Tutierov",
-        "Isidor"
-      ],
-      "changes": {
-        "out": [
-          "Diarra",
-          "Fofana"
-        ],
-        "in": [
-          "Ta Bi",
-          "Tutierov"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-30|Newcastle|Nott'm Forest": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:07:10Z",
-    "sources": [
-      "https://www.whoscored.com/news/HAj5jJt7002_ww-lOw0Dxg/show/cng112-20261230-newcastle-vs-nottingham-forest-confirmed-lineup-1798655189",
-      "https://www.ysscores.com/en/lineup/5795593/Newcastle-United-vs-Nottingham-Forest",
-      "https://www.newcastleunited.com/en/news/nottingham-forest-h-team-news-26-27"
-    ],
-    "home": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Hornicek",
-        "Miley",
-        "Thiaw",
-        "Burn",
-        "Hall",
-        "Gonzalez",
-        "Ramsey",
-        "Murphy",
-        "Willock",
-        "Barnes",
-        "Fernandez-Pardo"
-      ],
-      "changes": {
-        "out": [
-          "Joelinton"
-        ],
-        "in": [
-          "Willock"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Sels",
-        "Milenkovic",
-        "Cunha",
-        "Murillo",
-        "Williams",
-        "McAtee",
-        "Sangare",
-        "Netz",
-        "Ndoye",
-        "Gibbs-White",
-        "Delap"
-      ],
-      "changes": {
-        "out": [
-          "Munoz",
-          "Schlager",
-          "Jesus"
-        ],
-        "in": [
-          "McAtee",
-          "Netz",
-          "Ndoye"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-30|Aston Villa|Liverpool": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:36:22Z",
-    "sources": [
-      "https://www.whoscored.com/news/FSt3LpAsmUWYrHSQaaeb0A/show/cng112-20261230-aston-villa-vs-liverpool-confirmed-lineup-1798657892",
-      "https://football-talk.co.uk/241504/teams-aston-villa-versus-liverpool-confirmed-line-ups-from-villa-park",
-      "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
-    ],
-    "home": {
-      "formation": "3-4-2-1",
-      "xi": [
-        "Suzuki",
-        "Mings",
-        "Torres",
-        "Harwood-Bellis",
-        "Cash",
-        "McGinn",
-        "Kamara",
-        "Maatsen",
-        "Mbaye",
-        "Manzambi",
-        "Jackson"
-      ],
-      "changes": {
-        "out": [
-          "Barkley",
-          "Buendia"
-        ],
-        "in": [
-          "Torres",
-          "Mbaye"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Alisson",
-        "Frimpong",
-        "Araujo",
-        "Jacquet",
-        "Tsimikas",
-        "Nyoni",
-        "Mac Allister",
-        "Szoboszlai",
-        "Wirtz",
-        "Barcola",
-        "Isak"
-      ],
-      "changes": {
-        "out": [
-          "Ngumoha",
-          "Munoz"
-        ],
-        "in": [
-          "Wirtz",
-          "Barcola"
-        ],
-        "from": "expected XI"
-      }
-    }
-  },
-  "E0|2026-12-30|Ipswich|Chelsea": {
-    "status": "confirmed",
-    "fetched": "2026-12-30T19:36:22Z",
-    "sources": [
-      "https://www.whoscored.com/news/OcGJixqI5UiD51cq-1ro1A/show/ipswich-vs-chelsea-confirmed-lineups",
-      "https://www.sportsmole.co.uk/football/chelsea/news/ipswich-chelsea-starting-lineups-confirmed-alonso-hands-shock-start-to-blues-teenager_612125.html"
-    ],
-    "home": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Walton",
-        "Ouattara",
-        "Diop",
-        "O'Shea",
-        "Davis",
-        "Matusiwa",
-        "Lukic",
-        "Maeda",
-        "Enciso",
-        "Clarke",
-        "Akpom"
-      ],
-      "changes": {
-        "out": [
-          "Fatawu",
-          "Luis",
-          "Flemming"
-        ],
-        "in": [
-          "Maeda",
-          "Enciso",
-          "Akpom"
-        ],
-        "from": "expected XI"
-      }
-    },
-    "away": {
-      "formation": "4-2-3-1",
-      "xi": [
-        "Martinez",
-        "Gusto",
-        "Lacroix",
-        "Colwill",
-        "Chavarria",
-        "Caicedo",
-        "Lavia",
-        "Pedro Neto",
-        "Palmer",
-        "Rogers",
-        "Ezenwata"
-      ],
-      "changes": {
-        "out": [
-          "Acheampong",
-          "Welbeck"
-        ],
-        "in": [
-          "Lacroix",
-          "Ezenwata"
-        ],
-        "from": "expected XI"
-      }
-    }
+    "from": "last recorded XI (2026-12-29)"
+   }
   }
+ }
 }

@@ -1,4 +1,39 @@
 {
- "updated": "2026-12-31T07:00:19Z",
- "fixtures": {}
+ "updated": "2027-01-01T19:36:43Z",
+ "fixtures": {
+  "E0|2027-01-01|Leeds|Everton": {
+   "home": {
+    "formation": "3-4-2-1",
+    "absent": []
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "absent": [
+     {
+      "name": "Christian Nørgaard",
+      "status": "out",
+      "reason": "Achilles"
+     },
+     {
+      "name": "Hayden Hackney",
+      "status": "out",
+      "reason": null
+     }
+    ]
+   },
+   "referee": {
+    "name": "Farai Hallam",
+    "source": "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash",
+    "games": 16,
+    "cardsPerGame": 4.38,
+    "season": "2026/27 (all competitions)",
+    "statsSource": "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash"
+   },
+   "sources": [
+    "https://www.toffeeweb.com/season/26-27/news/leeds-utd-vs-everton-confirmed-team-lineups/",
+    "https://www.whoscored.com/news/TGrSbmdqY0iTGV0tIrv9Ug/show/cng112-20270101-leeds-vs-everton-confirmed-lineup-1798829796",
+    "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash"
+   ]
+  }
+ }
 }
