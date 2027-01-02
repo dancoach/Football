@@ -62,5 +62,67 @@
     "from": "expected XI"
    }
   }
+ },
+ "E0|2027-01-02|Brighton|Man United": {
+  "status": "confirmed",
+  "fetched": "2027-01-02T12:06:22Z",
+  "sources": [
+   "https://dave.sport/news/brighton-vs-man-utd-confirmed-line-ups/",
+   "https://www.oddschecker.com/insight/football/cng102-20270102-brighton-vs-manchester-united-confirmed-lineups-match-prediction",
+   "https://manutdnews.com/confirmed-man-united-xi-vs-brighton-pochettino-makes-two-changes-diallo-snubbed-again-shaw-out",
+   "https://sports.yahoo.com/soccer/articles/brighton-manchester-united-confirmed-xis-111900583.html"
+  ],
+  "home": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Verbruggen",
+    "Kadioglu",
+    "Vuskovic",
+    "Struijk",
+    "Boscagli",
+    "Gross",
+    "Chema Andres",
+    "Gomez",
+    "Hinshelwood",
+    "De Cuyper",
+    "Kostoulas"
+   ],
+   "changes": {
+    "out": [
+     "Hadjam"
+    ],
+    "in": [
+     "Boscagli"
+    ],
+    "from": "expected XI"
+   }
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "xi": [
+    "Lammens",
+    "Mazraoui",
+    "Maguire",
+    "Martinez",
+    "Dalot",
+    "Tielemans",
+    "Mainoo",
+    "Mbeumo",
+    "Fernandes",
+    "Dorgu",
+    "Rashford"
+   ],
+   "changes": {
+    "out": [
+     "Shaw",
+     "Diallo"
+    ],
+    "in": [
+     "Martinez",
+     "Dalot"
+    ],
+    "from": "expected XI"
+   }
+  }
  }
 }
